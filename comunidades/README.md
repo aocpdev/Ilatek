@@ -63,15 +63,19 @@ Landing Page Generation" (en `C:\Users\Omele\Downloads\research comunidades ilat
 - **Cero credenciales en el cliente.** El token público de Mapbox (`pk.eyJ1IjoiaWxhdGVrcHIi…`)
   que usaba este proyecto está **revocado** (401 en todos los orígenes) y ya **no está en el
   repo**: ningún mapa puede depender de un secreto incrustado en la página.
-- Fallback aceptable: lista por regiones/comunidades en HTML si el SDK o los mosaicos fallan.
+- Si el SDK o los mosaicos fallan, la sección lo dice con una pastilla de estado ("Mapa no
+  disponible. Recarga la página para intentarlo de nuevo.") en vez de dejar un hueco vacío.
 - El **mapa de comunidades** (`scripts/inyectar-mapa-home.mjs`) es la versión que vive en el
-  Home: marcadores de los 78 municipios con popup y las comunidades publicadas, más una
-  lista HTML de comunidades que siempre se ve (rastreadores y sin JS).
+  Home: marcadores de los 78 municipios con popup y las comunidades publicadas. La sección
+  es **solo mapa**: no lleva lista de comunidades ni contador de publicadas — el buscador y
+  los filtros de región actuan sobre los marcadores y una pastilla de estado avisa cuando
+  no hay coincidencias. Título, buscador/filtros y mapa comparten un único contenedor
+  centrado (`ilk-com__shell`).
 - `mapa/mapa-regiones.html` es el componente de regiones y municipios (los seis puntos con
   popup "Ver municipios"): mismo stack, ya sin token.
 - El popup de un pin de comunidad muestra **solo los dos enlaces de servicio**
-  (*Sellado de techos* y *Limpieza*). El enlace directo a la página de la comunidad queda en
-  la lista HTML de la sección, que siempre está visible.
+  (*Sellado de techos* y *Limpieza*). El enlace directo a la página de la comunidad se
+  alcanza desde el popup del municipio que la contiene, que lista las suyas.
 
 ## Publicación en el subdominio
 
@@ -103,7 +107,8 @@ registrado con su precisión.
    publicadas con URL y coordenadas → `data/mapa-comunidades.json`.
 4. `node scripts/inyectar-mapa-home.mjs` — renderiza la sección del mapa y la inyecta en
    `home/es/landing-pages/ghl-home-multiservicios.html` entre los marcadores
-   `ILATEK:MAPA-COMUNIDADES:START/END` (volver a ejecutarlo reemplaza, no duplica).
+   `ILATEK:MAPA-COMUNIDADES:START/END` (volver a ejecutarlo reemplaza, no duplica). La
+   sección se edita **siempre en el generador**, nunca a mano en el HTML.
 
 Los volcados crudos de Overpass (`data/_municipios-osm.json`, `data/_osm-lugares-pr.json`)
 y la caché de Nominatim son **intermedios regenerables**: no se versionan.
@@ -139,6 +144,8 @@ de verificación sobre los registros UNVERIFIED/LOW.
 - [x] mapa/mapa-regiones.html — verificado en navegador con MapLibre + OpenFreeMap (sin token)
 - [x] landings de comunidad en el subdominio propio (204 HTML: hub + 2 servicios × 68 comunidades)
 - [x] data/mapa-comunidades.json + sección del mapa de comunidades integrada en el Home
+- [x] sección del mapa sin lista de comunidades ni contador: título, buscador/filtros y mapa
+      en un único contenedor centrado
 - [x] token revocado de Mapbox fuera del repo (migración a MapLibre + OpenFreeMap)
 
 Pendiente de autorización: publicar el subdominio `comunidades.ilatekpr.com` (subir
