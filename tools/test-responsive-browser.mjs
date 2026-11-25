@@ -108,7 +108,7 @@ try{for(const file of [...shellFiles,...archived].filter(f=>!process.env.ILATEK_
   if(width>1100){
    const layout=await page.locator('#ilatek-nav').evaluate(root=>{
     const box=s=>{const r=root.querySelector(s).getBoundingClientRect();return {left:r.left,right:r.right,cy:r.top+r.height/2}};
-    const selectors=['.iln-links','.iln-langwrap','.iln-login','.iln-ctawrap'];
+    const selectors=['.iln-links','.iln-login','.iln-ctawrap'];
     const boxes=selectors.map(box);
     const items=[...root.querySelector('.iln-links').children].map(el=>el.getBoundingClientRect());
     return {boxes,gaps:boxes.slice(1).map((b,i)=>b.left-boxes[i].right),
@@ -116,10 +116,10 @@ try{for(const file of [...shellFiles,...archived].filter(f=>!process.env.ILATEK_
    });
    for(const gap of layout.gaps)assert.ok(Math.abs(gap-layout.menuGap)<1,file+': unequal menu spacing '+JSON.stringify(layout));
    assert.ok(layout.boxes[0].left>=layout.brand.right+15,file+': brand/nav overlap');
-   assert.ok(layout.boxes[3].right<=layout.shell.right-9,file+': CTA outside menu');
+   assert.ok(layout.boxes[2].right<=layout.shell.right-9,file+': CTA outside menu');
    for(const b of layout.boxes)assert.ok(Math.abs(b.cy-layout.shell.cy)<1,file+': vertical menu alignment');
-   await page.locator('#iln-lang').focus();await page.keyboard.press('Tab');
-   assert.ok(await page.locator('.iln-login').evaluate(el=>el===document.activeElement),file+': language → Login tab order');
+   await page.locator('#ilatek-nav .iln-links a').last().focus();await page.keyboard.press('Tab');
+   assert.ok(await page.locator('.iln-login').evaluate(el=>el===document.activeElement),file+': menú → Login tab order');
    await page.keyboard.press('Tab');
    assert.ok(await page.locator('#iln-agenda-trig').evaluate(el=>el===document.activeElement),file+': Login → agenda tab order');
    await page.evaluate(()=>document.activeElement.blur());
@@ -134,26 +134,17 @@ try{for(const file of [...shellFiles,...archived].filter(f=>!process.env.ILATEK_
     const root=document.querySelector('#ilatek-nav'),button=root.querySelector('.iln-burger');
     const rect=el=>{const r=el.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height,right:r.right,cx:r.x+r.width/2,cy:r.y+r.height/2}};
     return {button:rect(button),icon:rect(button.querySelector(open?'.iln-ic-x svg':'.iln-ic-burger')),
-     lang:rect(root.querySelector('.iln-lang')),shell:rect(root.querySelector('.iln-shell'))};
+     shell:rect(root.querySelector('.iln-shell'))};
    },open);
    assert.ok(Math.abs(boxes.button.cx-boxes.icon.cx)<.5,file+': icon horizontally off center');
    assert.ok(Math.abs(boxes.button.cy-boxes.icon.cy)<.5,file+': icon vertically off center');
-   assert.ok(Math.abs(boxes.button.cy-boxes.lang.cy)<.5,file+': language vertical alignment');
-   assert.ok(Math.abs(boxes.button.x-boxes.lang.right-8)<.5,file+': language not adjacent to menu');
    assert.ok(Math.abs(boxes.shell.right-boxes.button.right-10)<.5,file+': menu not right aligned');
-   assert.ok(boxes.button.height>=44&&boxes.lang.height>=44,file+': touch targets');
+   assert.ok(boxes.button.height>=44,file+': touch targets');
   }
   await checkMobileControls(false);
   await menu.click();assert.equal(await menu.getAttribute('aria-expanded'),'true',file+': menu');
   await checkMobileControls(true);
   if(width<=1100){
-   for(const lang of ['en','es']){
-    await page.locator('#iln-lang').click();
-    assert.equal(await page.evaluate(()=>document.documentElement.lang),lang,file+': language button');
-    await checkMobileControls((await menu.getAttribute('aria-expanded'))==='true');
-   }
-   // Existing behavior closes the drawer when the language control is clicked.
-   if((await menu.getAttribute('aria-expanded'))!=='true')await menu.click();
    await menu.click();assert.equal(await menu.getAttribute('aria-expanded'),'false',file+': close button');
    await menu.click();assert.equal(await menu.getAttribute('aria-expanded'),'true',file+': reopen');
   }
@@ -190,8 +181,7 @@ try{for(const file of [...shellFiles,...archived].filter(f=>!process.env.ILATEK_
    await page.evaluate(()=>{document.activeElement.blur();scrollTo({top:0,behavior:'instant'})});
   }
   if(samples.includes(file)){
-   for(const lang of ['en','es']){
-    await page.evaluate(lang=>window.__ilatekSetLang(lang),lang);
+   {
     const dir=page.locator('#ilatek-cobertura-dir');
     if(await dir.count()){
      const prev=dir.locator('.icd-nav--prev'),next=dir.locator('.icd-nav--next');

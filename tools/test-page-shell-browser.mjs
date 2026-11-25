@@ -50,11 +50,8 @@ try {
         assert.equal(await trigger.getAttribute('aria-expanded'),'true',file+': desktop menu');
         await page.keyboard.press('Escape');
       }
-      await page.evaluate(()=>window.__ilatekSetLang('en'));
-      assert.ok((await page.locator('#ilatek-footer').innerText()).includes('Main Menu'),file+': EN footer');
       await page.waitForFunction(()=>Array.from(document.images).filter(i=>i.hasAttribute('data-ilatek-local-alt')).every(i=>i.alt.includes('Bayamón')));
       await checkImageLocation('Bayamón');
-      await page.evaluate(()=>window.__ilatekSetLang('es'));
       await page.evaluate(()=>document.querySelector('.dv-ghl-values').textContent='Ponce|||DV|||test@example.com|||DV|||7875550000|||DV|||other.example.com|||DV||||||DV|||');
       await page.waitForFunction(()=>document.querySelector('#ilatek-footer').textContent.includes('Ponce')&&
         Array.from(document.querySelectorAll('a[data-ilatek-path]')).every(a=>a.href.startsWith('https://other.example.com/')));

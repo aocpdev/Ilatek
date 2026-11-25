@@ -38,12 +38,9 @@ const navH = md5(navCanon), footH = md5(footCanon);
 const readUnit = (file, extract) => extract(fs.readFileSync(ROOT + file, 'utf8'));
 const shells = {
   es: { nav: navCanon, footer: footCanon },
-  en: { nav: navCanon, footer: readUnit('/componentes/ghl-footer-embed.en.html', footUnit) },
-  home: { nav: readUnit('/componentes/ghl-nav-embed.home.html', navUnit), footer: readUnit('/componentes/ghl-footer-embed.home.html', footUnit) },
 };
-const HOME_SHELL = 'home/es/landing-pages/home.html';
-const shellOf = (rel) => (rel === HOME_SHELL ? 'home' : /(^|\/)en\//.test(rel) ? 'en' : 'es');
-const variantes = { es: { nav: new Set(), foot: new Set() }, en: { nav: new Set(), foot: new Set() }, home: { nav: new Set(), foot: new Set() } };
+const shellOf = () => 'es';
+const variantes = { es: { nav: new Set(), foot: new Set() } };
 
 // Rutas que existen: las páginas publicadas (ES + EN) con la convención del sitio.
 const rutas = new Set(['/', '/en/home', '/politica', '/en/politica', '/terminos', '/en/terminos',
@@ -69,17 +66,10 @@ for (const file of shellFiles) {
 
   if (/id="iln-lang"/.test(html)) fallos.push(`${file}: botón de idioma antiguo`);
   if (/data-ilatek-lang="toggle"/.test(html)) fallos.push(`${file}: toggle escrito por página`);
-  if (shell === 'home') {
-    // Menú publicado del home: sin toggle ES/EN y sin enlace al blog.
-    if ((nav.match(/data-ilatek-lang-link/g) || []).length) fallos.push(`${file}: toggle de idioma en el menú del home`);
-    if (/data-ilatek-path="\/blog"/.test(html)) fallos.push(`${file}: enlace al blog en el home`);
-    if (/function langPath\(/.test(nav)) fallos.push(`${file}: el menú del home no debe resolver /en`);
-  } else {
-    // Dos enlaces reales (ES/EN) y su resolución por URL.
-    if (!/data-ilatek-lang-link="es"/.test(nav)) fallos.push(`${file}: falta el enlace ES`);
-    if (!/data-ilatek-lang-link="en"/.test(nav)) fallos.push(`${file}: falta el enlace EN`);
-    if (!/function langPath\(/.test(nav)) fallos.push(`${file}: el menú no calcula /en desde la URL`);
-  }
+  // Sin conmutador ES/EN: ni marcado, ni enlaces de idioma, ni motor i18n.
+  if (/<div class="iln-langwrap"/.test(html)) fallos.push(`${file}: toggle ES/EN`);
+  if ((html.match(/data-ilatek-lang-link/g) || []).length) fallos.push(`${file}: enlace de idioma`);
+  if (/__ilatekSetLang|function langPath\(/.test(html)) fallos.push(`${file}: motor de idioma`);
 
   // Sin Google Translate en ningún sitio.
   if (/gtInject|googleTranslateElementInit|translate_a\/element\.js/.test(html)) fallos.push(`${file}: Google Translate`);
@@ -90,8 +80,7 @@ for (const file of shellFiles) {
 
   // Un enlace al blog por cada bloque que lo lleve (menú/pie), ni uno más.
   const blog = (html.match(/data-ilatek-path="\/blog"/g) || []).length;
-  const blogEsperado = shell === 'home' ? 0 : (navCanon.match(/data-ilatek-path="\/blog"/g) || []).length +
-    (footCanon.match(/data-ilatek-path="\/blog"/g) || []).length;
+  const blogEsperado = 0;
   if (blog !== blogEsperado) fallos.push(`${file}: enlaces al blog = ${blog} (debe ser ${blogEsperado})`);
 }
 for (const shell of Object.keys(variantes)) {

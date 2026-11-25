@@ -35,9 +35,6 @@ try {
     assert.ok(state.cards.every(url=>url.startsWith('https://example.com/')));
     if(file.startsWith('home/')) {
       assert.ok(state.cards.length>=10);
-      await page.evaluate(()=>window.__ilatekSetLang('en'));
-      state=await inspect();assert.deepEqual(state.bad,[]);assert.ok(state.cards.every(url=>url.startsWith('https://example.com/')));
-      await page.evaluate(()=>window.__ilatekSetLang('es'));
     }
     // Data arrives later: all managed anchors, including cloned carousel cards, must follow it.
     await page.evaluate(()=>{
