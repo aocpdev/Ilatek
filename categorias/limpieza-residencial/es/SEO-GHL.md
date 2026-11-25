@@ -16,10 +16,10 @@ Limpieza residencial de Ilatek en {{custom_values.business__county_name}}: limpi
 
 ## Meta Tag Image
 
-[Imagen social — URL pública](https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-residencial-1200.webp)
+[Imagen social — URL pública](https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/8ec83300-f709-47c2-8629-3a2f13f45dfa.webp)
 
 ```text
-https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-residencial-1200.webp
+https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/8ec83300-f709-47c2-8629-3a2f13f45dfa.webp
 ```
 
 Copia local: [assets/meta-image.webp](assets/meta-image.webp). No usar una ruta local en GHL.

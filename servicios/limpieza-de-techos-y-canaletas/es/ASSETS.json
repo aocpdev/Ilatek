@@ -39,19 +39,19 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/social/Limpieza%20de%20Techos%20y%20Canaletas%20-%20Ilatek.jpg",
-      "file": "../../../assets/services-images/social/Limpieza de Techos y Canaletas - Ilatek.jpg",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ee150d6ea53dbd5044.webp",
+      "file": "assets/media/6ac046ee150d6ea53dbd5044.webp",
       "status": "local-copy",
-      "bytes": 786116,
-      "sha256": "b32cd8d8092d3faffed590365fe44dc809fffccfc0b3c1c6cd58ecf73897ca4b"
+      "bytes": 51976,
+      "sha256": "527d871016849998a8f716e4489ea774cf926a3764cc4603e5a26a7048c3d83c"
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Limpieza%20de%20Techos%20y%20Canaletas%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Limpieza de Techos y Canaletas - Ilatek Property Solution - 1.jpg",
-      "status": "local-optimized-backup",
-      "bytes": 789498,
-      "sha256": "32ae8ddd75c14ee2111d1aed38d619a05c551cf70674a342e515350d4e97bea8"
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
+      "status": "local-copy",
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -124,54 +124,6 @@
       "status": "local-copy",
       "bytes": 103586,
       "sha256": "42cc6eb3c1f7ce8bc885e106b73034380d4bdf4ecbecd789bafc53209bc375fd"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/bf0c7d6b-d7a2-49e9-8b76-91a805c7049d.webp",
-      "file": "../../../assets/social/limpieza-de-techos-y-canaletas-1200.webp",
-      "status": "local-copy",
-      "bytes": 103604,
-      "sha256": "15b25a864790ff0f7c3e508ff324ac5de27a8eb2d1949dc054d808023f3db12d"
-    },
-    {
-      "role": "service-photo",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Limpieza%20de%20Techos%20y%20Canaletas%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Limpieza de Techos y Canaletas - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 789498,
-      "sha256": "32ae8ddd75c14ee2111d1aed38d619a05c551cf70674a342e515350d4e97bea8"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Limpieza%20de%20Techos%20y%20Canaletas%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Limpieza de Techos y Canaletas - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 808037,
-      "sha256": "99c1f11dcd2d9b560ca078c4ba17315ad774bf755562fe568ff55886a500d3b4"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ee150d6ea53dbd5044.webp",
-      "file": "assets/media/6ac046ee150d6ea53dbd5044.webp",
-      "status": "local-copy",
-      "bytes": 51976,
-      "sha256": "527d871016849998a8f716e4489ea774cf926a3764cc4603e5a26a7048c3d83c"
     }
   ]
 }

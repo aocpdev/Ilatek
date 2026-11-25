@@ -39,22 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/social/Techos%20Planos%20-%20Ilatek.jpg",
-      "file": "../../../assets/services-images/social/Techos Planos - Ilatek.jpg",
-      "status": "local-copy",
-      "bytes": 796162,
-      "sha256": "d034cf82eeb2557688c2b0d98709da2f1265a9b122ee286349efdbb7d3305a74"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20con%20Membrana%20Asf%C3%A1ltica%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado con Membrana Asfáltica - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 848553,
-      "sha256": "fc7d5163f6b95ee1806c6748fb15f852bda84f77fdf2ae6b1f5ef91961f05688"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac85834bbad531ac8449522.jpg",
       "file": "assets/media/6ac85834bbad531ac8449522.jpg",
       "status": "local-copy",
@@ -63,11 +47,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac85834bbad531ac8449522.jpg",
-      "file": "assets/media/6ac85834bbad531ac8449522.jpg",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
       "status": "local-copy",
-      "bytes": 797714,
-      "sha256": "324c262e9428866c5f77dfa82e9a2e5c7c9d51860f49659b494d8862024ca5bb"
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -76,6 +60,14 @@
       "status": "local-copy",
       "bytes": 733812,
       "sha256": "4d89af144414d083c1a17c781073682b68aabf417e2b7044ae49714087854d64"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac85834bbad531ac8449522.jpg",
+      "file": "assets/media/6ac85834bbad531ac8449522.jpg",
+      "status": "local-copy",
+      "bytes": 797714,
+      "sha256": "324c262e9428866c5f77dfa82e9a2e5c7c9d51860f49659b494d8862024ca5bb"
     },
     {
       "role": "media-or-fallback",
@@ -156,54 +148,6 @@
       "status": "local-copy",
       "bytes": 98582,
       "sha256": "5b33ed324771902ac67e9bb5e39cd9eaf44d24a8c594e1b79173ec3f9cc05428"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/e587a638-96c9-41f2-9000-1339e4f30a53.webp",
-      "file": "../../../assets/social/techos-planos-1200.webp",
-      "status": "local-copy",
-      "bytes": 98962,
-      "sha256": "c2c1841a31ecba92b9972c52ca0a8d5075019250ee1a32ef25f3acc306f869db"
-    },
-    {
-      "role": "service-photo",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-imageshttps://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Mantenimiento%20de%20Techos%20Planos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Mantenimiento de Techos Planos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 733812,
-      "sha256": "4d89af144414d083c1a17c781073682b68aabf417e2b7044ae49714087854d64"
-    },
-    {
-      "role": "service-photo",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 751412,
-      "sha256": "2eb4884ccc3f4bf8a3f7ee907292ba1aabea5d389b12941c5f5680ba2e5c3a12"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Mantenimiento%20de%20Techos%20Planos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Mantenimiento de Techos Planos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 733812,
-      "sha256": "4d89af144414d083c1a17c781073682b68aabf417e2b7044ae49714087854d64"
     }
   ]
 }

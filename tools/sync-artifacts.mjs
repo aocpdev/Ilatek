@@ -39,11 +39,8 @@ const footerUnit = (html) => {
 const readUnit = (file, extract) => extract(fs.readFileSync(ROOT + file, 'utf8'));
 const shells = {
   es: { nav: readUnit('/componentes/ghl-nav-embed.html', navUnit), footer: readUnit('/ghl-footer-embed.html', footerUnit) },
-  en: { nav: readUnit('/componentes/ghl-nav-embed.html', navUnit), footer: readUnit('/componentes/ghl-footer-embed.en.html', footerUnit) },
-  home: { nav: readUnit('/componentes/ghl-nav-embed.home.html', navUnit), footer: readUnit('/componentes/ghl-footer-embed.home.html', footerUnit) },
 };
-const HOME_SHELL = 'home/es/landing-pages/home.html';
-const shellOf = (rel) => (rel === HOME_SHELL ? 'home' : /(^|\/)en\//.test(rel) ? 'en' : 'es');
+const shellOf = () => 'es';
 
 const rows = [];
 const bad = [];
@@ -80,14 +77,10 @@ for (const name of fs.readdirSync(DIR).sort()) {
   if (md5(navUnit(after)) !== canonNavH) problems.push('nav != canónico ' + canonNavH + ' (' + shell + ')');
   if ((after.match(/id="ilatek-footer"/g) || []).length !== 1) problems.push('pie != 1');
   if (md5(footerUnit(after)) !== canonFootH) problems.push('pie ' + md5(footerUnit(after)) + ' != ' + canonFootH + ' (' + shell + ')');
-  if (shell === 'home') {
-    // El home publicado no lleva blog ni toggle: la auditoría exige que siga sin ellos.
-    if ((after.match(/data-ilatek-lang-link/g) || []).length !== 0) problems.push('toggle de idioma en el home');
-    if (/data-ilatek-path="\/blog"/.test(after)) problems.push('enlace al blog en el home');
-  } else {
-    if (!/ILATEK:INTERNAL-LINKS:START/.test(after) || !/toEnglish/.test(after)) problems.push('runtime sin contrato');
-    if ((after.match(/data-ilatek-lang-link/g) || []).length !== 4) problems.push('toggle de idioma');
-  }
+  // El sitio es solo español: ni blog ni conmutador de idioma en ningún artefacto.
+  if (/<a\b[^>]*data-ilatek-lang-link/.test(after)) problems.push('toggle de idioma');
+  if (/<a\b[^>]*href="[^"]*\/blog/.test(after)) problems.push('enlace al blog');
+  if (!/ILATEK:INTERNAL-LINKS:START/.test(after)) problems.push('runtime sin contrato');
   if (/gtInject|translate_a\/element\.js/.test(after)) problems.push('google translate');
 
   // Restos que el plan prohíbe en cualquier artefacto.

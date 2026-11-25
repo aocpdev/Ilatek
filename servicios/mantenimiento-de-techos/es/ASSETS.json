@@ -39,22 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20Preventivo%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Mantenimiento Preventivo de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 742381,
-      "sha256": "aaf724f4a271e3a37c570b27e05530d432bac351bd5053739217765623db4103"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/social/Mantenimiento%20Preventivo%20-%20Ilatek.jpg",
-      "file": "../../../assets/services-images/social/Mantenimiento Preventivo - Ilatek.jpg",
-      "status": "local-copy",
-      "bytes": 741402,
-      "sha256": "12e73e5f9e4b9ac9e4bd4af2b1c3ec127a0d8113c7769917b6aa7271f02f8a47"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f98493229874263987.webp",
       "file": "assets/media/6ac046f98493229874263987.webp",
       "status": "local-copy",
@@ -63,11 +47,39 @@
     },
     {
       "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
+      "status": "local-copy",
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
+    },
+    {
+      "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f8f30b488137bfa4ee.webp",
       "file": "assets/media/6ac046f8f30b488137bfa4ee.webp",
       "status": "local-copy",
       "bytes": 205222,
       "sha256": "f92899f219f94661f4a500575df0472389f9da0b5294dd62d3a9a86f773faf88"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046f98493229874263987.jpg",
+      "file": "assets/respaldo/6ac046f98493229874263987.webp",
+      "status": "local-optimized-backup",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f98493229874263987.webp",
+      "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
+      "bytes": 56858,
+      "sha256": "da2a0f0e2877d674c4741ee8e5e6bdd0259124a90fb7e72e254b2e91af2cfbdd"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046f8f30b488137bfa4ee.jpg",
+      "file": "assets/respaldo/6ac046f8f30b488137bfa4ee.webp",
+      "status": "local-optimized-backup",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f8f30b488137bfa4ee.webp",
+      "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
+      "bytes": 78024,
+      "sha256": "a7d6b1b283ac7b21a45d7d8ced3f67ee71f124eb3ce2491a32663144c5f50792"
     },
     {
       "role": "media-or-fallback",
@@ -134,68 +146,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046f98493229874263987.jpg",
-      "file": "assets/respaldo/6ac046f98493229874263987.webp",
-      "status": "local-optimized-backup",
-      "bytes": 56858,
-      "sha256": "da2a0f0e2877d674c4741ee8e5e6bdd0259124a90fb7e72e254b2e91af2cfbdd"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046f8f30b488137bfa4ee.jpg",
-      "file": "assets/respaldo/6ac046f8f30b488137bfa4ee.webp",
-      "status": "local-optimized-backup",
-      "bytes": 78024,
-      "sha256": "a7d6b1b283ac7b21a45d7d8ced3f67ee71f124eb3ce2491a32663144c5f50792"
-    },
-    {
       "role": "social-image",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/mantenimiento-de-techos-1200.webp",
       "file": "assets/meta-image.webp",
       "status": "local-copy",
       "bytes": 55346,
       "sha256": "aa9b1a4b2adefafcf27c8d0aef846e4f8bf08b6d233c85b9ee2d217540591a04"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/5aab3553-ce5c-4b25-82a9-f8c08084147f.webp",
-      "file": "../../../assets/social/mantenimiento-de-techos-1200.webp",
-      "status": "local-copy",
-      "bytes": 54764,
-      "sha256": "20f96efdea8a76233e898a1c396ed319125b33e79f4a8696287fc3187bc66cc6"
-    },
-    {
-      "role": "service-photo",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20Preventivo%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Mantenimiento Preventivo de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 742381,
-      "sha256": "aaf724f4a271e3a37c570b27e05530d432bac351bd5053739217765623db4103"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20Preventivo%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Mantenimiento Preventivo de Techos - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 755635,
-      "sha256": "75e9d07e96ff0a5dda2eb69eaa7b4da1598e7157a2d0f470d90964cfcaa8ecc6"
     }
   ]
 }

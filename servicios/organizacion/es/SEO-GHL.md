@@ -16,10 +16,10 @@ Organización del hogar en {{custom_values.business__county_name}}: closets, coc
 
 ## Meta Tag Image
 
-[Imagen social — URL pública](https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/organizacion-1200.webp)
+[Imagen social — URL pública](https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/f8e6d1c1-5828-4d76-b845-8cc428bfa1c5.webp)
 
 ```text
-https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/organizacion-1200.webp
+https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/f8e6d1c1-5828-4d76-b845-8cc428bfa1c5.webp
 ```
 
 Copia local: [assets/meta-image.webp](assets/meta-image.webp). No usar una ruta local en GHL.

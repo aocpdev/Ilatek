@@ -39,19 +39,29 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20con%20Silicona%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado con Silicona - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 768660,
-      "sha256": "b4c1e47a8f462e3bb9a0235ddafe838f022da8abaeb62c56d0d0a4305260f41b"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f585f560d1666999aa.webp",
       "file": "assets/media/6ac046f585f560d1666999aa.webp",
       "status": "local-copy",
       "bytes": 148522,
       "sha256": "5d9fdbff86d63d6b5557e6b8c01da2faa3f0bb54480507bf31504a36e8920cd9"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
+      "status": "local-copy",
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046f585f560d1666999aa.jpg",
+      "file": "assets/respaldo/6ac046f585f560d1666999aa.webp",
+      "status": "local-optimized-backup",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f585f560d1666999aa.webp",
+      "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
+      "bytes": 97348,
+      "sha256": "8dbb9d93fc0e8e124342e9d1b52c7acd5734028bf3e8af7320483eeafc79cf2e"
     },
     {
       "role": "media-or-fallback",
@@ -118,52 +128,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046f585f560d1666999aa.jpg",
-      "file": "assets/respaldo/6ac046f585f560d1666999aa.webp",
-      "status": "local-optimized-backup",
-      "bytes": 97348,
-      "sha256": "8dbb9d93fc0e8e124342e9d1b52c7acd5734028bf3e8af7320483eeafc79cf2e"
-    },
-    {
       "role": "social-image",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/sellado-de-silicona-1200.webp",
       "file": "assets/meta-image.webp",
       "status": "local-copy",
       "bytes": 101350,
       "sha256": "7d17389810fa2d11bca1202112b8cf3b6eeed2fcdb75dcde3e614155498a3035"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/af83a061-e071-4912-8a67-99b3e35eb461.webp",
-      "file": "../../../assets/social/sellado-de-silicona-1200.webp",
-      "status": "local-copy",
-      "bytes": 100798,
-      "sha256": "f974848b8d355c8cbe8fc8ff73371eba1e359cd9d720ce25f64c2c0b7f77bcab"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20con%20Silicona%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado con Silicona - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 799832,
-      "sha256": "a92d815de9070e6b186f1a87b202a62b048ae91265089fd980b8d17f00174993"
     }
   ]
 }

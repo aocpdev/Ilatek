@@ -39,22 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Instalacion%20de%20Tragaluz%20y%20Skylights%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Instalacion de Tragaluz y Skylights - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 738948,
-      "sha256": "a07fe18757f6584b3a49b2f66f3df1c29c3601a1c65ef933f46699e5e721e01b"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 751412,
-      "sha256": "2eb4884ccc3f4bf8a3f7ee907292ba1aabea5d389b12941c5f5680ba2e5c3a12"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbf29abbad531ac8950f9b.png",
       "file": "assets/media/6acbf29abbad531ac8950f9b.png",
       "status": "local-copy",
@@ -63,11 +47,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbf29abbad531ac8950f9b.png",
-      "file": "assets/media/6acbf29abbad531ac8950f9b.png",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
       "status": "local-copy",
-      "bytes": 8893705,
-      "sha256": "23ca773d75f30642e8b86e431344c3acadbe9e78f48ebee10603fc4e92c2ab9f"
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -76,6 +60,14 @@
       "status": "local-copy",
       "bytes": 8648825,
       "sha256": "f33b717272388401d8ec249c3eec712a8892e09f2ad946f0b51d03e6c9d7db99"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbf29abbad531ac8950f9b.png",
+      "file": "assets/media/6acbf29abbad531ac8950f9b.png",
+      "status": "local-copy",
+      "bytes": 8893705,
+      "sha256": "23ca773d75f30642e8b86e431344c3acadbe9e78f48ebee10603fc4e92c2ab9f"
     },
     {
       "role": "media-or-fallback",
@@ -156,30 +148,6 @@
       "status": "local-copy",
       "bytes": 167290,
       "sha256": "df2721abe0bc45b994446c3e525208909b019b62814e845852220cb0fdf2225f"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/e90b201c-0e78-45c0-aca5-a5b7e44f22c0.webp",
-      "file": "../../../assets/social/techos-de-zinc-1200.webp",
-      "status": "local-copy",
-      "bytes": 168322,
-      "sha256": "46f1ece42acd9c4f1199bc58b3b47d03600206144e11395f36b4e21da142fdcb"
     }
   ]
 }

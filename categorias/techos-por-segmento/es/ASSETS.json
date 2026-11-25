@@ -39,14 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20Comercial%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado Comercial - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 905148,
-      "sha256": "97a959fe3cce978999dfad7ceb7b992245c620637d913414302ce300466835c6"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbf7e5bbad531ac89598d2.png",
       "file": "assets/media/6acbf7e5bbad531ac89598d2.png",
       "status": "local-copy",
@@ -55,11 +47,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbf7e5bbad531ac89598d2.png",
-      "file": "assets/media/6acbf7e5bbad531ac89598d2.png",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
       "status": "local-copy",
-      "bytes": 8142492,
-      "sha256": "3830ea84212475e2b6c1dcf6a7009cbf8c9ba1f7fd328f5e30d422f7a2f7bc63"
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -68,6 +60,14 @@
       "status": "local-copy",
       "bytes": 9082664,
       "sha256": "c7a17134da8302c6415164a2071602d4ca48a98b075a4db63a9e029a4a68bfbc"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbf7e5bbad531ac89598d2.png",
+      "file": "assets/media/6acbf7e5bbad531ac89598d2.png",
+      "status": "local-copy",
+      "bytes": 8142492,
+      "sha256": "3830ea84212475e2b6c1dcf6a7009cbf8c9ba1f7fd328f5e30d422f7a2f7bc63"
     },
     {
       "role": "media-or-fallback",
@@ -148,46 +148,6 @@
       "status": "local-copy",
       "bytes": 100406,
       "sha256": "fc2936d8d6946cfb9d50c6d35d50ec2509d35b66befff877d5749ac66539fc5a"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/7c955b4e-34d2-4f12-8a5e-6e8e034837ec.webp",
-      "file": "../../../assets/social/techos-por-segmento-1200.webp",
-      "status": "local-copy",
-      "bytes": 98508,
-      "sha256": "e36484b127746367cf58422e6251ba33964379294e7c31bbd717a3d7a2bebf62"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20Comercial%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado Comercial - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 792674,
-      "sha256": "c4714a9f6312170e37bf7c3292df64e7737c348dde2f39c178a3f9f78fe7f96c"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 751412,
-      "sha256": "2eb4884ccc3f4bf8a3f7ee907292ba1aabea5d389b12941c5f5680ba2e5c3a12"
     }
   ]
 }

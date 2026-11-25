@@ -1289,7 +1289,7 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
 
     <nav class="iln-links" id="iln-links" aria-label="Navegación principal">
       <button class="iln-trigger" type="button" aria-expanded="false" aria-controls="iln-mega" aria-haspopup="true"><span class="iln-t" data-es="Servicios" data-en="Services">Servicios</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
 <a href="https://{{custom_values.website_url}}/comunidades" data-ilatek-path="/comunidades"><span class="iln-t" data-es="Comunidades" data-en="Communities">Comunidades</span></a>
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-dropwrap">
@@ -1402,7 +1402,7 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
 
     <!-- DRAWER -->
     <div class="iln-drawer" id="iln-drawer">
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-clipboard"></use></svg><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-star"></use></svg><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-acc-item">
         <button class="iln-acc-trigger" type="button" aria-expanded="false"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-briefcase"></use></svg><span class="iln-t" data-es="Empleos" data-en="Jobs">Empleos</span><svg class="iln-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
@@ -2670,7 +2670,7 @@ html,body{overflow-x:clip}</style>
         wd0:'Flojo',wd1:'Moderado',wd2:'Fuerte',wd3:'Muy fuerte',
         dayAdvice:'%s: %d%% de lluvia y %s de UV. %s',
         dry:'Ventana buena: sin lluvia alta a la vista, ideal para inspección y trabajo en el techo.',
-        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 descontables del total y separar la fecha.',
+        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 de depósito para agendar, descontable del total del servicio y separar la fecha.',
         wetClean:'Con esta probabilidad de lluvia, mejor el trabajo interior hoy; el exterior lo movemos a la ventana más seca de la semana.',
         dryClean:'Buen día para el exterior: ventanas, canaletas y lavado a presión rinden más sin lluvia.',
         uvHi:'El índice UV está alto: conviene trabajar temprano y proteger la superficie.',
@@ -3214,7 +3214,7 @@ html,body{overflow-x:clip}</style>
         consentimiento:'si',
         lead_score:60,
         id_solicitud:'clima-'+Date.now().toString(36),
-        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito $50 (total pendiente de cotización)',
+        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito de $50 para agendar, descontable del total del servicio',
         fecha:new Date().toISOString(),
         firstName:name,
         lastName:last||parts.slice(1).join(' '),
@@ -3376,11 +3376,11 @@ html,body{overflow-x:clip}</style>
           <details class="ilt-faq-item"><summary><h3>¿Cuánto tarda la aplicación de sellado de poliuretano en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Un techo residencial toma <b>2 a 3 días</b> con la preparación incluida. Superficies comerciales grandes requieren más jornadas; te lo indicamos en la cotización.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Ofrecen garantía en el poliuretano?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Sí.</b> Entregamos garantía de mano de obra por escrito con materiales certificados y proceso comprobado.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Por qué elegir Ilatek Techos para el sellado de poliuretano?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>El poliuretano se aferra con dureza al sustrato y resiste el tránsito y el roce mejor que un coating ligero, con 10 a 15 años de vida útil: ideal para azoteas con equipos, <b>desde $250</b>.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Qué formas de pago aceptan para el sellado de poliuretano para Techos en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 que se descuentan del total</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Cuál es el proceso del sellado de poliuretano para Techos, paso a paso?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Primero la <b>agenda con $50 descontables del total</b> para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los <b>puntos abiertos</b>: grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el <b>sistema que corresponde</b> a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una <b>revisión final</b> antes de entregar.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Qué formas de pago aceptan para el sellado de poliuretano para Techos en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 de depósito para agendar, descontable del total del servicio</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cuál es el proceso del sellado de poliuretano para Techos, paso a paso?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Primero la <b>agenda con $50 de depósito para agendar, descontable del total del servicio</b> para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los <b>puntos abiertos</b>: grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el <b>sistema que corresponde</b> a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una <b>revisión final</b> antes de entregar.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Cada cuánto debo programar sellado de poliuretano en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>La recomendación profesional: <b>revisión una vez al año</b>, limpieza de <b>canaletas y desagües cada 3 a 6 meses</b> y una inspección <b>después de cada huracán</b>. El sol y la brisa salina del Caribe castigan más que la lluvia, y un remate abierto a tiempo cuesta mucho menos que una filtración.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Hacen sellado de poliuretano en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Sí. Ilatek cubre los <b>78 municipios de Puerto Rico</b>, incluido {{custom_values.county_name_and_state}} y su área. Atendemos de <b>lunes a sábado, 8:00 a.m. a 6:00 p.m.</b> y confirmas tu fecha al cotizar.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Cómo reservo el sellado de poliuretano para Techos en {{custom_values.county_name_and_state}} y cuánto tengo que dejar?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 que se descuentan del total</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cómo reservo el sellado de poliuretano para Techos en {{custom_values.county_name_and_state}} y cuánto tengo que dejar?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 de depósito para agendar, descontable del total del servicio</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
         </div>
       </div>
     </section>
@@ -3391,7 +3391,7 @@ html,body{overflow-x:clip}</style>
           <div class="ilt-cta-copy">
             <span class="ilt-cta-eyebrow">Cotización gratis</span>
             <h2 id="ilt-cta-title" class="ilt-display">Protege tu techo antes de la próxima lluvia.</h2>
-            <p>Solicita tu cotización de sellado de poliuretano en {{custom_values.county_name_and_state}} y recibe precio claro y por escrito — agenda con $50 descontables del total y cobertura en los 78 municipios de Puerto Rico.</p>
+            <p>Solicita tu cotización de sellado de poliuretano en {{custom_values.county_name_and_state}} y recibe precio claro y por escrito — agenda con $50 de depósito para agendar, descontable del total del servicio y cobertura en los 78 municipios de Puerto Rico.</p>
             <div class="ilt-cta-actions">
               <a class="ilt-button" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Solicita tu cotización</span><span aria-hidden="true">↗</span></a>
               <small>Respuesta en minutos · Sin compromiso</small>
@@ -3448,7 +3448,7 @@ html,body{overflow-x:clip}</style>
       "@type": "RoofingContractor",
       "@id": "https://ilatekpr.com/sellado-de-poliuretano/#service",
       "name": "Sellado de Poliuretano para Techos en Puerto Rico | Ilatek Techos",
-      "description": "Sellado de poliuretano para techos en Puerto Rico desde $250. Alta resistencia mecánica y química para superficies exigentes. Agenda con $50 descontables del total.",
+      "description": "Sellado de poliuretano para techos en Puerto Rico desde $250. Alta resistencia mecánica y química para superficies exigentes. Agenda con $50 de depósito para agendar, descontable del total del servicio.",
       "url": "https://ilatekpr.com/sellado-de-poliuretano",
       "telephone": "+19393357351",
       "email": "ilatek.pr@gmail.com",
@@ -3555,7 +3555,7 @@ html,body{overflow-x:clip}</style>
       "@id": "https://ilatekpr.com/sellado-de-poliuretano/#webpage",
       "url": "https://ilatekpr.com/sellado-de-poliuretano",
       "name": "Sellado de Poliuretano para Techos en {{custom_values.county_name_and_state}} en {{custom_values.business__county_name}} | Ilatek Techos",
-      "description": "Sellado de poliuretano para techos en {{custom_values.county_name_and_state}} desde $250. Alta resistencia mecánica y química para superficies exigentes. Agenda con $50 descontables del total. en {{custom_values.business__county_name}}",
+      "description": "Sellado de poliuretano para techos en {{custom_values.county_name_and_state}} desde $250. Alta resistencia mecánica y química para superficies exigentes. Agenda con $50 de depósito para agendar, descontable del total del servicio. en {{custom_values.business__county_name}}",
       "inLanguage": "es",
       "isPartOf": {
         "@id": "https://ilatekpr.com/#website"
@@ -3688,7 +3688,7 @@ html,body{overflow-x:clip}</style>
    "name": "¿Cuánto cuesta el sellado de poliuretano?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "El sellado de poliuretano de Ilatek comienza desde $250 instalado: el precio varía según el área y la condición del techo. Cotizar es gratis y recibes tu número en minutos."
+    "text": "El sellado de poliuretano de Ilatek desde $250 instalado: el precio varía según el área y la condición del techo. Cotizar es gratis y recibes tu número en minutos."
    }
   },
   {
@@ -3752,7 +3752,7 @@ html,body{overflow-x:clip}</style>
    "name": "¿Qué formas de pago aceptan para el sellado de poliuretano para Techos en {{custom_values.county_name_and_state}}?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 que se descuentan del total . Cotizar es gratis y el precio queda por escrito antes de empezar."
+    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 de depósito para agendar, descontable del total del servicio . Cotizar es gratis y el precio queda por escrito antes de empezar."
    }
   },
   {
@@ -3760,7 +3760,7 @@ html,body{overflow-x:clip}</style>
    "name": "¿Cuál es el proceso del sellado de poliuretano para Techos, paso a paso?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Primero la agenda con $50 descontables del total para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los puntos abiertos : grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el sistema que corresponde a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una revisión final antes de entregar."
+    "text": "Primero la agenda con $50 de depósito para agendar, descontable del total del servicio para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los puntos abiertos : grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el sistema que corresponde a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una revisión final antes de entregar."
    }
   },
   {
@@ -3784,7 +3784,7 @@ html,body{overflow-x:clip}</style>
    "name": "¿Cómo reservo el sellado de poliuretano para Techos en {{custom_values.county_name_and_state}} y cuánto tengo que dejar?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Cotizar es gratis . Para separar la fecha se piden $50 que se descuentan del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable : tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
+    "text": "Cotizar es gratis . Para separar la fecha se piden $50 de depósito para agendar, descontable del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable : tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
    }
   }
  ]

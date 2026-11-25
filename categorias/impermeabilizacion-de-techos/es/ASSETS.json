@@ -39,14 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Impermeabilizacion%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Impermeabilizacion - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 786099,
-      "sha256": "9d101c0f2fcc15976c86ebfdf5b5958d3edc9c3c34f6c1968c556f9c665d00f9"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f5849322987426393b.webp",
       "file": "assets/media/6ac046f5849322987426393b.webp",
       "status": "local-copy",
@@ -55,11 +47,39 @@
     },
     {
       "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
+      "status": "local-copy",
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
+    },
+    {
+      "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f802569bee7cbccc2c.webp",
       "file": "assets/media/6ac046f802569bee7cbccc2c.webp",
       "status": "local-copy",
       "bytes": 146758,
       "sha256": "03519b838a3e8efd7bfe06a2be5ac9990415dd02790ebf28931ca1a5d178020c"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046f5849322987426393b.jpg",
+      "file": "assets/respaldo/6ac046f5849322987426393b.webp",
+      "status": "local-optimized-backup",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f5849322987426393b.webp",
+      "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
+      "bytes": 43096,
+      "sha256": "b0ec53e7c11bb46f821c5db033a2d6d21b44491dac2d93eb59a543d454f1db84"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046f802569bee7cbccc2c.jpg",
+      "file": "assets/respaldo/6ac046f802569bee7cbccc2c.webp",
+      "status": "local-optimized-backup",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f802569bee7cbccc2c.webp",
+      "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
+      "bytes": 76468,
+      "sha256": "9bfa3a5febcca16e4ce1a0d187744aaa93fedd6d3fc91bf1036f5a199964314b"
     },
     {
       "role": "media-or-fallback",
@@ -126,60 +146,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046f5849322987426393b.jpg",
-      "file": "assets/respaldo/6ac046f5849322987426393b.webp",
-      "status": "local-optimized-backup",
-      "bytes": 43096,
-      "sha256": "b0ec53e7c11bb46f821c5db033a2d6d21b44491dac2d93eb59a543d454f1db84"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046f802569bee7cbccc2c.jpg",
-      "file": "assets/respaldo/6ac046f802569bee7cbccc2c.webp",
-      "status": "local-optimized-backup",
-      "bytes": 76468,
-      "sha256": "9bfa3a5febcca16e4ce1a0d187744aaa93fedd6d3fc91bf1036f5a199964314b"
-    },
-    {
       "role": "social-image",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/impermeabilizacion-de-techos-1200.webp",
       "file": "assets/meta-image.webp",
       "status": "local-copy",
       "bytes": 72698,
       "sha256": "cc67b831dc82440c5134714fb158bed29458ab8ee93ef352dd3007f2e97da06f"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/3395797e-ca0e-4233-b12d-612295ccfa90.webp",
-      "file": "../../../assets/social/impermeabilizacion-de-techos-1200.webp",
-      "status": "local-copy",
-      "bytes": 73096,
-      "sha256": "a0a47129d115187c6f0c20cf2cfd3c3d34a1aa8cf9aecfcb29a3caab644d4ae2"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Impermeabilizacion%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Impermeabilizacion - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 728671,
-      "sha256": "836e56765184b7a1dfac055d9b86866a9cd8248f6e0892f9db2448cd7ea2babb"
     }
   ]
 }

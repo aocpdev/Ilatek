@@ -1208,7 +1208,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 
     <nav class="iln-links" id="iln-links" aria-label="Navegación principal">
       <button class="iln-trigger" type="button" aria-expanded="false" aria-controls="iln-mega" aria-haspopup="true"><span class="iln-t" data-es="Servicios" data-en="Services">Servicios</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
 <a href="https://{{custom_values.website_url}}/comunidades" data-ilatek-path="/comunidades"><span class="iln-t" data-es="Comunidades" data-en="Communities">Comunidades</span></a>
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-dropwrap">
@@ -1321,7 +1321,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 
     <!-- DRAWER -->
     <div class="iln-drawer" id="iln-drawer">
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-clipboard"></use></svg><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-star"></use></svg><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-acc-item">
         <button class="iln-acc-trigger" type="button" aria-expanded="false"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-briefcase"></use></svg><span class="iln-t" data-es="Empleos" data-en="Jobs">Empleos</span><svg class="iln-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
@@ -2453,7 +2453,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
         wd0:'Flojo',wd1:'Moderado',wd2:'Fuerte',wd3:'Muy fuerte',
         dayAdvice:'%s: %d%% de lluvia y %s de UV. %s',
         dry:'Ventana buena: sin lluvia alta a la vista, ideal para inspección y trabajo en el techo.',
-        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 descontables del total y separar la fecha.',
+        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 de depósito para agendar, descontable del total del servicio y separar la fecha.',
         wetClean:'Con esta probabilidad de lluvia, mejor el trabajo interior hoy; el exterior lo movemos a la ventana más seca de la semana.',
         dryClean:'Buen día para el exterior: ventanas, canaletas y lavado a presión rinden más sin lluvia.',
         uvHi:'El índice UV está alto: conviene trabajar temprano y proteger la superficie.',
@@ -2997,7 +2997,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
         consentimiento:'si',
         lead_score:60,
         id_solicitud:'clima-'+Date.now().toString(36),
-        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito $50 (total pendiente de cotización)',
+        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito de $50 para agendar, descontable del total del servicio',
         fecha:new Date().toISOString(),
         firstName:name,
         lastName:last||parts.slice(1).join(' '),
@@ -3152,7 +3152,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
       <div class="ilc2-shell">
         <header class="ilc2-faq-head ilc2-reveal"><span class="ilc2-eyebrow">Preguntas frecuentes</span><h2 id="ilc2-faq-title" class="ilc2-display">Todo lo que preguntas antes de contratar.</h2></header>
         <div class="ilc2-faq-list">
-          <details class="ilc2-faq-item"><summary><h3>¿Cuánto se cobra por limpiar oficinas en {{custom_values.county_name_and_state}}?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Depende del tamaño del espacio, la cantidad de baños, la condición y la frecuencia. Ilatek cotiza tu oficina con <b>precio claro y por escrito</b> — usa el cotizador o solicita tu cotización y recibe tu número real en minutos, sin compromiso. <b>Desde $250</b> en adelante, según el tamaño y el alcance del trabajo. <b>Cotizar es gratis</b> y, para separar la fecha del servicio, se piden <b>$50 que se descuentan del total</b>: así te aseguramos que somos una compañía responsable.</p></details>
+          <details class="ilc2-faq-item"><summary><h3>¿Cuánto se cobra por limpiar oficinas en {{custom_values.county_name_and_state}}?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Depende del tamaño del espacio, la cantidad de baños, la condición y la frecuencia. Ilatek cotiza tu oficina con <b>precio claro y por escrito</b> — usa el cotizador o solicita tu cotización y recibe tu número real en minutos, sin compromiso. <b>Desde $250</b> en adelante, según el tamaño y el alcance del trabajo. <b>Cotizar es gratis</b> y, para separar la fecha del servicio, se piden <b>$50 de depósito para agendar, descontable del total del servicio</b>: así te aseguramos que somos una compañía responsable.</p></details>
           <details class="ilc2-faq-item"><summary><h3>¿Qué incluye una limpieza de oficina?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Incluye áreas de trabajo (escritorios y superficies), desinfección de baños y reabasto, áreas comunes y recepción, pisos según superficie y cristales de acceso al cliente. El alcance exacto queda definido en tu cotización.</p></details>
           <details class="ilc2-faq-item"><summary><h3>¿Pueden limpiar fuera del horario de mi negocio?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Sí — es lo más común. Trabajamos <b>antes de abrir o después de cerrar</b> y coordinamos el acceso contigo. Tus operaciones nunca se detienen: tus clientes solo ven el resultado.</p></details>
           <details class="ilc2-faq-item"><summary><h3>¿Cada cuánto deben limpiar mi local?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Depende del tráfico: locales con clientes diarios piden limpieza <b>entre semana</b>; la mayoría de oficinas funciona perfecto con <b>2–3 veces por semana</b>; espacios pequeños con <b>semanal o quincenal</b>. En la cotización te recomendamos la frecuencia según tu operación.</p></details>
@@ -3160,9 +3160,9 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
           <details class="ilc2-faq-item"><summary><h3>¿Hay contrato o compromiso mínimo para Limpieza Comercial?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Definimos juntos el plan y la frecuencia — sin letra pequeña. Reservas con un depósito de <b>$50 descontable</b> y ajustamos el servicio cuando tu operación lo necesite.</p></details>
           <details class="ilc2-faq-item"><summary><h3>¿Traen sus propios productos y equipos?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Sí. El equipo llega con <b>todos los productos y equipos profesionales</b>, seguros para tu personal y tus clientes. Si tu espacio requiere algo específico (grado hospitalario, eco-amigable), coordínalo en la cotización.</p></details>
           <details class="ilc2-faq-item"><summary><h3>¿Por qué elegir Ilatek para la limpieza de mi negocio?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Horario flexible que no interrumpe tu operación, precio claro por escrito, cobertura en los 78 municipios y un equipo profesional supervisado. Tu negocio siempre presentable en {{custom_values.county_name_and_state}}.</p></details>
-          <details class="ilc2-faq-item"><summary><h3>¿Qué formas de pago aceptan para limpieza Comercial?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 que se descuentan del total</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
+          <details class="ilc2-faq-item"><summary><h3>¿Qué formas de pago aceptan para limpieza Comercial?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 de depósito para agendar, descontable del total del servicio</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
           <details class="ilc2-faq-item"><summary><h3>¿Cuánto tarda limpieza Comercial?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Depende del <b>tamaño</b> y de la <b>preparación</b> que necesite el área: no es lo mismo una superficie en buen estado que una con trabajo previo. El plazo se te entrega <b>por escrito en la cotización</b>, antes de reservar, junto con el alcance del trabajo.</p></details>
-          <details class="ilc2-faq-item"><summary><h3>¿Cómo reservo limpieza Comercial y cuánto tengo que dejar?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 que se descuentan del total</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
+          <details class="ilc2-faq-item"><summary><h3>¿Cómo reservo limpieza Comercial y cuánto tengo que dejar?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 de depósito para agendar, descontable del total del servicio</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
           <details class="ilc2-faq-item"><summary><h3>¿El trabajo de limpieza comercial tiene garantía por escrito?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Sí. Entregamos <b>garantía por escrito de mano de obra</b>, con materiales certificados. El alcance y las condiciones quedan en tu cotización antes de empezar, y si algo del trabajo falla, regresamos a revisarlo.</p></details>
         </div>
         <div class="ilc2-faq-cta ilc2-reveal">
@@ -3233,7 +3233,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
    "name": "¿Cuánto se cobra por limpiar oficinas en {{custom_values.county_name_and_state}}?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Depende del tamaño del espacio, la cantidad de baños, la condición y la frecuencia. Ilatek cotiza tu oficina con precio claro y por escrito — usa el cotizador o solicita tu cotización y recibe tu número real en minutos, sin compromiso. Desde $250 en adelante, según el tamaño y el alcance del trabajo. Cotizar es gratis y, para separar la fecha del servicio, se piden $50 que se descuentan del total : así te aseguramos que somos una compañía responsable."
+    "text": "Depende del tamaño del espacio, la cantidad de baños, la condición y la frecuencia. Ilatek cotiza tu oficina con precio claro y por escrito — usa el cotizador o solicita tu cotización y recibe tu número real en minutos, sin compromiso. Desde $250 en adelante, según el tamaño y el alcance del trabajo. Cotizar es gratis y, para separar la fecha del servicio, se piden $50 de depósito para agendar, descontable del total del servicio : así te aseguramos que somos una compañía responsable."
    }
   },
   {
@@ -3273,7 +3273,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
    "name": "¿Hay contrato o compromiso mínimo para Limpieza Comercial?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Definimos juntos el plan y la frecuencia — sin letra pequeña. Reservas con un depósito de $50 descontable y ajustamos el servicio cuando tu operación lo necesite."
+    "text": "Definimos juntos el plan y la frecuencia — sin letra pequeña. Reservas con un depósito de $50 para agendar, descontable del total del servicio y ajustamos el servicio cuando tu operación lo necesite."
    }
   },
   {
@@ -3297,7 +3297,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
    "name": "¿Qué formas de pago aceptan para limpieza Comercial?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 que se descuentan del total . Cotizar es gratis y el precio queda por escrito antes de empezar."
+    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 de depósito para agendar, descontable del total del servicio . Cotizar es gratis y el precio queda por escrito antes de empezar."
    }
   },
   {
@@ -3313,7 +3313,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
    "name": "¿Cómo reservo limpieza Comercial y cuánto tengo que dejar?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Cotizar es gratis . Para separar la fecha se piden $50 que se descuentan del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable : tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
+    "text": "Cotizar es gratis . Para separar la fecha se piden $50 de depósito para agendar, descontable del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable : tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
    }
   },
   {

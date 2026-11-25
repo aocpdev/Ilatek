@@ -39,22 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Goteras%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Reparación de Goteras - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 819585,
-      "sha256": "f4c02b2c776067292eaf1f23c382f7981adbdde45cad98e3a675614c236e0a7d"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Filtraciones%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Reparación de Filtraciones - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 720135,
-      "sha256": "9fdad4194b4c1d7c22fffbdbef5de30473d09d0ff4137776f3e27c247d8b9a53"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8583bbbad531ac844963f.jpg",
       "file": "assets/media/6ac8583bbbad531ac844963f.jpg",
       "status": "local-copy",
@@ -63,11 +47,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8583bbbad531ac844963f.jpg",
-      "file": "assets/media/6ac8583bbbad531ac844963f.jpg",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
       "status": "local-copy",
-      "bytes": 830804,
-      "sha256": "84bcf1b41c53a8cb5e96f9fa5ee727694f0192548f810925f45a14df52591d81"
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -76,6 +60,14 @@
       "status": "local-copy",
       "bytes": 819585,
       "sha256": "f4c02b2c776067292eaf1f23c382f7981adbdde45cad98e3a675614c236e0a7d"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8583bbbad531ac844963f.jpg",
+      "file": "assets/media/6ac8583bbbad531ac844963f.jpg",
+      "status": "local-copy",
+      "bytes": 830804,
+      "sha256": "84bcf1b41c53a8cb5e96f9fa5ee727694f0192548f810925f45a14df52591d81"
     },
     {
       "role": "media-or-fallback",
@@ -156,38 +148,6 @@
       "status": "local-copy",
       "bytes": 86038,
       "sha256": "22ca5b6fd81c2aedc55c68838a916399eecfbbccc57fc47496be49beb294a84c"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/4b20f3a3-9a3a-4e19-b255-d40290a2a371.webp",
-      "file": "../../../assets/social/reparacion-de-goteras-1200.webp",
-      "status": "local-copy",
-      "bytes": 87066,
-      "sha256": "19d9f86c63eaa79d7014e6e3fa551eb2ca1f409b89887567022e2be53632c470"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 751412,
-      "sha256": "2eb4884ccc3f4bf8a3f7ee907292ba1aabea5d389b12941c5f5680ba2e5c3a12"
     }
   ]
 }

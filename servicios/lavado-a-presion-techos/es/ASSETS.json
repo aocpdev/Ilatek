@@ -39,14 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/limpieza/Lavado%20a%20Presion%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/limpieza/Lavado a Presion - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 821235,
-      "sha256": "163377128968e4dccb18c573cf2a744112861d68d77f3dddefd5c5901207398c"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acb112abd6bb710ca3fd406.png",
       "file": "assets/media/6acb112abd6bb710ca3fd406.png",
       "status": "local-copy",
@@ -55,11 +47,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acb112abd6bb710ca3fd406.png",
-      "file": "assets/media/6acb112abd6bb710ca3fd406.png",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
       "status": "local-copy",
-      "bytes": 5355723,
-      "sha256": "4c881e32c4c7dc72c6aa42ffe59b6174aa66de6af28e3ade67fb07b6f8d2b864"
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -68,6 +60,14 @@
       "status": "local-copy",
       "bytes": 849324,
       "sha256": "9549112c1a94d0fb296cadc41cdc5f869aa7b2225031c03885c74de9a856f246"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acb112abd6bb710ca3fd406.png",
+      "file": "assets/media/6acb112abd6bb710ca3fd406.png",
+      "status": "local-copy",
+      "bytes": 5355723,
+      "sha256": "4c881e32c4c7dc72c6aa42ffe59b6174aa66de6af28e3ade67fb07b6f8d2b864"
     },
     {
       "role": "media-or-fallback",
@@ -142,60 +142,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Lavado%20a%20Presi%C3%B3n%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Lavado a Presión de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 880901,
-      "sha256": "2bf8aced919a5296504a8d01ffda3f2bb269d78ca8378168aa34d6af09010247"
-    },
-    {
       "role": "social-image",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/lavado-a-presion-techos-1200.webp",
       "file": "assets/meta-image.webp",
       "status": "local-copy",
       "bytes": 84594,
       "sha256": "db0532c9ac93e40611c766b548c76496c2b4e58777b950af31039a9fcba241fe"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/a0ad9bf7-1463-410b-9b09-05496aaa9c44.webp",
-      "file": "../../../assets/social/lavado-a-presion-techos-1200.webp",
-      "status": "local-copy",
-      "bytes": 85378,
-      "sha256": "69ee15ff6db2675109a095f1920948769e2a03ffe978d11bb2c6b1521e50cede"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/limpieza/Lavado%20a%20Presion%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/limpieza/Lavado a Presion - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 783502,
-      "sha256": "354f1b7b7184f5add30915d4455ae69533ebbaf0c352fef8bedefa63029e3121"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 751412,
-      "sha256": "2eb4884ccc3f4bf8a3f7ee907292ba1aabea5d389b12941c5f5680ba2e5c3a12"
     }
   ]
 }

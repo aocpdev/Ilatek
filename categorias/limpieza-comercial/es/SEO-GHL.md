@@ -16,10 +16,10 @@ Limpieza comercial de Ilatek en {{custom_values.business__county_name}}: oficina
 
 ## Meta Tag Image
 
-[Imagen social — URL pública](https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-comercial-1200.webp)
+[Imagen social — URL pública](https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/054918b4-0f69-4220-8a82-262d1a539d3e.webp)
 
 ```text
-https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-comercial-1200.webp
+https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/054918b4-0f69-4220-8a82-262d1a539d3e.webp
 ```
 
 Copia local: [assets/meta-image.webp](assets/meta-image.webp). No usar una ruta local en GHL.

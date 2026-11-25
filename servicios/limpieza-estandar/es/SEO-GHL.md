@@ -16,10 +16,10 @@ Limpieza estándar en {{custom_values.business__county_name}} desde $250: manten
 
 ## Meta Tag Image
 
-[Imagen social — URL pública](https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-estandar-1200.webp)
+[Imagen social — URL pública](https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/30b96aa6-d966-402d-8220-addedda56fca.webp)
 
 ```text
-https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-estandar-1200.webp
+https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/30b96aa6-d966-402d-8220-addedda56fca.webp
 ```
 
 Copia local: [assets/meta-image.webp](assets/meta-image.webp). No usar una ruta local en GHL.

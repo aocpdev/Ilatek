@@ -4,7 +4,7 @@
   "status": "plantilla-local-delta-system",
   "metaTagTitle": "Inspección de Techos en {{custom_values.business__county_name}} | Ilatek Techos",
   "metaTagDescription": "Inspección de techos por $50 descontables en {{custom_values.business__county_name}}. Diagnóstico completo con informe fotográfico, sin compromiso. Detectamos filtraciones y daños a tiempo. 78 municipios.",
-  "metaTagImage": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/8e597ab5-9a9a-4c0d-92ce-fc528b9a94c3.webp",
+  "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/inspeccion-de-techos-1200.webp",
   "locationCustomValue": "{{custom_values.business__county_name}}",
   "metaTagImageAlt": "Inspección de Techos en {{custom_values.business__county_name}} | Ilatek Techos",
   "canonical": "https://{{custom_values.website_url}}/inspeccion-de-techos",

@@ -16,10 +16,10 @@ Lavado a presión en {{custom_values.business__county_name}}: terrazas, verjas, 
 
 ## Meta Tag Image
 
-[Imagen social — URL pública](https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/lavado-a-presion-1200.webp)
+[Imagen social — URL pública](https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/9f1c63e4-7d4a-4c48-882b-2d64aca66399.webp)
 
 ```text
-https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/lavado-a-presion-1200.webp
+https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/9f1c63e4-7d4a-4c48-882b-2d64aca66399.webp
 ```
 
 Copia local: [assets/meta-image.webp](assets/meta-image.webp). No usar una ruta local en GHL.

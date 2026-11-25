@@ -39,27 +39,19 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20Residencial%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado Residencial - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 805949,
-      "sha256": "495df225d633dc8cfb2eed0be6fa9574ebd542f42d14574cbeeaa18885551149"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/social/Sellado%20Residencial%20%20-%20Ilatek.jpg",
-      "file": "../../../assets/services-images/social/Sellado Residencial  - Ilatek.jpg",
-      "status": "local-copy",
-      "bytes": 769197,
-      "sha256": "d308546525d341f96cfc30d829aa5f22209fd9dd9da66469370762cb2965e822"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac0427e0edabbe5a4a724d7.webp",
       "file": "assets/media/6ac0427e0edabbe5a4a724d7.webp",
       "status": "local-copy",
       "bytes": 153606,
       "sha256": "b405d72b22145f94bf9f9d93f1efabde06529e9a47b6813e0c889946c627c334"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
+      "status": "local-copy",
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -126,60 +118,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/servicios/sellado-residencial.webp",
-      "file": "assets/media/sellado-residencial.webp",
-      "status": "local-copy",
-      "bytes": 186612,
-      "sha256": "aba9df4237ba714eba48450016cce666510bb9aa44a3193571fc9a81b6262319"
-    },
-    {
       "role": "social-image",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/sellado-de-techos-residencial-1200.webp",
       "file": "assets/meta-image.webp",
       "status": "local-copy",
       "bytes": 81878,
       "sha256": "108a32df0233daa20a4ebc12a8a39c10cbc1180c5554623c8b94031e216f6319"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/c4fba708-2089-4381-a121-e081ba2592ca.webp",
-      "file": "../../../assets/social/sellado-de-techos-residencial-1200.webp",
-      "status": "local-copy",
-      "bytes": 81910,
-      "sha256": "5e99039c9af0f4ee1df0fdc6bc0b86caeea10a2a1c9c99b8e30f74c432a44c42"
-    },
-    {
-      "role": "service-photo",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20Residencial%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado Residencial - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 805949,
-      "sha256": "495df225d633dc8cfb2eed0be6fa9574ebd542f42d14574cbeeaa18885551149"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20Residencial%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado Residencial - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 890203,
-      "sha256": "380a910d42144888bf44a0f3d4cb1389e474c5882f150a78df46fb9b0b9ab832"
     }
   ]
 }

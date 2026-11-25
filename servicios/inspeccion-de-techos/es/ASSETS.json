@@ -39,22 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Inspecci%C3%B3n%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Inspección de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 764576,
-      "sha256": "0bf9473bd799493cc7c6fd2c6f7e531b93710ff0abb15f8eafaef57be740ab79"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/social/Inspeccion%20de%20Techos%20-%20Ilatek.jpg",
-      "file": "../../../assets/services-images/social/Inspeccion de Techos - Ilatek.jpg",
-      "status": "local-copy",
-      "bytes": 756811,
-      "sha256": "75e00945932e197680de5fea6174b79a7057e2913e9323f02b3dd1d15c3281f7"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ec0edabbe5a4a76342.webp",
       "file": "assets/media/6ac046ec0edabbe5a4a76342.webp",
       "status": "local-copy",
@@ -63,11 +47,39 @@
     },
     {
       "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
+      "status": "local-copy",
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
+    },
+    {
+      "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ecf30b488137bfa41c.webp",
       "file": "assets/media/6ac046ecf30b488137bfa41c.webp",
       "status": "local-copy",
       "bytes": 165374,
       "sha256": "97c3dfd8d03dd9d130d564b4123cff19d58ac885b180c18b58e81856ccb1f2fa"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046ec0edabbe5a4a76342.jpg",
+      "file": "assets/respaldo/6ac046ec0edabbe5a4a76342.webp",
+      "status": "local-optimized-backup",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ec0edabbe5a4a76342.webp",
+      "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
+      "bytes": 65546,
+      "sha256": "54997c53708e64d39f189474ef7eec8a61474876b386884c15cae6814ed41374"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046ecf30b488137bfa41c.jpg",
+      "file": "assets/respaldo/6ac046ecf30b488137bfa41c.webp",
+      "status": "local-optimized-backup",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ecf30b488137bfa41c.webp",
+      "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
+      "bytes": 87510,
+      "sha256": "b62564bf27d79c190d50f46426ecbc05ee63da8118bddc91937ff73695593791"
     },
     {
       "role": "media-or-fallback",
@@ -134,68 +146,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046ec0edabbe5a4a76342.jpg",
-      "file": "assets/respaldo/6ac046ec0edabbe5a4a76342.webp",
-      "status": "local-optimized-backup",
-      "bytes": 65546,
-      "sha256": "54997c53708e64d39f189474ef7eec8a61474876b386884c15cae6814ed41374"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046ecf30b488137bfa41c.jpg",
-      "file": "assets/respaldo/6ac046ecf30b488137bfa41c.webp",
-      "status": "local-optimized-backup",
-      "bytes": 87510,
-      "sha256": "b62564bf27d79c190d50f46426ecbc05ee63da8118bddc91937ff73695593791"
-    },
-    {
       "role": "social-image",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/inspeccion-de-techos-1200.webp",
       "file": "assets/meta-image.webp",
       "status": "local-copy",
       "bytes": 44718,
       "sha256": "669ca5fd701b2b36d04d64d9b1ec646be171bef7573184ca5193cfc6c75d8b7e"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/8e597ab5-9a9a-4c0d-92ce-fc528b9a94c3.webp",
-      "file": "../../../assets/social/inspeccion-de-techos-1200.webp",
-      "status": "local-copy",
-      "bytes": 42604,
-      "sha256": "c0b9060d465b857ae80d5786b96324a7b587506026e3fc27b12f48c875f7ba3c"
-    },
-    {
-      "role": "service-photo",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Inspecci%C3%B3n%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Inspección de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 764576,
-      "sha256": "0bf9473bd799493cc7c6fd2c6f7e531b93710ff0abb15f8eafaef57be740ab79"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Inspecci%C3%B3n%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Inspección de Techos - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 765989,
-      "sha256": "9ee9746b1961c009441fa882cb56e99b2e14afc4a028130593e840fc03cd29b4"
     }
   ]
 }

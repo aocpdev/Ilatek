@@ -39,22 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Inspecci%C3%B3n%20y%20Mantenimiento%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Inspección y Mantenimiento de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 235532,
-      "sha256": "1d6c9b6f7738ab23e07bce7a25318bf7ec7cb7ef6fdf74abe85819afff726e1c"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20Preventivo%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Mantenimiento Preventivo de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 742381,
-      "sha256": "aaf724f4a271e3a37c570b27e05530d432bac351bd5053739217765623db4103"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac85838195f9172ed03ac13.jpg",
       "file": "assets/media/6ac85838195f9172ed03ac13.jpg",
       "status": "local-copy",
@@ -63,11 +47,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac85838195f9172ed03ac13.jpg",
-      "file": "assets/media/6ac85838195f9172ed03ac13.jpg",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
       "status": "local-copy",
-      "bytes": 783811,
-      "sha256": "518f3fad2ff544ad4d74a70de39040d9f5fb3ca17a404de26fbc7696bc3f0bd6"
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -76,6 +60,14 @@
       "status": "local-copy",
       "bytes": 235532,
       "sha256": "1d6c9b6f7738ab23e07bce7a25318bf7ec7cb7ef6fdf74abe85819afff726e1c"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac85838195f9172ed03ac13.jpg",
+      "file": "assets/media/6ac85838195f9172ed03ac13.jpg",
+      "status": "local-copy",
+      "bytes": 783811,
+      "sha256": "518f3fad2ff544ad4d74a70de39040d9f5fb3ca17a404de26fbc7696bc3f0bd6"
     },
     {
       "role": "media-or-fallback",
@@ -156,38 +148,6 @@
       "status": "local-copy",
       "bytes": 93162,
       "sha256": "19a86289a36ec2719126d8814042b5980968f480eb0b7ff77b267eded65d8de4"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/8ffdc6be-abfc-4db6-b0ea-a32153eccba9.webp",
-      "file": "../../../assets/social/inspeccion-y-mantenimiento-de-techos-1200.webp",
-      "status": "local-copy",
-      "bytes": 93614,
-      "sha256": "e9b134eb180f26f9f828e3ef1c63b91ad19566e19a19ab54dd8cdd5bf466f988"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 751412,
-      "sha256": "2eb4884ccc3f4bf8a3f7ee907292ba1aabea5d389b12941c5f5680ba2e5c3a12"
     }
   ]
 }

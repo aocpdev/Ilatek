@@ -38,7 +38,6 @@ home/                         Home multiservicios, separado de limpieza
     seo.json                  los mismos datos en formato reutilizable
     ASSETS.json               origen, archivo local, tamaño y SHA-256
     HEAD-TEMPLATE.html        bloque HEAD de referencia
-  en/README.md                estado real del inglés y fuente compartida
 categorias/<categoria>/       mismo patrón de entrega
 servicios/<servicio>/         mismo patrón de entrega
 componentes/                  menú, secciones y CSS reutilizables

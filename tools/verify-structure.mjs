@@ -51,7 +51,7 @@ for (const p of structure.pages) {
       scripts++;
     } catch(e) { failures.push(`Script syntax: ${p.file}: ${e.message}`); }
   }
-  mdFiles.push(`${p.folder}/README.md`, `${p.folder}/en/README.md`,`${base}/SEO-GHL.md`);
+  mdFiles.push(`${p.folder}/README.md`, `${base}/SEO-GHL.md`);
 }
 for(const p of PAGES) check(fs.existsSync(p.file),`FAQ source missing: ${p.file}`);
 mdFiles.push('README.md','categorias/README.md','servicios/README.md','documentacion/MAPA-DE-PAGINAS.md','documentacion/ESTRUCTURA.md');

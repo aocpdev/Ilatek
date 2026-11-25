@@ -1293,7 +1293,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 
     <nav class="iln-links" id="iln-links" aria-label="Navegación principal">
       <button class="iln-trigger" type="button" aria-expanded="false" aria-controls="iln-mega" aria-haspopup="true"><span class="iln-t" data-es="Servicios" data-en="Services">Servicios</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
 <a href="https://{{custom_values.website_url}}/comunidades" data-ilatek-path="/comunidades"><span class="iln-t" data-es="Comunidades" data-en="Communities">Comunidades</span></a>
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-dropwrap">
@@ -1406,7 +1406,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 
     <!-- DRAWER -->
     <div class="iln-drawer" id="iln-drawer">
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-clipboard"></use></svg><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-star"></use></svg><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-acc-item">
         <button class="iln-acc-trigger" type="button" aria-expanded="false"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-briefcase"></use></svg><span class="iln-t" data-es="Empleos" data-en="Jobs">Empleos</span><svg class="iln-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
@@ -2674,7 +2674,7 @@ html,body{overflow-x:clip}</style>
         wd0:'Flojo',wd1:'Moderado',wd2:'Fuerte',wd3:'Muy fuerte',
         dayAdvice:'%s: %d%% de lluvia y %s de UV. %s',
         dry:'Ventana buena: sin lluvia alta a la vista, ideal para inspección y trabajo en el techo.',
-        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 descontables del total y separar la fecha.',
+        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 de depósito para agendar, descontable del total del servicio y separar la fecha.',
         wetClean:'Con esta probabilidad de lluvia, mejor el trabajo interior hoy; el exterior lo movemos a la ventana más seca de la semana.',
         dryClean:'Buen día para el exterior: ventanas, canaletas y lavado a presión rinden más sin lluvia.',
         uvHi:'El índice UV está alto: conviene trabajar temprano y proteger la superficie.',
@@ -3218,7 +3218,7 @@ html,body{overflow-x:clip}</style>
         consentimiento:'si',
         lead_score:60,
         id_solicitud:'clima-'+Date.now().toString(36),
-        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito $50 (total pendiente de cotización)',
+        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito de $50 para agendar, descontable del total del servicio',
         fecha:new Date().toISOString(),
         firstName:name,
         lastName:last||parts.slice(1).join(' '),
@@ -3372,7 +3372,7 @@ html,body{overflow-x:clip}</style>
       <div class="ilt-shell">
         <header class="ilt-faq-head ilt-reveal"><span class="ilt-eyebrow">Preguntas frecuentes</span><h2 id="ilt-faq-title" class="ilt-display">Preguntas frecuentes sobre sellado de techos de madera.</h2></header>
         <div class="ilt-faq-list">
-          <details class="ilt-faq-item"><summary><h3>¿Cuánto cuesta sellar un techo de madera?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>El sellado y protección de techos de madera de Ilatek <b>se cotiza por escrito después de la inspección</b>, según el área, el estado de la madera y el tratamiento necesario. La visita o inspección cuesta $50 y se descuenta del total del servicio. <b>Desde $250</b> en adelante, según el tamaño y el alcance del trabajo. <b>Cotizar es gratis</b> y, para separar la fecha del servicio, se piden <b>$50 que se descuentan del total</b>: así te aseguramos que somos una compañía responsable.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cuánto cuesta sellar un techo de madera?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>El sellado y protección de techos de madera de Ilatek <b>se cotiza por escrito después de la inspección</b>, según el área, el estado de la madera y el tratamiento necesario. La visita o inspección cuesta $50 y se descuenta del total del servicio. <b>Desde $250</b> en adelante, según el tamaño y el alcance del trabajo. <b>Cotizar es gratis</b> y, para separar la fecha del servicio, se piden <b>$50 de depósito para agendar, descontable del total del servicio</b>: así te aseguramos que somos una compañía responsable.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Por qué se daña la madera del techo?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Por <b>humedad constante, sol intenso y comején</b>. El agua que se filtra mantiene la madera húmeda y la vuelve vulnerable a hongos, pudrición y plagas.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Se puede salvar un techo de madera con humedad?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Si el daño no es avanzado, sí</b>: sellamos la filtración, tratamos la humedad y aplicamos protector. Si hay pudrición estructural, te informamos qué partes hay que sustituir.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Qué protector usan para la madera?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Aplicamos <b>protectores repelentes de agua</b> específicos para madera, que reducen la absorción de humedad y frenan el envejecimiento del material.</p></details>
@@ -3381,11 +3381,11 @@ html,body{overflow-x:clip}</style>
           <details class="ilt-faq-item"><summary><h3>¿La cotización de mi techo de madera tiene costo?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>La cotización es <b>gratis</b> y se descuenta del total del servicio: si aceptas el trabajo, ese monto se acredita al total. Así confirmamos tu fecha sin costo real.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿El trabajo de techos de madera tiene garantía por escrito?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Sí.</b> Entregamos garantía de mano de obra por escrito sobre el sellado y la protección aplicada.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Por qué elegir Ilatek Techos para tu techo de madera?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>La humedad es el enemigo de la madera: sellamos la filtración, tratamos la zona afectada y aplicamos protector repelente que frena el comején y el deterioro, con cotización gratis y garantía escrita.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Qué formas de pago aceptan para Sellado y Protección de Techos de Madera en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 que se descuentan del total</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Cuál es el proceso de Sellado y Protección de Techos de Madera, paso a paso?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Primero la <b>agenda con $50 descontables del total</b> para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los <b>puntos abiertos</b>: grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el <b>sistema que corresponde</b> a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una <b>revisión final</b> antes de entregar.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Qué formas de pago aceptan para Sellado y Protección de Techos de Madera en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 de depósito para agendar, descontable del total del servicio</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cuál es el proceso de Sellado y Protección de Techos de Madera, paso a paso?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Primero la <b>agenda con $50 de depósito para agendar, descontable del total del servicio</b> para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los <b>puntos abiertos</b>: grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el <b>sistema que corresponde</b> a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una <b>revisión final</b> antes de entregar.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Cada cuánto debo programar techos de madera en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>La recomendación profesional: <b>revisión una vez al año</b>, limpieza de <b>canaletas y desagües cada 3 a 6 meses</b> y una inspección <b>después de cada huracán</b>. El sol y la brisa salina del Caribe castigan más que la lluvia, y un remate abierto a tiempo cuesta mucho menos que una filtración.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Hacen techos de madera en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Sí. Ilatek cubre los <b>78 municipios de Puerto Rico</b>, incluido {{custom_values.county_name_and_state}} y su área. Atendemos de <b>lunes a sábado, 8:00 a.m. a 6:00 p.m.</b> y confirmas tu fecha al cotizar.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Cómo reservo Sellado y Protección de Techos de Madera en {{custom_values.county_name_and_state}} y cuánto tengo que dejar?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 que se descuentan del total</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cómo reservo Sellado y Protección de Techos de Madera en {{custom_values.county_name_and_state}} y cuánto tengo que dejar?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 de depósito para agendar, descontable del total del servicio</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
         </div>
       </div>
     </section>
@@ -3396,7 +3396,7 @@ html,body{overflow-x:clip}</style>
           <div class="ilt-cta-copy">
             <span class="ilt-cta-eyebrow">Cotización gratis</span>
             <h2 id="ilt-cta-title" class="ilt-display">Protege tu techo antes de la próxima lluvia.</h2>
-            <p>Solicita tu cotización de sellado de techos de madera en {{custom_values.county_name_and_state}} y recibe precio claro y por escrito — cotización gratis agendada con $50 descontables del total y cobertura en los 78 municipios de Puerto Rico.</p>
+            <p>Solicita tu cotización de sellado de techos de madera en {{custom_values.county_name_and_state}} y recibe precio claro y por escrito — cotización gratis agendada con $50 de depósito para agendar, descontable del total del servicio y cobertura en los 78 municipios de Puerto Rico.</p>
             <div class="ilt-cta-actions">
               <a class="ilt-button" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Solicita tu cotización</span><span aria-hidden="true">↗</span></a>
               <small>Respuesta en minutos · Sin compromiso</small>
@@ -3676,7 +3676,7 @@ html,body{overflow-x:clip}</style>
    "name": "¿Cuánto cuesta sellar un techo de madera?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "El sellado y protección de techos de madera de Ilatek se cotiza por escrito después de la inspección , según el área, el estado de la madera y el tratamiento necesario. La visita o inspección cuesta $50 y se descuenta del total del servicio. Desde $250 en adelante, según el tamaño y el alcance del trabajo. Cotizar es gratis y, para separar la fecha del servicio, se piden $50 que se descuentan del total : así te aseguramos que somos una compañía responsable."
+    "text": "El sellado y protección de techos de madera de Ilatek se cotiza por escrito después de la inspección , según el área, el estado de la madera y el tratamiento necesario. La visita o inspección cuesta $50 y se descuenta del total del servicio. Desde $250 en adelante, según el tamaño y el alcance del trabajo. Cotizar es gratis y, para separar la fecha del servicio, se piden $50 de depósito para agendar, descontable del total del servicio : así te aseguramos que somos una compañía responsable."
    }
   },
   {
@@ -3748,7 +3748,7 @@ html,body{overflow-x:clip}</style>
    "name": "¿Qué formas de pago aceptan para Sellado y Protección de Techos de Madera en {{custom_values.county_name_and_state}}?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 que se descuentan del total . Cotizar es gratis y el precio queda por escrito antes de empezar."
+    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 de depósito para agendar, descontable del total del servicio . Cotizar es gratis y el precio queda por escrito antes de empezar."
    }
   },
   {
@@ -3756,7 +3756,7 @@ html,body{overflow-x:clip}</style>
    "name": "¿Cuál es el proceso de Sellado y Protección de Techos de Madera, paso a paso?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Primero la agenda con $50 descontables del total para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los puntos abiertos : grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el sistema que corresponde a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una revisión final antes de entregar."
+    "text": "Primero la agenda con $50 de depósito para agendar, descontable del total del servicio para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los puntos abiertos : grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el sistema que corresponde a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una revisión final antes de entregar."
    }
   },
   {
@@ -3780,7 +3780,7 @@ html,body{overflow-x:clip}</style>
    "name": "¿Cómo reservo Sellado y Protección de Techos de Madera en {{custom_values.county_name_and_state}} y cuánto tengo que dejar?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Cotizar es gratis . Para separar la fecha se piden $50 que se descuentan del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable : tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
+    "text": "Cotizar es gratis . Para separar la fecha se piden $50 de depósito para agendar, descontable del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable : tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
    }
   }
  ]

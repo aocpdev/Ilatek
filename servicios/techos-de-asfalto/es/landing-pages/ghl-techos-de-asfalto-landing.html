@@ -415,31 +415,16 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
   Canonical self-referencing /techos-de-asfalto: ver Ilatek/techos/ghl-techos-head-seo.html (se pega en GHL Tracking Code HEADER).
 -->
 <!-- ILATEK:SHELL:HEADER:START -->
-<!-- ILATEK · resolver global del puente dv-ghl-values + valores de marca.
-     Sin gate: la página pinta de inmediato y los values se aplican en cuanto
-     están disponibles (no se oculta nada, no se encola ningún handler).
-     Canales, en orden de precedencia:
-       1. párrafo nativo expandido por GHL (7 slots; acepta el viejo
-          de 6) o sus data-* ya expandidos;
-          (en la raíz publicada GHL expande data-location-label con el pueblo,
-          así que este canal ya trae valores reales sin párrafo);
-       2. el pueblo que GHL SÍ expande server-side en <title>/og:title/
-          og:description ("… en Juncos, Puerto Rico"): el título sale de
-          {{custom_values.business__county_name}}, así que es el mismo custom
-          value, sin depender de que el builder expanda el Custom Code;
-       3. el subdominio del sitio (juncos.ilatekpr.com → Juncos);
-       4. los valores de marca del contrato (custom-values.json → brand).
-     El portador que viaja en el embed se oculta siempre (nunca es contenido).
-     Estado en <html>: data-ilatek-values="ready" | "missing" (diagnóstico).
-     El último slot es el pixel (Meta Pixel): un init y un PageView por carga,
-     solo con id numérico; sin id válido no se carga ningún script de terceros. -->
+<!-- ILATEK · puente de custom values: versión de Axel Castro (28-oct-2026).
+     Sin gate y sin esperas: la página pinta de inmediato y los valores se aplican
+     en cuanto el párrafo portador está disponible. -->
 <script>
 (function(){
   if(window.ILATEK_BRIDGE)return;
-  var SLOT={business__county_name:0,business__email:1,business__phone:2,website_url:3,facebook_url:4,instagram_url:5,pixel_id:6},MIN=6,FULL=7,PIXEL=6,SEP='|||DV|||';
-  var BRAND={"business__county_name": "Puerto Rico", "business__email": "info@ilatekpr.com", "business__phone": "787-561-7333", "facebook_url": "https://www.facebook.com/ilatek.pr/", "instagram_url": "https://www.instagram.com/ilatek.pr/", "pixel_id": "2092249571384387", "website_url": "https://ilatekpr.com"},TOWNS={"anasco": "Añasco", "bayamon": "Bayamón", "canovanas": "Canóvanas", "catano": "Cataño", "comerio": "Comerío", "guanica": "Guánica", "juana-diaz": "Juana Díaz", "las-marias": "Las Marías", "loiza": "Loíza", "manati": "Manatí", "mayaguez": "Mayagüez", "penuelas": "Peñuelas", "rincon": "Rincón", "san-german": "San Germán", "san-sebastian": "San Sebastián"};
+  var SLOT={county_name_and_state:0,business__county_name:0,business__email:1,business__phone:2,website_url:3,facebook_url:4,instagram_url:5,pixel_id:6},MIN=6,FULL=7,PIXEL=6,SEP='|||DV|||';
+  var BRAND={pixel_id:"2092249571384387"};
   var TOKEN=/\{\{\s*custom_values\.([a-z_]+)\s*\}\}/g;
-  var COUNTY=SLOT.business__county_name;
+  var COUNTY=SLOT.county_name_and_state;
   // Defensa por slot: última instancia cuando ningún canal trae el valor.
   var DEF=[],i;
   for(var k in BRAND){if(SLOT.hasOwnProperty(k))DEF[SLOT[k]]=String(BRAND[k]||'')}
@@ -455,7 +440,7 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
   var values=null,source='',state='',nodes=[],waiters=[],fired=false;
   // Diario del barrido con fallback: permite volver a resolver si el párrafo
   // llega después de haber pintado.
-  var journal=[];
+  var journal=[],lastSignature='';
 
   function clean(v){v=String(v==null?'':v).replace(/\u00a0/g,' ').trim();return /\{\{/.test(v)?'':v}
   function list(sel){var out=[],n=doc.querySelectorAll(sel);for(var i=0;i<n.length;i++)out.push(n[i]);return out}
@@ -463,31 +448,33 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
   // Párrafo completo > párrafo viejo (min_slots) > cualquier bloque hoja con el
   // separador (el builder nuevo no siempre expone el campo de clase). Un párrafo
   // con tokens crudos no cuenta: ese es el caso 'sin expandir'.
+  function valid(value,index){
+    var v=clean(value);
+    if(/[<>\x00-\x1f]/.test(v))return '';
+    if(index===1&&v&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))return '';
+    if(index===2&&v&&!/^\+?[\d ()-]{7,25}$/.test(v))return '';
+    if(index>=3&&v){
+      try{var u=new URL(/^https?:\/\//i.test(v)?v:'https://'+v);
+        if(!/^https?:$/.test(u.protocol)||u.username||u.password||!u.hostname.includes('.'))return '';
+        if(index===3)return u.origin;
+        return u.href;
+      }catch(e){return ''}
+    }
+    return v;
+  }
   function fromParagraph(){
-    var ps=list('.dv-ghl-values,#dv-ghl-values'),old=null,i;
-    for(i=0;i<ps.length;i++){
+    var ps=list('.dv-ghl-values,#dv-ghl-values'),found=null;
+    for(var i=0;i<ps.length;i++){
       var raw=String(ps[i].textContent||'');
-      if(raw.indexOf('{{')>=0)continue;
+      if(raw.indexOf('{'+'{')>=0)continue;
       var parts=raw.split(SEP);
-      if(parts.length>=FULL)return {values:parts,nodes:ps,source:'parrafo'};
-      if(!old&&parts.length>=MIN)old={values:parts,nodes:ps,source:'parrafo'};
+      if(parts.length<6||parts.length>7)continue;
+      parts=parts.map(function(v,i){return valid(v,i)});
+      if(!parts[0]||!parts[3])continue;
+      if(found&&JSON.stringify(found)!==JSON.stringify(parts))return null;
+      found=parts;
     }
-    if(old)return old;
-    var cand=doc.querySelectorAll('p,div,span'),best=null;
-    for(i=0;i<cand.length;i++){
-      var tx=String(cand[i].textContent||'');
-      if(tx.indexOf(SEP)<0||tx.indexOf('{{')>=0)continue;
-      if(tx.length>400)continue;
-      var kids=cand[i].children,inner=false;
-      for(var c=0;c<kids.length;c++){
-        if(String(kids[c].textContent||'').indexOf(SEP)>=0){inner=true;break}
-      }
-      if(inner)continue;
-      var pp=tx.split(SEP);
-      if(pp.length>=FULL)return {values:pp,nodes:ps,source:'parrafo'};
-      if(!best&&pp.length>=MIN)best={values:pp,nodes:ps,source:'parrafo'};
-    }
-    return best;
+    return found?{values:found,nodes:ps,source:'parrafo'}:null;
   }
 
   // Atributos data-* que GHL expandió (si expandió alguno).
@@ -507,62 +494,15 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
     return found&&count?{values:found,nodes:[],source:'data'}:null;
   }
 
-  // El pueblo que GHL expande en el <head>. Es el mismo custom value del título
-  // de la página; sin párrafo nativo es el único canal que trae un valor real.
-  function metaCounty(){
-    var cands=[],els=['meta[property="og:title"]','meta[name="title"]','meta[property="og:description"]','meta[name="description"]'],e;
-    if(doc.title)cands.push(doc.title);
-    for(var i=0;i<els.length;i++){e=doc.querySelector(els[i]);if(e)cands.push(e.getAttribute('content')||'')}
-    var re=/\ben\s+([A-Za-z\u00c0-\u00ff][^,<>|;]{1,40}?),\s*Puerto\s*Rico/;
-    for(i=0;i<cands.length;i++){
-      var m=re.exec(cands[i]||'');
-      if(m){var t=clean(m[1].replace(/\s+/g,' '));if(t)return t}
-    }
-    return '';
-  }
-
-  // Último recurso sin tocar el builder: el pueblo está en el subdominio.
-  function hostTown(){
-    var host=String(location.hostname||'').toLowerCase();
-    if(!host||/^\d+\.[\d.]+$/.test(host))return '';
-    var labels=host.split('.');
-    if(labels.length<3)return '';
-    var sub=labels[0];
-    if(!sub||sub==='www'||sub==='app')return '';
-    if(TOWNS.hasOwnProperty(sub))return String(TOWNS[sub]);
-    return sub.replace(/-/g,' ').replace(/(^|\s)([a-z\u00e0-\u00ff])/g,function(m,a,b){return a+b.toUpperCase()});
-  }
-
-  function read(){
-    var got=fromParagraph();
-    if(got)return got;
-    var base=fromData();
-    var vals=base?base.values.slice():[];
-    var src=base?base.source:'';
-    // El título manda sobre el data-*: un data-location-label horneado con el
-    // literal genérico no debe pisar el pueblo que GHL expandió en el <head>.
-    var mc=metaCounty();
-    // Un data-* horneado con el literal genérico ("Puerto Rico") cuenta como
-    // vacío: no debe impedir que el pueblo llegue por el subdominio.
-    var dv=clean(vals[COUNTY]);
-    if(mc){vals[COUNTY]=mc;src='meta'}
-    else if(!dv||dv===DEF[COUNTY]){
-      var ht=hostTown();
-      if(ht){vals[COUNTY]=ht;src='host'}
-    }
-
-    if(!src)return null;
-    return {values:vals,nodes:[],source:src};
-  }
+  function read(){return fromParagraph()||fromData()}
 
   // El párrafo manda: si un resolver corrió con título/data-*, el valor real se
   // sube en cuanto el párrafo aparece.
   function ensure(){
-    if(values&&source==='parrafo')return values;
     var got=read();
     if(!got)return values;
     var vals=[];
-    for(var i=0;i<FULL;i++)vals[i]=clean(got.values[i]);
+    for(var i=0;i<FULL;i++)vals[i]=valid(got.values[i],i);
     values=vals;
     nodes=got.nodes||[];
     source=got.source;
@@ -575,8 +515,8 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
     return String(v==null?'':v).replace(TOKEN,function(m,n){
       if(!SLOT.hasOwnProperty(n))return m;
       var got=ensure(),i=SLOT[n],x=got?clean(got[i]):'';
-      return x||DEF[i]||m;
-    });
+      return x||DEF[i]||'';
+    }).replace(/https?:\/\/(https?:\/\/)/gi,'$1');
   }
 
   // Ningún token crudo visible: textos y atributos que ningún resolver tocó.
@@ -596,14 +536,14 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
     var carriers=list('.dv-ghl-values,#dv-ghl-values');
     function rep(m,n){
       var i=SLOT.hasOwnProperty(n)?SLOT[n]:-1;
-      return i<0?'':(clean(v[i])||DEF[i]||'');
+      return i<0?m:(clean(v[i])||DEF[i]||'');
     }
     var walker=doc.createTreeWalker(root,4,null,false),t,texts=[];
     while((t=walker.nextNode())){
-      if(!t.nodeValue||t.nodeValue.indexOf('{{')<0)continue;
+      if(!t.nodeValue||t.nodeValue.indexOf('{'+'{')<0)continue;
       var tag=t.parentNode&&t.parentNode.nodeName;
       if(tag==='SCRIPT'||tag==='STYLE')continue;
-      if(carriers.indexOf(t.parentNode)>=0)continue;
+      if(t.parentElement&&t.parentElement.closest('.dv-ghl-values,#dv-ghl-values'))continue;
       texts.push(t);
     }
     for(var i=0;i<texts.length;i++){
@@ -612,12 +552,12 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
     }
     var els=root.querySelectorAll('*');
     for(i=0;i<els.length;i++){
-      if(carriers.indexOf(els[i])>=0)continue;
+      if(els[i].closest('.dv-ghl-values,#dv-ghl-values'))continue;
       var at=els[i].attributes;
       for(var j=0;j<at.length;j++){
         if(!/^(href|src|alt|title|content|placeholder|aria-[a-z-]+|data-[a-z-]+)$/.test(at[j].name))continue;
         var val=at[j].value;
-        if(!val||val.indexOf('{{')<0)continue;
+        if(!val||val.indexOf('{'+'{')<0)continue;
         if(record)journal.push([els[i],at[j].name,val]);
         els[i].setAttribute(at[j].name,val.replace(TOKEN,rep));
       }
@@ -677,7 +617,7 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
     var hasLoader=doc.querySelectorAll('script[src*="connect.facebook.net"]').length>0;
     if(q||hasLoader){
       var hasInit=false,hasPV=false,a;
-      for(var i=0;i<q.length;i++){
+      for(var i=0;q&&i<q.length;i++){
         a=q[i];
         if(!a||!a.length)continue;
         if(a[0]==='init'&&String(a[1])===id)hasInit=true;
@@ -699,14 +639,16 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
 
   // Resuelve una vez listo. Segunda llamada idempotente salvo subida a párrafo.
   function settle(){
-    if(state==='ready'&&source==='parrafo')return true;
     if(!ensure())return false;
+    var signature=JSON.stringify(values);
+    if(state==='ready'&&signature===lastSignature)return true;
+    lastSignature=signature;
     if(journal.length)restore();
-    sweep();
+    sweep(true);
     landed();
     state='ready';
     root.setAttribute('data-ilatek-values','ready');
-    if(!fired){
+    {
       fired=true;
       try{window.dispatchEvent(new CustomEvent('ilatek:values',{detail:{state:state,source:source,values:values}}))}catch(e){}
       try{var en=(doc.documentElement.lang||'es').toLowerCase().indexOf('en')===0;window.dispatchEvent(new CustomEvent('ilatek:lang',{detail:en?'en':'es'}))}catch(e){}
@@ -718,19 +660,21 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
   }
 
   function boot(){
-    if(settle())return;
-    state='missing';
-    root.setAttribute('data-ilatek-values','missing');
-    sweep(true); // fallback visible, sin tokens crudos; se deshace si el párrafo llega
-    if(window.console&&console.warn)console.warn('[ILATEK] custom values: ni párrafo dv-ghl-values ni pueblo en el título/subdominio — la página sigue con fallback');
-    // Los values pueden llegar después (GHL inyecta o expande tarde).
-    var ticks=0;
-    var poll=setInterval(function(){
-      if(settle()||++ticks>80){clearInterval(poll);poll=null}
-    },250);
+    if(!settle()){
+      state='missing';root.setAttribute('data-ilatek-values','missing');sweep(true);
+    }
     if(window.MutationObserver){
-      var obs=new MutationObserver(function(){if(settle())obs.disconnect()});
-      obs.observe(root,{childList:true,subtree:true,characterData:true});
+      var pending=false;
+      new MutationObserver(function(changes){
+        if(pending)return;
+        var relevant=changes.some(function(change){
+          var target=change.target.nodeType===1?change.target:change.target.parentElement;
+          return (target&&target.closest('.dv-ghl-values,#dv-ghl-values'))||
+            Array.prototype.some.call(change.addedNodes||[],function(n){return n.nodeType===1&&(n.matches('.dv-ghl-values,#dv-ghl-values')||n.querySelector('.dv-ghl-values,#dv-ghl-values'))});
+        });
+        if(!relevant)return;
+        pending=true;setTimeout(function(){pending=false;settle()},0);
+      }).observe(root,{childList:true,subtree:true,characterData:true});
     }
   }
 
@@ -940,7 +884,6 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
 
     <nav class="iln-links" id="iln-links" aria-label="Navegación principal">
       <button class="iln-trigger" type="button" aria-expanded="false" aria-controls="iln-mega" aria-haspopup="true"><span class="iln-t" data-es="Servicios" data-en="Services">Servicios</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
 <a href="https://{{custom_values.website_url}}/comunidades" data-ilatek-path="/comunidades"><span class="iln-t" data-es="Comunidades" data-en="Communities">Comunidades</span></a>
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-dropwrap">
@@ -955,7 +898,6 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
       <a href="https://{{custom_values.website_url}}/#ilatek-conocenos" data-ilatek-path="/#ilatek-conocenos" data-ilatek-anchor="ilatek-conocenos" data-es="Acerca de Nosotros" data-en="About Us">Acerca de Nosotros</a>
 
     </nav>
-    <div class="iln-langwrap"><div class="iln-lang" role="group" aria-label="Idioma / Language"><a data-ilatek-lang-link="es" hreflang="es" lang="es" title="Español"><span aria-pressed="true">ES</span></a><a data-ilatek-lang-link="en" hreflang="en" lang="en" title="English"><span aria-pressed="false">EN</span></a></div></div>
     <a class="iln-login" href="https://portal.ilatekpr.com" target="_blank" rel="noopener">Login</a>
     <div class="iln-ctawrap">
       <button class="iln-cta" id="iln-agenda-trig" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="iln-agenda"><span class="iln-t" data-es="Agenda tu Servicio" data-en="Book Your Service">Agenda tu Servicio</span><span aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><use href="#iln-i-cal"></use></svg></span></button>
@@ -1053,7 +995,6 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
 
     <!-- DRAWER -->
     <div class="iln-drawer" id="iln-drawer">
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-clipboard"></use></svg><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-star"></use></svg><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-acc-item">
         <button class="iln-acc-trigger" type="button" aria-expanded="false"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-briefcase"></use></svg><span class="iln-t" data-es="Empleos" data-en="Jobs">Empleos</span><svg class="iln-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
@@ -1156,9 +1097,7 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
       var translatable=false,nl=document.querySelectorAll('[data-es]'),ni;
       for(ni=0;ni<nl.length;ni++){if(!nl[ni].closest('#ilatek-nav')&&!nl[ni].closest('#ilatek-footer')){translatable=true;break}}
       if(true){/* hibrido: es/en siempre disponible */root.classList.add('iln-lang-on')}
-      var saved='es';try{saved=localStorage.getItem(LANG_KEY)||'es'}catch(e){}
-      /* Una ruta /en/... siempre arranca en inglés, aunque el visitante venga de una página en español. */
-      if(/^\/en(?:\/|$)/.test(location.pathname))saved='en';
+      var saved='es';
       window.__ilatekLang=saved;
       applyLang(saved);
     }
@@ -2031,7 +1970,7 @@ html,body{overflow-x:clip}</style>
       <div class="ilt-shell">
         <header class="ilt-faq-head ilt-reveal"><span class="ilt-eyebrow">Preguntas frecuentes</span><h2 id="ilt-faq-title" class="ilt-display">Preguntas frecuentes sobre reparación de techos de asfalto.</h2></header>
         <div class="ilt-faq-list">
-          <details class="ilt-faq-item"><summary><h3>¿Cuánto cuesta reparar un techo de asfalto en {{custom_values.business__county_name}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>La reparación de techos de asfalto de Ilatek <b>comienza desde $250</b>, incluyendo sustitución de shingles dañados y sellado. El precio depende del área y del alcance. Cotiza para tu número exacto.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cuánto cuesta reparar un techo de asfalto en {{custom_values.business__county_name}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>La reparación de techos de asfalto de Ilatek <b>desde $250</b>, incluyendo sustitución de shingles dañados y sellado. El precio depende del área y del alcance. Cotiza para tu número exacto.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Qué son los shingles y por qué fallan?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Los shingles son tejas de asfalto que forman la cubierta del techo. Fallan por <b>sol intenso, viento, humedad y envejecimiento</b>: se secan, se agrietan y se levantan, dejando pasar el agua.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Se pueden reparar solo algunas tejas?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Sí</b>, si el daño es localizado reponemos solo las piezas afectadas y sellamos la zona. Si el techo está deteriorado en general, te explicamos las opciones.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Cuánto dura un techo de asfalto?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Un techo de asfalto dura <b>de 15 a 25 años</b> según la calidad del shingle y el mantenimiento. En Puerto Rico, el sol y la lluvia pueden acortar su vida, por eso conviene revisarlo cada año.</p></details>
@@ -2049,9 +1988,9 @@ html,body{overflow-x:clip}</style>
           <div class="ilt-cta-copy">
             <span class="ilt-cta-eyebrow">Visita o inspección por $50</span>
             <h2 id="ilt-cta-title" class="ilt-display">Protege tu techo antes de la próxima lluvia.</h2>
-            <p>Solicita tu cotización por $50 descontables del total de reparación de techos de asfalto en {{custom_values.business__county_name}} y recibe precio claro y por escrito — cotización por $50 descontables del total y cobertura en los 78 municipios de Puerto Rico.</p>
+            <p>Solicita tu cotización por $50 de depósito para agendar, descontable del total del servicio de reparación de techos de asfalto en {{custom_values.business__county_name}} y recibe precio claro y por escrito — cotización por $50 de depósito para agendar, descontable del total del servicio y cobertura en los 78 municipios de Puerto Rico.</p>
             <div class="ilt-cta-actions">
-              <a class="ilt-button" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Solicita tu cotización por $50 descontables del total</span><span aria-hidden="true">↗</span></a>
+              <a class="ilt-button" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Solicita tu cotización por $50 de depósito para agendar, descontable del total del servicio</span><span aria-hidden="true">↗</span></a>
               <small>Respuesta en minutos · Sin compromiso</small>
             </div>
           </div>
@@ -2105,7 +2044,7 @@ html,body{overflow-x:clip}</style>
    "@type": "RoofingContractor",
    "@id": "https://{{custom_values.website_url}}/techos-de-asfalto/#service",
    "name": "Reparación de Techos de Asfalto (Shingles) en {{custom_values.business__county_name}} | Ilatek Techos",
-   "description": "Reparación de techos de asfalto y shingles en {{custom_values.business__county_name}} desde $250. Sustitución de tejas dañadas y sellado de filtraciones con garantía escrita. Agenda con $50 descontables del total.",
+   "description": "Reparación de techos de asfalto y shingles en {{custom_values.business__county_name}} desde $250. Sustitución de tejas dañadas y sellado de filtraciones con garantía escrita. Agenda con $50 de depósito para agendar, descontable del total del servicio.",
    "url": "https://{{custom_values.website_url}}/techos-de-asfalto",
    "telephone": "{{custom_values.business__phone}}",
    "email": "{{custom_values.business__email}}",
@@ -2204,7 +2143,7 @@ html,body{overflow-x:clip}</style>
    "@id": "https://{{custom_values.website_url}}/techos-de-asfalto/#webpage",
    "url": "https://{{custom_values.website_url}}/techos-de-asfalto",
    "name": "Reparación de Techos de Asfalto (Shingles) en {{custom_values.business__county_name}} | Ilatek Techos",
-   "description": "Reparación de techos de asfalto y shingles en {{custom_values.business__county_name}} desde $250. Sustitución de tejas dañadas y sellado de filtraciones con garantía escrita. Agenda con $50 descontables del total.",
+   "description": "Reparación de techos de asfalto y shingles en {{custom_values.business__county_name}} desde $250. Sustitución de tejas dañadas y sellado de filtraciones con garantía escrita. Agenda con $50 de depósito para agendar, descontable del total del servicio.",
    "inLanguage": "es",
    "isPartOf": {
     "@id": "https://{{custom_values.website_url}}/#website"
@@ -2328,7 +2267,7 @@ html,body{overflow-x:clip}</style>
    "name": "¿Cuánto cuesta reparar un techo de asfalto en {{custom_values.business__county_name}}?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "La reparación de techos de asfalto de Ilatek comienza desde $250, incluyendo sustitución de shingles dañados y sellado. El precio depende del área y del alcance. Cotiza para tu número exacto."
+    "text": "La reparación de techos de asfalto de Ilatek desde $250, incluyendo sustitución de shingles dañados y sellado. El precio depende del área y del alcance. Cotiza para tu número exacto."
    }
   },
   {
@@ -2419,188 +2358,6 @@ html,body{overflow-x:clip}</style>
 (function(){var d=document;function near(el){var n=el.closest('figure,article,section,div');var h=n&&n.querySelector('h1,h2,h3');return h?h.textContent.replace(/\s+/g,' ').trim():''}function fix(){var imgs=d.images;for(var i=0;i<imgs.length;i++){var im=imgs[i];if(im.closest('[aria-hidden="true"]')||im.closest('a[aria-label]'))continue;var alt=(im.getAttribute('alt')||'').trim(),title=(im.getAttribute('title')||'').trim();if(!alt){var s=title||near(im)||'Inspeccion, reparacion y sellado de techos en Puerto Rico - Ilatek Techos';alt=s.length>125?s.slice(0,122)+'...':s;im.setAttribute('alt',alt)}if(!title){var t=alt.length>60?alt.slice(0,57)+'...':alt;im.setAttribute('title',t)}}}if(d.readyState==='loading'){d.addEventListener('DOMContentLoaded',fix)}else{fix()}window.addEventListener('load',fix)})();
 </script>
 </section>
-<!-- ILATEK:VALUES:START: valores reales sin esperas (portador nativo > subdominio > contactos vigentes) -->
-<script>
-(function(){
-  if(window.__ilatekValues)return;window.__ilatekValues=1;
-  var SEP='|||DV|||';
-  var TOWNS={'anasco':'A\u00f1asco','bayamon':'Bayam\u00f3n','canovanas':'Can\u00f3vanas','catano':'Cata\u00f1o','comerio':'Comer\u00edo','guanica':'Gu\u00e1nica','juana-diaz':'Juana D\u00edaz','las-marias':'Las Mar\u00edas','loiza':'Lo\u00edza','manati':'Manat\u00ed','mayaguez':'Mayag\u00fcez','penuelas':'Pe\u00f1uelas','rincon':'Rinc\u00f3n','san-german':'San Germ\u00e1n','san-sebastian':'San Sebasti\u00e1n'};
-  var CONTACT={email:'ilatek.pr@gmail.com',phone:'+17874953277',facebook:'https://www.facebook.com/ilatekpr',instagram:'https://www.instagram.com/ilatekpr'};
-  var TOKENS=['business__county_name','county_name_and_state','business__email','business__phone','website_url','facebook_url','instagram_url'];
-  function clean(v){v=String(v==null?'':v).replace(/\u00a0/g,' ').trim();return /\{\{/.test(v)?'':v}
-  function origin(){return (window.location&&/^https?:$/.test(window.location.protocol))?window.location.origin:'https://ilatekpr.com'}
-  function town(){
-    var host=String(window.location&&window.location.hostname||'').toLowerCase();
-    var m=/^([a-z0-9-]+)\.(?:[a-z0-9-]+\.)*ilatekpr\.com$/.exec(host);
-    if(!m||m[1]==='www')return '';
-    var slug=m[1];
-    if(TOWNS[slug])return TOWNS[slug];
-    return slug.split('-').filter(Boolean).map(function(w){return w.charAt(0).toUpperCase()+w.slice(1)}).join(' ');
-  }
-  function carrier(){
-    var ps=document.querySelectorAll('.dv-ghl-values,#dv-ghl-values'),i;
-    for(i=0;i<ps.length;i++){
-      var raw=String(ps[i].textContent||'');
-      if(raw.indexOf('{{')>=0)continue;
-      var p=raw.split(SEP);
-      if(p.length>=6&&clean(p[0])&&clean(p[3]))return p.map(clean);
-    }
-    return null;
-  }
-  function values(){
-    var c=carrier(),t=town(),o=origin(),v={};
-    v.business__county_name=(c&&c[0])||t||'Puerto Rico';
-    v.county_name_and_state=v.business__county_name;
-    v.business__email=(c&&c[1])||CONTACT.email;
-    v.business__phone=(c&&c[2])||CONTACT.phone;
-    v.website_url=o;
-    v.facebook_url=(c&&c[4])||CONTACT.facebook;
-    v.instagram_url=(c&&c[5])||CONTACT.instagram;
-    return v;
-  }
-  function publish(v){
-    try{window.ILATEK_VALUES=v}catch(e){}
-    if(!carrier()&&!document.querySelector('.dv-ghl-values,#dv-ghl-values')){
-      var p=document.createElement('p');
-      p.className='dv-ghl-values';p.hidden=true;
-      p.textContent=[v.business__county_name,v.business__email,v.business__phone,o(v.website_url),v.facebook_url,v.instagram_url].join(SEP);
-      (document.body||document.documentElement).appendChild(p);
-    }
-    var root=document.documentElement;
-    root.setAttribute('data-location-label',v.business__county_name);
-    root.setAttribute('data-primary-location',v.business__county_name);
-    root.setAttribute('data-website-url',v.website_url);
-    root.setAttribute('data-business-email',v.business__email);
-    root.setAttribute('data-business-phone',v.business__phone);
-    root.setAttribute('data-facebook-url',v.facebook_url);
-    root.setAttribute('data-instagram-url',v.instagram_url);
-    /* Un solo portador: si quedan copias identicas (nav + este bloque),
-       se deja la primera y se retiran las demas. */
-    try{
-      var all=document.querySelectorAll('.dv-ghl-values,#dv-ghl-values'),keep=null,q,el;
-      for(q=0;q<all.length;q++){
-        el=all[q];
-        if(!keep){keep=el;continue;}
-        if(el.textContent===keep.textContent&&el.parentNode)el.parentNode.removeChild(el);
-      }
-    }catch(e){}
-    return v;
-  }
-  function o(u){return String(u||'').replace(/\/+$/,'')}
-  function replaceAll(text,v){
-    var out=String(text||'');
-    for(var k=0;k<TOKENS.length;k++){
-      var name=TOKENS[k],val=v[name];
-      if(!val)continue;
-      out=out.split('{{custom_values.'+name+'}}').join(name==='website_url'?o(val):val);
-      out=out.split('{{custom_values.'+name+' }}').join(name==='website_url'?o(val):val);
-    }
-    return out;
-  }
-  function sweepText(v){
-    var w=document.createTreeWalker(document.body||document.documentElement,NodeFilter.SHOW_TEXT),nodes=[],n;
-    while(n=w.nextNode()){
-      var pe=n.parentElement;
-      if(!pe||pe.tagName==='SCRIPT'||pe.tagName==='STYLE'||pe.tagName==='TEXTAREA')continue;
-      if(n.nodeValue&&n.nodeValue.indexOf('{{custom_values.')>=0)nodes.push(n);
-    }
-    for(var i=0;i<nodes.length;i++)nodes[i].nodeValue=replaceAll(nodes[i].nodeValue,v);
-  }
-  function dec(v){try{return decodeURIComponent(v)}catch(e){return v}}
-  function sweepAttrs(v){
-    var els=document.querySelectorAll('[data-es],[data-en],[href],[src],[alt],[title],[data-clima-base],[data-website-url],[data-location-label],[data-ilatek-local-alt],[data-ilatek-local-title],[data-ilatek-local-content]');
-    for(var i=0;i<els.length;i++){
-      var at=els[i].attributes;
-      for(var j=0;j<at.length;j++){
-        if(at[j].value.indexOf('{{custom_values.')>=0)at[j].value=replaceAll(at[j].value,v);
-        else if(at[j].value.indexOf('%7B%7Bcustom_values.')>=0)at[j].value=replaceAll(dec(at[j].value),v);
-      }
-    }
-  }
-  function sweepJsonLd(v){
-    var n=document.querySelectorAll('script[type="application/ld+json"]'),i;
-    for(i=0;i<n.length;i++){
-      var t=n[i].textContent;
-      if(t.indexOf('{{custom_values.')<0)continue;
-      var x=replaceAll(t,v);
-      if(x!==t)n[i].textContent=x;
-    }
-  }
-  function run(){
-    var v=publish(values());
-    sweepText(v);sweepAttrs(v);sweepJsonLd(v);
-    try{document.dispatchEvent(new CustomEvent('ilatek:values',{detail:v}))}catch(e){}
-    return v;
-  }
-  /* Arreglo del retraso (mismo patrón que el runtime del nav): sin
-     auto-disparo. Se re-barre sólo cuando GHL cambia algo que trae tokens o
-     cuando llega el portador dv-ghl-values; cada comprobación es local y
-     barata, así que el observador puede quedarse vivo sin coste en reposo. */
-  function hasRaw(n){
-    if(!n)return false;
-    if(n.nodeType===3)return String(n.nodeValue||'').indexOf('{{custom_values.')>=0;
-    if(n.nodeType!==1)return false;
-    return String(n.textContent||'').indexOf('{{custom_values.')>=0;
-  }
-  function inCarrier(n){
-    try{
-      var e=n&&(n.nodeType===1?n:n.parentElement);
-      return !!(e&&e.closest&&e.closest('.dv-ghl-values,#dv-ghl-values'));
-    }catch(e){return false;}
-  }
-  function hasRawAttr(n){
-    try{
-      if(!n||n.nodeType!==1)return false;
-      var sel='[href*="{{custom_values."],[src*="{{custom_values."],[data-es*="{{custom_values."],[data-en*="{{custom_values."],[alt*="{{custom_values."],[title*="{{custom_values."],[data-ilatek-local-alt*="{{custom_values."],[data-ilatek-local-title*="{{custom_values."]';
-      return !!((n.matches&&n.matches(sel))||(n.querySelector&&n.querySelector(sel)));
-    }catch(e){return false;}
-  }
-  var busy=false;
-  function tidy(){
-    if(busy)return null;
-    busy=true;
-    try{
-      var v=publish(values());
-      sweepText(v);sweepAttrs(v);sweepJsonLd(v);
-      return v;
-    }catch(e){return null;}
-    finally{busy=false;}
-  }
-  run();
-  document.addEventListener('DOMContentLoaded',run,false);
-  window.addEventListener('load',function(){setTimeout(run,0)},false);
-  if(window.MutationObserver){
-    var pending=false;
-    var mo=new MutationObserver(function(changes){
-      if(pending)return;
-      var rel=false,i,j;
-      for(i=0;i<changes.length&&!rel;i++){
-        var c=changes[i];
-        if(c.type==='attributes'){
-          var av=c.target.getAttribute(c.attributeName);
-          rel=!!(av&&av.indexOf('{{custom_values.')>=0);
-          continue;
-        }
-        if(c.type==='characterData'){rel=hasRaw(c.target)||inCarrier(c.target);continue;}
-        var an=c.addedNodes||[];
-        for(j=0;j<an.length;j++){if(hasRaw(an[j])||hasRawAttr(an[j])||inCarrier(an[j])){rel=true;break;}}
-      }
-      if(!rel)return;
-      pending=true;
-      setTimeout(function(){pending=false;tidy();},60);
-    });
-    try{
-      mo.observe(document.documentElement,{childList:true,subtree:true,characterData:true,attributes:true,
-        attributeFilter:['data-location-label','data-primary-location','data-website-url','data-business-email','data-business-phone','data-facebook-url','data-instagram-url','alt','title','href','src','data-es','data-en','data-clima-base']});
-    }catch(e){}
-  }
-  /* Pasadas de asentamiento: otros runtimes (hero, carrusel, localizacion)
-     reescriben alt/title despues del primer barrido. Tres pasadas cortas y
-     acotadas dejan el DOM limpio sin observadores ni bucles nuevos. */
-  [400,1200,2500].forEach(function(ms){setTimeout(function(){try{tidy()}catch(e){}},ms)});
-})();
-</script>
-<!-- ILATEK:VALUES:END -->
 <!-- ILATEK:SHELL:FOOTER:START -->
 <footer id="ilatek-footer" class="ilf-bleed" role="contentinfo" aria-label="Pie de página de Ilatek">
 

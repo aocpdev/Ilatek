@@ -4,7 +4,7 @@
   "status": "plantilla-local-delta-system",
   "metaTagTitle": "Sellado de Poliuretano para Techos en {{custom_values.business__county_name}} | Ilatek Techos",
   "metaTagDescription": "Sellado de poliuretano para techos en {{custom_values.business__county_name}} desde $250. Alta resistencia mecánica y química para superficies exigentes. Agenda con $50 descontables del total.",
-  "metaTagImage": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/221a3da4-b9f3-472c-96f0-71691160c97b.webp",
+  "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/sellado-de-poliuretano-1200.webp",
   "locationCustomValue": "{{custom_values.business__county_name}}",
   "metaTagImageAlt": "Sellado de Poliuretano para Techos en {{custom_values.business__county_name}} | Ilatek Techos",
   "canonical": "https://{{custom_values.website_url}}/sellado-de-poliuretano",

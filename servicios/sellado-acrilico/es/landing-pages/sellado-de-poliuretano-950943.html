@@ -1289,7 +1289,7 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
 
     <nav class="iln-links" id="iln-links" aria-label="Navegación principal">
       <button class="iln-trigger" type="button" aria-expanded="false" aria-controls="iln-mega" aria-haspopup="true"><span class="iln-t" data-es="Servicios" data-en="Services">Servicios</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
 <a href="https://{{custom_values.website_url}}/comunidades" data-ilatek-path="/comunidades"><span class="iln-t" data-es="Comunidades" data-en="Communities">Comunidades</span></a>
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-dropwrap">
@@ -1402,7 +1402,7 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
 
     <!-- DRAWER -->
     <div class="iln-drawer" id="iln-drawer">
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-clipboard"></use></svg><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-star"></use></svg><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-acc-item">
         <button class="iln-acc-trigger" type="button" aria-expanded="false"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-briefcase"></use></svg><span class="iln-t" data-es="Empleos" data-en="Jobs">Empleos</span><svg class="iln-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
@@ -2059,7 +2059,7 @@ html,body{overflow-x:clip}</style>
         <div class="ilt-hero-copy ilt-reveal">
           <span class="ilt-eyebrow">Sellado acrílico</span>
           <h1 class="ilt-display">Sellado Acrílico para Techos en <em>{{custom_values.business__county_name}}</em>: la opción reflectiva económica.</h1>
-          <p class="ilt-hero-sub">El sellado acrílico es la opción más económica para mantener tu techo sellado y reflejando calor. Ilatek lo aplica en {{custom_values.business__county_name}} <b>desde $250 por servicio</b>, con preparación y garantía escrita.</p>
+          <p class="ilt-hero-sub">El sellado acrílico es la opción más económica para mantener tu techo sellado y reflejando calor. Ilatek lo aplica en {{custom_values.business__county_name}} <b>desde $250</b>, con preparación y garantía escrita.</p>
           <div class="ilt-hero-actions">
             <a class="ilt-button" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Solicita tu cotización</span><span aria-hidden="true">↗</span></a>
             <a class="ilt-text-link" href="https://{{custom_values.website_url}}/sellado-acrilico#ilatek-techos-sellado-acrilico-incluye" data-ilatek-path="/sellado-acrilico#ilatek-techos-sellado-acrilico-incluye" data-ilatek-anchor="ilatek-techos-sellado-acrilico-incluye">Qué incluye el servicio ↓</a>
@@ -2670,7 +2670,7 @@ html,body{overflow-x:clip}</style>
         wd0:'Flojo',wd1:'Moderado',wd2:'Fuerte',wd3:'Muy fuerte',
         dayAdvice:'%s: %d%% de lluvia y %s de UV. %s',
         dry:'Ventana buena: sin lluvia alta a la vista, ideal para inspección y trabajo en el techo.',
-        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 descontables del total y separar la fecha.',
+        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 de depósito para agendar, descontable del total del servicio y separar la fecha.',
         wetClean:'Con esta probabilidad de lluvia, mejor el trabajo interior hoy; el exterior lo movemos a la ventana más seca de la semana.',
         dryClean:'Buen día para el exterior: ventanas, canaletas y lavado a presión rinden más sin lluvia.',
         uvHi:'El índice UV está alto: conviene trabajar temprano y proteger la superficie.',
@@ -3214,7 +3214,7 @@ html,body{overflow-x:clip}</style>
         consentimiento:'si',
         lead_score:60,
         id_solicitud:'clima-'+Date.now().toString(36),
-        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito $50 (total pendiente de cotización)',
+        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito de $50 para agendar, descontable del total del servicio',
         fecha:new Date().toISOString(),
         firstName:name,
         lastName:last||parts.slice(1).join(' '),
@@ -3377,11 +3377,11 @@ html,body{overflow-x:clip}</style>
           <details class="ilt-faq-item"><summary><h3>¿El sellado acrílico tiene garantía?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Sí.</b> Entregamos garantía de mano de obra por escrito sobre el sistema aplicado, con materiales certificados.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Cuánto cuesta la inspección para el sellado acrílico?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Nada.</b> La visita o inspección cuesta $50 y se descuenta del total del servicio. Evaluamos el estado del techo y del coating previo, y te damos el precio por escrito sin compromiso.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Por qué elegir Ilatek Techos para el sellado acrílico?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Es la opción más económica con preparación correcta: lavado a presión, sellado de grietas y capas reflectivas que bajan el calor del techo, con recoat cada ciclo de mantenimiento, <b>desde $250</b>.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Qué formas de pago aceptan para el servicio?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 que se descuentan del total</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Cuál es el proceso de el servicio, paso a paso?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Primero la <b>agenda con $50 descontables del total</b> para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los <b>puntos abiertos</b>: grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el <b>sistema que corresponde</b> a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una <b>revisión final</b> antes de entregar.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Qué formas de pago aceptan para el servicio?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 de depósito para agendar, descontable del total del servicio</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cuál es el proceso de el servicio, paso a paso?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Primero la <b>agenda con $50 de depósito para agendar, descontable del total del servicio</b> para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los <b>puntos abiertos</b>: grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el <b>sistema que corresponde</b> a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una <b>revisión final</b> antes de entregar.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Cada cuánto se le debe dar mantenimiento a un techo en {{custom_values.business__county_name}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>La recomendación profesional: <b>revisión una vez al año</b>, limpieza de <b>canaletas y desagües cada 3 a 6 meses</b> y una inspección <b>después de cada huracán</b>. El sol y la brisa salina del Caribe castigan más que la lluvia, y un remate abierto a tiempo cuesta mucho menos que una filtración.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Trabajan el servicio en {{custom_values.business__county_name}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Sí. Ilatek cubre los <b>78 municipios de Puerto Rico</b>, incluido {{custom_values.business__county_name}} y su área. Atendemos de <b>lunes a sábado, 8:00 a.m. a 6:00 p.m.</b> y confirmas tu fecha al cotizar.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Cómo reservo el servicio y cuánto tengo que dejar?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 que se descuentan del total</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cómo reservo el servicio y cuánto tengo que dejar?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 de depósito para agendar, descontable del total del servicio</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
         </div>
       </div>
     </section>
@@ -3392,14 +3392,14 @@ html,body{overflow-x:clip}</style>
           <div class="ilt-cta-copy">
             <span class="ilt-cta-eyebrow">Cotización gratis</span>
             <h2 id="ilt-cta-title" class="ilt-display">Protege tu techo antes de la próxima lluvia.</h2>
-            <p>Solicita tu cotización de sellado acrílico en {{custom_values.business__county_name}} y recibe precio claro y por escrito — agenda con $50 descontables del total y cobertura en los 78 municipios de Puerto Rico.</p>
+            <p>Solicita tu cotización de sellado acrílico en {{custom_values.business__county_name}} y recibe precio claro y por escrito — agenda con $50 de depósito para agendar, descontable del total del servicio y cobertura en los 78 municipios de Puerto Rico.</p>
             <div class="ilt-cta-actions">
               <a class="ilt-button" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Solicita tu cotización</span><span aria-hidden="true">↗</span></a>
               <small>Respuesta en minutos · Sin compromiso</small>
             </div>
           </div>
           <ul class="ilt-cta-facts">
-          <li><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M3 7h18v12H3z"/><path d="M3 11h18"/><circle cx="16" cy="13" r="1"/></svg></i><div><b>Precio claro por escrito</b><span>desde $250 por servicio, confirmado después de la inspección.</span></div></li>
+          <li><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M3 7h18v12H3z"/><path d="M3 11h18"/><circle cx="16" cy="13" r="1"/></svg></i><div><b>Precio claro por escrito</b><span>desde $250, confirmado después de la inspección.</span></div></li>
           <li><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><div><b>Inspección sin compromiso</b><span>Subimos, diagnosticamos y te explicamos las opciones.</span></div></li>
           <li><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3z"/><path d="m9 12 2 2 4-4"/></svg></i><div><b>Garantía de mano de obra</b><span>Respaldada por escrito en cada trabajo que hacemos.</span></div></li>
           </ul>
@@ -3449,7 +3449,7 @@ html,body{overflow-x:clip}</style>
       "@type": "RoofingContractor",
       "@id": "https://ilatekpr.com/sellado-acrilico/#service",
       "name": "Sellado Acrílico para Techos en Puerto Rico | Ilatek Techos",
-      "description": "Sellado acrílico para techos en Puerto Rico desde $250 por servicio. Opción económica y reflectiva para mantenimiento periódico. agenda con $50 descontables del total y garantía escrita.",
+      "description": "Sellado acrílico para techos en Puerto Rico desde $250. Opción económica y reflectiva para mantenimiento periódico. agenda con $50 de depósito para agendar, descontable del total del servicio y garantía escrita.",
       "url": "https://ilatekpr.com/sellado-acrilico",
       "telephone": "+19393357351",
       "email": "ilatek.pr@gmail.com",
@@ -3497,7 +3497,7 @@ html,body{overflow-x:clip}</style>
           "@type": "Offer",
           "@id": "https://ilatekpr.com/sellado-acrilico/#offer",
           "name": "Sellado Acrílico para Techos en Puerto Rico",
-          "description": "desde $250 por servicio",
+          "description": "desde $250",
           "price": "2.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
@@ -3556,7 +3556,7 @@ html,body{overflow-x:clip}</style>
       "@id": "https://ilatekpr.com/sellado-acrilico/#webpage",
       "url": "https://ilatekpr.com/sellado-acrilico",
       "name": "Sellado Acrílico para Techos en {{custom_values.business__county_name}} | Ilatek Techos",
-      "description": "Sellado acrílico para techos en {{custom_values.business__county_name}} desde $250 por servicio. Opción económica y reflectiva para mantenimiento periódico. agenda con $50 descontables del total y garantía escrita.",
+      "description": "Sellado acrílico para techos en {{custom_values.business__county_name}} desde $250. Opción económica y reflectiva para mantenimiento periódico. agenda con $50 de depósito para agendar, descontable del total del servicio y garantía escrita.",
       "inLanguage": "es",
       "isPartOf": {
         "@id": "https://ilatekpr.com/#website"
@@ -3584,7 +3584,7 @@ html,body{overflow-x:clip}</style>
       "@type": "Service",
       "@id": "https://ilatekpr.com/sellado-acrilico/#service-offer",
       "name": "Sellado Acrílico para Techos en Puerto Rico",
-      "description": "Sellado acrílico para techos en Puerto Rico: opción económica y reflectiva para mantenimiento periódico desde $250 por servicio, con agenda con $50 descontables del total y garantía escrita.",
+      "description": "Sellado acrílico para techos en Puerto Rico: opción económica y reflectiva para mantenimiento periódico desde $250, con agenda con $50 de depósito para agendar, descontable del total del servicio y garantía escrita.",
       "serviceType": "Sellado Acrílico para Techos en Puerto Rico",
       "url": "https://ilatekpr.com/sellado-acrilico",
       "image": [
@@ -3628,7 +3628,7 @@ html,body{overflow-x:clip}</style>
         "@type": "Offer",
         "@id": "https://ilatekpr.com/sellado-acrilico/#offer",
         "name": "Sellado Acrílico para Techos en Puerto Rico",
-        "description": "desde $250 por servicio",
+        "description": "desde $250",
         "price": "2.00",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
@@ -3688,7 +3688,7 @@ html,body{overflow-x:clip}</style>
  "name": "¿Cuánto cuesta el sellado acrílico?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "El sellado acrílico de Ilatek comienza desde $250, la opción más económica de sellado. El precio depende del área y del estado del techo. Cotizar es gratis y recibes tu número por escrito en minutos."
+ "text": "El sellado acrílico de Ilatek desde $250, la opción más económica de sellado. El precio depende del área y del estado del techo. Cotizar es gratis y recibes tu número por escrito en minutos."
  }
  },
  {
@@ -3760,7 +3760,7 @@ html,body{overflow-x:clip}</style>
  "name": "¿Qué formas de pago aceptan para el servicio?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 que se descuentan del total. Cotizar es gratis y el precio queda por escrito antes de empezar."
+ "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 de depósito para agendar, descontable del total del servicio. Cotizar es gratis y el precio queda por escrito antes de empezar."
  }
  },
  {
@@ -3768,7 +3768,7 @@ html,body{overflow-x:clip}</style>
  "name": "¿Cuál es el proceso de el servicio, paso a paso?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Primero la agenda con $50 descontables del total para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los puntos abiertos: grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el sistema que corresponde a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una revisión final antes de entregar."
+ "text": "Primero la agenda con $50 de depósito para agendar, descontable del total del servicio para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los puntos abiertos: grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el sistema que corresponde a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una revisión final antes de entregar."
  }
  },
  {
@@ -3792,7 +3792,7 @@ html,body{overflow-x:clip}</style>
  "name": "¿Cómo reservo el servicio y cuánto tengo que dejar?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Cotizar es gratis. Para separar la fecha se piden $50 que se descuentan del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
+ "text": "Cotizar es gratis. Para separar la fecha se piden $50 de depósito para agendar, descontable del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
  }
  }
  ]

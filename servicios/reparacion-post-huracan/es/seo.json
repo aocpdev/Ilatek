@@ -4,7 +4,7 @@
   "status": "plantilla-local-delta-system",
   "metaTagTitle": "Reparación de Techos Post-Huracán en {{custom_values.business__county_name}} | Ilatek Techos",
   "metaTagDescription": "Reparación de techos post-huracán en {{custom_values.business__county_name}} desde $250: estabilización, tarping, reparación y documentación para el seguro. Atención prioritaria.",
-  "metaTagImage": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/4af64ac0-cf9e-445b-bd22-673b6930aca4.webp",
+  "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/reparacion-post-huracan-1200.webp",
   "locationCustomValue": "{{custom_values.business__county_name}}",
   "metaTagImageAlt": "Reparación de Techos Post-Huracán en {{custom_values.business__county_name}} | Ilatek Techos",
   "canonical": "https://{{custom_values.website_url}}/reparacion-post-huracan",

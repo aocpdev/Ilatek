@@ -11,15 +11,15 @@ Limpieza de Ventanas en {{custom_values.business__county_name}} | Ilatek
 ## Meta Tag Description
 
 ```text
-Limpieza de ventanas en {{custom_values.business__county_name}}: interiores y exteriores desde $250 por servicio, marcos y cristales sin marcas. Cotizador online y cobertura en los 78 municipios.
+Limpieza de ventanas en {{custom_values.business__county_name}}: interiores y exteriores desde $250, marcos y cristales sin marcas. Cotizador online y cobertura en los 78 municipios.
 ```
 
 ## Meta Tag Image
 
-[Imagen social — URL pública](https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/ventanas-1200.webp)
+[Imagen social — URL pública](https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/2528bf21-19b9-45a2-8cdb-9c861ca4569b.webp)
 
 ```text
-https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/ventanas-1200.webp
+https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/2528bf21-19b9-45a2-8cdb-9c861ca4569b.webp
 ```
 
 Copia local: [assets/meta-image.webp](assets/meta-image.webp). No usar una ruta local en GHL.

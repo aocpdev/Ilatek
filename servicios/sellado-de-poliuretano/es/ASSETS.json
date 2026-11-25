@@ -39,19 +39,29 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/social/Sellado%20de%20Poliuretano%20-%20Ilatek.jpg",
-      "file": "../../../assets/services-images/social/Sellado de Poliuretano - Ilatek.jpg",
-      "status": "local-copy",
-      "bytes": 712969,
-      "sha256": "cd7d084d54d45eb1e9f914a606137eb70b7a7abde4de7e918025234acd3cc37e"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f28493229874263903.webp",
       "file": "assets/media/6ac046f28493229874263903.webp",
       "status": "local-copy",
       "bytes": 180952,
       "sha256": "dad5b7eb2fdb34bb7d680159f029d6c9bce28325a188509dc759489d18610120"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
+      "status": "local-copy",
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046f28493229874263903.jpg",
+      "file": "assets/respaldo/6ac046f28493229874263903.webp",
+      "status": "local-optimized-backup",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f28493229874263903.webp",
+      "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
+      "bytes": 109034,
+      "sha256": "edb3c149631732c32d251b066c5654209ffb63fb8fe2393444296f94cb71d8ef"
     },
     {
       "role": "media-or-fallback",
@@ -118,68 +128,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Poliuretano%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Poliuretano - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 795352,
-      "sha256": "d56f5c2a89eeecce74b96e7473e31b140cd2d164795e165c7a1d161c609a36a6"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046f28493229874263903.jpg",
-      "file": "assets/respaldo/6ac046f28493229874263903.webp",
-      "status": "local-optimized-backup",
-      "bytes": 109034,
-      "sha256": "edb3c149631732c32d251b066c5654209ffb63fb8fe2393444296f94cb71d8ef"
-    },
-    {
       "role": "social-image",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/sellado-de-poliuretano-1200.webp",
       "file": "assets/meta-image.webp",
       "status": "local-copy",
       "bytes": 61532,
       "sha256": "1b63c20d21a2b34bdaa8611535a213fb289544f3b983884c7ef3404e3ab6b150"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/221a3da4-b9f3-472c-96f0-71691160c97b.webp",
-      "file": "../../../assets/social/sellado-de-poliuretano-1200.webp",
-      "status": "local-copy",
-      "bytes": 61870,
-      "sha256": "8e56f2510ba6be1cba1063a740ed00719256bf7d6f54aa9f517cb0a8d310db0f"
-    },
-    {
-      "role": "service-photo",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Poliuretano%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Poliuretano - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 795352,
-      "sha256": "d56f5c2a89eeecce74b96e7473e31b140cd2d164795e165c7a1d161c609a36a6"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Poliuretano%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Poliuretano - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 962553,
-      "sha256": "fbcbbbeab02d3a6b4f89f5091b724d3aac14c120dc77a4f054f30e10e4aecd0f"
     }
   ]
 }

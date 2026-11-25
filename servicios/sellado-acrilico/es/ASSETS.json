@@ -39,22 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/social/Sellado%20Acr%C3%ADlico%20%20-%20Ilatek.jpg",
-      "file": "../../../assets/services-images/social/Sellado Acrílico  - Ilatek.jpg",
-      "status": "local-copy",
-      "bytes": 750101,
-      "sha256": "3d6d915f86ef6d38b6e994132b845e926b1824680e9684195efb4b79bbf6055b"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20Acr%C3%ADlico%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado Acrílico - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 881105,
-      "sha256": "c3ecb413cfb0a2be41c5d0f0ae43ce165a0b04febab26244ca9fa8571c14bd0a"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8583c195f9172ed03acbf.jpg",
       "file": "assets/media/6ac8583c195f9172ed03acbf.jpg",
       "status": "local-copy",
@@ -63,11 +47,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8583c195f9172ed03acbf.jpg",
-      "file": "assets/media/6ac8583c195f9172ed03acbf.jpg",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
       "status": "local-copy",
-      "bytes": 871225,
-      "sha256": "3bd3640917c266b57ac70b2288ff3f8e56c7001c4c13b9a1de59d5fe27bb84d0"
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -76,6 +60,14 @@
       "status": "local-copy",
       "bytes": 881105,
       "sha256": "c3ecb413cfb0a2be41c5d0f0ae43ce165a0b04febab26244ca9fa8571c14bd0a"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8583c195f9172ed03acbf.jpg",
+      "file": "assets/media/6ac8583c195f9172ed03acbf.jpg",
+      "status": "local-copy",
+      "bytes": 871225,
+      "sha256": "3bd3640917c266b57ac70b2288ff3f8e56c7001c4c13b9a1de59d5fe27bb84d0"
     },
     {
       "role": "media-or-fallback",
@@ -156,46 +148,6 @@
       "status": "local-copy",
       "bytes": 122194,
       "sha256": "f874db1eb7a525a325b2d751320976334e92dba26bec58408258c90edb5d67a7"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/9f8a1bf7-4c3f-452e-8e26-22b7901979b8.webp",
-      "file": "../../../assets/social/sellado-acrilico-1200.webp",
-      "status": "local-copy",
-      "bytes": 123056,
-      "sha256": "bc121c4f84db1f0b454ae13850a513944cf5b19b77cc430fd340bd7d58b8e5c6"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20Acr%C3%ADlico%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado Acrílico - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 871225,
-      "sha256": "3bd3640917c266b57ac70b2288ff3f8e56c7001c4c13b9a1de59d5fe27bb84d0"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 751412,
-      "sha256": "2eb4884ccc3f4bf8a3f7ee907292ba1aabea5d389b12941c5f5680ba2e5c3a12"
     }
   ]
 }

@@ -13,7 +13,7 @@ Reparación y Sellado de Techos en {{custom_values.business__county_name}} | Ila
 ## Meta Tag Description
 
 ```text
-Reparación y sellado de techos en {{custom_values.business__county_name}}: goteras, filtraciones, impermeabilización y mantenimiento. Precios desde $250 agenda con $50 descontables del total y 78 municipios.
+Reparación y sellado de techos en {{custom_values.business__county_name}}: goteras, filtraciones, impermeabilización y mantenimiento. Precios desde $250, agenda con $50 descontables del total y 78 municipios.
 ```
 
 ## Meta Tag Image

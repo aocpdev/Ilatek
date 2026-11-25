@@ -4,7 +4,7 @@
   "status": "plantilla-local-delta-system",
   "metaTagTitle": "Impermeabilización de Techos Planos (EPDM, TPO) en {{custom_values.business__county_name}} | Ilatek Techos",
   "metaTagDescription": "Impermeabilización de techos planos en {{custom_values.business__county_name}} desde $250. Membranas EPDM, TPO y asfálticas selladas, cotización por $50 descontables del total y garantía escrita.",
-  "metaTagImage": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/e587a638-96c9-41f2-9000-1339e4f30a53.webp",
+  "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-planos-1200.webp",
   "locationCustomValue": "{{custom_values.business__county_name}}",
   "metaTagImageAlt": "Impermeabilización de Techos Planos (EPDM, TPO) en {{custom_values.business__county_name}} | Ilatek Techos",
   "canonical": "https://{{custom_values.website_url}}/techos-planos",

@@ -16,13 +16,21 @@
   ],
   "socialImage": {
     "role": "social-image",
-    "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/lavado-a-presion-1200.webp",
+    "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/9f1c63e4-7d4a-4c48-882b-2d64aca66399.webp",
     "file": "assets/meta-image.webp",
     "status": "local-copy",
     "bytes": 149852,
     "sha256": "c4ce8dd4bd8587c759687434c6b3fc67bcfdd861c0f5d207111e53225480323c"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/9f1c63e4-7d4a-4c48-882b-2d64aca66399.webp",
+      "file": "assets/meta-image.webp",
+      "status": "local-copy",
+      "bytes": 149852,
+      "sha256": "c4ce8dd4bd8587c759687434c6b3fc67bcfdd861c0f5d207111e53225480323c"
+    },
     {
       "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
@@ -42,10 +50,18 @@
     {
       "role": "media-or-fallback",
       "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/limpieza/Lavado%20a%20Presion%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/limpieza/Lavado a Presion - Ilatek Property Solution - 1.jpg",
+      "file": "assets/media/Lavado%20a%20Presion%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
       "status": "local-copy",
       "bytes": 821235,
       "sha256": "163377128968e4dccb18c573cf2a744112861d68d77f3dddefd5c5901207398c"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/limpieza/Lavado%20a%20Presion%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
+      "file": "assets/media/Lavado%20a%20Presion%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
+      "status": "local-copy",
+      "bytes": 783502,
+      "sha256": "354f1b7b7184f5add30915d4455ae69533ebbaf0c352fef8bedefa63029e3121"
     },
     {
       "role": "media-or-fallback",
@@ -118,46 +134,6 @@
       "status": "local-copy",
       "bytes": 1434,
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
-    },
-    {
-      "role": "social-image",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/lavado-a-presion-1200.webp",
-      "file": "assets/meta-image.webp",
-      "status": "local-copy",
-      "bytes": 149852,
-      "sha256": "c4ce8dd4bd8587c759687434c6b3fc67bcfdd861c0f5d207111e53225480323c"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac979a34770fb500bc41154.jpg",
-      "file": "assets/media/6ac979a34770fb500bc41154.jpg",
-      "status": "local-copy",
-      "bytes": 821235,
-      "sha256": "163377128968e4dccb18c573cf2a744112861d68d77f3dddefd5c5901207398c"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/9f1c63e4-7d4a-4c48-882b-2d64aca66399.webp",
-      "file": "../../../assets/social/lavado-a-presion-1200.webp",
-      "status": "local-copy",
-      "bytes": 150722,
-      "sha256": "3e27f2cb1475b911a8a1ae92a552d8447168e152533a6fc2a379a3ef681843cb"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/limpieza/Lavado%20a%20Presion%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/limpieza/Lavado a Presion - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 783502,
-      "sha256": "354f1b7b7184f5add30915d4455ae69533ebbaf0c352fef8bedefa63029e3121"
     }
   ]
 }

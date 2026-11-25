@@ -1208,7 +1208,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 
     <nav class="iln-links" id="iln-links" aria-label="Navegación principal">
       <button class="iln-trigger" type="button" aria-expanded="false" aria-controls="iln-mega" aria-haspopup="true"><span class="iln-t" data-es="Servicios" data-en="Services">Servicios</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
 <a href="https://{{custom_values.website_url}}/comunidades" data-ilatek-path="/comunidades"><span class="iln-t" data-es="Comunidades" data-en="Communities">Comunidades</span></a>
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-dropwrap">
@@ -1321,7 +1321,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 
     <!-- DRAWER -->
     <div class="iln-drawer" id="iln-drawer">
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-clipboard"></use></svg><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-star"></use></svg><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-acc-item">
         <button class="iln-acc-trigger" type="button" aria-expanded="false"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-briefcase"></use></svg><span class="iln-t" data-es="Empleos" data-en="Jobs">Empleos</span><svg class="iln-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
@@ -2454,7 +2454,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
         wd0:'Flojo',wd1:'Moderado',wd2:'Fuerte',wd3:'Muy fuerte',
         dayAdvice:'%s: %d%% de lluvia y %s de UV. %s',
         dry:'Ventana buena: sin lluvia alta a la vista, ideal para inspección y trabajo en el techo.',
-        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 descontables del total y separar la fecha.',
+        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 de depósito para agendar, descontable del total del servicio y separar la fecha.',
         wetClean:'Con esta probabilidad de lluvia, mejor el trabajo interior hoy; el exterior lo movemos a la ventana más seca de la semana.',
         dryClean:'Buen día para el exterior: ventanas, canaletas y lavado a presión rinden más sin lluvia.',
         uvHi:'El índice UV está alto: conviene trabajar temprano y proteger la superficie.',
@@ -2998,7 +2998,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
         consentimiento:'si',
         lead_score:60,
         id_solicitud:'clima-'+Date.now().toString(36),
-        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito $50 (total pendiente de cotización)',
+        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito de $50 para agendar, descontable del total del servicio',
         fecha:new Date().toISOString(),
         firstName:name,
         lastName:last||parts.slice(1).join(' '),
@@ -3161,9 +3161,9 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
           <details class="ilc2-faq-item"><summary><h3>¿Eliminan olores de mascotas?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p><b>Sí</b>: el pre-tratamiento enzimático descompone los accidentes de mascotas en la base de la fibra — donde vive el olor — y la extracción con vapor los saca. Los accidentes viejos pueden requerir más de una pasada; lo evaluamos en la cotización.</p></details>
           <details class="ilc2-faq-item"><summary><h3>¿Qué productos y equipos usan para la limpieza de alfombras?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Llegamos con <b>productos y equipos profesionales de limpieza residencial</b>, seguros para tu familia y tus mascotas. Si prefieres algo específico (eco-amigable, sin fragancia), coordínalo en la cotización.</p></details>
           <details class="ilc2-faq-item"><summary><h3>¿Por qué elegir Ilatek para tus alfombras?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Proceso completo de 5 pasos con vapor, tratamiento enzimático de olores, secado acelerado de 6–12 horas y cobertura en los 78 municipios, <b>desde $250</b>. Cotizas gratis y solo dejas <b>$50 para separar la fecha, descontables del total</b>: sin cargos sorpresa.</p></details>
-          <details class="ilc2-faq-item"><summary><h3>¿Qué formas de pago aceptan para limpieza de Alfombras?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 que se descuentan del total</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
+          <details class="ilc2-faq-item"><summary><h3>¿Qué formas de pago aceptan para limpieza de Alfombras?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 de depósito para agendar, descontable del total del servicio</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
           <details class="ilc2-faq-item"><summary><h3>¿Hacen limpieza de alfombras en {{custom_values.county_name_and_state}}?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Sí. Ilatek cubre los <b>78 municipios de Puerto Rico</b>, incluido {{custom_values.county_name_and_state}} y su área. Atendemos de <b>lunes a sábado, 8:00 a.m. a 6:00 p.m.</b> y confirmas tu fecha al cotizar.</p></details>
-          <details class="ilc2-faq-item"><summary><h3>¿Cómo reservo limpieza de Alfombras y cuánto tengo que dejar?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 que se descuentan del total</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
+          <details class="ilc2-faq-item"><summary><h3>¿Cómo reservo limpieza de Alfombras y cuánto tengo que dejar?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 de depósito para agendar, descontable del total del servicio</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
           <details class="ilc2-faq-item"><summary><h3>¿El trabajo de limpieza de alfombras tiene garantía por escrito?</h3><span class="ilc2-chevron" aria-hidden="true">▾</span></summary><p>Sí. Entregamos <b>garantía por escrito de mano de obra</b>, con materiales certificados. El alcance y las condiciones quedan en tu cotización antes de empezar, y si algo del trabajo falla, regresamos a revisarlo.</p></details>
         </div>
         <div class="ilc2-faq-cta ilc2-reveal">
@@ -3216,7 +3216,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
   <!-- Schema principal: HouseCleaning + WebSite (SEO/GEO) -->
   <script type="application/ld+json">
  {"@context":"https://schema.org","@graph":[
- {"@type":"HouseCleaning","@id":"https://ilatekpr.com/alfombras/#service","name":"Limpieza de Alfombras en Puerto Rico | Ilatek","description":"Limpieza de alfombras de Ilatek en Puerto Rico: aspirado profundo, pre-tratamiento de manchas y extracción con vapor que elimina olores y alérgenos — alfombras de área, moqueta y tapetes a desde $250 con depósito de $50 descontable y cobertura en los 78 municipios.","url":"https://ilatekpr.com/alfombras","telephone":"+19393357351","email":"ilatek.pr@gmail.com","image":"https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8582acc7a5a2b73475c6d.jpg","logo":"https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6aa1c05dd953a0128b5348c2.jpg","priceRange":"$$","currenciesAccepted":"USD","paymentAccepted":"Cash, Credit Card, Debit Card","areaServed":[{"@type":"AdministrativeArea","name":"Puerto Rico"},{"@type":"Country","name":"Puerto Rico"}],"availableLanguage":["es"],"sameAs":["https://www.facebook.com/ilatekpr","https://www.instagram.com/ilatekpr"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"18:00"}]},
+ {"@type":"HouseCleaning","@id":"https://ilatekpr.com/alfombras/#service","name":"Limpieza de Alfombras en Puerto Rico | Ilatek","description":"Limpieza de alfombras de Ilatek en Puerto Rico: aspirado profundo, pre-tratamiento de manchas y extracción con vapor que elimina olores y alérgenos — alfombras de área, moqueta y tapetes a desde $250 con depósito de $50 para agendar, descontable del total del servicio y cobertura en los 78 municipios.","url":"https://ilatekpr.com/alfombras","telephone":"+19393357351","email":"ilatek.pr@gmail.com","image":"https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8582acc7a5a2b73475c6d.jpg","logo":"https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6aa1c05dd953a0128b5348c2.jpg","priceRange":"$$","currenciesAccepted":"USD","paymentAccepted":"Cash, Credit Card, Debit Card","areaServed":[{"@type":"AdministrativeArea","name":"Puerto Rico"},{"@type":"Country","name":"Puerto Rico"}],"availableLanguage":["es"],"sameAs":["https://www.facebook.com/ilatekpr","https://www.instagram.com/ilatekpr"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"18:00"}]},
  {"@type":"WebSite","@id":"https://ilatekpr.com/#website","url":"https://ilatekpr.com/","name":"Ilatek","inLanguage":"es","publisher":{"@id":"https://ilatekpr.com/alfombras/#service"}}
  ]}
  </script>
@@ -3234,7 +3234,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
    "name": "¿Cuánto cuesta la limpieza de alfombras en {{custom_values.county_name_and_state}}?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "La limpieza de alfombras de Ilatek comienza desde $250: el total depende del tamaño de tu alfombra o área de moqueta y de su condición. Cotizar es gratis y recibes tu precio por escrito en minutos, sin compromiso."
+    "text": "La limpieza de alfombras de Ilatek desde $250: el total depende del tamaño de tu alfombra o área de moqueta y de su condición. Cotizar es gratis y recibes tu precio por escrito en minutos, sin compromiso."
    }
   },
   {
@@ -3298,7 +3298,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
    "name": "¿Qué formas de pago aceptan para limpieza de Alfombras?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 que se descuentan del total . Cotizar es gratis y el precio queda por escrito antes de empezar."
+    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 de depósito para agendar, descontable del total del servicio . Cotizar es gratis y el precio queda por escrito antes de empezar."
    }
   },
   {
@@ -3314,7 +3314,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
    "name": "¿Cómo reservo limpieza de Alfombras y cuánto tengo que dejar?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Cotizar es gratis . Para separar la fecha se piden $50 que se descuentan del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable : tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
+    "text": "Cotizar es gratis . Para separar la fecha se piden $50 de depósito para agendar, descontable del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable : tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
    }
   },
   {

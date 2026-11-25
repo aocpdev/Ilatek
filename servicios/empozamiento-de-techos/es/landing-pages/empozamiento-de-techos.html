@@ -1186,7 +1186,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 
     <nav class="iln-links" id="iln-links" aria-label="Navegación principal">
       <button class="iln-trigger" type="button" aria-expanded="false" aria-controls="iln-mega" aria-haspopup="true"><span class="iln-t" data-es="Servicios" data-en="Services">Servicios</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
 <a href="https://{{custom_values.website_url}}/comunidades" data-ilatek-path="/comunidades"><span class="iln-t" data-es="Comunidades" data-en="Communities">Comunidades</span></a>
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-dropwrap">
@@ -1299,7 +1299,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 
     <!-- DRAWER -->
     <div class="iln-drawer" id="iln-drawer">
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-clipboard"></use></svg><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-star"></use></svg><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-acc-item">
         <button class="iln-acc-trigger" type="button" aria-expanded="false"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-briefcase"></use></svg><span class="iln-t" data-es="Empleos" data-en="Jobs">Empleos</span><svg class="iln-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
@@ -2567,7 +2567,7 @@ html,body{overflow-x:clip}</style>
         wd0:'Flojo',wd1:'Moderado',wd2:'Fuerte',wd3:'Muy fuerte',
         dayAdvice:'%s: %d%% de lluvia y %s de UV. %s',
         dry:'Ventana buena: sin lluvia alta a la vista, ideal para inspección y trabajo en el techo.',
-        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 descontables del total y separar la fecha.',
+        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 de depósito para agendar, descontable del total del servicio y separar la fecha.',
         wetClean:'Con esta probabilidad de lluvia, mejor el trabajo interior hoy; el exterior lo movemos a la ventana más seca de la semana.',
         dryClean:'Buen día para el exterior: ventanas, canaletas y lavado a presión rinden más sin lluvia.',
         uvHi:'El índice UV está alto: conviene trabajar temprano y proteger la superficie.',
@@ -3111,7 +3111,7 @@ html,body{overflow-x:clip}</style>
         consentimiento:'si',
         lead_score:60,
         id_solicitud:'clima-'+Date.now().toString(36),
-        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito $50 (total pendiente de cotización)',
+        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito de $50 para agendar, descontable del total del servicio',
         fecha:new Date().toISOString(),
         firstName:name,
         lastName:last||parts.slice(1).join(' '),
@@ -3265,7 +3265,7 @@ html,body{overflow-x:clip}</style>
       <div class="ilt-shell">
         <header class="ilt-faq-head ilt-reveal"><span class="ilt-eyebrow">Preguntas frecuentes</span><h2 id="ilt-faq-title" class="ilt-display">Preguntas frecuentes sobre corrección de empozamientos.</h2></header>
         <div class="ilt-faq-list">
-          <details class="ilt-faq-item"><summary><h3>¿Cuánto cuesta corregir un empozamiento de techo?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>La corrección de empozamientos de Ilatek <b>comienza desde $250</b>, incluyendo evaluación de pendiente y drenaje. El precio depende del área afectada y del estado de los desagües. Cotiza para tu número exacto. <b>Desde $250</b> en adelante, según el tamaño y el alcance del trabajo. <b>Cotizar es gratis</b> y, para separar la fecha del servicio, se piden <b>$50 que se descuentan del total</b>: así te aseguramos que somos una compañía responsable.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cuánto cuesta corregir un empozamiento de techo?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>La corrección de empozamientos de Ilatek <b>desde $250</b>, incluyendo evaluación de pendiente y drenaje. El precio depende del área afectada y del estado de los desagües. Cotiza para tu número exacto. <b>Desde $250</b> en adelante, según el tamaño y el alcance del trabajo. <b>Cotizar es gratis</b> y, para separar la fecha del servicio, se piden <b>$50 de depósito para agendar, descontable del total del servicio</b>: así te aseguramos que somos una compañía responsable.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Por qué es malo que se empoze el agua en el techo?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>El agua estancada <b>pesa sobre la estructura, se filtra por la losa y oxida las varillas de refuerzo</b>. Con el tiempo se convierte en goteras y daños mucho más costosos de reparar.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Un empozamiento siempre causa filtración?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>No de inmediato, pero <b>es la causa más común</b>: el agua quieta presiona la superficie hasta que encuentra un paso. Corregirlo temprano evita la filtración futura.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Cómo corrigen la pendiente del techo?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Evaluamos los puntos bajos y aplicamos <b>material de relleno y membranas que restablecen el flujo</b> hacia los desagües. No demolimos la losa: reparamos la superficie para recuperar la pendiente.</p></details>
@@ -3273,11 +3273,11 @@ html,body{overflow-x:clip}</style>
           <details class="ilt-faq-item"><summary><h3>¿Cada cuánto debo despejar los desagües del techo?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Recomendamos revisar y despejar los desagües del techo <b>al menos dos veces al año</b>, y siempre tras la temporada de lluvias o una tormenta, para que el agua no se estanque.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿El trabajo de corrección de empozamientos de agua tiene garantía por escrito?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Sí</b>, cada corrección se entrega con garantía de mano de obra por escrito. Si el empozamiento reaparece dentro del periodo cubierto, regresamos.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Por qué elegir Ilatek Techos para el empozamiento de tu techo?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Atacamos la causa —pendiente y drenaje— en vez de solo secar el charco; el agua estancada pesa sobre la estructura y se filtra con el tiempo, y nosotros la sacamos del techo desde $250 con garantía escrita.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Qué formas de pago aceptan para Corrección de Empozamientos de Agua en Techos de {{custom_values.county_name_and_state}} en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 que se descuentan del total</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Qué formas de pago aceptan para Corrección de Empozamientos de Agua en Techos de {{custom_values.county_name_and_state}} en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 de depósito para agendar, descontable del total del servicio</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Cuánto tarda Corrección de Empozamientos de Agua en Techos de {{custom_values.county_name_and_state}} en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Depende del <b>tamaño</b> y de la <b>preparación</b> que necesite el área: no es lo mismo una superficie en buen estado que una con trabajo previo. El plazo se te entrega <b>por escrito en la cotización</b>, antes de reservar, junto con el alcance del trabajo.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Cuál es el proceso de Corrección de Empozamientos de Agua en Techos de {{custom_values.county_name_and_state}}, paso a paso?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Primero la <b>agenda con $50 descontables del total</b> para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los <b>puntos abiertos</b>: grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el <b>sistema que corresponde</b> a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una <b>revisión final</b> antes de entregar.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cuál es el proceso de Corrección de Empozamientos de Agua en Techos de {{custom_values.county_name_and_state}}, paso a paso?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Primero la <b>agenda con $50 de depósito para agendar, descontable del total del servicio</b> para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los <b>puntos abiertos</b>: grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el <b>sistema que corresponde</b> a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una <b>revisión final</b> antes de entregar.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Hacen corrección de empozamientos de agua en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Sí. Ilatek cubre los <b>78 municipios de Puerto Rico</b>, incluido {{custom_values.county_name_and_state}} y su área. Atendemos de <b>lunes a sábado, 8:00 a.m. a 6:00 p.m.</b> y confirmas tu fecha al cotizar.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Cómo reservo Corrección de Empozamientos de Agua en Techos de {{custom_values.county_name_and_state}} en {{custom_values.county_name_and_state}} y cuánto tengo que dejar?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 que se descuentan del total</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cómo reservo Corrección de Empozamientos de Agua en Techos de {{custom_values.county_name_and_state}} en {{custom_values.county_name_and_state}} y cuánto tengo que dejar?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 de depósito para agendar, descontable del total del servicio</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
         </div>
       </div>
     </section>
@@ -3288,7 +3288,7 @@ html,body{overflow-x:clip}</style>
           <div class="ilt-cta-copy">
             <span class="ilt-cta-eyebrow">Cotización gratis</span>
             <h2 id="ilt-cta-title" class="ilt-display">Protege tu techo antes de la próxima lluvia.</h2>
-            <p>Solicita tu cotización de corrección de empozamientos en {{custom_values.county_name_and_state}} y recibe precio claro y por escrito — agenda con $50 descontables del total y cobertura en los 78 municipios de Puerto Rico.</p>
+            <p>Solicita tu cotización de corrección de empozamientos en {{custom_values.county_name_and_state}} y recibe precio claro y por escrito — agenda con $50 de depósito para agendar, descontable del total del servicio y cobertura en los 78 municipios de Puerto Rico.</p>
             <div class="ilt-cta-actions">
               <a class="ilt-button" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Solicita tu cotización</span><span aria-hidden="true">↗</span></a>
               <small>Respuesta en minutos · Sin compromiso</small>
@@ -3345,7 +3345,7 @@ html,body{overflow-x:clip}</style>
       "@type": "RoofingContractor",
       "@id": "https://ilatekpr.com/empozamiento-de-techos/#service",
       "name": "Empozamiento de Agua en Techos en Puerto Rico | Ilatek Techos",
-      "description": "Corrección de empozamientos de agua en techos planos y losas en Puerto Rico desde $250. Corregimos pendiente y drenaje para evitar filtraciones. Agenda con $50 descontables del total.",
+      "description": "Corrección de empozamientos de agua en techos planos y losas en Puerto Rico desde $250. Corregimos pendiente y drenaje para evitar filtraciones. Agenda con $50 de depósito para agendar, descontable del total del servicio.",
       "url": "https://ilatekpr.com/empozamiento-de-techos",
       "telephone": "+19393357351",
       "email": "ilatek.pr@gmail.com",
@@ -3452,7 +3452,7 @@ html,body{overflow-x:clip}</style>
       "@id": "https://ilatekpr.com/empozamiento-de-techos/#webpage",
       "url": "https://ilatekpr.com/empozamiento-de-techos",
       "name": "Empozamiento de Agua en Techos en {{custom_values.county_name_and_state}} en {{custom_values.business__county_name}} | Ilatek Techos",
-      "description": "Corrección de empozamientos de agua en techos planos y losas en {{custom_values.county_name_and_state}} desde $250. Corregimos pendiente y drenaje para evitar filtraciones. Agenda con $50 descontables del total. en {{custom_values.business__county_name}}",
+      "description": "Corrección de empozamientos de agua en techos planos y losas en {{custom_values.county_name_and_state}} desde $250. Corregimos pendiente y drenaje para evitar filtraciones. Agenda con $50 de depósito para agendar, descontable del total del servicio. en {{custom_values.business__county_name}}",
       "inLanguage": "es",
       "isPartOf": {
         "@id": "https://ilatekpr.com/#website"
@@ -3585,7 +3585,7 @@ html,body{overflow-x:clip}</style>
    "name": "¿Cuánto cuesta corregir un empozamiento de techo?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "La corrección de empozamientos de Ilatek comienza desde $250 , incluyendo evaluación de pendiente y drenaje. El precio depende del área afectada y del estado de los desagües. Cotiza para tu número exacto. Desde $250 en adelante, según el tamaño y el alcance del trabajo. Cotizar es gratis y, para separar la fecha del servicio, se piden $50 que se descuentan del total : así te aseguramos que somos una compañía responsable."
+    "text": "La corrección de empozamientos de Ilatek desde $250 , incluyendo evaluación de pendiente y drenaje. El precio depende del área afectada y del estado de los desagües. Cotiza para tu número exacto. Desde $250 en adelante, según el tamaño y el alcance del trabajo. Cotizar es gratis y, para separar la fecha del servicio, se piden $50 de depósito para agendar, descontable del total del servicio : así te aseguramos que somos una compañía responsable."
    }
   },
   {
@@ -3649,7 +3649,7 @@ html,body{overflow-x:clip}</style>
    "name": "¿Qué formas de pago aceptan para Corrección de Empozamientos de Agua en Techos de {{custom_values.county_name_and_state}} en {{custom_values.county_name_and_state}}?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 que se descuentan del total . Cotizar es gratis y el precio queda por escrito antes de empezar."
+    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 de depósito para agendar, descontable del total del servicio . Cotizar es gratis y el precio queda por escrito antes de empezar."
    }
   },
   {
@@ -3665,7 +3665,7 @@ html,body{overflow-x:clip}</style>
    "name": "¿Cuál es el proceso de Corrección de Empozamientos de Agua en Techos de {{custom_values.county_name_and_state}}, paso a paso?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Primero la agenda con $50 descontables del total para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los puntos abiertos : grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el sistema que corresponde a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una revisión final antes de entregar."
+    "text": "Primero la agenda con $50 de depósito para agendar, descontable del total del servicio para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los puntos abiertos : grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el sistema que corresponde a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una revisión final antes de entregar."
    }
   },
   {
@@ -3681,7 +3681,7 @@ html,body{overflow-x:clip}</style>
    "name": "¿Cómo reservo Corrección de Empozamientos de Agua en Techos de {{custom_values.county_name_and_state}} en {{custom_values.county_name_and_state}} y cuánto tengo que dejar?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Cotizar es gratis . Para separar la fecha se piden $50 que se descuentan del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable : tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
+    "text": "Cotizar es gratis . Para separar la fecha se piden $50 de depósito para agendar, descontable del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable : tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
    }
   }
  ]

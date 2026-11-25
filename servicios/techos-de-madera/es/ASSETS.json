@@ -39,19 +39,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Techos - Ilatek Property Solution - 1.jpg",
+      "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbe8c9bd6bb710ca4fc13e.png",
+      "file": "assets/media/6acbe8c9bd6bb710ca4fc13e.png",
       "status": "local-copy",
-      "bytes": 751412,
-      "sha256": "2eb4884ccc3f4bf8a3f7ee907292ba1aabea5d389b12941c5f5680ba2e5c3a12"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbe8c9195f9172ed52d037.png",
-      "file": "assets/media/6acbe8c9195f9172ed52d037.png",
-      "status": "local-copy",
-      "bytes": 8114911,
-      "sha256": "46c8e7a5a5c320e84b883ff610f77e63a21aad64368fd2c443ebb5c6b0f4c7dc"
+      "bytes": 8560563,
+      "sha256": "8759d6ef9813be3a5b58302eec03c6750a6dc6aba2fae3f4f3df71704c897b45"
     },
     {
       "role": "media-or-fallback",
@@ -63,11 +55,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbe8c9bd6bb710ca4fc13e.png",
-      "file": "assets/media/6acbe8c9bd6bb710ca4fc13e.png",
+      "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbe8c9195f9172ed52d037.png",
+      "file": "assets/media/6acbe8c9195f9172ed52d037.png",
       "status": "local-copy",
-      "bytes": 8560563,
-      "sha256": "8759d6ef9813be3a5b58302eec03c6750a6dc6aba2fae3f4f3df71704c897b45"
+      "bytes": 8114911,
+      "sha256": "46c8e7a5a5c320e84b883ff610f77e63a21aad64368fd2c443ebb5c6b0f4c7dc"
     },
     {
       "role": "media-or-fallback",
@@ -156,38 +148,6 @@
       "status": "local-copy",
       "bytes": 160184,
       "sha256": "8a2f1c0e1c32667fd4196816eb870b7e34a41357aa6ada2381b6517a047b6bd9"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/817017ac-fc55-4048-a176-315625a3b89d.webp",
-      "file": "../../../assets/social/techos-de-madera-1200.webp",
-      "status": "local-copy",
-      "bytes": 159970,
-      "sha256": "c5301f318e4422e3efa9118a906cccff20ad2125a9361cb5697b3aca4b6f9db2"
-    },
-    {
-      "role": "service-photo",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 751412,
-      "sha256": "2eb4884ccc3f4bf8a3f7ee907292ba1aabea5d389b12941c5f5680ba2e5c3a12"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Techos - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 731237,
-      "sha256": "0d6659c241d987b2db4525828708dfed554aa300ecbae11962d969c6c08a797d"
     }
   ]
 }

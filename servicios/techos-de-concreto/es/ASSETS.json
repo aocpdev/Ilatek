@@ -39,22 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/social/Techos%20de%20Concreto%20-%20Ilatek.jpg",
-      "file": "../../../assets/services-images/social/Techos de Concreto - Ilatek.jpg",
-      "status": "local-copy",
-      "bytes": 780521,
-      "sha256": "c3c517ba1ead9b18b3774423c7e3123cc6934f0987bc21a0deec4e23c91800fd"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Grietas%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Reparación de Grietas - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 850872,
-      "sha256": "6fabd54f32c625126bbc0ea2d39df0555e24af1a6042972f921f52b86f4401f2"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac85834cc7a5a2b73475e12.jpg",
       "file": "assets/media/6ac85834cc7a5a2b73475e12.jpg",
       "status": "local-copy",
@@ -63,11 +47,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac85834cc7a5a2b73475e12.jpg",
-      "file": "assets/media/6ac85834cc7a5a2b73475e12.jpg",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
       "status": "local-copy",
-      "bytes": 804643,
-      "sha256": "1217e9727a3208f262632669a920357460bedfcd07ca2e0d45a7db3512a6ac4e"
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -76,6 +60,14 @@
       "status": "local-copy",
       "bytes": 727377,
       "sha256": "f5833a0fb9f784cdb96e1e559c2c4d9706f3255a24187d206375ee9232b20599"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac85834cc7a5a2b73475e12.jpg",
+      "file": "assets/media/6ac85834cc7a5a2b73475e12.jpg",
+      "status": "local-copy",
+      "bytes": 804643,
+      "sha256": "1217e9727a3208f262632669a920357460bedfcd07ca2e0d45a7db3512a6ac4e"
     },
     {
       "role": "media-or-fallback",
@@ -150,68 +142,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Reparación de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 787466,
-      "sha256": "5aa20c3575472c4f915082f24f59ddc098c68e01b0d47c9f2fb0b7c1ca0394af"
-    },
-    {
       "role": "social-image",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-de-concreto-1200.webp",
       "file": "assets/meta-image.webp",
       "status": "local-copy",
       "bytes": 116172,
       "sha256": "ea457264c5cfb129934ddfa69c8d1722a86b214dc2ddb18b2995c8500c1d7bfb"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/438cf272-a201-4d02-9a94-47f7ba8b4c9b.webp",
-      "file": "../../../assets/social/techos-de-concreto-1200.webp",
-      "status": "local-copy",
-      "bytes": 115376,
-      "sha256": "fdb2eee4c90d911bbdd515c04c345cb2fdb2eb5e2b6c3c235296f1bb092f66b1"
-    },
-    {
-      "role": "service-photo",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-imageshttps://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Mantenimiento%20para%20Techos%20de%20Concreto%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Mantenimiento para Techos de Concreto - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 718183,
-      "sha256": "a039bddc2f2e33357ab926cae531533abdaa3cfa9a53476ed738a20603b19e84"
-    },
-    {
-      "role": "service-photo",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 751412,
-      "sha256": "2eb4884ccc3f4bf8a3f7ee907292ba1aabea5d389b12941c5f5680ba2e5c3a12"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Mantenimiento%20para%20Techos%20de%20Concreto%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Mantenimiento para Techos de Concreto - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 718183,
-      "sha256": "a039bddc2f2e33357ab926cae531533abdaa3cfa9a53476ed738a20603b19e84"
     }
   ]
 }

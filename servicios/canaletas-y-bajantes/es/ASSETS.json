@@ -39,22 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/social/Canaletas%20y%20Bajantes%20-%20Ilatek.jpg",
-      "file": "../../../assets/services-images/social/Canaletas y Bajantes - Ilatek.jpg",
-      "status": "local-copy",
-      "bytes": 791963,
-      "sha256": "4e366bb5188868ec9f9c6850fc44a5166c930798329af9b22b0e1b04f9aae7f7"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Limpieza%20de%20Canaletas%20y%20Bajantes%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Limpieza de Canaletas y Bajantes - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 769763,
-      "sha256": "6ccf1823f93c953a325f99f0a16a9eb15f8d45187d33b508f7d37c0d4ecaeeec"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8583a195f9172ed03ac5f.jpg",
       "file": "assets/media/6ac8583a195f9172ed03ac5f.jpg",
       "status": "local-copy",
@@ -63,11 +47,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8583a195f9172ed03ac5f.jpg",
-      "file": "assets/media/6ac8583a195f9172ed03ac5f.jpg",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
       "status": "local-copy",
-      "bytes": 762270,
-      "sha256": "f42ad84f61d40692cdbc105c55a6075147913b408404720f6b24e87b3e58678b"
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -76,6 +60,14 @@
       "status": "local-copy",
       "bytes": 769763,
       "sha256": "6ccf1823f93c953a325f99f0a16a9eb15f8d45187d33b508f7d37c0d4ecaeeec"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8583a195f9172ed03ac5f.jpg",
+      "file": "assets/media/6ac8583a195f9172ed03ac5f.jpg",
+      "status": "local-copy",
+      "bytes": 762270,
+      "sha256": "f42ad84f61d40692cdbc105c55a6075147913b408404720f6b24e87b3e58678b"
     },
     {
       "role": "media-or-fallback",
@@ -156,46 +148,6 @@
       "status": "local-copy",
       "bytes": 93666,
       "sha256": "12c3dcad78bfef068d4b14fcf28a03f207c28cb218ddaafb16983f70f8d23ebc"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/9e169d65-a99b-424a-84f9-2d956b617f31.webp",
-      "file": "../../../assets/social/canaletas-y-bajantes-1200.webp",
-      "status": "local-copy",
-      "bytes": 93518,
-      "sha256": "0d91733ec99e6b5fa9cdc9e32b353b2134cb0091cbc86fd32535363f08ad7865"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Limpieza%20de%20Canaletas%20y%20Bajantes%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Limpieza de Canaletas y Bajantes - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 762270,
-      "sha256": "f42ad84f61d40692cdbc105c55a6075147913b408404720f6b24e87b3e58678b"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 751412,
-      "sha256": "2eb4884ccc3f4bf8a3f7ee907292ba1aabea5d389b12941c5f5680ba2e5c3a12"
     }
   ]
 }

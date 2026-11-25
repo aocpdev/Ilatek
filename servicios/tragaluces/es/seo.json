@@ -4,7 +4,7 @@
   "status": "plantilla-local-delta-system",
   "metaTagTitle": "Tragaluces y Skylights para Techos en {{custom_values.business__county_name}} | Ilatek Techos",
   "metaTagDescription": "Sellado e instalación de tragaluces y skylights en {{custom_values.business__county_name}} desde $250. Ilumina tu espacio sin filtraciones ni humedad. Agenda con $50 descontables del total y garantía escrita.",
-  "metaTagImage": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/aa811c86-aa0d-47d8-ae58-9bd307598aea.webp",
+  "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/tragaluces-1200.webp",
   "locationCustomValue": "{{custom_values.business__county_name}}",
   "metaTagImageAlt": "Tragaluces y Skylights para Techos en {{custom_values.business__county_name}} | Ilatek Techos",
   "canonical": "https://{{custom_values.website_url}}/tragaluces",

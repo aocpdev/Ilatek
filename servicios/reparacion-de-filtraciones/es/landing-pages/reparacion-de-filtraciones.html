@@ -1187,7 +1187,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 
     <nav class="iln-links" id="iln-links" aria-label="Navegación principal">
       <button class="iln-trigger" type="button" aria-expanded="false" aria-controls="iln-mega" aria-haspopup="true"><span class="iln-t" data-es="Servicios" data-en="Services">Servicios</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
 <a href="https://{{custom_values.website_url}}/comunidades" data-ilatek-path="/comunidades"><span class="iln-t" data-es="Comunidades" data-en="Communities">Comunidades</span></a>
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-dropwrap">
@@ -1300,7 +1300,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 
     <!-- DRAWER -->
     <div class="iln-drawer" id="iln-drawer">
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-clipboard"></use></svg><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-star"></use></svg><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-acc-item">
         <button class="iln-acc-trigger" type="button" aria-expanded="false"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-briefcase"></use></svg><span class="iln-t" data-es="Empleos" data-en="Jobs">Empleos</span><svg class="iln-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
@@ -1958,7 +1958,7 @@ html,body{overflow-x:clip}
         <div class="ilt-hero-copy ilt-reveal">
           <span class="ilt-eyebrow">Reparación de filtraciones</span>
           <h1 class="ilt-display">Reparación de Filtraciones de Agua en Techos de <em>{{custom_values.county_name_and_state}}</em> que protege tu hogar.</h1>
-          <p class="ilt-hero-sub">Una filtración silenciosa daña vigas, varillas y cielo raso antes de que la notes. Ilatek sella filtraciones y humedad en techos de {{custom_values.county_name_and_state}}, con agenda con $50 descontables del total y garantía por escrito.</p>
+          <p class="ilt-hero-sub">Una filtración silenciosa daña vigas, varillas y cielo raso antes de que la notes. Ilatek sella filtraciones y humedad en techos de {{custom_values.county_name_and_state}}, con agenda con $50 de depósito para agendar, descontable del total del servicio y garantía por escrito.</p>
           <div class="ilt-hero-actions">
             <a class="ilt-button" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Solicita tu cotización</span><span aria-hidden="true">↗</span></a>
             <a class="ilt-text-link" href="https://{{custom_values.website_url}}/reparacion-de-filtraciones#ilatek-techos-reparacion-de-filtraciones-incluye" data-ilatek-path="/reparacion-de-filtraciones#ilatek-techos-reparacion-de-filtraciones-incluye" data-ilatek-anchor="ilatek-techos-reparacion-de-filtraciones-incluye">Qué incluye el servicio ↓</a>
@@ -2567,7 +2567,7 @@ html,body{overflow-x:clip}
         wd0:'Flojo',wd1:'Moderado',wd2:'Fuerte',wd3:'Muy fuerte',
         dayAdvice:'%s: %d%% de lluvia y %s de UV. %s',
         dry:'Ventana buena: sin lluvia alta a la vista, ideal para inspección y trabajo en el techo.',
-        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 descontables del total y separar la fecha.',
+        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 de depósito para agendar, descontable del total del servicio y separar la fecha.',
         wetClean:'Con esta probabilidad de lluvia, mejor el trabajo interior hoy; el exterior lo movemos a la ventana más seca de la semana.',
         dryClean:'Buen día para el exterior: ventanas, canaletas y lavado a presión rinden más sin lluvia.',
         uvHi:'El índice UV está alto: conviene trabajar temprano y proteger la superficie.',
@@ -3111,7 +3111,7 @@ html,body{overflow-x:clip}
         consentimiento:'si',
         lead_score:60,
         id_solicitud:'clima-'+Date.now().toString(36),
-        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito $50 (total pendiente de cotización)',
+        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito de $50 para agendar, descontable del total del servicio',
         fecha:new Date().toISOString(),
         firstName:name,
         lastName:last||parts.slice(1).join(' '),
@@ -3264,7 +3264,7 @@ html,body{overflow-x:clip}
       <div class="ilt-shell">
         <header class="ilt-faq-head ilt-reveal"><span class="ilt-eyebrow">Preguntas frecuentes</span><h2 id="ilt-faq-title" class="ilt-display">Preguntas frecuentes sobre reparación de filtraciones.</h2></header>
         <div class="ilt-faq-list">
-          <details class="ilt-faq-item"><summary><h3>¿Cuánto cuesta reparar una filtración de techo?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>El sellado de filtraciones de Ilatek <b>comienza desde $250</b>. El precio final depende del área afectada y del sistema de sellado necesario para tu tipo de techo. Cotiza y recibe tu propuesta por escrito en minutos. <b>Desde $250</b> en adelante, según el tamaño y el alcance del trabajo. <b>Cotizar es gratis</b> y, para separar la fecha del servicio, se piden <b>$50 que se descuentan del total</b>: así te aseguramos que somos una compañía responsable.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cuánto cuesta reparar una filtración de techo?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>El sellado de filtraciones de Ilatek <b>desde $250</b>. El precio final depende del área afectada y del sistema de sellado necesario para tu tipo de techo. Cotiza y recibe tu propuesta por escrito en minutos. <b>Desde $250</b> en adelante, según el tamaño y el alcance del trabajo. <b>Cotizar es gratis</b> y, para separar la fecha del servicio, se piden <b>$50 de depósito para agendar, descontable del total del servicio</b>: así te aseguramos que somos una compañía responsable.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Cómo distingo una filtración de una gotera?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>La <b>gotera</b> es agua visible que cae; la <b>filtración</b> es penetración de humedad que no siempre gotea — se nota por manchas, olor a humedad, pintura que se despega o cielo raso hinchado. Ambas son agua entrando al techo.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Qué tipo de sellado utilizan?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Usamos <b>membranas impermeabilizantes certificadas</b> (asfálticas, elastoméricas y de silicona) según el material del techo, siempre sobre primer de adherencia y tras remover el material vencido.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Cuánto dura el sellado de una filtración?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Un sellado bien aplicado con silicona 100% dura <b>de 20 a 25 años</b>; las membranas asfálticas y los acrílicos duran entre 7 y 15 años. La duración depende del sistema y del mantenimiento.</p></details>
@@ -3272,11 +3272,11 @@ html,body{overflow-x:clip}
           <details class="ilt-faq-item"><summary><h3>¿Cuánto tarda el trabajo de la reparación de filtraciones de Agua en Techos de {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Depende del área: una filtración puntual se resuelve en <b>uno o dos días</b>, incluyendo remoción, lavado a presión, primer y membrana. El tiempo de curado varía por el clima de {{custom_values.county_name_and_state}}; te lo indicamos al terminar.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿El trabajo de reparación de filtraciones tiene garantía por escrito?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Sí.</b> Entregamos garantía de mano de obra por escrito. Si la filtración reaparece dentro del periodo cubierto, regresamos a corregirla.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Por qué elegir Ilatek Techos para las filtraciones de tu techo?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Una filtración silenciosa oxida las varillas de la losa antes de gotear: nosotros encontramos el punto húmedo, removemos el material vencido y aplicamos membrana certificada desde $250 por escrito.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Qué formas de pago aceptan para la reparación de filtraciones de Agua en Techos de {{custom_values.county_name_and_state}} en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 que se descuentan del total</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Cuál es el proceso de la reparación de filtraciones de Agua en Techos de {{custom_values.county_name_and_state}}, paso a paso?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Primero la <b>agenda con $50 descontables del total</b> para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los <b>puntos abiertos</b>: grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el <b>sistema que corresponde</b> a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una <b>revisión final</b> antes de entregar.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Qué formas de pago aceptan para la reparación de filtraciones de Agua en Techos de {{custom_values.county_name_and_state}} en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 de depósito para agendar, descontable del total del servicio</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cuál es el proceso de la reparación de filtraciones de Agua en Techos de {{custom_values.county_name_and_state}}, paso a paso?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Primero la <b>agenda con $50 de depósito para agendar, descontable del total del servicio</b> para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los <b>puntos abiertos</b>: grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el <b>sistema que corresponde</b> a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una <b>revisión final</b> antes de entregar.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Cada cuánto debo programar reparación de filtraciones en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>La recomendación profesional: <b>revisión una vez al año</b>, limpieza de <b>canaletas y desagües cada 3 a 6 meses</b> y una inspección <b>después de cada huracán</b>. El sol y la brisa salina del Caribe castigan más que la lluvia, y un remate abierto a tiempo cuesta mucho menos que una filtración.</p></details>
           <details class="ilt-faq-item"><summary><h3>¿Hacen reparación de filtraciones en {{custom_values.county_name_and_state}}?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p>Sí. Ilatek cubre los <b>78 municipios de Puerto Rico</b>, incluido {{custom_values.county_name_and_state}} y su área. Atendemos de <b>lunes a sábado, 8:00 a.m. a 6:00 p.m.</b> y confirmas tu fecha al cotizar.</p></details>
-          <details class="ilt-faq-item"><summary><h3>¿Cómo reservo la reparación de filtraciones de Agua en Techos de {{custom_values.county_name_and_state}} en {{custom_values.county_name_and_state}} y cuánto tengo que dejar?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 que se descuentan del total</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
+          <details class="ilt-faq-item"><summary><h3>¿Cómo reservo la reparación de filtraciones de Agua en Techos de {{custom_values.county_name_and_state}} en {{custom_values.county_name_and_state}} y cuánto tengo que dejar?</h3><span class="ilt-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b>. Para <b>separar la fecha</b> se piden <b>$50 de depósito para agendar, descontable del total del servicio</b> del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una <b>compañía responsable</b>: tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero.</p></details>
         </div>
       </div>
     </section>
@@ -3583,7 +3583,7 @@ html,body{overflow-x:clip}
    "name": "¿Cuánto cuesta reparar una filtración de techo?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "El sellado de filtraciones de Ilatek comienza desde $250 . El precio final depende del área afectada y del sistema de sellado necesario para tu tipo de techo. Cotiza y recibe tu propuesta por escrito en minutos. Desde $250 en adelante, según el tamaño y el alcance del trabajo. Cotizar es gratis y, para separar la fecha del servicio, se piden $50 que se descuentan del total : así te aseguramos que somos una compañía responsable."
+    "text": "El sellado de filtraciones de Ilatek desde $250 . El precio final depende del área afectada y del sistema de sellado necesario para tu tipo de techo. Cotiza y recibe tu propuesta por escrito en minutos. Desde $250 en adelante, según el tamaño y el alcance del trabajo. Cotizar es gratis y, para separar la fecha del servicio, se piden $50 de depósito para agendar, descontable del total del servicio : así te aseguramos que somos una compañía responsable."
    }
   },
   {
@@ -3647,7 +3647,7 @@ html,body{overflow-x:clip}
    "name": "¿Qué formas de pago aceptan para la reparación de filtraciones de Agua en Techos de {{custom_values.county_name_and_state}} en {{custom_values.county_name_and_state}}?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 que se descuentan del total . Cotizar es gratis y el precio queda por escrito antes de empezar."
+    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 de depósito para agendar, descontable del total del servicio . Cotizar es gratis y el precio queda por escrito antes de empezar."
    }
   },
   {
@@ -3655,7 +3655,7 @@ html,body{overflow-x:clip}
    "name": "¿Cuál es el proceso de la reparación de filtraciones de Agua en Techos de {{custom_values.county_name_and_state}}, paso a paso?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Primero la agenda con $50 descontables del total para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los puntos abiertos : grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el sistema que corresponde a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una revisión final antes de entregar."
+    "text": "Primero la agenda con $50 de depósito para agendar, descontable del total del servicio para ver el estado del techo y la causa real del problema. Después preparamos la superficie y corregimos los puntos abiertos : grietas, juntas, remates, tragantes y empozamientos. Luego aplicamos el sistema que corresponde a tu superficie (silicona 100%, membrana asfáltica, elastomérico, poliuretano o acrílico) y cerramos con una revisión final antes de entregar."
    }
   },
   {
@@ -3679,7 +3679,7 @@ html,body{overflow-x:clip}
    "name": "¿Cómo reservo la reparación de filtraciones de Agua en Techos de {{custom_values.county_name_and_state}} en {{custom_values.county_name_and_state}} y cuánto tengo que dejar?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Cotizar es gratis . Para separar la fecha se piden $50 que se descuentan del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable : tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
+    "text": "Cotizar es gratis . Para separar la fecha se piden $50 de depósito para agendar, descontable del total del servicio: no es un cargo extra. Lo pedimos para asegurarte que somos una compañía responsable : tu fecha queda reservada y el equipo se aparta para tu trabajo, no para quien llame primero."
    }
   }
  ]

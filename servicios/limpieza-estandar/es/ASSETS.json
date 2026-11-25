@@ -16,13 +16,21 @@
   ],
   "socialImage": {
     "role": "social-image",
-    "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-estandar-1200.webp",
+    "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/30b96aa6-d966-402d-8220-addedda56fca.webp",
     "file": "assets/meta-image.webp",
     "status": "local-copy",
     "bytes": 85834,
     "sha256": "d2ec29dead254ffc94eb7a67efa81097e922659a20a12dc3c736762bed0aa6ac"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/30b96aa6-d966-402d-8220-addedda56fca.webp",
+      "file": "assets/meta-image.webp",
+      "status": "local-copy",
+      "bytes": 85834,
+      "sha256": "d2ec29dead254ffc94eb7a67efa81097e922659a20a12dc3c736762bed0aa6ac"
+    },
     {
       "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
@@ -42,10 +50,18 @@
     {
       "role": "media-or-fallback",
       "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/limpieza/Limpieza%20Estandar%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/limpieza/Limpieza Estandar - Ilatek Property Solution - 1.jpg",
+      "file": "assets/media/Limpieza%20Estandar%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
       "status": "local-copy",
       "bytes": 777451,
       "sha256": "fa91e8e61b024f3daec47fb4c020842f82cae369ed889a1ed6762667179cce17"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/limpieza/Limpieza%20Estandar%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
+      "file": "assets/media/Limpieza%20Estandar%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
+      "status": "local-copy",
+      "bytes": 715072,
+      "sha256": "36fe5098e08e4211d6fc03a047b8bed641bd43f6ef8f9d5ba2e8748f440a7957"
     },
     {
       "role": "media-or-fallback",
@@ -118,38 +134,6 @@
       "status": "local-copy",
       "bytes": 1434,
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
-    },
-    {
-      "role": "social-image",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-estandar-1200.webp",
-      "file": "assets/meta-image.webp",
-      "status": "local-copy",
-      "bytes": 85834,
-      "sha256": "d2ec29dead254ffc94eb7a67efa81097e922659a20a12dc3c736762bed0aa6ac"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/30b96aa6-d966-402d-8220-addedda56fca.webp",
-      "file": "../../../assets/social/limpieza-estandar-1200.webp",
-      "status": "local-copy",
-      "bytes": 86252,
-      "sha256": "c93dbe972490140e1e1097ed6b1a64cb66ec36c2585d9a83f3f16b0dd0a48a26"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/limpieza/Limpieza%20Estandar%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/limpieza/Limpieza Estandar - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 715072,
-      "sha256": "36fe5098e08e4211d6fc03a047b8bed641bd43f6ef8f9d5ba2e8748f440a7957"
     }
   ]
 }

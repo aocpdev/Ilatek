@@ -39,14 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Grietas%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Reparación de Grietas - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 850872,
-      "sha256": "6fabd54f32c625126bbc0ea2d39df0555e24af1a6042972f921f52b86f4401f2"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8583bbbad531ac844964a.jpg",
       "file": "assets/media/6ac8583bbbad531ac844964a.jpg",
       "status": "local-copy",
@@ -55,11 +47,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8583bbbad531ac844964a.jpg",
-      "file": "assets/media/6ac8583bbbad531ac844964a.jpg",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
       "status": "local-copy",
-      "bytes": 850872,
-      "sha256": "6fabd54f32c625126bbc0ea2d39df0555e24af1a6042972f921f52b86f4401f2"
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -68,6 +60,14 @@
       "status": "local-copy",
       "bytes": 727377,
       "sha256": "f5833a0fb9f784cdb96e1e559c2c4d9706f3255a24187d206375ee9232b20599"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8583bbbad531ac844964a.jpg",
+      "file": "assets/media/6ac8583bbbad531ac844964a.jpg",
+      "status": "local-copy",
+      "bytes": 850872,
+      "sha256": "6fabd54f32c625126bbc0ea2d39df0555e24af1a6042972f921f52b86f4401f2"
     },
     {
       "role": "media-or-fallback",
@@ -148,46 +148,6 @@
       "status": "local-copy",
       "bytes": 91608,
       "sha256": "45c99c59ddb892930d9788a931b385f8df339744edf775fa443a5e9ed09a69d0"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/0c6284a8-2b06-4a18-9299-e73fcd0b63b3.webp",
-      "file": "../../../assets/social/reparacion-de-grietas-techos-1200.webp",
-      "status": "local-copy",
-      "bytes": 91724,
-      "sha256": "25a1e08947fc3c955b7c5b6862962c512c445b1e9bf4cdbe89c55e3dab2d412d"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Grietas%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Reparación de Grietas - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 727377,
-      "sha256": "f5833a0fb9f784cdb96e1e559c2c4d9706f3255a24187d206375ee9232b20599"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado de Techos - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 751412,
-      "sha256": "2eb4884ccc3f4bf8a3f7ee907292ba1aabea5d389b12941c5f5680ba2e5c3a12"
     }
   ]
 }

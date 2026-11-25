@@ -15,7 +15,7 @@ Se revisó la estructura local de Guz Plumbing (`home/es`, `home/en`, `categoria
 
 ## Idiomas
 
-ILATEK no entrega actualmente landings independientes EN. El Home y algunos componentes contienen traducciones propias; el menú también contempla traducción automática. Las carpetas `en/README.md` registran esta diferencia. No se crearon rutas públicas, canonical ni hreflang ficticios.
+ILATEK se publica únicamente en español: no hay carpetas, rutas ni artefactos EN, y el menú ya no ofrece conmutador de idioma ni traducción automática. No existen rutas públicas EN, canonical ni hreflang ficticios.
 
 Los assets compartidos están en `es/assets/` junto al único embed real. Cuando se produzca una landing inglesa independiente, su carpeta EN deberá tener sus entregables y SEO propios. No se modificó el contrato de Custom Values existente de ILATEK.
 

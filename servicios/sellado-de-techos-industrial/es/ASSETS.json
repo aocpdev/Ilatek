@@ -39,14 +39,6 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20Industrial%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado Industrial - Ilatek Property Solution - 1.jpg",
-      "status": "local-copy",
-      "bytes": 830567,
-      "sha256": "30f99efb30b6ca4f91b217724202ecbf08dc1b2ded252692960d6b722e42dee1"
-    },
-    {
-      "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ee0edabbe5a4a76380.webp",
       "file": "assets/media/6ac046ee0edabbe5a4a76380.webp",
       "status": "local-copy",
@@ -55,9 +47,37 @@
     },
     {
       "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
+      "file": "assets/media/hero-poster-1280.webp",
+      "status": "local-copy",
+      "bytes": 67570,
+      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
+    },
+    {
+      "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ee849322987426388b.webp",
       "file": "assets/media/6ac046ee849322987426388b.webp",
       "status": "local-copy",
+      "bytes": 133750,
+      "sha256": "f2d1ae71324afbf6e285b155d64a824945fb9ea25ddf76591623e6d4449fbcc1"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046ee0edabbe5a4a76380.jpg",
+      "file": "assets/respaldo/6ac046ee0edabbe5a4a76380.webp",
+      "status": "local-optimized-backup",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ee0edabbe5a4a76380.webp",
+      "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
+      "bytes": 83222,
+      "sha256": "46422689df0ed5ba1b1a0c1455e9e058f64381695426b7f23e7579acced461a2"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046ee849322987426388b.jpg",
+      "file": "assets/respaldo/6ac046ee849322987426388b.webp",
+      "status": "local-optimized-backup",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ee849322987426388b.webp",
+      "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
       "bytes": 133750,
       "sha256": "f2d1ae71324afbf6e285b155d64a824945fb9ea25ddf76591623e6d4449fbcc1"
     },
@@ -126,60 +146,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046ee0edabbe5a4a76380.jpg",
-      "file": "assets/respaldo/6ac046ee0edabbe5a4a76380.webp",
-      "status": "local-optimized-backup",
-      "bytes": 83222,
-      "sha256": "46422689df0ed5ba1b1a0c1455e9e058f64381695426b7f23e7579acced461a2"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046ee849322987426388b.jpg",
-      "file": "assets/respaldo/6ac046ee849322987426388b.webp",
-      "status": "local-optimized-backup",
-      "bytes": 133750,
-      "sha256": "f2d1ae71324afbf6e285b155d64a824945fb9ea25ddf76591623e6d4449fbcc1"
-    },
-    {
       "role": "social-image",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/sellado-de-techos-industrial-1200.webp",
       "file": "assets/meta-image.webp",
       "status": "local-copy",
       "bytes": 67236,
       "sha256": "f2f1700a4d94151013af8c62c70d7ca8c86860c13aa40471cdc2be90addf81a1"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/ilatek-logo-circle-512.png",
-      "file": "assets/media/ilatek-logo-circle-512.png",
-      "status": "local-copy",
-      "bytes": 88101,
-      "sha256": "71ed3a6c5b2af4dc07ffcca13d0534652a821cc15dd7fea9113b03626c7b6317"
-    },
-    {
-      "role": "social-card",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/5e4d9948-ce9d-4b2d-85bf-22a1ed0270d0.webp",
-      "file": "../../../assets/social/sellado-de-techos-industrial-1200.webp",
-      "status": "local-copy",
-      "bytes": 66616,
-      "sha256": "fb4fc2ee5b8c4c81b2d54b6f5e39939711b862affdeac62e4b296f5a3df5ebfb"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20Industrial%20-%20Ilatek%20Property%20Solution%20-%202.jpg",
-      "file": "../../../assets/services-images/techos/Servicio de Sellado Industrial - Ilatek Property Solution - 2.jpg",
-      "status": "local-copy",
-      "bytes": 854362,
-      "sha256": "223e721b387fde42e6fca21794365f214e8c615339d57613e0b310ccb5174e53"
     }
   ]
 }

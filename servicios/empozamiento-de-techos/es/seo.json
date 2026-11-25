@@ -4,7 +4,7 @@
   "status": "plantilla-local-delta-system",
   "metaTagTitle": "Empozamiento de Agua en Techos en {{custom_values.business__county_name}} | Ilatek Techos",
   "metaTagDescription": "Corrección de empozamientos de agua en techos planos y losas en {{custom_values.business__county_name}} desde $250. Corregimos pendiente y drenaje para evitar filtraciones. Agenda con $50 descontables del total.",
-  "metaTagImage": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/ecbc5f14-a31b-4af6-a0f4-8864f471a15b.webp",
+  "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/empozamiento-de-techos-1200.webp",
   "locationCustomValue": "{{custom_values.business__county_name}}",
   "metaTagImageAlt": "Empozamiento de Agua en Techos en {{custom_values.business__county_name}} | Ilatek Techos",
   "canonical": "https://{{custom_values.website_url}}/empozamiento-de-techos",

@@ -1207,7 +1207,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 
     <nav class="iln-links" id="iln-links" aria-label="Navegación principal">
       <button class="iln-trigger" type="button" aria-expanded="false" aria-controls="iln-mega" aria-haspopup="true"><span class="iln-t" data-es="Servicios" data-en="Services">Servicios</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
 <a href="https://{{custom_values.website_url}}/comunidades" data-ilatek-path="/comunidades"><span class="iln-t" data-es="Comunidades" data-en="Communities">Comunidades</span></a>
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-dropwrap">
@@ -1320,7 +1320,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 
     <!-- DRAWER -->
     <div class="iln-drawer" id="iln-drawer">
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-clipboard"></use></svg><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
+
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-star"></use></svg><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-acc-item">
         <button class="iln-acc-trigger" type="button" aria-expanded="false"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-briefcase"></use></svg><span class="iln-t" data-es="Empleos" data-en="Jobs">Empleos</span><svg class="iln-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
@@ -2464,7 +2464,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
         wd0:'Flojo',wd1:'Moderado',wd2:'Fuerte',wd3:'Muy fuerte',
         dayAdvice:'%s: %d%% de lluvia y %s de UV. %s',
         dry:'Ventana buena: sin lluvia alta a la vista, ideal para inspección y trabajo en el techo.',
-        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 descontables del total y separar la fecha.',
+        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 de depósito para agendar, descontable del total del servicio y separar la fecha.',
         wetClean:'Con esta probabilidad de lluvia, mejor el trabajo interior hoy; el exterior lo movemos a la ventana más seca de la semana.',
         dryClean:'Buen día para el exterior: ventanas, canaletas y lavado a presión rinden más sin lluvia.',
         uvHi:'El índice UV está alto: conviene trabajar temprano y proteger la superficie.',
@@ -3008,7 +3008,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
         consentimiento:'si',
         lead_score:60,
         id_solicitud:'clima-'+Date.now().toString(36),
-        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito $50 (total pendiente de cotización)',
+        resumen:'Servicio: '+serviceLabel+' · Municipio: '+county+(DATA?(' · '+Math.round(DATA.current.temperature_2m)+'° · lluvia '+Math.round((DATA.daily.precipitation_probability_max||[0])[0]||0)+'%'):'')+' · Depósito de $50 para agendar, descontable del total del servicio',
         fecha:new Date().toISOString(),
         firstName:name,
         lastName:last||parts.slice(1).join(' '),
@@ -3170,8 +3170,8 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
             <details class="ilr-faq-item"><summary><h3>¿Tengo que poner productos o equipos para la limpieza de mi casa?</h3><span class="ilr-chevron" aria-hidden="true">▾</span></summary><p>No. El equipo de Ilatek llega con <b>todos los productos y equipos profesionales</b>, seguros para niños y mascotas. Solo necesitamos acceso a tu hogar a la hora acordada.</p></details>
             <details class="ilr-faq-item"><summary><h3>¿Cómo reservo mi limpieza en {{custom_values.county_name_and_state}} y cuánto tengo que pagar para separar la fecha?</h3><span class="ilr-chevron" aria-hidden="true">▾</span></summary><p><b>Cotizar es gratis</b> y no te compromete a nada. Para <b>separar la fecha del servicio</b> se piden <b>$50</b>, y esos $50 <b>se descuentan del total</b> de tu servicio: no es un cargo extra, es parte de lo que vas a pagar. Lo hacemos así para asegurarte que somos una <b>compañía responsable</b>: la fecha queda reservada para ti y el equipo se aparta para tu casa, no para quien llame primero. Atendemos de lunes a sábado, 8:00 a.m. a 6:00 p.m.</p></details>
             <details class="ilr-faq-item"><summary><h3>¿Limpian apartamentos pequeños y también casas grandes en {{custom_values.county_name_and_state}}?</h3><span class="ilr-chevron" aria-hidden="true">▾</span></summary><p>Ambos. El precio se ajusta al <b>tamaño real de tu espacio</b>: un estudio paga menos que una casa de tres habitaciones, con el mismo trato y el mismo equipo. Nada de tarifas fijas infladas para apartamentos pequeños.</p></details>
-            <details class="ilr-faq-item"><summary><h3>¿Por qué elegir Ilatek para la limpieza de casas en {{custom_values.county_name_and_state}}?</h3><span class="ilr-chevron" aria-hidden="true">▾</span></summary><p>Somos una <b>compañía puertorriqueña responsable</b>: precio por escrito antes de empezar, <b>depósito de $50 descontable</b> en vez de cobros sorpresa, equipo puntual y confiable, y cobertura en los <b>78 municipios</b>. Miles de hogares limpios en {{custom_values.county_name_and_state}} nos respaldan.</p></details>
-          <details class="ilr-faq-item"><summary><h3>¿Qué formas de pago aceptan para limpieza Residencial?</h3><span class="ilr-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 que se descuentan del total</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
+            <details class="ilr-faq-item"><summary><h3>¿Por qué elegir Ilatek para la limpieza de casas en {{custom_values.county_name_and_state}}?</h3><span class="ilr-chevron" aria-hidden="true">▾</span></summary><p>Somos una <b>compañía puertorriqueña responsable</b>: precio por escrito antes de empezar, <b>depósito de $50 para agendar, descontable del total del servicio</b> en vez de cobros sorpresa, equipo puntual y confiable, y cobertura en los <b>78 municipios</b>. Miles de hogares limpios en {{custom_values.county_name_and_state}} nos respaldan.</p></details>
+          <details class="ilr-faq-item"><summary><h3>¿Qué formas de pago aceptan para limpieza Residencial?</h3><span class="ilr-chevron" aria-hidden="true">▾</span></summary><p><b>Aceptamos efectivo, ATH Móvil y transferencia bancaria.</b> Para separar la fecha del servicio se piden <b>$50 de depósito para agendar, descontable del total del servicio</b>. Cotizar es gratis y el precio queda por escrito antes de empezar.</p></details>
           <details class="ilr-faq-item"><summary><h3>¿Cuánto tarda limpieza Residencial?</h3><span class="ilr-chevron" aria-hidden="true">▾</span></summary><p>Depende del <b>tamaño</b> y de la <b>preparación</b> que necesite el área: no es lo mismo una superficie en buen estado que una con trabajo previo. El plazo se te entrega <b>por escrito en la cotización</b>, antes de reservar, junto con el alcance del trabajo.</p></details>
           <details class="ilr-faq-item"><summary><h3>¿El trabajo de limpieza residencial tiene garantía por escrito?</h3><span class="ilr-chevron" aria-hidden="true">▾</span></summary><p>Sí. Entregamos <b>garantía por escrito de mano de obra</b>, con materiales certificados. El alcance y las condiciones quedan en tu cotización antes de empezar, y si algo del trabajo falla, regresamos a revisarlo.</p></details>
         </div>
@@ -3226,7 +3226,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
   <!-- Schema principal: HouseCleaning + WebSite (SEO/GEO) -->
   <script type="application/ld+json">
  {"@context":"https://schema.org","@graph":[
- {"@type":"HouseCleaning","@id":"https://ilatekpr.com/limpieza-residencial/#service","name":"Limpieza Residencial en Puerto Rico | Ilatek","description":"Limpieza residencial de Ilatek en Puerto Rico: limpieza regular (desde $250) y profunda (desde $250) para casas y apartamentos en los 78 municipios. Cotización instantánea y depósito de $50 descontable.","url":"https://ilatekpr.com/limpieza-residencial","telephone":"+19393357351","email":"ilatek.pr@gmail.com","image":"https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8582fcc7a5a2b73475d89.jpg","logo":"https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6aa1c05dd953a0128b5348c2.jpg","priceRange":"$$","currenciesAccepted":"USD","paymentAccepted":"Cash, Credit Card, Debit Card","areaServed":[{"@type":"AdministrativeArea","name":"Puerto Rico"},{"@type":"Country","name":"Puerto Rico"}],"availableLanguage":["es"],"sameAs":["https://www.facebook.com/ilatekpr","https://www.instagram.com/ilatekpr"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"18:00"}],"makesOffer":[{"@type":"Offer","priceCurrency":"USD","priceSpecification":[{"@type":"UnitPriceSpecification","price": "250", "unitText": "servicio"},{"@type":"UnitPriceSpecification","price": "250", "unitText": "servicio"}],"itemOffered":{"@type":"Service","name":"Limpieza Residencial"}}]},
+ {"@type":"HouseCleaning","@id":"https://ilatekpr.com/limpieza-residencial/#service","name":"Limpieza Residencial en Puerto Rico | Ilatek","description":"Limpieza residencial de Ilatek en Puerto Rico: limpieza regular (desde $250) y profunda (desde $250) para casas y apartamentos en los 78 municipios. Cotización instantánea y depósito de $50 para agendar, descontable del total del servicio.","url":"https://ilatekpr.com/limpieza-residencial","telephone":"+19393357351","email":"ilatek.pr@gmail.com","image":"https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8582fcc7a5a2b73475d89.jpg","logo":"https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6aa1c05dd953a0128b5348c2.jpg","priceRange":"$$","currenciesAccepted":"USD","paymentAccepted":"Cash, Credit Card, Debit Card","areaServed":[{"@type":"AdministrativeArea","name":"Puerto Rico"},{"@type":"Country","name":"Puerto Rico"}],"availableLanguage":["es"],"sameAs":["https://www.facebook.com/ilatekpr","https://www.instagram.com/ilatekpr"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"18:00"}],"makesOffer":[{"@type":"Offer","priceCurrency":"USD","priceSpecification":[{"@type":"UnitPriceSpecification","price": "250", "unitText": "servicio"},{"@type":"UnitPriceSpecification","price": "250", "unitText": "servicio"}],"itemOffered":{"@type":"Service","name":"Limpieza Residencial"}}]},
  {"@type":"WebSite","@id":"https://ilatekpr.com/#website","url":"https://ilatekpr.com/","name":"Ilatek","inLanguage":"es","publisher":{"@id":"https://ilatekpr.com/limpieza-residencial/#service"}}
  ]}
  </script>
@@ -3244,7 +3244,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
    "name": "¿Cuánto cuesta la limpieza de una casa en {{custom_values.county_name_and_state}}?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "La limpieza residencial de Ilatek comienza desde $250 , tanto la estándar como la profunda : el total depende del tamaño de tu casa y de la condición en que esté. Cotizar es gratis y recibes tu precio exacto por escrito en minutos, sin compromiso."
+    "text": "La limpieza residencial de Ilatek desde $250 , tanto la estándar como la profunda : el total depende del tamaño de tu casa y de la condición en que esté. Cotizar es gratis y recibes tu precio exacto por escrito en minutos, sin compromiso."
    }
   },
   {
@@ -3300,7 +3300,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
    "name": "¿Por qué elegir Ilatek para la limpieza de casas en {{custom_values.county_name_and_state}}?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Somos una compañía puertorriqueña responsable : precio por escrito antes de empezar, depósito de $50 descontable en vez de cobros sorpresa, equipo puntual y confiable, y cobertura en los 78 municipios . Miles de hogares limpios en {{custom_values.county_name_and_state}} nos respaldan."
+    "text": "Somos una compañía puertorriqueña responsable : precio por escrito antes de empezar, depósito de $50 para agendar, descontable del total del servicio en vez de cobros sorpresa, equipo puntual y confiable, y cobertura en los 78 municipios . Miles de hogares limpios en {{custom_values.county_name_and_state}} nos respaldan."
    }
   },
   {
@@ -3308,7 +3308,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
    "name": "¿Qué formas de pago aceptan para limpieza Residencial?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 que se descuentan del total . Cotizar es gratis y el precio queda por escrito antes de empezar."
+    "text": "Aceptamos efectivo, ATH Móvil y transferencia bancaria. Para separar la fecha del servicio se piden $50 de depósito para agendar, descontable del total del servicio . Cotizar es gratis y el precio queda por escrito antes de empezar."
    }
   },
   {

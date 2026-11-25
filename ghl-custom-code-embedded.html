@@ -758,31 +758,16 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
 <meta charset="UTF-8">
 <!-- PureClean | Cotizador en español para GHL Custom Code -->
 <!-- ILATEK:SHELL:HEADER:START -->
-<!-- ILATEK · resolver global del puente dv-ghl-values + valores de marca.
-     Sin gate: la página pinta de inmediato y los values se aplican en cuanto
-     están disponibles (no se oculta nada, no se encola ningún handler).
-     Canales, en orden de precedencia:
-       1. párrafo nativo expandido por GHL (7 slots; acepta el viejo
-          de 6) o sus data-* ya expandidos;
-          (en la raíz publicada GHL expande data-location-label con el pueblo,
-          así que este canal ya trae valores reales sin párrafo);
-       2. el pueblo que GHL SÍ expande server-side en <title>/og:title/
-          og:description ("… en Juncos, Puerto Rico"): el título sale de
-          {{custom_values.business__county_name}}, así que es el mismo custom
-          value, sin depender de que el builder expanda el Custom Code;
-       3. el subdominio del sitio (juncos.ilatekpr.com → Juncos);
-       4. los valores de marca del contrato (custom-values.json → brand).
-     El portador que viaja en el embed se oculta siempre (nunca es contenido).
-     Estado en <html>: data-ilatek-values="ready" | "missing" (diagnóstico).
-     El último slot es el pixel (Meta Pixel): un init y un PageView por carga,
-     solo con id numérico; sin id válido no se carga ningún script de terceros. -->
+<!-- ILATEK · puente de custom values: versión de Axel Castro (28-oct-2026).
+     Sin gate y sin esperas: la página pinta de inmediato y los valores se aplican
+     en cuanto el párrafo portador está disponible. -->
 <script>
 (function(){
   if(window.ILATEK_BRIDGE)return;
-  var SLOT={business__county_name:0,business__email:1,business__phone:2,website_url:3,facebook_url:4,instagram_url:5,pixel_id:6},MIN=6,FULL=7,PIXEL=6,SEP='|||DV|||';
-  var BRAND={"business__county_name": "Puerto Rico", "business__email": "info@ilatekpr.com", "business__phone": "787-561-7333", "facebook_url": "https://www.facebook.com/ilatek.pr/", "instagram_url": "https://www.instagram.com/ilatek.pr/", "pixel_id": "2092249571384387", "website_url": "https://ilatekpr.com"},TOWNS={"anasco": "Añasco", "bayamon": "Bayamón", "canovanas": "Canóvanas", "catano": "Cataño", "comerio": "Comerío", "guanica": "Guánica", "juana-diaz": "Juana Díaz", "las-marias": "Las Marías", "loiza": "Loíza", "manati": "Manatí", "mayaguez": "Mayagüez", "penuelas": "Peñuelas", "rincon": "Rincón", "san-german": "San Germán", "san-sebastian": "San Sebastián"};
+  var SLOT={county_name_and_state:0,business__county_name:0,business__email:1,business__phone:2,website_url:3,facebook_url:4,instagram_url:5,pixel_id:6},MIN=6,FULL=7,PIXEL=6,SEP='|||DV|||';
+  var BRAND={pixel_id:"2092249571384387"};
   var TOKEN=/\{\{\s*custom_values\.([a-z_]+)\s*\}\}/g;
-  var COUNTY=SLOT.business__county_name;
+  var COUNTY=SLOT.county_name_and_state;
   // Defensa por slot: última instancia cuando ningún canal trae el valor.
   var DEF=[],i;
   for(var k in BRAND){if(SLOT.hasOwnProperty(k))DEF[SLOT[k]]=String(BRAND[k]||'')}
@@ -798,7 +783,7 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
   var values=null,source='',state='',nodes=[],waiters=[],fired=false;
   // Diario del barrido con fallback: permite volver a resolver si el párrafo
   // llega después de haber pintado.
-  var journal=[];
+  var journal=[],lastSignature='';
 
   function clean(v){v=String(v==null?'':v).replace(/\u00a0/g,' ').trim();return /\{\{/.test(v)?'':v}
   function list(sel){var out=[],n=doc.querySelectorAll(sel);for(var i=0;i<n.length;i++)out.push(n[i]);return out}
@@ -806,31 +791,33 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
   // Párrafo completo > párrafo viejo (min_slots) > cualquier bloque hoja con el
   // separador (el builder nuevo no siempre expone el campo de clase). Un párrafo
   // con tokens crudos no cuenta: ese es el caso 'sin expandir'.
+  function valid(value,index){
+    var v=clean(value);
+    if(/[<>\x00-\x1f]/.test(v))return '';
+    if(index===1&&v&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))return '';
+    if(index===2&&v&&!/^\+?[\d ()-]{7,25}$/.test(v))return '';
+    if(index>=3&&v){
+      try{var u=new URL(/^https?:\/\//i.test(v)?v:'https://'+v);
+        if(!/^https?:$/.test(u.protocol)||u.username||u.password||!u.hostname.includes('.'))return '';
+        if(index===3)return u.origin;
+        return u.href;
+      }catch(e){return ''}
+    }
+    return v;
+  }
   function fromParagraph(){
-    var ps=list('.dv-ghl-values,#dv-ghl-values'),old=null,i;
-    for(i=0;i<ps.length;i++){
+    var ps=list('.dv-ghl-values,#dv-ghl-values'),found=null;
+    for(var i=0;i<ps.length;i++){
       var raw=String(ps[i].textContent||'');
-      if(raw.indexOf('{{')>=0)continue;
+      if(raw.indexOf('{'+'{')>=0)continue;
       var parts=raw.split(SEP);
-      if(parts.length>=FULL)return {values:parts,nodes:ps,source:'parrafo'};
-      if(!old&&parts.length>=MIN)old={values:parts,nodes:ps,source:'parrafo'};
+      if(parts.length<6||parts.length>7)continue;
+      parts=parts.map(function(v,i){return valid(v,i)});
+      if(!parts[0]||!parts[3])continue;
+      if(found&&JSON.stringify(found)!==JSON.stringify(parts))return null;
+      found=parts;
     }
-    if(old)return old;
-    var cand=doc.querySelectorAll('p,div,span'),best=null;
-    for(i=0;i<cand.length;i++){
-      var tx=String(cand[i].textContent||'');
-      if(tx.indexOf(SEP)<0||tx.indexOf('{{')>=0)continue;
-      if(tx.length>400)continue;
-      var kids=cand[i].children,inner=false;
-      for(var c=0;c<kids.length;c++){
-        if(String(kids[c].textContent||'').indexOf(SEP)>=0){inner=true;break}
-      }
-      if(inner)continue;
-      var pp=tx.split(SEP);
-      if(pp.length>=FULL)return {values:pp,nodes:ps,source:'parrafo'};
-      if(!best&&pp.length>=MIN)best={values:pp,nodes:ps,source:'parrafo'};
-    }
-    return best;
+    return found?{values:found,nodes:ps,source:'parrafo'}:null;
   }
 
   // Atributos data-* que GHL expandió (si expandió alguno).
@@ -850,62 +837,15 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
     return found&&count?{values:found,nodes:[],source:'data'}:null;
   }
 
-  // El pueblo que GHL expande en el <head>. Es el mismo custom value del título
-  // de la página; sin párrafo nativo es el único canal que trae un valor real.
-  function metaCounty(){
-    var cands=[],els=['meta[property="og:title"]','meta[name="title"]','meta[property="og:description"]','meta[name="description"]'],e;
-    if(doc.title)cands.push(doc.title);
-    for(var i=0;i<els.length;i++){e=doc.querySelector(els[i]);if(e)cands.push(e.getAttribute('content')||'')}
-    var re=/\ben\s+([A-Za-z\u00c0-\u00ff][^,<>|;]{1,40}?),\s*Puerto\s*Rico/;
-    for(i=0;i<cands.length;i++){
-      var m=re.exec(cands[i]||'');
-      if(m){var t=clean(m[1].replace(/\s+/g,' '));if(t)return t}
-    }
-    return '';
-  }
-
-  // Último recurso sin tocar el builder: el pueblo está en el subdominio.
-  function hostTown(){
-    var host=String(location.hostname||'').toLowerCase();
-    if(!host||/^\d+\.[\d.]+$/.test(host))return '';
-    var labels=host.split('.');
-    if(labels.length<3)return '';
-    var sub=labels[0];
-    if(!sub||sub==='www'||sub==='app')return '';
-    if(TOWNS.hasOwnProperty(sub))return String(TOWNS[sub]);
-    return sub.replace(/-/g,' ').replace(/(^|\s)([a-z\u00e0-\u00ff])/g,function(m,a,b){return a+b.toUpperCase()});
-  }
-
-  function read(){
-    var got=fromParagraph();
-    if(got)return got;
-    var base=fromData();
-    var vals=base?base.values.slice():[];
-    var src=base?base.source:'';
-    // El título manda sobre el data-*: un data-location-label horneado con el
-    // literal genérico no debe pisar el pueblo que GHL expandió en el <head>.
-    var mc=metaCounty();
-    // Un data-* horneado con el literal genérico ("Puerto Rico") cuenta como
-    // vacío: no debe impedir que el pueblo llegue por el subdominio.
-    var dv=clean(vals[COUNTY]);
-    if(mc){vals[COUNTY]=mc;src='meta'}
-    else if(!dv||dv===DEF[COUNTY]){
-      var ht=hostTown();
-      if(ht){vals[COUNTY]=ht;src='host'}
-    }
-
-    if(!src)return null;
-    return {values:vals,nodes:[],source:src};
-  }
+  function read(){return fromParagraph()||fromData()}
 
   // El párrafo manda: si un resolver corrió con título/data-*, el valor real se
   // sube en cuanto el párrafo aparece.
   function ensure(){
-    if(values&&source==='parrafo')return values;
     var got=read();
     if(!got)return values;
     var vals=[];
-    for(var i=0;i<FULL;i++)vals[i]=clean(got.values[i]);
+    for(var i=0;i<FULL;i++)vals[i]=valid(got.values[i],i);
     values=vals;
     nodes=got.nodes||[];
     source=got.source;
@@ -918,8 +858,8 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
     return String(v==null?'':v).replace(TOKEN,function(m,n){
       if(!SLOT.hasOwnProperty(n))return m;
       var got=ensure(),i=SLOT[n],x=got?clean(got[i]):'';
-      return x||DEF[i]||m;
-    });
+      return x||DEF[i]||'';
+    }).replace(/https?:\/\/(https?:\/\/)/gi,'$1');
   }
 
   // Ningún token crudo visible: textos y atributos que ningún resolver tocó.
@@ -939,14 +879,14 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
     var carriers=list('.dv-ghl-values,#dv-ghl-values');
     function rep(m,n){
       var i=SLOT.hasOwnProperty(n)?SLOT[n]:-1;
-      return i<0?'':(clean(v[i])||DEF[i]||'');
+      return i<0?m:(clean(v[i])||DEF[i]||'');
     }
     var walker=doc.createTreeWalker(root,4,null,false),t,texts=[];
     while((t=walker.nextNode())){
-      if(!t.nodeValue||t.nodeValue.indexOf('{{')<0)continue;
+      if(!t.nodeValue||t.nodeValue.indexOf('{'+'{')<0)continue;
       var tag=t.parentNode&&t.parentNode.nodeName;
       if(tag==='SCRIPT'||tag==='STYLE')continue;
-      if(carriers.indexOf(t.parentNode)>=0)continue;
+      if(t.parentElement&&t.parentElement.closest('.dv-ghl-values,#dv-ghl-values'))continue;
       texts.push(t);
     }
     for(var i=0;i<texts.length;i++){
@@ -955,12 +895,12 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
     }
     var els=root.querySelectorAll('*');
     for(i=0;i<els.length;i++){
-      if(carriers.indexOf(els[i])>=0)continue;
+      if(els[i].closest('.dv-ghl-values,#dv-ghl-values'))continue;
       var at=els[i].attributes;
       for(var j=0;j<at.length;j++){
         if(!/^(href|src|alt|title|content|placeholder|aria-[a-z-]+|data-[a-z-]+)$/.test(at[j].name))continue;
         var val=at[j].value;
-        if(!val||val.indexOf('{{')<0)continue;
+        if(!val||val.indexOf('{'+'{')<0)continue;
         if(record)journal.push([els[i],at[j].name,val]);
         els[i].setAttribute(at[j].name,val.replace(TOKEN,rep));
       }
@@ -1020,7 +960,7 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
     var hasLoader=doc.querySelectorAll('script[src*="connect.facebook.net"]').length>0;
     if(q||hasLoader){
       var hasInit=false,hasPV=false,a;
-      for(var i=0;i<q.length;i++){
+      for(var i=0;q&&i<q.length;i++){
         a=q[i];
         if(!a||!a.length)continue;
         if(a[0]==='init'&&String(a[1])===id)hasInit=true;
@@ -1042,14 +982,16 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
 
   // Resuelve una vez listo. Segunda llamada idempotente salvo subida a párrafo.
   function settle(){
-    if(state==='ready'&&source==='parrafo')return true;
     if(!ensure())return false;
+    var signature=JSON.stringify(values);
+    if(state==='ready'&&signature===lastSignature)return true;
+    lastSignature=signature;
     if(journal.length)restore();
-    sweep();
+    sweep(true);
     landed();
     state='ready';
     root.setAttribute('data-ilatek-values','ready');
-    if(!fired){
+    {
       fired=true;
       try{window.dispatchEvent(new CustomEvent('ilatek:values',{detail:{state:state,source:source,values:values}}))}catch(e){}
       try{var en=(doc.documentElement.lang||'es').toLowerCase().indexOf('en')===0;window.dispatchEvent(new CustomEvent('ilatek:lang',{detail:en?'en':'es'}))}catch(e){}
@@ -1061,19 +1003,21 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
   }
 
   function boot(){
-    if(settle())return;
-    state='missing';
-    root.setAttribute('data-ilatek-values','missing');
-    sweep(true); // fallback visible, sin tokens crudos; se deshace si el párrafo llega
-    if(window.console&&console.warn)console.warn('[ILATEK] custom values: ni párrafo dv-ghl-values ni pueblo en el título/subdominio — la página sigue con fallback');
-    // Los values pueden llegar después (GHL inyecta o expande tarde).
-    var ticks=0;
-    var poll=setInterval(function(){
-      if(settle()||++ticks>80){clearInterval(poll);poll=null}
-    },250);
+    if(!settle()){
+      state='missing';root.setAttribute('data-ilatek-values','missing');sweep(true);
+    }
     if(window.MutationObserver){
-      var obs=new MutationObserver(function(){if(settle())obs.disconnect()});
-      obs.observe(root,{childList:true,subtree:true,characterData:true});
+      var pending=false;
+      new MutationObserver(function(changes){
+        if(pending)return;
+        var relevant=changes.some(function(change){
+          var target=change.target.nodeType===1?change.target:change.target.parentElement;
+          return (target&&target.closest('.dv-ghl-values,#dv-ghl-values'))||
+            Array.prototype.some.call(change.addedNodes||[],function(n){return n.nodeType===1&&(n.matches('.dv-ghl-values,#dv-ghl-values')||n.querySelector('.dv-ghl-values,#dv-ghl-values'))});
+        });
+        if(!relevant)return;
+        pending=true;setTimeout(function(){pending=false;settle()},0);
+      }).observe(root,{childList:true,subtree:true,characterData:true});
     }
   }
 
@@ -1283,7 +1227,6 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
 
     <nav class="iln-links" id="iln-links" aria-label="Navegación principal">
       <button class="iln-trigger" type="button" aria-expanded="false" aria-controls="iln-mega" aria-haspopup="true"><span class="iln-t" data-es="Servicios" data-en="Services">Servicios</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
 <a href="https://{{custom_values.website_url}}/comunidades" data-ilatek-path="/comunidades"><span class="iln-t" data-es="Comunidades" data-en="Communities">Comunidades</span></a>
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-dropwrap">
@@ -1298,7 +1241,6 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
       <a href="https://{{custom_values.website_url}}/#ilatek-conocenos" data-ilatek-path="/#ilatek-conocenos" data-ilatek-anchor="ilatek-conocenos" data-es="Acerca de Nosotros" data-en="About Us">Acerca de Nosotros</a>
 
     </nav>
-    <div class="iln-langwrap"><div class="iln-lang" role="group" aria-label="Idioma / Language"><a data-ilatek-lang-link="es" hreflang="es" lang="es" title="Español"><span aria-pressed="true">ES</span></a><a data-ilatek-lang-link="en" hreflang="en" lang="en" title="English"><span aria-pressed="false">EN</span></a></div></div>
     <a class="iln-login" href="https://portal.ilatekpr.com" target="_blank" rel="noopener">Login</a>
     <div class="iln-ctawrap">
       <button class="iln-cta" id="iln-agenda-trig" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="iln-agenda"><span class="iln-t" data-es="Agenda tu Servicio" data-en="Book Your Service">Agenda tu Servicio</span><span aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><use href="#iln-i-cal"></use></svg></span></button>
@@ -1396,7 +1338,6 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
 
     <!-- DRAWER -->
     <div class="iln-drawer" id="iln-drawer">
-      <a href="https://{{custom_values.website_url}}/blog" data-ilatek-path="/blog"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-clipboard"></use></svg><span class="iln-t" data-es="Blog" data-en="Blog">Blog</span></a>
       <a href="https://{{custom_values.website_url}}/resenas" data-ilatek-path="/resenas"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-star"></use></svg><span class="iln-t" data-es="Reseñas" data-en="Reviews">Reseñas</span></a>
       <div class="iln-acc-item">
         <button class="iln-acc-trigger" type="button" aria-expanded="false"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-briefcase"></use></svg><span class="iln-t" data-es="Empleos" data-en="Jobs">Empleos</span><svg class="iln-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
@@ -1499,9 +1440,7 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
       var translatable=false,nl=document.querySelectorAll('[data-es]'),ni;
       for(ni=0;ni<nl.length;ni++){if(!nl[ni].closest('#ilatek-nav')&&!nl[ni].closest('#ilatek-footer')){translatable=true;break}}
       if(true){/* hibrido: es/en siempre disponible */root.classList.add('iln-lang-on')}
-      var saved='es';try{saved=localStorage.getItem(LANG_KEY)||'es'}catch(e){}
-      /* Una ruta /en/... siempre arranca en inglés, aunque el visitante venga de una página en español. */
-      if(/^\/en(?:\/|$)/.test(location.pathname))saved='en';
+      var saved='es';
       window.__ilatekLang=saved;
       applyLang(saved);
     }
