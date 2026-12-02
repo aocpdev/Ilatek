@@ -44,10 +44,6 @@
   #ilatek-nav:not(.iln-compact) .iln-shell{gap:var(--iln-item-gap)}
   #ilatek-nav .iln-shell .iln-links{position:static;left:auto;transform:none;margin:0 0 0 auto;gap:var(--iln-item-gap)}
   #ilatek-nav .iln-shell .iln-links>a,#ilatek-nav .iln-links .iln-trigger{padding:10px 0;min-height:44px}
-  #ilatek-nav .iln-shell .iln-langwrap{margin:0;flex:none}
-  #ilatek-nav .iln-shell .iln-lang{min-height:44px;padding:10px 0;gap:8px;border:0;background:transparent;border-radius:8px;font-size:14px}
-  #ilatek-nav .iln-shell .iln-lang span{padding:0;border-radius:0;background:none;box-shadow:none;color:var(--iln-ink);opacity:.65}
-  #ilatek-nav .iln-shell .iln-lang span[aria-pressed="true"]{opacity:1;text-decoration:underline;text-decoration-color:var(--iln-green);text-underline-offset:6px;text-decoration-thickness:2px}
   #ilatek-nav .iln-shell .iln-login{display:inline-flex;align-items:center;flex:none;min-height:44px;padding:10px 0;font-size:14px;font-weight:700;white-space:nowrap}
   #ilatek-nav .iln-login:hover{color:var(--iln-blue)}
   #ilatek-nav .iln-shell .iln-ctawrap,#ilatek-nav .iln-shell>.iln-cta{margin-left:0;flex:none}
@@ -60,12 +56,9 @@
 #ilatek-nav .iln-burger>.iln-ic-x{display:grid;place-items:center;grid-area:1 / 1;width:22px;height:22px;pointer-events:none;transition:opacity .22s ease,transform .26s ease}
 @media(max-width:1100px){
   #ilatek-nav .iln-shell{gap:8px}
-  #ilatek-nav .iln-langwrap{margin-left:auto;align-items:center}
   #ilatek-nav .iln-burger{margin-left:0}
-  #ilatek-nav:not(.iln-lang-on) .iln-burger{margin-left:auto}
+  #ilatek-nav .iln-burger{margin-left:auto}
   /* Minimal visual pills, with a full 44px-high touch target. */
-  #ilatek-nav .iln-lang{min-height:44px;min-width:64px;justify-content:center;padding:0;gap:2px;border:0;background:transparent;font-size:12px}
-  #ilatek-nav .iln-lang span{padding:6px 8px;box-shadow:none}
 }
 @media(prefers-reduced-motion:reduce){#ilatek-nav .iln-burger>.iln-ic-x{transition:none}}
 /* Fixed navigation occupies no document flow. Reserve its real height once,
@@ -1128,15 +1121,6 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
     .iln-cta:hover,.iln-cta:focus-visible{background:var(--iln-blue);transform:translateY(-2px);box-shadow:0 16px 34px rgba(33,61,142,.38)}
     .iln-cta:hover span:last-child,.iln-cta:focus-visible span:last-child{background:#fff;color:var(--iln-blue)}
     /* ————— Toggle de idioma es/en (auto-oculto sin [data-es] en la página) ————— */
-    .iln-langwrap{display:none;flex:none}
-    #ilatek-nav.iln-lang-on .iln-langwrap{display:inline-flex}
-    .iln-lang{display:inline-flex;align-items:center;border:1px solid var(--iln-line);border-radius:999px;background:rgba(255,255,255,.85);padding:2px;gap:2px;cursor:pointer;font:700 11px/1 Manrope,Arial,sans-serif;color:var(--iln-ink)}
-    .iln-lang:hover,.iln-lang:focus-visible{border-color:var(--iln-green)}
-    .iln-lang span{padding:5px 9px;border-radius:999px;transition:background .2s ease,color .2s ease,box-shadow .2s ease}
-    .iln-lang span[aria-pressed="true"]{background:var(--iln-ink);color:#fff;box-shadow:0 4px 10px rgba(11,16,61,.25)}
-    .iln-lang a{display:inline-flex;color:inherit;text-decoration:none;cursor:pointer}
-    .iln-lang a:focus-visible{outline:2px solid var(--iln-green);outline-offset:2px}
-    .iln-lang a[aria-current="true"]{cursor:default}
     /* MODO GLOBAL: normaliza la capa de auto-traducción de Google (sin banner ni controles visibles) */
     #ilatek-gt-host{display:none!important}
     body{top:0!important}
@@ -1217,7 +1201,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
       #ilatek-nav.iln-compact .iln-brand{gap:0}
       #ilatek-nav.iln-compact .iln-brand b{opacity:0;visibility:hidden;position:absolute;pointer-events:none}
       #ilatek-nav.iln-compact .iln-burger{display:none}
-      #ilatek-nav.iln-compact .iln-langwrap{display:none}}
+      }
     /* Contracción al logo al hacer scroll hacia abajo (solo desktop) */
     @media(min-width:1101px){
       .iln-shell{transition:width .32s cubic-bezier(.4,0,.2,1),padding .32s cubic-bezier(.4,0,.2,1),border-radius .32s ease,gap .32s ease,box-shadow .32s ease}
@@ -1231,7 +1215,6 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
       #ilatek-nav.iln-compact .iln-links{opacity:0;visibility:hidden;pointer-events:none}
       #ilatek-nav.iln-compact .iln-cta{position:absolute;right:12px;margin:0;opacity:0;visibility:hidden;pointer-events:none}
       #ilatek-nav.iln-compact .iln-ctawrap{position:absolute;right:12px;margin:0;opacity:0;visibility:hidden;pointer-events:none}
-      #ilatek-nav.iln-compact .iln-langwrap{display:none}
     }
     @media(prefers-reduced-motion:reduce){
       #ilatek-nav .iln-shell,#ilatek-nav .iln-mega,#ilatek-nav .iln-mega .iln-list li,#ilatek-nav .iln-drawer,#ilatek-nav .iln-veil,#ilatek-nav .iln-burger svg,#ilatek-nav .iln-acc-list,#ilatek-nav .iln-chev,#ilatek-nav .iln-drop,#ilatek-nav .iln-drop .iln-list a,#ilatek-nav .iln-trigger svg,#ilatek-nav .iln-brand b,#ilatek-nav .iln-links,#ilatek-nav .iln-cta{transition:none}}
@@ -2741,7 +2724,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
     data-website-url="https://ilatekpr.com">
 
   <style>
-    #ilatek-servicios-slider{--ink:#11164b;--blue:#213d8e;--green:#00b94f;--green-dark:#009640;width:100vw;max-width:none;margin-inline:calc(50% - 50vw);overflow:hidden;position:relative;background:#11164b url("https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp") 50% 45%/cover no-repeat;color:#fff;font-family:Manrope,Arial,sans-serif;isolation:isolate;padding:0;padding-inline:calc((100vw - 100%) / 2)}#ilatek-servicios-slider *{box-sizing:border-box}#ilatek-servicios-slider a{color:inherit;text-decoration:none}.ils-head{position:relative;z-index:2;width:min(100% - 40px,1400px);margin:0 auto 46px;text-align:center}.ils-eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px 10px rgba(11,16,61,.55)}.ils-eyebrow:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px rgba(0,185,79,.18)}.ils-head h2{margin:16px 0 0;text-shadow:0 2px 24px rgba(11,16,61,.5),0 1px 4px rgba(11,16,61,.35);font-family:Outfit,Manrope,sans-serif;font-size:clamp(42px,4.6vw,66px);font-weight:800;line-height:1.02;letter-spacing:-.06em;text-wrap:balance}.ils-head h2 em{font-style:normal;color:var(--green)}.ils-head>p{margin:18px auto 0;text-shadow:0 2px 18px rgba(11,16,61,.55);max-width:640px;color:rgba(255,255,255,.78);font-size:16px;line-height:1.65}
+    #ilatek-servicios-slider{--ink:#11164b;--blue:#213d8e;--green:#00b94f;--green-dark:#009640;width:100vw;max-width:none;margin-inline:calc(50% - 50vw);overflow:hidden;position:relative;background:#11164b url("https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp") 50% 45%/cover no-repeat;color:#fff;font-family:Manrope,Arial,sans-serif;isolation:isolate;padding:0;padding-inline:calc((100vw - 100%) / 2)}#ilatek-servicios-slider *{box-sizing:border-box}#ilatek-servicios-slider a{color:inherit;text-decoration:none}.ils-head{position:relative;z-index:2;width:min(100% - 40px,1400px);margin:0 auto 46px;text-align:center}.ils-eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px 10px rgba(11,16,61,.55)}.ils-eyebrow:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px rgba(0,185,79,.18)}.ils-head h2{margin:16px 0 0;text-shadow:0 2px 24px rgba(11,16,61,.5),0 1px 4px rgba(11,16,61,.35);font-family:Outfit,Manrope,sans-serif;font-size:clamp(42px,4.6vw,66px);font-weight:800;line-height:1.02;letter-spacing:-.06em;text-wrap:balance}.ils-head h2 em{font-style:normal;color:var(--green)}.ils-head>p{margin:18px auto 0;text-shadow:0 2px 18px rgba(11,16,61,.55);max-width:640px;color:rgba(255,255,255,.78);font-size:16px;line-height:1.65}
     /* Video de fondo de TODA la sección (loop infinito) + overlay azul de marca (#213d8e),
        igual que el resto de las secciones oscuras. La banda .ils-top solo da el respiro
        del heading; su borde inferior sigue marcando la mitad de las tarjetas (--ils-half). */
@@ -2771,7 +2754,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
     /* Video de fondo SIEMPRE visible (tambien con reduced motion; la animacion del marquee corre en todos los casos) */
     @media(max-width:560px){.ils-head{width:min(100% - 40px,1400px);margin-bottom:34px}.ils-track{gap:16px}.ils-card{width:282px}.ils-media{aspect-ratio:16/9;min-height:0}.ils-hint{width:100%}}</style>
 
-  <video class="ils-bgvideo" src="https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8f952bd6bb710ca0fd582.mp4" poster="https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp" autoplay muted loop playsinline webkit-playsinline preload="auto" disablepictureinpicture tabindex="-1" aria-hidden="true" title="Video: equipo de Ilatek limpiando propiedades en Puerto Rico"></video>
+  <video class="ils-bgvideo" src="https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8f952bd6bb710ca0fd582.mp4" poster="https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp" autoplay muted loop playsinline webkit-playsinline preload="auto" disablepictureinpicture tabindex="-1" aria-hidden="true" title="Video: equipo de Ilatek limpiando propiedades en Puerto Rico"></video>
   <div class="ils-top">
   <header class="ils-head">
     <span class="ils-eyebrow" data-es="Servicios" data-en="Services">Servicios</span>
@@ -3124,7 +3107,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 
   <!-- ═══ 8. RESEÑAS · 3 PESTAÑAS (Techos · Google activa por default · Limpieza) ═══ -->
   <style>
-    .il-reviews{padding:var(--ms-pad) 0;background:var(--paper)}.il-reviews-head{max-width:690px;margin:0 auto 48px;text-align:center}.il-reviews h2{margin:16px 0 0;font-size:clamp(42px,4.6vw,66px);font-weight:800;line-height:1.02}.il-reviews-head p{margin:18px auto 0;color:var(--muted);font-size:16px;line-height:1.65}.il-reviews-frame{min-height:320px;padding:16px;border:1px solid var(--line);border-radius:var(--ms-r-md);background:var(--mist);box-shadow:0 20px 45px rgba(16,25,75,.08);overflow:hidden}.il-reviews-frame iframe{display:block;width:100%;min-height:720px;border:0;background:#fff;border-radius:var(--ms-r-sm)}.il-reviews-tabs{display:flex;gap:7px;width:max-content;max-width:100%;margin:0 auto 18px;padding:5px;border:1px solid var(--line);border-radius:var(--ms-r-sm);background:var(--mist);overflow-x:auto;scrollbar-width:none}.il-reviews-tabs::-webkit-scrollbar{display:none}.il-reviews-tab{min-height:42px;padding:10px 18px;border:0;border-radius:var(--ms-r-xs);background:transparent;color:var(--muted);font:800 13px/1 Manrope,Arial,sans-serif;cursor:pointer;white-space:nowrap;transition:background .22s ease,color .22s ease}.il-reviews-tab:hover,.il-reviews-tab:focus-visible{color:var(--ink)}.il-reviews-tab[aria-selected=true]{background:var(--ink);color:#fff}.il-reviews-eyebrow{margin:0 auto 10px;text-align:center;color:var(--muted);font:800 12px/1 Manrope,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}.il-reviews-tab .il-sico{width:15px;height:15px;margin-right:6px;flex:none;color:currentColor}.il-review-panel[hidden]{display:none!important}#ilatek-reviews{--paper:#fff;--ink:#11164b;--mist:#f4f7fc;--line:#dbe2f1;--muted:#5b6380;--blue:#213d8e;--green:#00b94f}@media(max-width:560px){.il-reviews-tabs{width:100%;gap:3px;flex-wrap:nowrap}.il-reviews-tab{flex:1 1 0;min-width:0;padding-inline:5px;font-size:11px;letter-spacing:-.1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.il-reviews-tab .il-sico{display:none}.il-reviews-frame{padding:9px;border-radius:var(--ms-r-md)}.il-reviews-frame iframe{min-height:620px;border-radius:var(--ms-r-xs)}}</style>
+    .il-reviews{padding:var(--ms-pad) 0;background:var(--paper)}.il-reviews-head{max-width:690px;margin:0 auto 48px;text-align:center}.il-reviews h2{margin:16px 0 0;font-size:clamp(42px,4.6vw,66px);font-weight:800;line-height:1.02}.il-reviews-head p{margin:18px auto 0;color:var(--muted);font-size:16px;line-height:1.65}.il-reviews-frame{min-height:320px;padding:16px;border:1px solid var(--line);border-radius:var(--ms-r-md);background:var(--mist);box-shadow:0 20px 45px rgba(16,25,75,.08);overflow:hidden}.il-reviews-frame iframe{display:block;width:100%;border:0;background:#fff;border-radius:var(--ms-r-sm)}.il-reviews-tabs{display:flex;gap:7px;width:max-content;max-width:100%;margin:0 auto 18px;padding:5px;border:1px solid var(--line);border-radius:var(--ms-r-sm);background:var(--mist);overflow-x:auto;scrollbar-width:none}.il-reviews-tabs::-webkit-scrollbar{display:none}.il-reviews-tab{min-height:42px;padding:10px 18px;border:0;border-radius:var(--ms-r-xs);background:transparent;color:var(--muted);font:800 13px/1 Manrope,Arial,sans-serif;cursor:pointer;white-space:nowrap;transition:background .22s ease,color .22s ease}.il-reviews-tab:hover,.il-reviews-tab:focus-visible{color:var(--ink)}.il-reviews-tab[aria-selected=true]{background:var(--ink);color:#fff}.il-reviews-eyebrow{margin:0 auto 10px;text-align:center;color:var(--muted);font:800 12px/1 Manrope,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}.il-reviews-tab .il-sico{width:15px;height:15px;margin-right:6px;flex:none;color:currentColor}.il-review-panel[hidden]{display:none!important}#ilatek-reviews{--paper:#fff;--ink:#11164b;--mist:#f4f7fc;--line:#dbe2f1;--muted:#5b6380;--blue:#213d8e;--green:#00b94f}@media(max-width:560px){.il-reviews-tabs{width:100%;gap:3px;flex-wrap:nowrap}.il-reviews-tab{flex:1 1 0;min-width:0;padding-inline:5px;font-size:11px;letter-spacing:-.1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.il-reviews-tab .il-sico{display:none}.il-reviews-frame{padding:9px;border-radius:var(--ms-r-md)}.il-reviews-frame iframe{border-radius:var(--ms-r-xs)}}</style>
 
     <!-- ILATEK:CLIMA:START -->
 <section id="ilatek-clima" class="ilcl" aria-labelledby="ilcl-h"
@@ -4005,14 +3988,12 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
       applyLang();
       if(root.getAttribute('data-ilcl-state')==='ok'&&DATA){renderNow();drawChart();renderDays();renderDetail();renderWindow();renderInsight();}
     });
-    /* fallback: si el nav no emite ilatek:lang, re-sincronizamos al pulsar el toggle */
+    /* fallback: re-sincronizamos al volver a la página */
     (function(){
       function resync(){
         applyLang();
         if(root.getAttribute('data-ilcl-state')==='ok'&&DATA){renderNow();drawChart();renderDays();renderDetail();renderWindow();renderInsight();}
       }
-      var tb=document.querySelector('.iln-lang');
-      if(tb)tb.addEventListener('click',function(){setTimeout(resync,80)});
       window.addEventListener('pageshow',function(){setTimeout(resync,80)});
     })();
     applyLang();
@@ -4714,11 +4695,10 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
     <div class="ilf-bottom">
       <div class="ilf-social">
         <a href="https://www.facebook.com/ilatekpr" aria-label="Facebook" target="_blank" rel="noopener nofollow"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/facebook-dark.svg" alt="Facebook — servicio en Puerto Rico" loading="lazy" decoding="async" data-ilatek-local-alt="Facebook%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" title="Facebook — servicio en Puerto Rico" data-ilatek-local-title="Facebook%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
-        <a href="https://www.instagram.com/ilatekpr" aria-label="Instagram" target="_blank" rel="noopener nofollow"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/instagram-dark.svg" alt="Instagram — servicio en Puerto Rico" loading="lazy" decoding="async" data-ilatek-local-alt="Instagram%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" title="Instagram — servicio en Puerto Rico" data-ilatek-local-title="Instagram%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
+        <a href="https://www.instagram.com/ilatek.pr" aria-label="Instagram" target="_blank" rel="noopener nofollow"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/instagram-dark.svg" alt="Instagram — servicio en Puerto Rico" loading="lazy" decoding="async" data-ilatek-local-alt="Instagram%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" title="Instagram — servicio en Puerto Rico" data-ilatek-local-title="Instagram%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
         <a href="https://www.youtube.com/@Ilatekpr" aria-label="Youtube" target="_blank" rel="noopener noreferrer"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/youtube-dark.svg" alt="Youtube — servicio en Puerto Rico" loading="lazy" decoding="async" data-ilatek-local-alt="Youtube%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" title="Youtube — servicio en Puerto Rico" data-ilatek-local-title="Youtube%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
         <a href="https://www.tiktok.com/@ilatekpr" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/tiktok-dark.svg" alt="TikTok — servicio en Puerto Rico" title="TikTok — servicio en Puerto Rico" loading="lazy" decoding="async" data-ilatek-local-alt="TikTok%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" data-ilatek-local-title="TikTok%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
         <a href="https://x.com/ilatekpr" aria-label="X" target="_blank" rel="noopener noreferrer"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/x-dark.svg" alt="X — servicio en Puerto Rico" title="X — servicio en Puerto Rico" loading="lazy" decoding="async" data-ilatek-local-alt="X%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" data-ilatek-local-title="X%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
-        <a href="https://www.linkedin.com/in/ilatekpr" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/linkedin-dark.svg" alt="LinkedIn — servicio en Puerto Rico" title="LinkedIn — servicio en Puerto Rico" loading="lazy" decoding="async" data-ilatek-local-alt="LinkedIn%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" data-ilatek-local-title="LinkedIn%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
         <a href="https://www.pinterest.com/ilatekpr/" aria-label="Pinterest" target="_blank" rel="noopener noreferrer"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/pinterest-dark.svg" alt="Pinterest — servicio en Puerto Rico" title="Pinterest — servicio en Puerto Rico" loading="lazy" decoding="async" data-ilatek-local-alt="Pinterest%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" data-ilatek-local-title="Pinterest%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
       </div>
       <p class="ilf-credit">© 2026. <span class="iln-t" data-es="Made with ❤️ by" data-en="Made with ❤️ by">Made with ❤️ by</span> <a href="https://devasks.com/" target="_blank" rel="noopener noreferrer">Devasks</a></p>
@@ -4811,5 +4791,81 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
 </footer>
 <!-- ILATEK:SHELL:FOOTER:END -->
 
+<!-- ILATEK:REVIEWS-AUTOSIZE:START -->
+<script>
+(function(){
+  /* Auto-size del widget de resenas (ReputationHub): el widget publica su
+     altura real por postMessage al cargar. Aqui se aplica esa altura al iframe
+     y, cuando el ancho cambia (movil<->escritorio, rotacion o redimensionado),
+     se recarga el widget para que vuelva a medir el nuevo ancho. */
+  var root=document.getElementById('ilatek-reviews');
+  if(!root||root.getAttribute('data-il-autosize'))return;
+  root.setAttribute('data-il-autosize','1');
+  var frames=[].slice.call(root.querySelectorAll('iframe.lc_reviews_widget'));
+  if(!frames.length)return;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function isLive(f){return /^https?:/i.test(f.getAttribute('src')||'');}
+  function isVisible(f){return !!f.offsetParent;}
+  function widgetIdOf(f){
+    var m=/([?&])widgetId=([^&#]*)/.exec(f.getAttribute('src')||'');
+    return m?decodeURIComponent(m[2]):'';
+  }
+  function apply(f,h){
+    if(!(h>0))return;
+    if(!reduce)f.style.transition='height .28s ease';
+    f.style.minHeight='0px';
+    f.style.height=h+'px';
+    f.setAttribute('height',String(h));
+    f.setAttribute('data-il-h',String(h));
+  }
+
+  window.addEventListener('message',function(e){
+    if(e.origin!=='https://reputationhub.site')return;
+    var d=e.data;
+    if(!Array.isArray(d)||d[0]!=='lc.setHeight')return;
+    var p=d[1];
+    if(!p||p.id!=='lc_reviews_widget')return;
+    var h=parseInt(p.height,10); if(!h)return;
+    var live=frames.filter(isLive), hit=[];
+    if(p.widgetId)hit=live.filter(function(f){return widgetIdOf(f)===p.widgetId;});
+    if(!hit.length&&p.requestedWidgetId)hit=live.filter(function(f){return widgetIdOf(f)===p.requestedWidgetId;});
+    if(!hit.length)hit=live.filter(function(f){return !widgetIdOf(f);});
+    if(!hit.length)hit=live.filter(isVisible);
+    hit.forEach(function(f){apply(f,Math.max(h,240));});
+  },false);
+
+  frames.forEach(function(f){
+    if(!isLive(f))return;
+    f.setAttribute('data-il-src',f.getAttribute('src'));
+    f.setAttribute('data-il-w',String(Math.round(f.getBoundingClientRect().width)||0));
+    if(!f.getAttribute('data-il-h')&&!f.style.height)f.style.height='320px';
+  });
+
+  function refit(){
+    frames.forEach(function(f){
+      if(!isLive(f)||!isVisible(f))return;
+      var w=Math.round(f.getBoundingClientRect().width);
+      if(!w)return;
+      var prev=parseInt(f.getAttribute('data-il-w'),10)||0;
+      if(!prev){f.setAttribute('data-il-w',String(w));return;}
+      if(Math.abs(w-prev)<16)return;
+      f.setAttribute('data-il-w',String(w));
+      /* La altura anterior se mantiene hasta que llega la nueva: sin saltos. */
+      var base=f.getAttribute('data-il-src')||f.getAttribute('src');
+      f.setAttribute('src',base+(base.indexOf('?')>-1?'&':'?')+'ilr='+Date.now());
+    });
+  }
+  var t=null;
+  function queue(){clearTimeout(t);t=setTimeout(refit,350);}
+  window.addEventListener('resize',queue,false);
+  window.addEventListener('orientationchange',queue,false);
+  if(window.ResizeObserver){
+    var ro=new ResizeObserver(queue);
+    frames.forEach(function(f){if(f.parentElement)ro.observe(f.parentElement);});
+  }
+})();
+</script>
+<!-- ILATEK:REVIEWS-AUTOSIZE:END -->
 </body>
 </html>

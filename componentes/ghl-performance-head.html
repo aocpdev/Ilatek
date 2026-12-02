@@ -52,10 +52,6 @@
     'svc-organizacion-800.webp': '6ac8582f195f9172ed03ab19.jpg',
     'conocenos-900.webp': '6ab0a4884091fa65e6a1ce3d.jpg',
     'ilatek-logo-256.webp': '6aa1c05dd953a0128b5348c2.jpg',
-    'limpieza-residencial-800.webp': '6ac8582fcc7a5a2b73475d89.jpg',
-    'limpieza-comercial-800.webp': '6ac8582a195f9172ed03aa2b.jpg',
-    'limpieza-industrial-800.webp': '6ac8582ebbad531ac844941b.jpg',
-    'limpieza-profunda-1000.webp': '6ac8582ec478ac55355c45ae.jpg',
     'luis-cardec-512.webp': '6ab0a9feff484614db6e6ce7.png',
     'aida-cintron-512.webp': '6ab0aa1430b0f957ccb1b27d.png'
   };
@@ -71,17 +67,6 @@
       el.src = CDN + raw;
     } catch (err) {}
   }, true);
-
-  /* --- 1. Preload del poster del hero (elemento LCP) sólo en el home. --- */
-  try {
-    var path = location.pathname;
-    if (path === '/' || path === '' || path === '/index.html') {
-      var pl = document.createElement('link');
-      pl.rel = 'preload'; pl.as = 'image'; pl.fetchPriority = 'high';
-      pl.href = 'https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp';
-      (document.head || document.documentElement).appendChild(pl);
-    }
-  } catch (e) {}
 
   /* --- 2. Dedup de <video> duplicados EN VIVO (el builder de GHL mete su
      propio <video class="bgVideo"> con el mismo mp4). Se elimina durante el
@@ -153,3 +138,10 @@
   else ilLazy();
 })();
 </script>
+
+<!-- 6. El scroll termina en el pie: sin rebote ni pull-to-refresh más allá del
+     último bloque, tanto en móvil como en escritorio. Refuerza la misma regla
+     que viaja dentro del pie canónico. -->
+<style>
+  html,body{overscroll-behavior-y:none;margin-bottom:0}
+</style>

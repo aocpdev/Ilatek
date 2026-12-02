@@ -1,7 +1,8 @@
 // Ilatek · verifica el sitemap generado contra URLs heredadas y duplicados.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, structure } from './site-paths.mjs';
+import { ROOT } from './site-paths.mjs';
+import { LANG_PAGES } from './lang-map.mjs';
 
 const EN_EXTRA = {
   servicios: 'categorias/servicios/es/landing-pages/servicios.html',
@@ -25,7 +26,6 @@ for (const loc of locs) {
 for (const required of ['https://ilatekpr.com/sellado-de-techos', 'https://ilatekpr.com/garantia', 'https://ilatekpr.com/resenas']) {
   if (!seen.has(required)) errors.push(`falta ${required}`);
 }
-if (seen.has('https://ilatekpr.com/techos')) errors.push('incluye /techos (legacy canonical a home)');
 if (seen.has('https://ilatekpr.com/blog')) errors.push('incluye /blog con el blog no publicado');
 
 // Cada URL /en/ del sitemap debe tener su HTML generado y su par ES anunciado.
@@ -33,15 +33,20 @@ for (const loc of locs) {
   const m = /^https:\/\/ilatekpr\.com\/en\/([a-z0-9-]+)$/.exec(loc);
   if (!m) continue;
   const slug = m[1];
-  const esFile = EN_EXTRA[slug] || structure.pages.find((p) => p.slug === slug)?.file;
+  // El mapa ES/EN es la autoridad: el slug EN no deriva del slug ES.
+  const pair = LANG_PAGES.find((p) => p.en === `/en/${slug}`);
+  const esFile = EN_EXTRA[slug] || pair?.source || null;
   const folder = esFile ? path.dirname(path.dirname(path.dirname(esFile))) : null;
   const enHtml = EN_FILE[slug]
     ? path.join(ROOT, EN_FILE[slug])
-    : folder ? path.join(ROOT, folder, 'en', 'landing-pages', slug + '.en.html') : null;
+    : pair ? path.join(ROOT, pair.folder, 'en', 'landing-pages', pair.enSlug + '.en.html')
+      : folder ? path.join(ROOT, folder, 'en', 'landing-pages', slug + '.en.html') : null;
   if (!enHtml || !fs.existsSync(enHtml)) errors.push(`/en/ sin página generada: ${loc}`);
   // El home español se anuncia en la raíz (`/`), no en `/home`; su copia EN es
   // `/en/home`, así que el par válido para ese slug es la raíz.
-  const esPair = slug === 'home' ? 'https://ilatekpr.com/' : 'https://ilatekpr.com/' + (ES_SLUG[slug] || slug);
+  const esPair = pair?.es === '/' ? 'https://ilatekpr.com/'
+    : pair ? 'https://ilatekpr.com' + pair.es
+      : 'https://ilatekpr.com/' + (ES_SLUG[slug] || slug);
   if (!seen.has(esPair)) errors.push(`par ES ausente para ${loc}`);
 }
 

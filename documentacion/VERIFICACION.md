@@ -55,8 +55,16 @@ No se modificaron GHL, los calendarios, los precios, los Custom Values, los slug
 ```bash
 node tools/verify-structure.mjs --migration
 node techos/verify-techos.mjs
-node src/faq/faq-parity.mjs
+npm run test:faq
 git diff --check
 ```
 
-El tercer comando conserva su estado de fallo por las discrepancias previas descritas arriba. `--migration` sirve para verificar esta entrega: después de editar contenido intencionalmente, usar el verificador sin esa opción.
+El tercer comando exige primero la copia exacta de los 110 artefactos servidos
+(`sync-artifacts --check`: contenido idéntico a su fuente, menú y pie canónicos)
+y luego acota la paridad FAQ a `GHL-PUBLICAR/lote-sitio/por-pagina` y
+`lote-en/por-pagina`; está en verde y no puede dar verde con un artefacto
+desactualizado.
+El barrido de todo el proyecto sigue disponible como
+`node src/faq/faq-parity.mjs` (sin argumentos), pero incluye respaldos, previews
+y documentación histórica, por lo que conserva las discrepancias previas
+descritas arriba; no es la compuerta de publicación. `--migration` sirve para verificar esta entrega: después de editar contenido intencionalmente, usar el verificador sin esa opción.

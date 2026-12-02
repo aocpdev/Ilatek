@@ -1,5 +1,8 @@
 // Ilatek · comprobación de paridad FAQ. Reejecutable:
-//   node src/faq/faq-parity.mjs             → escanea este proyecto
+//   npm run test:faq                        → exige copia exacta de los 110
+//                                             artefactos y luego acota la paridad
+//   node src/faq/faq-parity.mjs             → escanea todo el proyecto (incluye
+//                                             respaldos y documentación histórica)
 //   node src/faq/faq-parity.mjs <dir> [...]  → escanea los directorios dados
 // La regla vive en faq-core.mjs (checkHtml); aquí solo hay IO y el reporte.
 import fs from 'node:fs';

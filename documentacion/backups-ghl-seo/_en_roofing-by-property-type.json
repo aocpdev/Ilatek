@@ -1,0 +1,25 @@
+{
+ "at": "2026-11-29T04:50:57.146Z",
+ "pageId": "hO1bTJy7ZUC2MWCZJtLz",
+ "canonical": "https://ilatekpr.com/en/roofing-by-property-type",
+ "title": null,
+ "desc": "Roof sealing and repair for residential, commercial and industrial properties in {{custom_values.business__county_name}} from $250. Free inspection, written quote and warranty.",
+ "before": {
+  "title": "Residential, Commercial and Industrial in Puerto Rico | Ilatek",
+  "desc": "Residential, Commercial and Industrial Roof Sealing in Puerto Rico from $250.",
+  "canonical": "https://ilatekpr.com/en/techos-por-segmento"
+ },
+ "descWas": "Residential, Commercial and Industrial Roof Sealing in {{custom_values.business__county_name}} from $250.",
+ "contentApplied": true,
+ "canonicalRows": [
+  "https://ilatekpr.com/en/roofing-by-property-type"
+ ],
+ "status": "ok",
+ "live": {
+  "title": "Residential, Commercial and Industrial in Puerto Rico | Ilatek",
+  "desc": "Roof sealing and repair for residential, commercial and industrial properties in Puerto Rico from $250. Free inspection, written quote and warranty.",
+  "canon": [
+   "https://ilatekpr.com/en/roofing-by-property-type"
+  ]
+ }
+}

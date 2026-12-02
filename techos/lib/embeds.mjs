@@ -196,12 +196,14 @@ export function costModule() {
 
 // Solo la página money monta los módulos. Las demás landings conservan su
 // estructura para no duplicar la misma comparativa en 34 URLs.
+// El sitio publicado no tiene /blog: las guías enlazarían a rutas inexistentes
+// y romperían el contrato de enlaces internos. Se omiten hasta que existan.
 export function moneyModules() {
-  return [styles(), priceModule(), comparisonModule(), costModule(), guidesModule()].join('\n');
+  return [styles(), priceModule(), comparisonModule(), costModule()].join('\n');
 }
 
 // Segunda landing money (hub /techos): mismo patrón sin el módulo de costo por
 // tamaño, para no repetir el desglose que ya vive en /sellado-de-techos.
 export function hubMoneyModules() {
-  return [styles(), priceModule(), comparisonModule(), guidesModule()].join('\n');
+  return [styles(), priceModule(), comparisonModule()].join('\n');
 }

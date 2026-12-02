@@ -15,12 +15,20 @@
   "socialImage": {
     "role": "social-image",
     "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-por-segmento-1200.webp",
-    "file": "assets/meta-image.webp",
+    "file": "assets/social/techos-por-segmento-1200.webp",
     "status": "local-copy",
-    "bytes": 100406,
-    "sha256": "fc2936d8d6946cfb9d50c6d35d50ec2509d35b66befff877d5749ac66539fc5a"
+    "bytes": 98508,
+    "sha256": "e36484b127746367cf58422e6251ba33964379294e7c31bbd717a3d7a2bebf62"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-por-segmento-1200.webp",
+      "file": "assets/social/techos-por-segmento-1200.webp",
+      "status": "local-copy",
+      "bytes": 98508,
+      "sha256": "e36484b127746367cf58422e6251ba33964379294e7c31bbd717a3d7a2bebf62"
+    },
     {
       "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
@@ -47,19 +55,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/industrial-1.webp",
+      "file": "assets/media/reemplazos/industrial-1.webp",
       "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbf9494770fb500bf7712f.png",
-      "file": "assets/media/6acbf9494770fb500bf7712f.png",
-      "status": "local-copy",
-      "bytes": 9082664,
-      "sha256": "c7a17134da8302c6415164a2071602d4ca48a98b075a4db63a9e029a4a68bfbc"
+      "bytes": 212482,
+      "sha256": "f459bab6c74488226f561f3ae71676d31f34cc8bce2eb95bc684e76cd3b9f381"
     },
     {
       "role": "media-or-fallback",
@@ -71,11 +71,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbf9494770fb500bf7712f.png",
-      "file": "assets/media/6acbf9494770fb500bf7712f.png",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/industrial-1.webp",
+      "file": "assets/media/reemplazos/industrial-1.webp",
       "status": "local-copy",
-      "bytes": 9082664,
-      "sha256": "c7a17134da8302c6415164a2071602d4ca48a98b075a4db63a9e029a4a68bfbc"
+      "bytes": 212482,
+      "sha256": "f459bab6c74488226f561f3ae71676d31f34cc8bce2eb95bc684e76cd3b9f381"
     },
     {
       "role": "media-or-fallback",
@@ -142,12 +142,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "social-image",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-por-segmento-1200.webp",
-      "file": "assets/meta-image.webp",
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp",
+      "file": "assets/media/reparacion.webp",
       "status": "local-copy",
-      "bytes": 100406,
-      "sha256": "fc2936d8d6946cfb9d50c6d35d50ec2509d35b66befff877d5749ac66539fc5a"
+      "bytes": 171682,
+      "sha256": "81364101ee74707073384d82a5032b98e3f78ce9228899651ce0117aedf1fcbc"
     }
   ]
 }

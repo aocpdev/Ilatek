@@ -20,7 +20,7 @@ export const FAQ_SOURCES = {
     },
     {
       "q": "¿Cómo obtengo mi precio real al instante?",
-      "a": "Con nuestro <b><a href=\"https://{{custom_values.website_url}}/cotizacion\">cotizador online</a></b> en 4 pasos: indicas el tamaño del espacio, eliges el tipo de limpieza, agregas servicios y extras, y ves el <b>precio total y la duración estimada</b> al momento. Sin formularios infinitos ni esperas: el precio que ves es el precio del servicio."
+      "a": "Con nuestro <b><a href=\"https://ilatekpr.com/cotizacion\">cotizador online</a></b> en 4 pasos: indicas el tamaño del espacio, eliges el tipo de limpieza, agregas servicios y extras, y ves el <b>precio total y la duración estimada</b> al momento. Sin formularios infinitos ni esperas: el precio que ves es el precio del servicio."
     },
     {
       "q": "¿Qué horarios manejan?",
@@ -36,7 +36,7 @@ export const FAQ_SOURCES = {
     },
     {
       "q": "¿Cómo reservo mi limpieza con Ilatek?",
-      "a": "Es un proceso de 3 pasos: <b>1)</b> obtén tu precio real en el <b><a href=\"https://{{custom_values.website_url}}/cotizacion\">cotizador</a></b>, <b>2)</b> confirma tu cotización y paga el depósito de $50, y <b>3)</b> elige tu fecha en el calendario. Nuestro equipo llega el día de tu cita y deja tu hogar impecable y listo para disfrutar."
+      "a": "Es un proceso de 3 pasos: <b>1)</b> obtén tu precio real en el <b><a href=\"https://ilatekpr.com/cotizacion\">cotizador</a></b>, <b>2)</b> confirma tu cotización y paga el depósito de $50, y <b>3)</b> elige tu fecha en el calendario. Nuestro equipo llega el día de tu cita y deja tu hogar impecable y listo para disfrutar."
     },
     {
       "q": "¿Por qué elegir Ilatek en vez de otra compañía de limpieza?",
@@ -62,7 +62,7 @@ export const FAQ_SOURCES = {
     },
     {
       "q": "¿Cómo obtengo mi precio real al instante?",
-      "a": "Con nuestro <b><a href=\"https://{{custom_values.website_url}}/cotizacion\">cotizador online</a></b> en 4 pasos: indicas el tamaño del espacio, eliges el tipo de limpieza, agregas servicios y extras, y ves el <b>precio total y la duración estimada</b> al momento. Sin formularios infinitos ni esperas: el precio que ves es el precio del servicio."
+      "a": "Con nuestro <b><a href=\"https://ilatekpr.com/cotizacion\">cotizador online</a></b> en 4 pasos: indicas el tamaño del espacio, eliges el tipo de limpieza, agregas servicios y extras, y ves el <b>precio total y la duración estimada</b> al momento. Sin formularios infinitos ni esperas: el precio que ves es el precio del servicio."
     },
     {
       "q": "¿Qué horarios manejan?",
@@ -78,7 +78,7 @@ export const FAQ_SOURCES = {
     },
     {
       "q": "¿Cómo reservo mi limpieza con Ilatek?",
-      "a": "Es un proceso de 3 pasos: <b>1)</b> obtén tu precio real en el <b><a href=\"https://{{custom_values.website_url}}/cotizacion\">cotizador</a></b>, <b>2)</b> confirma tu cotización y paga el depósito de $50, y <b>3)</b> elige tu fecha en el calendario. Nuestro equipo llega el día de tu cita y deja tu hogar impecable y listo para disfrutar."
+      "a": "Es un proceso de 3 pasos: <b>1)</b> obtén tu precio real en el <b><a href=\"https://ilatekpr.com/cotizacion\">cotizador</a></b>, <b>2)</b> confirma tu cotización y paga el depósito de $50, y <b>3)</b> elige tu fecha en el calendario. Nuestro equipo llega el día de tu cita y deja tu hogar impecable y listo para disfrutar."
     },
     {
       "q": "¿Por qué elegir Ilatek en vez de otra compañía de limpieza?",
@@ -104,7 +104,7 @@ export const FAQ_SOURCES = {
     },
     {
       "q": "¿Cómo obtengo mi precio real al instante?",
-      "a": "Con nuestro <b><a href=\"https://{{custom_values.website_url}}/cotizacion\">cotizador online</a></b> en 4 pasos: indicas el tamaño del espacio, eliges el tipo de limpieza, agregas servicios y extras, y ves el <b>precio total y la duración estimada</b> al momento. Sin formularios infinitos ni esperas: el precio que ves es el precio del servicio."
+      "a": "Con nuestro <b><a href=\"https://ilatekpr.com/cotizacion\">cotizador online</a></b> en 4 pasos: indicas el tamaño del espacio, eliges el tipo de limpieza, agregas servicios y extras, y ves el <b>precio total y la duración estimada</b> al momento. Sin formularios infinitos ni esperas: el precio que ves es el precio del servicio."
     },
     {
       "q": "¿Qué horarios manejan?",
@@ -120,7 +120,7 @@ export const FAQ_SOURCES = {
     },
     {
       "q": "¿Cómo reservo mi limpieza con Ilatek?",
-      "a": "Es un proceso de 3 pasos: <b>1)</b> obtén tu precio real en el <b><a href=\"https://{{custom_values.website_url}}/cotizacion\">cotizador</a></b>, <b>2)</b> confirma tu cotización y paga el depósito de $50, y <b>3)</b> elige tu fecha en el calendario. Nuestro equipo llega el día de tu cita y deja tu hogar impecable y listo para disfrutar."
+      "a": "Es un proceso de 3 pasos: <b>1)</b> obtén tu precio real en el <b><a href=\"https://ilatekpr.com/cotizacion\">cotizador</a></b>, <b>2)</b> confirma tu cotización y paga el depósito de $50, y <b>3)</b> elige tu fecha en el calendario. Nuestro equipo llega el día de tu cita y deja tu hogar impecable y listo para disfrutar."
     },
     {
       "q": "¿Por qué elegir Ilatek en vez de otra compañía de limpieza?",

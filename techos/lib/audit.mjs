@@ -47,6 +47,10 @@ export function cleanGuard(html) {
   // The global navigation/footer intentionally link both business lines.
   // Keep the strict roofing-only copy rule for the actual landing content.
   html=html.replace(/<!-- ILATEK:SHELL:(HEADER|FOOTER):START -->[\s\S]*?<!-- ILATEK:SHELL:\1:END -->/g,'');
+  // El runtime compartido contiene mapas de slugs (alfombras, electrodomesticos)
+  // para el toggle ES/EN; son código, no copy de la landing. Se excluyen los
+  // scripts y estilos, pero se conservan textos y atributos visibles (alt/title).
+  html=html.replace(/<script\b[\s\S]*?<\/script>/gi,' ').replace(/<style\b[\s\S]*?<\/style>/gi,' ');
   const errs = [];
   FORBIDDEN.forEach((re) => {
     const m = html.match(re);
@@ -62,16 +66,15 @@ export function cleanGuard(html) {
   return errs;
 }
 
-// Ninguna <img> puede quedar sin alt: un alt vacío solo vale si la imagen
-// está marcada como decorativa (aria-hidden o la pila del carrusel ilt3-shot).
+// Ninguna <img> puede quedar sin alt SEO: tampoco las pilas del carrusel ni las
+// imágenes ocultas. El alt vacío es un fallo, aunque la imagen sea aria-hidden.
 export function imgAltErrors(html) {
   const errs = [];
-  const DECO = /aria-hidden="true"|class="[^"]*\bilt3-shot\b/;
   const imgs = [...html.matchAll(/<img\b[^>]*>/g)].map((m) => m[0]);
   imgs.forEach((tag, i) => {
     const m = tag.match(/\balt\s*=\s*"([^"]*)"/);
     if (!m) errs.push('img #' + (i + 1) + ' sin alt');
-    else if (m[1].trim() === '' && !DECO.test(tag)) errs.push('img #' + (i + 1) + ' alt vacío sin marcador decorativo');
+    else if (m[1].trim() === '') errs.push('img #' + (i + 1) + ' alt vacío');
   });
   return errs;
 }

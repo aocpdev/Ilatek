@@ -1,0 +1,12 @@
+Nombre en GHL: Sitio - Industrial Cleaning in {{custom_values.business__county_name}} EN
+Slug: en/industrial-cleaning
+URL: https://ilatekpr.com/en/industrial-cleaning
+Acción: CREAR
+Idioma: EN
+Idioma del artefacto: en
+Origen en el repo: categorias/limpieza-industrial/en/landing-pages/industrial-cleaning.en.html
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html
+Par español: /limpieza-industrial
+hreflang: es-PR /limpieza-industrial · en-US /en/industrial-cleaning · x-default /limpieza-industrial
+Notas: Página inglesa nueva, generada desde la española actual. Mismos custom values, clima y footer del Home. No publicar todavía.
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (304 KB, sha256 899046f04f52)

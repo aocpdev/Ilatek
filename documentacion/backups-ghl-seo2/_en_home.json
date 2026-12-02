@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:14:12.772Z",
+ "pageId": "0NdRanMmtxV15Nqnm8V5",
+ "title": "Property Cleaning and Roof Maintenance in {{custom_values.county_name_and_state}} | Ilatek",
+ "desc": "Residential, commercial and industrial cleaning plus roof maintenance in {{custom_values.county_name_and_state}}. Clear pricing, online quote and coverage across 78 municipalities.",
+ "before": {
+  "title": "Property Cleaning and Roof Maintenance in {{custom_values.business__county_name}} | Ilatek",
+  "desc": "Residential, commercial and industrial cleaning plus roof maintenance in {{custom_values.business__county_name}}. Clear pricing, online quote and coverage across 78 municipalities."
+ },
+ "applied": true,
+ "status": "ok"
+}

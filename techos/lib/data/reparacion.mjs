@@ -1,7 +1,7 @@
 // Ilatek · Techos · Clúster A — Reparación de Techos (madre + hijos).
 import { mk, pic } from '../kit.mjs';
 
-const LINK = '{{custom_values.website_url}}/cotizacion';
+const LINK = 'https://ilatekpr.com/cotizacion';
 
 export const reparacion = [
   mk({
@@ -65,7 +65,7 @@ export const reparacion = [
       cta: { slug: 'cotizacion', label: 'Solicita tu cotización por $50 descontables del total' },
     },
     faq: [
-      { q: '¿Cuánto cuesta reparar un techo en Puerto Rico?', a: 'Las reparaciones de techo de Ilatek <b>comienzan desde $250</b> para trabajos puntuales de goteras y grietas. El precio final depende del tamaño del área, el tipo de techo (concreto, zinc o asfalto) y el alcance de la reparación. Usa el cotizador y recibe tu número real en minutos.' },
+      { q: '¿Cuánto cuesta reparar un techo en {{custom_values.business__county_name}}?', a: 'Las reparaciones de techo de Ilatek <b>comienzan desde $250</b> para trabajos puntuales de goteras y grietas. El precio final depende del tamaño del área, el tipo de techo (concreto, zinc o asfalto) y el alcance de la reparación. Usa el cotizador y recibe tu número real en minutos.' },
       { q: '¿La inspección del techo tiene costo?', a: '<b>No.</b> La evaluación inicial de tu techo cuesta $50, descontables del total del servicio: subimos, identificamos el problema y te explicamos qué necesita — sin compromiso de contratar.' },
       { q: '¿Qué tipos de techo reparan?', a: 'Reparamos <b>techos de concreto (losas), zinc y metal, asfalto (shingles), teja, madera y techos planos con membrana</b>. Cada material requiere un tratamiento y sellador distinto; lo definimos en la inspección.' },
       { q: '¿Cómo sé si mi techo necesita reparación?', a: 'Señales claras: <b>manchas de humedad en el cielo raso, goteras durante la lluvia, tejas o láminas desplazadas, óxido visible, burbujas en el techo sellado y olor a humedad</b> en el ático o la segunda planta.' },
@@ -124,7 +124,7 @@ export const reparacion = [
       ],
     },
     faq: [
-      { q: '¿Cuánto cuesta reparar una gotera en Puerto Rico?', a: 'La reparación de goteras de Ilatek <b>comienza desde $250</b>, incluyendo diagnóstico y sellado del punto de entrada. El precio depende del tamaño del área y del tipo de techo. Recibe tu número exacto con el cotizador.' },
+      { q: '¿Cuánto cuesta reparar una gotera en {{custom_values.business__county_name}}?', a: 'La reparación de goteras de Ilatek <b>comienza desde $250</b>, incluyendo diagnóstico y sellado del punto de entrada. El precio depende del tamaño del área y del tipo de techo. Recibe tu número exacto con el cotizador.' },
       { q: '¿Por qué gotea mi techo si no veo ningún hueco?', a: 'El agua viaja por la pendiente y las capas del techo antes de caer: <b>el origen suele estar a metros de la mancha visible</b>. Por eso inspeccionamos toda la superficie, las uniones y los remates antes de sellar.' },
       { q: '¿Pueden reparar la gotera mientras llueve?', a: 'Podemos <b>estabilizar</b> y detener el agua con sellador de emergencia durante la lluvia, pero el sellado definitivo requiere superficie seca para adherir bien. Coordinamos la visita definitiva al despejar.' },
       { q: '¿La gotera en techo de zinc se repara igual que en concreto?', a: 'No: <b>cada material usa distinto sellador y preparación</b>. En zinc tratamos corrosión y sellamos uniones metálicas; en concreto rellenamos grietas y aplicamos impermeabilizante. Usamos el producto correcto para cada techo.' },

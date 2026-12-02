@@ -126,7 +126,15 @@ function gscRows(dir) {
   return { rows, files };
 }
 
-const longtail = JSON.parse(fs.readFileSync(path.join(ROOT, 'blog/data/longtail.json'), 'utf8'));
+const LONGTAIL = path.join(ROOT, 'blog/data/longtail.json');
+// El blog se retiró del sitio y su fuente ya no existe. La verificación de
+// canibalización del blog no aplica; las páginas actuales tienen sus propios
+// verificadores. No se inventa data ni se relaja ninguna comprobación activa.
+if (!fs.existsSync(LONGTAIL)) {
+  console.log('Canibalización: blog retirado (sin blog/data/longtail.json); revisión del blog omitida.');
+  process.exit(0);
+}
+const longtail = JSON.parse(fs.readFileSync(LONGTAIL, 'utf8'));
 const preguntas = Object.entries(longtail.posts).flatMap(([slug, b]) =>
   b.preguntas.map((q) => ({ slug, path: '/blog/' + slug, ...q })));
 

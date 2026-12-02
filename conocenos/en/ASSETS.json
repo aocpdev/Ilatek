@@ -1,0 +1,136 @@
+{
+  "page": "conocenos",
+  "source": "conocenos/en/landing-pages/about.en.html",
+  "policy": "Copias locales de medios referenciados en HTML, CSS y JS, incluidos fallbacks. URLs de producción conservadas. No incluye contenido remoto interno de widgets, fuentes o calendarios.",
+  "externalDependencies": [
+    "https://{{custom_values.website_url}}/conocenos",
+    "https://fonts.googleapis.com",
+    "https://fonts.gstatic.com",
+    "https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=Outfit:wght@500..800&display=swap"
+  ],
+  "socialImage": {
+    "role": "social-image",
+    "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/befb03bd-a721-4b0d-916e-5f25a59f8cd8.webp",
+    "file": "assets/meta-image.webp",
+    "status": "local-copy",
+    "bytes": 126046,
+    "sha256": "1c6cc95c88dfa9f6657ee4af3d58aa63e94863bc4d7fca17494b004bfc19f8c8"
+  },
+  "assets": [
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ab044d04091fa65e69921f6.png",
+      "file": "assets/media/6ab044d04091fa65e69921f6.png",
+      "status": "local-copy",
+      "bytes": 285753,
+      "sha256": "07483408d81cc25288d6f1d2a2b589bacb9d8e0f82031fbfc948df6ea2cdea89"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ab0a9feff484614db6e6ce7.png",
+      "file": "assets/media/luis-cardec.png",
+      "status": "local-copy",
+      "bytes": 104710,
+      "sha256": "42693792a406521ad72ab74d52a17e7b19ea2294594227dfcfe0f0262a463aa4"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ab0aa1430b0f957ccb1b27d.png",
+      "file": "assets/media/aida-cintron.png",
+      "status": "local-copy",
+      "bytes": 119825,
+      "sha256": "926493b3296a7cdfed8f812c32bb7e1cd82bc4a961ccffcdfbb4217679eb6675"
+    },
+    {
+      "role": "social-image",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/befb03bd-a721-4b0d-916e-5f25a59f8cd8.webp",
+      "file": "assets/meta-image.webp",
+      "status": "local-copy",
+      "bytes": 126046,
+      "sha256": "1c6cc95c88dfa9f6657ee4af3d58aa63e94863bc4d7fca17494b004bfc19f8c8"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
+      "file": "assets/media/ilatek-logo-256.webp",
+      "status": "local-copy",
+      "bytes": 3508,
+      "sha256": "f0467871f9db38df440d6f306ec3f65858712df979a1834e0cdc08ba9f7494ab"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_512/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ab0a9feff484614db6e6ce7.png",
+      "file": "assets/media/6ab0a9feff484614db6e6ce7.png",
+      "status": "local-copy",
+      "bytes": 1227238,
+      "sha256": "9a809dcf130ac71b60968a70c3f7ced1cfe67bafc8476ed73dda81978401b859"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/facebook-dark.svg",
+      "file": "assets/media/facebook-dark.svg",
+      "status": "local-copy",
+      "bytes": 644,
+      "sha256": "d67203dca5e696a2d9bcaf83844988165915d3c1370fd36f2f134c36ddd1b863"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/instagram-dark.svg",
+      "file": "assets/media/instagram-dark.svg",
+      "status": "local-copy",
+      "bytes": 3168,
+      "sha256": "8ef7e9a8436742bfe57825bee517fe582ec04973df68bd8779ffdc11f85e9465"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/linkedin-dark.svg",
+      "file": "assets/media/linkedin-dark.svg",
+      "status": "local-copy",
+      "bytes": 991,
+      "sha256": "fcb0be50b1029bb4a00d11cfe830b96dd3e35db800437843be0d5cd87a1e1c28"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/pinterest-dark.svg",
+      "file": "assets/media/pinterest-dark.svg",
+      "status": "local-copy",
+      "bytes": 1434,
+      "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/tiktok-dark.svg",
+      "file": "assets/media/tiktok-dark.svg",
+      "status": "local-copy",
+      "bytes": 540,
+      "sha256": "e78b0bf421b7fd09098cf116d730fdce901325671567a826aacfdd2a45718283"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/x-dark.svg",
+      "file": "assets/media/x-dark.svg",
+      "status": "local-copy",
+      "bytes": 304,
+      "sha256": "e14af0e3efa09e9f60f9d0e61e9fd22d78d5ea48462b84f915d80c1d40595103"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/youtube-dark.svg",
+      "file": "assets/media/youtube-dark.svg",
+      "status": "local-copy",
+      "bytes": 941,
+      "sha256": "4bebe72147bfd89f46554899dc5228e3436d48bac1ce52da439c14ff7f62d7ba"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_512/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ab0aa1430b0f957ccb1b27d.png",
+      "file": "assets/media/aida-cintron-512.webp",
+      "status": "local-optimized-backup",
+      "bytes": 34722,
+      "sha256": "4b4b0fd6c1ab1c7e7482a70efab1f4ddebae6e3db1fc38bca3e9f57a8887ea14"
+    }
+  ],
+  "language": "en",
+  "canonical": "https://{{custom_values.website_url}}/en/about",
+  "note": "Assets compartidos con la página española; el HTML inglés vive en conocenos/en/landing-pages/about.en.html."
+}

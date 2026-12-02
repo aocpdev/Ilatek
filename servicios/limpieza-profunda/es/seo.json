@@ -4,10 +4,10 @@
   "status": "plantilla-local-delta-system",
   "metaTagTitle": "Limpieza Profunda en {{custom_values.business__county_name}} | Ilatek",
   "metaTagDescription": "Limpieza profunda en {{custom_values.business__county_name}} desde $250: renovación área por área, desengrase de cocina, detalles de baños y bases. Cotizador online y depósito de $50 que se descuenta.",
-  "metaTagImage": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/b04bad86-a8ab-46a5-ac22-11c86f307254.webp",
+  "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-profunda-1200.webp",
   "locationCustomValue": "{{custom_values.business__county_name}}",
   "metaTagImageAlt": "Limpieza Profunda en {{custom_values.business__county_name}} — Ilatek",
   "canonical": "https://{{custom_values.website_url}}/limpieza-profunda",
-  "socialImageFile": "assets/meta-image.webp",
+  "socialImageFile": "assets/social/limpieza-profunda-1200.webp",
   "publication": "No modificada en GHL; verificar el HEAD publicado."
 }

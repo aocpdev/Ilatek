@@ -47,7 +47,7 @@ for (const m of head.matchAll(/<!-- ▼▼ \/([^ ]+) ▼▼ -->([\s\S]*?)<!-- �
   const tags = canonicals(m[2]);
   if (tags.length !== 1) { errors.push(`head techos /${slug}: ${tags.length} canonical`); continue; }
   const href = hrefOf(tags[0]);
-  const expected = slug === 'techos' ? '/home' : `/${slug}`;
+  const expected = `/${slug}`;
   if (!href.includes(expected)) errors.push(`head techos /${slug}: ${href} != ${expected}`);
   if (slug !== 'techos' && /\/home\/?$/.test(href)) errors.push(`head techos /${slug}: canonical a home`);
 }

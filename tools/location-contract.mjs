@@ -7,7 +7,9 @@ export function localizeText(value,{image=false,en=false}={}) {
   let text=String(value||'').trim();
   if(text.includes(COUNTY)) return text.replace(/\s+(?:en|in) Puerto Rico\b/gi,'');
   if(/Puerto Rico/i.test(text)) return text.replace(/Puerto Rico/gi,COUNTY);
-  if(image) return text+(en?' — service in ':' — servicio en ')+COUNTY;
+  // Las imágenes conservan el alt/título redactado: el sufijo de condado
+  // pertenece al copy SEO de la página, no a la descripción de la imagen.
+  if(image) return text;
   const parts=text.split(' | ');
   parts[0]+=' en '+COUNTY;
   return parts.join(' | ');

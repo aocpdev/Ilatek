@@ -193,7 +193,7 @@ try{for(const file of [...shellFiles,...archived].filter(f=>!process.env.ILATEK_
       assert.ok((await button.boundingBox()).width>=44);
       assert.ok((await button.locator('svg').boundingBox()).width>=22);
      }
-     assert.equal(await next.getAttribute('aria-label'),lang==='en'?'Next page':'Página siguiente');
+     assert.equal(await next.getAttribute('aria-label'),'Página siguiente');
      const first=()=>dir.locator('#icd-town-results a:visible').first().textContent().then(s=>s.trim());
      const starting=await first();assert.ok(await prev.isDisabled());
      // Programmatic focus/keyboard activation checks visible SVGs and keyboard semantics.

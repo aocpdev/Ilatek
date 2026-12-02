@@ -2,7 +2,7 @@
 // 1 H1 (hero) · H2 por sección · H3 en tarjetas/FAQ · Cobertura y Reviews verbatim.
 import { pageCss } from './css.mjs';
 import { shots } from './kit.mjs';
-import { coberturaSection, reviewsParts, imgAltTitlePatch } from './parts.mjs';
+import { coberturaSection, reviewsParts, climaSection, imgAltTitlePatch } from './parts.mjs';
 import { bizSchema, faqSchema } from './schema.mjs';
 import { answerModule, hubMoneyModules, moneyModules } from './embeds.mjs';
 import { formatPage } from '../../tools/internal-link-contract.mjs';
@@ -27,7 +27,7 @@ function svg(name) {
 // Cotización del vertical: los CTA de la landing (hero, qué incluye, cierre) llevan
 // a /cotizacion-techos, la ruta de cotización de esta página. Ninguna landing de
 // servicios embebe calendario: el último container es el CTA de cierre de la página.
-const QUOTE_HREF = 'https://{{custom_values.website_url}}/cotizacion-techos';
+const QUOTE_HREF = 'https://ilatekpr.com/cotizacion-techos';
 
 // Landings money del cluster de sellado: /sellado-de-techos (consulta en plural y
 // singular) y el hub /techos, que también compite por "sellado de techo en
@@ -38,22 +38,22 @@ const MONEY_SLUGS = new Set(['sellado-de-techos', 'techos']);
 // fotos del CDN de GHL devuelven 404 para varias tarjetas y el fallback anterior
 // repetia ese 404, dejando tarjetas sin fondo.
 // Pila de fotos de una tarjeta del carrusel: la primera visible y el resto listas
-// para el fundido interno. Solo la primera lleva alt real; las demás son la misma
-// foto en otro momento del fundido, así que van decorativas y marcadas aria-hidden
-// para que el auditor las distinga de un alt olvidado.
+// para el fundido interno. Todas llevan el alt SEO del servicio (ninguna imagen
+// puede quedar con alt vacío); las que no están visibles conservan aria-hidden
+// para que el lector de pantalla no anuncie la misma foto tres veces.
 function shotStack(cfg, list) {
   const alt = cfg.name + ' de Ilatek Techos en {{custom_values.business__county_name}}';
   return list
     .map((shot, i) => {
       const on = i === 0;
       return '<img class="ilt3-shot' + (on ? ' is-on' : '') + '"' + (on ? '' : ' aria-hidden="true"') +
-        ' src="' + shot.webp + '" onerror="this.onerror=null;this.src=\'https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp\'" width="1376" height="768" loading="lazy" decoding="async" alt="' + (on ? alt : '') + '" title="' + cfg.name + ' · Ilatek Techos">';
+        ' src="' + shot.webp + '" onerror="this.onerror=null;this.src=\'https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp\'" width="1376" height="768" loading="lazy" decoding="async" alt="' + alt + '" title="' + cfg.name + ' · Ilatek Techos">';
     })
     .join('');
 }
 
 function img(f, opts) {
-  return `<img src="${f.webp}" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp'" width="${opts.w}" height="${opts.h}" loading="${opts.loading}" decoding="async"${opts.priority ? ' fetchpriority="high"' : ''} alt="${f.alt}" title="${f.title}">`;
+  return `<img src="${f.webp}" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp'" width="${opts.w}" height="${opts.h}" loading="${opts.loading}" decoding="async"${opts.priority ? ' fetchpriority="high"' : ''} alt="${f.alt}" title="${f.title}">`;
 }
 
 export function buildPage(page) {
@@ -94,7 +94,9 @@ export function buildPage(page) {
   parts.push(processSection(page));
   parts.push('    <!-- 6. COBERTURA: sección idéntica al home (78 municipios, verbatim) -->');
   parts.push(cov);
-  parts.push('    <!-- 7. REVIEWS: patrón del home (tabs Google/Selfie, verbatim) -->');
+  parts.push('    <!-- 7. CLIMA: bloque canónico del home, adaptado a techos -->');
+  parts.push(climaSection());
+  parts.push('    <!-- 8. REVIEWS: patrón del home (tabs Google/Selfie, verbatim) -->');
   parts.push(rev.style);
   parts.push(rev.markup);
   parts.push(faqSection(page));

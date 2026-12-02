@@ -1,14 +1,16 @@
 // Compose existing content with shared navigation/footer; never regenerate page copy.
 import fs from 'node:fs';
+import path from 'node:path';
 import { ROOT, structure } from './site-paths.mjs';
 import { formatPage, publicPath } from './internal-link-contract.mjs';
 import { hasServiceHero } from './responsive-contract.mjs';
+import { LANG_PAGES } from './lang-map.mjs';
 
 // EN pages carry the same menu as ES: the toggle and every link resolve from
 // the URL at runtime, so there is nothing per-language to configure.
 function enPages() {
   const out = [];
-  for (const dir of ['home', 'resenas', 'politica-de-privacidad', 'terminos-y-condiciones', 'categorias', 'servicios']) {
+  for (const dir of ['home', 'resenas', 'politica-de-privacidad', 'terminos-y-condiciones', 'conocenos', 'garantia', 'Comunidades', 'categorias', 'servicios']) {
     const base = ROOT + '/' + dir;
     if (!fs.existsSync(base)) continue;
     const walk = d => {
@@ -50,8 +52,14 @@ export function shellPath(file) {
   const parts = file.split('/');
   const i = parts.indexOf('en');
   if (i < 1 || parts[i + 1] !== 'landing-pages') return publicPath(file);
-  if (parts[0] === 'politica-de-privacidad') return '/en/politica';
-  if (parts[0] === 'terminos-y-condiciones') return '/en/terminos';
+  const folder = parts.slice(0, i).join('/');
+  const fileSlug = path.basename(file, '.html').replace(/\.en$/, '');
+  const pair = LANG_PAGES.find((p) => p.folder === folder && p.enSlug === fileSlug)
+    || LANG_PAGES.find((p) => p.folder === folder && p.esSlug === fileSlug);
+  if (pair) return pair.en;
+  // Fallback for a translated file that is not in the map yet: keep the old
+  // folder-derived route so the page still composes, but never invent a public
+  // URL in the sitemap (build-sitemap only announces mapped pages).
   return '/en/' + parts[i - 1];
 }
 const runtimeRE = /<!-- ILATEK:INTERNAL-LINKS:START -->[\s\S]*?<!-- ILATEK:INTERNAL-LINKS:END -->\s*/g;
@@ -68,6 +76,46 @@ const navMarkup = navAt > 0 ? navFragment.slice(navAt) : navFragment;
 const footFragment = fragment('ghl-footer-embed.html');
 const footAt = footFragment.search(/<footer\b[^>]*\bid=["']ilatek-footer["']/i);
 const footMarkup = footAt > 0 ? footFragment.slice(footAt) : footFragment;
+
+// Las páginas EN usan el mismo shell traducido del Home EN. Se lee de la
+// fuente canónica ya construida; si todavía no existe, composeShell conserva
+// el shell actual (no inventa traducciones).
+let enShellCache;
+function enCanonicalShell() {
+  if (enShellCache !== undefined) return enShellCache;
+  const file = path.join(ROOT, 'home/en/landing-pages/home.en.html');
+  if (!fs.existsSync(file)) return (enShellCache = null);
+  const html = fs.readFileSync(file, 'utf8');
+  const navStart = html.search(/<section\b[^>]*\bid=["']ilatek-nav["']/i);
+  if (navStart < 0) return (enShellCache = null);
+  const navTokens = /<section\b|<\/section\s*>/gi;
+  navTokens.lastIndex = navStart;
+  let navDepth = 0, navEnd = -1, navTok;
+  while ((navTok = navTokens.exec(html))) {
+    navDepth += navTok[0].charAt(1) === '/' ? -1 : 1;
+    if (navDepth === 0) { navEnd = navTok.index + navTok[0].length; break; }
+  }
+  if (navEnd < 0) return (enShellCache = null);
+  const navScript = /^\s*<script\b[^>]*>[\s\S]*?<\/script>/i.exec(html.slice(navEnd));
+  const navMarkup = html.slice(navStart, navEnd) + (navScript ? navScript[0] : '');
+  const footStart = html.search(/<footer\b[^>]*\bid=["']ilatek-footer["']/i);
+  if (footStart < 0) return (enShellCache = null);
+  const footEnd = html.indexOf('</footer>', footStart);
+  if (footEnd < 0) return (enShellCache = null);
+  enShellCache = { navMarkup, footMarkup: html.slice(footStart, footEnd + '</footer>'.length) };
+  return enShellCache;
+}
+
+function enNavFor(pagePath) {
+  const shell = enCanonicalShell();
+  if (!shell) return null;
+  const pair = LANG_PAGES.find((p) => p.en === pagePath);
+  if (!pair) return shell.navMarkup;
+  return shell.navMarkup.replace(/<a\b[^>]*\bdata-ilatek-lang-link=["'](es|en)["'][^>]*>/gi, (tag) => {
+    const lang = /\bdata-ilatek-lang-link=["'](es|en)["']/i.exec(tag)[1].toLowerCase();
+    return tag.replace(/\bhref=["'][^"']*["']/i, `href="https://{{custom_values.website_url}}${lang === 'es' ? pair.es : pair.en}"`);
+  });
+}
 
 // Remove one element by tag+id, depth-aware, so an old copy of the shared
 // nav/footer (pages built before the shell had markers) cannot survive.
@@ -127,7 +175,10 @@ export function composeShell(source, pagePath = '/home') {
   if (footMarkup !== footFragment) html = html.split(footFragment.slice(0, footAt)).join('');
   // Service heroes reserve the fixed bar through the shared responsive CSS.
   // Other layouts (legal/reviews/quote) retain their existing flow spacer.
-  const header = block('HEADER', navPrelude + navMarkup +
+  const isEn = pagePath.startsWith('/en/');
+  const navForPage = isEn ? (enNavFor(pagePath) || navMarkup) : navMarkup;
+  const footForPage = isEn ? (enCanonicalShell()?.footMarkup || footMarkup) : footMarkup;
+  const header = block('HEADER', navPrelude + navForPage +
     (hasServiceHero(html)?'':'\n<div data-ilatek-header-space aria-hidden="true" style="height:92px;flex:none"></div>'));
   if (/<body\b[^>]*>/i.test(html)) html=html.replace(/<body\b[^>]*>/i,m=>m+'\n'+header);
   else {
@@ -135,7 +186,7 @@ export function composeShell(source, pagePath = '/home') {
     if(start<0) throw new Error('Page has no content root: '+pagePath);
     html=html.slice(0,start)+header+html.slice(start);
   }
-  const footer=block('FOOTER',footMarkup);
+  const footer=block('FOOTER',footForPage);
   html=/<\/body>/i.test(html) ? html.replace(/<\/body>/i,footer+'</body>') : html.trimEnd()+'\n'+footer;
   return formatPage(html,pagePath);
 }

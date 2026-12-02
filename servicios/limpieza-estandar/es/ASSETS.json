@@ -16,13 +16,21 @@
   ],
   "socialImage": {
     "role": "social-image",
-    "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/30b96aa6-d966-402d-8220-addedda56fca.webp",
-    "file": "assets/meta-image.webp",
+    "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-estandar-1200.webp",
+    "file": "assets/social/limpieza-estandar-1200.webp",
     "status": "local-copy",
-    "bytes": 85834,
-    "sha256": "d2ec29dead254ffc94eb7a67efa81097e922659a20a12dc3c736762bed0aa6ac"
+    "bytes": 86252,
+    "sha256": "c93dbe972490140e1e1097ed6b1a64cb66ec36c2585d9a83f3f16b0dd0a48a26"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-estandar-1200.webp",
+      "file": "assets/social/limpieza-estandar-1200.webp",
+      "status": "local-copy",
+      "bytes": 86252,
+      "sha256": "c93dbe972490140e1e1097ed6b1a64cb66ec36c2585d9a83f3f16b0dd0a48a26"
+    },
     {
       "role": "social-image",
       "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/30b96aa6-d966-402d-8220-addedda56fca.webp",

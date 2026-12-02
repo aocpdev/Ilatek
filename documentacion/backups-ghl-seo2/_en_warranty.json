@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:19:14.363Z",
+ "pageId": "rg2VXRb5ZmRR8967wK2r",
+ "title": "Service Warranty in {{custom_values.county_name_and_state}} | Ilatek Property Solution",
+ "desc": "Ilatek written service warranty in {{custom_values.county_name_and_state}}: what it covers, its conditions and how to request support for roof or cleaning work.",
+ "before": {
+  "title": "Service Warranty in {{custom_values.business__county_name}} | Ilatek",
+  "desc": "Ilatek written service warranty: what it covers, its conditions and how to request support for roof or cleaning work."
+ },
+ "applied": true,
+ "status": "ok"
+}

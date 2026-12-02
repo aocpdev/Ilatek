@@ -1,0 +1,903 @@
+{
+ "slug": "vega-baja",
+ "municipio": "Vega Baja",
+ "locationId": "BLxxBdgSzs6OIGm19J5S",
+ "paginas": {
+  "Y9aoq6NeOJojZxYvQeK9": {
+   "estado": "ok",
+   "ruta": "/sellado-acrilico",
+   "canonAntes": "https://ilatekpr.com/sellado-acrilico",
+   "canon": "https://vega-baja.ilatekpr.com/sellado-acrilico"
+  },
+  "5C18lQdDZILxVfe5sjnG": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-717950-474176-367840",
+   "canonAntes": "https://ilatekpr.com/error-ilatek-404",
+   "canon": "https://vega-baja.ilatekpr.com/error-ilatek-404"
+  },
+  "2gqFpcHfe6w1vc0kviWy": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos",
+   "canonAntes": "https://ilatekpr.com/instalacion-y-reemplazo-de-techos",
+   "canon": "https://vega-baja.ilatekpr.com/instalacion-y-reemplazo-de-techos"
+  },
+  "RsuHrFBhw2o2Hz3iU0sI": {
+   "estado": "ok",
+   "ruta": "/inspeccion-de-techos-166235",
+   "canonAntes": "https://ilatekpr.com/inspeccion-de-techos",
+   "canon": "https://vega-baja.ilatekpr.com/inspeccion-de-techos"
+  },
+  "S68qCAEDQer6zvyH0jY2": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-660721",
+   "canonAntes": "https://ilatekpr.com/servicios-techos",
+   "canon": "https://vega-baja.ilatekpr.com/servicios-techos"
+  },
+  "0EKECNbYU8uQq3r8WqPs": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068",
+   "canonAntes": "https://ilatekpr.com/limpieza-industrial",
+   "canon": "https://vega-baja.ilatekpr.com/limpieza-industrial"
+  },
+  "vY2Snlrxo2GZnshUXM7T": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327",
+   "canonAntes": "https://ilatekpr.com/sellado-de-techos-comercial",
+   "canon": "https://vega-baja.ilatekpr.com/sellado-de-techos-comercial"
+  },
+  "dJaBrMMsnfQ4SwepvBhU": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-425218",
+   "canonAntes": "https://ilatekpr.com/canaletas-y-bajantes",
+   "canon": "https://vega-baja.ilatekpr.com/canaletas-y-bajantes"
+  },
+  "amQa0uP7D4okCnAmvXkh": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134",
+   "canonAntes": "https://ilatekpr.com/limpieza-de-mudanza",
+   "canon": "https://vega-baja.ilatekpr.com/limpieza-de-mudanza"
+  },
+  "LJpH8vvjD1a4SCqmvD7T": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604",
+   "canonAntes": "https://ilatekpr.com/reparacion-post-huracan",
+   "canon": "https://vega-baja.ilatekpr.com/reparacion-post-huracan"
+  },
+  "TJQRl8jbgDj6q2MYYQb7": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-909851-596296",
+   "canonAntes": "https://ilatekpr.com/cotizacion-techos",
+   "canon": "https://vega-baja.ilatekpr.com/cotizacion-techos"
+  },
+  "4zv6LYSHJwxyFuIDhynb": {
+   "estado": "ok",
+   "ruta": "/recubrimiento-elastomerico-",
+   "canonAntes": "https://ilatekpr.com/recubrimiento-elastomerico",
+   "canon": "https://vega-baja.ilatekpr.com/recubrimiento-elastomerico"
+  },
+  "SkNu4PWDScz0eqEJXqbc": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-764016",
+   "canonAntes": "https://ilatekpr.com/terminos-y-condiciones",
+   "canon": "https://vega-baja.ilatekpr.com/terminos-y-condiciones"
+  },
+  "WevYDAYp2NOESpCXEHNB": {
+   "estado": "ok",
+   "ruta": "/garantia",
+   "canonAntes": "https://ilatekpr.com/garantia",
+   "canon": "https://vega-baja.ilatekpr.com/garantia"
+  },
+  "eNNbhPfbR1poFGFnBP0k": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-717950-474176",
+   "canonAntes": "https://ilatekpr.com/reclutamiento-empleo-techos",
+   "canon": "https://vega-baja.ilatekpr.com/reclutamiento-empleo-techos"
+  },
+  "5BHCOogdShg4wcqaVL1O": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177",
+   "canonAntes": "https://ilatekpr.com/ventanas",
+   "canon": "https://vega-baja.ilatekpr.com/ventanas"
+  },
+  "j19kiLFn33WjbspHy9ee": {
+   "estado": "ok",
+   "ruta": "/gracias-por-agendar",
+   "canonAntes": "https://ilatekpr.com/gracias-por-agendar",
+   "canon": "https://vega-baja.ilatekpr.com/gracias-por-agendar"
+  },
+  "JMxV5e1FyfrlLV1d1e13": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056",
+   "canonAntes": "https://ilatekpr.com/sellado-de-techos-industrial",
+   "canon": "https://vega-baja.ilatekpr.com/sellado-de-techos-industrial"
+  },
+  "XQQ6t0j930iU3zxIzBHo": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073",
+   "canonAntes": "https://ilatekpr.com/sellado-de-techos-residencial",
+   "canon": "https://vega-baja.ilatekpr.com/sellado-de-techos-residencial"
+  },
+  "SUNxknW8sDfJlEAEmHhv": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726-514031-519732-862879",
+   "canonAntes": "https://ilatekpr.com/techos-por-segmento",
+   "canon": "https://vega-baja.ilatekpr.com/techos-por-segmento"
+  },
+  "BqNZoc6JDu3XVxzX6sAD": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274",
+   "canonAntes": "https://ilatekpr.com/",
+   "canon": "https://vega-baja.ilatekpr.com/"
+  },
+  "IdR9SjEN6hkytWD3SNbH": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360",
+   "canonAntes": "https://ilatekpr.com/limpieza-profunda",
+   "canon": "https://vega-baja.ilatekpr.com/limpieza-profunda"
+  },
+  "8BlHIOFy7ZMt6YGpbXUr": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726-514031-519732-862879-613863",
+   "canonAntes": "https://ilatekpr.com/tragaluces",
+   "canon": "https://vega-baja.ilatekpr.com/tragaluces"
+  },
+  "piVkKee6FIsXSwBZgfv0": {
+   "estado": "ok",
+   "ruta": "/limpieza",
+   "canonAntes": "https://ilatekpr.com/limpieza",
+   "canon": "https://vega-baja.ilatekpr.com/limpieza"
+  },
+  "M4HvUSoAuO8Qb1VGknHv": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726",
+   "canonAntes": "https://ilatekpr.com/techos-de-teja",
+   "canon": "https://vega-baja.ilatekpr.com/techos-de-teja"
+  },
+  "bYzPwHTyYWorx8SChWFJ": {
+   "estado": "ok",
+   "ruta": "/membrana-asfaltica-849756",
+   "canonAntes": "https://ilatekpr.com/membrana-asfaltica",
+   "canon": "https://vega-baja.ilatekpr.com/membrana-asfaltica"
+  },
+  "1IbqAZnUcoteSUKmo9Nc": {
+   "estado": "ok",
+   "ruta": "/inspeccion-y-mantenimiento-de-techos",
+   "canonAntes": "https://ilatekpr.com/inspeccion-y-mantenimiento-de-techos",
+   "canon": "https://vega-baja.ilatekpr.com/inspeccion-y-mantenimiento-de-techos"
+  },
+  "S5G6xD3hh66ffhYm4PSj": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-968530",
+   "canonAntes": "https://ilatekpr.com/lavado-a-presion-techos",
+   "canon": "https://vega-baja.ilatekpr.com/lavado-a-presion-techos"
+  },
+  "f9y7AAf3JQg7jm8G1wq1": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-909851",
+   "canonAntes": "https://ilatekpr.com",
+   "canon": "https://vega-baja.ilatekpr.com/"
+  },
+  "y2noKB5fkA5TgWDSAF1Z": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177-376384",
+   "canonAntes": "https://ilatekpr.com/lavado-a-presion",
+   "canon": "https://vega-baja.ilatekpr.com/lavado-a-presion"
+  },
+  "qJGlkO9QTU4FjJQV8TDm": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084",
+   "canonAntes": "https://ilatekpr.com/sellado-de-techos",
+   "canon": "https://vega-baja.ilatekpr.com/sellado-de-techos"
+  },
+  "RUlQihLNCZnaDmrOZhV8": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-425218-461235",
+   "canonAntes": "https://ilatekpr.com/empozamiento-de-techos",
+   "canon": "https://vega-baja.ilatekpr.com/empozamiento-de-techos"
+  },
+  "bHHq7o8NCVqnqBkJhiYf": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177-376384-361097-796287",
+   "canonAntes": "https://ilatekpr.com/electrodomesticos",
+   "canon": "https://vega-baja.ilatekpr.com/electrodomesticos"
+  },
+  "UBBobUlQXwGLp74OtCfb": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575",
+   "canonAntes": "https://ilatekpr.com/post-construccion",
+   "canon": "https://vega-baja.ilatekpr.com/post-construccion"
+  },
+  "J8INqwygq8wD2pQUAJZV": {
+   "estado": "ok",
+   "ruta": "/sellado-de-poliuretano-293863",
+   "canonAntes": "https://ilatekpr.com/sellado-de-poliuretano",
+   "canon": "https://vega-baja.ilatekpr.com/sellado-de-poliuretano"
+  },
+  "u7bjx683Rs8loOGnfvqN": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453",
+   "canonAntes": "https://ilatekpr.com/reparacion-de-techos",
+   "canon": "https://vega-baja.ilatekpr.com/reparacion-de-techos"
+  },
+  "vusIarNYs1ZzkPAUzzDd": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726-514031",
+   "canonAntes": "https://ilatekpr.com/techos-de-zinc",
+   "canon": "https://vega-baja.ilatekpr.com/techos-de-zinc"
+  },
+  "ldanfV100xPbXgrvvcTH": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887",
+   "canonAntes": "https://ilatekpr.com/sellado-de-silicona",
+   "canon": "https://vega-baja.ilatekpr.com/sellado-de-silicona"
+  },
+  "zZZ6l9Ip0LpL1jf8tthP": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482",
+   "canonAntes": "https://ilatekpr.com/limpieza-residencial",
+   "canon": "https://vega-baja.ilatekpr.com/limpieza-residencial"
+  },
+  "AqcChVDOW8XD7iXxzual": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435",
+   "canonAntes": "https://ilatekpr.com/airbnb-turnover",
+   "canon": "https://vega-baja.ilatekpr.com/airbnb-turnover"
+  },
+  "EofXhEheu2IkKbMBHoZz": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221",
+   "canonAntes": "https://ilatekpr.com/techos-de-madera",
+   "canon": "https://vega-baja.ilatekpr.com/techos-de-madera"
+  },
+  "hF1gckL6CZzt2izJfETJ": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469",
+   "canonAntes": "https://ilatekpr.com/reparacion-de-filtraciones",
+   "canon": "https://vega-baja.ilatekpr.com/reparacion-de-filtraciones"
+  },
+  "Slpn6GcZErpmJvDTtdtb": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-764016-860159-970854",
+   "canonAntes": "https://ilatekpr.com/contactanos",
+   "canon": "https://vega-baja.ilatekpr.com/contactanos"
+  },
+  "e4ojBMdnFrc2wrK3SZpo": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-717950-953341",
+   "canonAntes": "https://ilatekpr.com/reclutamiento-empleo-gracias-por-aplicar",
+   "canon": "https://vega-baja.ilatekpr.com/reclutamiento-empleo-gracias-por-aplicar"
+  },
+  "bqkUCFr1cu1hHkpnWCtC": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177-376384-361097",
+   "canonAntes": "https://ilatekpr.com/alfombras",
+   "canon": "https://vega-baja.ilatekpr.com/alfombras"
+  },
+  "3XazmURt8oEOcIA9HwWO": {
+   "estado": "ok",
+   "ruta": "/reparacion-de-goteras",
+   "canonAntes": "https://ilatekpr.com/reparacion-de-goteras",
+   "canon": "https://vega-baja.ilatekpr.com/reparacion-de-goteras"
+  },
+  "h44ysMWVPCEX0YlfE7Yk": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494",
+   "canonAntes": "https://ilatekpr.com/techos-de-concreto",
+   "canon": "https://vega-baja.ilatekpr.com/techos-de-concreto"
+  },
+  "D6oLY1sEBp19WuZdd5mr": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541",
+   "canonAntes": "https://ilatekpr.com/limpieza-comercial",
+   "canon": "https://vega-baja.ilatekpr.com/limpieza-comercial"
+  },
+  "0WP9wtClAzY9YiGrc3DT": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320",
+   "canonAntes": "https://ilatekpr.com/servicios",
+   "canon": "https://vega-baja.ilatekpr.com/servicios"
+  },
+  "flf438ph7NakRM2lyUqw": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726-514031-519732",
+   "canonAntes": "https://ilatekpr.com/techos-planos",
+   "canon": "https://vega-baja.ilatekpr.com/techos-planos"
+  },
+  "Map6M6lxAJGCwTUz2cFk": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944",
+   "canonAntes": "https://ilatekpr.com/techos-de-asfalto",
+   "canon": "https://vega-baja.ilatekpr.com/techos-de-asfalto"
+  },
+  "kdPcO2a6ziVwpmuao73g": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-425218-461235-851822",
+   "canonAntes": "https://ilatekpr.com/impermeabilizacion-de-techos",
+   "canon": "https://vega-baja.ilatekpr.com/impermeabilizacion-de-techos"
+  },
+  "Jm6WEwaxPTupuDhDRWqT": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177-376384-361097-796287-698597",
+   "canonAntes": "https://ilatekpr.com/organizacion",
+   "canon": "https://vega-baja.ilatekpr.com/organizacion"
+  },
+  "Uslfep8OsVITlySEXA8T": {
+   "estado": "ok",
+   "ruta": "/limpieza-de-techos-y-canaletas-371600",
+   "canonAntes": "https://ilatekpr.com/limpieza-de-techos-y-canaletas",
+   "canon": "https://vega-baja.ilatekpr.com/limpieza-de-techos-y-canaletas"
+  },
+  "S7CrJ1f9rSllB1lBboEU": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849",
+   "canonAntes": "https://ilatekpr.com/limpieza-estandar",
+   "canon": "https://vega-baja.ilatekpr.com/limpieza-estandar"
+  },
+  "NPUkKxuwLKkyqrZtqBRn": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035",
+   "canonAntes": "https://ilatekpr.com/mantenimiento-de-techos",
+   "canon": "https://vega-baja.ilatekpr.com/mantenimiento-de-techos"
+  },
+  "uKeQCpNa4ew7XChFWM0v": {
+   "estado": "ok",
+   "ruta": "/resenas",
+   "canonAntes": "https://ilatekpr.com/resenas",
+   "canon": "https://vega-baja.ilatekpr.com/resenas"
+  },
+  "KCpxDzsSoPyfkwMUT0u0": {
+   "estado": "ok",
+   "ruta": "/reparacion-de-grietas-techos",
+   "canonAntes": "https://ilatekpr.com/reparacion-de-grietas-techos",
+   "canon": "https://vega-baja.ilatekpr.com/reparacion-de-grietas-techos"
+  },
+  "dwlBg5SCb5vyd0QRWnlL": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-764016-860159",
+   "canonAntes": "https://ilatekpr.com/politica-de-privacidad",
+   "canon": "https://vega-baja.ilatekpr.com/politica-de-privacidad"
+  },
+  "G2WruxEKJn0qJw3kBZEu": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-717950",
+   "canonAntes": "https://ilatekpr.com/reclutamiento-empleo",
+   "canon": "https://vega-baja.ilatekpr.com/reclutamiento-empleo"
+  },
+  "BMbVUYQrXZDW29md3jsC": {
+   "estado": "ok",
+   "ruta": "/en/resenas",
+   "canonAntes": "https://ilatekpr.com/en/reviews",
+   "canon": "https://vega-baja.ilatekpr.com/en/reviews"
+  },
+  "SnUMAQ0iZce9gcrtAjpG": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-304390",
+   "canonAntes": "https://ilatekpr.com/en/home",
+   "canon": "https://vega-baja.ilatekpr.com/en/home"
+  },
+  "seRMO1oTujKqkbhOwaRZ": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cuanto-dura-el-sellado-de-un-techo-page"
+  },
+  "NNgWcqN4JzMOZmzhEQhK": {
+   "estado": "ok",
+   "ruta": "/en/instalacion-y-reemplazo-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-installation-and-replacement",
+   "canon": "https://vega-baja.ilatekpr.com/en/roof-installation-and-replacement"
+  },
+  "Kq3El0XOavUCq9cvKC0P": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/comunidades-y-servicios-page"
+  },
+  "IygXeAeOmg9sFSFGZOr1": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-marin-membrana-page"
+  },
+  "zK8toBcuHS8TTTQGpEtS": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-madera",
+   "canonAntes": "https://ilatekpr.com/en/wood-roofs",
+   "canon": "https://vega-baja.ilatekpr.com/en/wood-roofs"
+  },
+  "M9kuiYaVW3NSKObyuZAO": {
+   "estado": "ok",
+   "ruta": "/en/reclutamiento-empleo",
+   "canonAntes": "https://ilatekpr.com/en/reclutamiento-empleo",
+   "canon": "https://vega-baja.ilatekpr.com/en/reclutamiento-empleo"
+  },
+  "9sLiaFMQ6ybCYBvT37Ya": {
+   "estado": "ok",
+   "ruta": "/en/inspeccion-y-mantenimiento-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-inspection-and-maintenance",
+   "canon": "https://vega-baja.ilatekpr.com/en/roof-inspection-and-maintenance"
+  },
+  "6Ssb4sGXbTbHd9uDC2LO": {
+   "estado": "ok",
+   "ruta": "/en/impermeabilizacion-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-waterproofing",
+   "canon": "https://vega-baja.ilatekpr.com/en/roof-waterproofing"
+  },
+  "SmwNpWkt4hNK7O6xXXsm": {
+   "estado": "sin-canonical",
+   "ruta": "/admin-page"
+  },
+  "EKSREV88yYB39t56nOh7": {
+   "estado": "ok",
+   "ruta": "/en/ventanas",
+   "canonAntes": "https://ilatekpr.com/en/window-cleaning",
+   "canon": "https://vega-baja.ilatekpr.com/en/window-cleaning"
+  },
+  "9KosPu8TZlHrz644BXOf": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-asfalto",
+   "canonAntes": "https://ilatekpr.com/en/asphalt-shingle-roofs",
+   "canon": "https://vega-baja.ilatekpr.com/en/asphalt-shingle-roofs"
+  },
+  "XQAixUibWmeJuXC68TP2": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-danosa-page"
+  },
+  "wdafXRZDWzaPX24Xi8E9": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-de-filtraciones",
+   "canonAntes": "https://ilatekpr.com/en/seepage-repair",
+   "canon": "https://vega-baja.ilatekpr.com/en/seepage-repair"
+  },
+  "QLJ6awLwf070T2j2n23l": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-profunda",
+   "canonAntes": "https://ilatekpr.com/en/deep-cleaning",
+   "canon": "https://vega-baja.ilatekpr.com/en/deep-cleaning"
+  },
+  "yCYZ9Ofy5d53pRiBSm0b": {
+   "estado": "ok",
+   "ruta": "/en/tragaluces",
+   "canonAntes": "https://ilatekpr.com/en/skylights",
+   "canon": "https://vega-baja.ilatekpr.com/en/skylights"
+  },
+  "hR4UkYhvVLPdQnGwfCQ9": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-teja",
+   "canonAntes": "https://ilatekpr.com/en/tile-roofs",
+   "canon": "https://vega-baja.ilatekpr.com/en/tile-roofs"
+  },
+  "oSz6pH2eBizhVyfN2dqn": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/como-elegir-contratista-de-sellado-en-puerto-rico-page"
+  },
+  "s8yhmwl5vrwIqMdRbPx0": {
+   "estado": "ok",
+   "ruta": "/en/post-construccion",
+   "canonAntes": "https://ilatekpr.com/en/post-construction-cleaning",
+   "canon": "https://vega-baja.ilatekpr.com/en/post-construction-cleaning"
+  },
+  "ChvoMluRbOPhw1zr4TV7": {
+   "estado": "ok",
+   "ruta": "/en/pintura-residencial-page",
+   "canonAntes": "https://ilatekpr.com/en/residential-painting",
+   "canon": "https://vega-baja.ilatekpr.com/en/residential-painting"
+  },
+  "w4KWcywJQmZdNboLxmue": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintronator-vs-duroseal-page"
+  },
+  "tkd7F6GdrvGWACWUylhZ": {
+   "estado": "ok",
+   "ruta": "/en/canaletas-y-bajantes",
+   "canonAntes": "https://ilatekpr.com/en/gutters-and-downspouts",
+   "canon": "https://vega-baja.ilatekpr.com/en/gutters-and-downspouts"
+  },
+  "qdj1Dek9ja4XC5ZIG24H": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/comunidades-ilatekpr-como-funciona-page"
+  },
+  "opK4naEyRQXDAjJhhZ37": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-post-huracan",
+   "canonAntes": "https://ilatekpr.com/en/post-hurricane-roof-repair",
+   "canon": "https://vega-baja.ilatekpr.com/en/post-hurricane-roof-repair"
+  },
+  "clEtGY2ZmXrwgdfcxPnH": {
+   "estado": "sin-canonical",
+   "ruta": "/garantia-6162-page"
+  },
+  "gHfu6V8sg4inRb87ZYAr": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-concreto",
+   "canonAntes": "https://ilatekpr.com/en/concrete-roofs",
+   "canon": "https://vega-baja.ilatekpr.com/en/concrete-roofs"
+  },
+  "9ftXOF2nmgMvqIL6UbZf": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-techos-comercial",
+   "canonAntes": "https://ilatekpr.com/en/commercial-roof-sealing",
+   "canon": "https://vega-baja.ilatekpr.com/en/commercial-roof-sealing"
+  },
+  "I04wQBUGWVxzMEedMHmL": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-techos-industrial",
+   "canonAntes": "https://ilatekpr.com/en/industrial-roof-sealing",
+   "canon": "https://vega-baja.ilatekpr.com/en/industrial-roof-sealing"
+  },
+  "MwB5mUVodikHkG5Mf3Od": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-909851-596296-506805",
+   "canonAntes": "https://ilatekpr.com",
+   "canon": "https://vega-baja.ilatekpr.com/"
+  },
+  "Y8I7JOpBVbbjQtOR9ibZ": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-134276-217799",
+   "canonAntes": "https://ilatekpr.com",
+   "canon": "https://vega-baja.ilatekpr.com/"
+  },
+  "NsqIDP07UFTTuJRa6Tud": {
+   "estado": "ok",
+   "ruta": "/en/cotizacion-techos",
+   "canonAntes": "https://ilatekpr.com/en/cotizacion-techos",
+   "canon": "https://vega-baja.ilatekpr.com/en/cotizacion-techos"
+  },
+  "cHtkCVhIIP4o9OMcna7x": {
+   "estado": "ok",
+   "ruta": "/terminos-page",
+   "canonAntes": "https://ilatekpr.com/terminos",
+   "canon": "https://vega-baja.ilatekpr.com/terminos"
+  },
+  "2eGyPDXdPidXz9dMxzf3": {
+   "estado": "ok",
+   "ruta": "/en/terminos",
+   "canonAntes": "https://ilatekpr.com/en/terms-and-conditions",
+   "canon": "https://vega-baja.ilatekpr.com/en/terms-and-conditions"
+  },
+  "o5TTAN6L7fhE8hwJ3zti": {
+   "estado": "ok",
+   "ruta": "/en/techos-planos",
+   "canonAntes": "https://ilatekpr.com/en/flat-roofs",
+   "canon": "https://vega-baja.ilatekpr.com/en/flat-roofs"
+  },
+  "LBf94GRCEv0uvFVfZ7cd": {
+   "estado": "ok",
+   "ruta": "/en/communities-page",
+   "canonAntes": "https://ilatekpr.com/en/communities",
+   "canon": "https://vega-baja.ilatekpr.com/en/communities"
+  },
+  "9JLZDXCAS6vCfVFPHb3P": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cuanto-cuesta-sellar-un-techo-en-puerto-rico-page"
+  },
+  "4yoffEnf5GklfCvzWPsz": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintron-vs-lanco-page"
+  },
+  "TNI5iUkuHG3843PokefJ": {
+   "estado": "ok",
+   "ruta": "/en/airbnb-turnover-page",
+   "canonAntes": "https://ilatekpr.com/en/airbnb-turnover",
+   "canon": "https://vega-baja.ilatekpr.com/en/airbnb-turnover"
+  },
+  "f2c2wVZ76zRjzM2aHcoT": {
+   "estado": "ok",
+   "ruta": "/en/cotizacion",
+   "canonAntes": "https://ilatekpr.com/en/cotizacion",
+   "canon": "https://vega-baja.ilatekpr.com/en/cotizacion"
+  },
+  "yfzh8BnR1vpplu3dqcUO": {
+   "estado": "ok",
+   "ruta": "/en/techos",
+   "canonAntes": "https://ilatekpr.com/en/roofing",
+   "canon": "https://vega-baja.ilatekpr.com/en/roofing"
+  },
+  "r9WLu1zT7pErZnXHmmrY": {
+   "estado": "ok",
+   "ruta": "/en/conocenos-page",
+   "canonAntes": "https://ilatekpr.com/en/about",
+   "canon": "https://vega-baja.ilatekpr.com/en/about"
+  },
+  "BFTRH4qJNGVtXFuBQCQz": {
+   "estado": "ok",
+   "ruta": "/en/politica",
+   "canonAntes": "https://ilatekpr.com/en/privacy-policy",
+   "canon": "https://vega-baja.ilatekpr.com/en/privacy-policy"
+  },
+  "56LsntJ2by9KebgntgFU": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-comercial",
+   "canonAntes": "https://ilatekpr.com/en/commercial-cleaning",
+   "canon": "https://vega-baja.ilatekpr.com/en/commercial-cleaning"
+  },
+  "lbdAUEQ8SmNRMLf1vTDu": {
+   "estado": "ok",
+   "ruta": "/blog/comparativas-page",
+   "canonAntes": "https://ilatekpr.com/blog/comparativas",
+   "canon": "https://vega-baja.ilatekpr.com/blog/comparativas"
+  },
+  "GGrSmaBw24SspHlMxewe": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/acrilico-elastomerico-vs-sistema-multicapa-page"
+  },
+  "pQn0vm8XSMRlkmM3tvSh": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-techos-residencial",
+   "canonAntes": "https://ilatekpr.com/en/residential-roof-sealing",
+   "canon": "https://vega-baja.ilatekpr.com/en/residential-roof-sealing"
+  },
+  "stqYhrVSC6wdAFbV8n3d": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-de-mudanza",
+   "canonAntes": "https://ilatekpr.com/en/move-in-move-out-cleaning",
+   "canon": "https://vega-baja.ilatekpr.com/en/move-in-move-out-cleaning"
+  },
+  "haRYdv7m8dO0v8LzZwj0": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-silicona-page",
+   "canonAntes": "https://ilatekpr.com/en/silicone-sealing",
+   "canon": "https://vega-baja.ilatekpr.com/en/silicone-sealing"
+  },
+  "Z46Sr0slBgBiWrk42RhH": {
+   "estado": "ok",
+   "ruta": "/en/alfombras-page",
+   "canonAntes": "https://ilatekpr.com/en/carpet-cleaning",
+   "canon": "https://vega-baja.ilatekpr.com/en/carpet-cleaning"
+  },
+  "HW9gzw9zE0fSDJKyVM0o": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-estandar",
+   "canonAntes": "https://ilatekpr.com/en/standard-cleaning",
+   "canon": "https://vega-baja.ilatekpr.com/en/standard-cleaning"
+  },
+  "VIM12H89WuNHlnbSGgj3": {
+   "estado": "ok",
+   "ruta": "/en/blog",
+   "canonAntes": "https://ilatekpr.com/en/blog",
+   "canon": "https://vega-baja.ilatekpr.com/en/blog"
+  },
+  "4CErCfhEs8wp4w0Io58N": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-soprema-page"
+  },
+  "g1mDL9rxdhQNrzcFZmu8": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cuanto-cuesta-sellar-un-techo-de-1200-pies-page"
+  },
+  "IhEacb6nmCX9fvqqXpvZ": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/acrilico-elastomerico-vs-tpo-pvc-page"
+  },
+  "zR6k0KfEfPlCSYJHjw11": {
+   "estado": "ok",
+   "ruta": "/en/organizacion",
+   "canonAntes": "https://ilatekpr.com/en/home-organization",
+   "canon": "https://vega-baja.ilatekpr.com/en/home-organization"
+  },
+  "Rt97eiF9NzoChIO5Ybvo": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintron-vs-danosa-page"
+  },
+  "eI3rqtRcZegvXiA83iCk": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-de-grietas-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-crack-repair",
+   "canon": "https://vega-baja.ilatekpr.com/en/roof-crack-repair"
+  },
+  "q2I6mI2JzZOcHtFyAxW1": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-zinc",
+   "canonAntes": "https://ilatekpr.com/en/zinc-roofs",
+   "canon": "https://vega-baja.ilatekpr.com/en/zinc-roofs"
+  },
+  "RtYSIsctNhg4z2uodY0F": {
+   "estado": "ok",
+   "ruta": "/en/lavado-a-presion",
+   "canonAntes": "https://ilatekpr.com/en/pressure-washing",
+   "canon": "https://vega-baja.ilatekpr.com/en/pressure-washing"
+  },
+  "BOcYROg4Nh1oPj97qEpF": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/acrilico-elastomerico-vs-membrana-liquida-page"
+  },
+  "ajjxodcTKBVoNUi80zwo": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-lanco-page"
+  },
+  "bT0fFoyXnR4vDLdDCaSg": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintron-vs-marin-membrana-page"
+  },
+  "LkL0wShclmAXfVJYMIq6": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-residencial",
+   "canonAntes": "https://ilatekpr.com/en/residential-cleaning",
+   "canon": "https://vega-baja.ilatekpr.com/en/residential-cleaning"
+  },
+  "v8YqBgC9UmrkeouzO5VW": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-758379",
+   "canonAntes": "https://ilatekpr.com/conocenos",
+   "canon": "https://vega-baja.ilatekpr.com/conocenos"
+  },
+  "8qRA3ZjfbMDFNAZycxNg": {
+   "estado": "ok",
+   "ruta": "/en/reclutamiento-empleo-techos",
+   "canonAntes": "https://ilatekpr.com/en/reclutamiento-empleo-techos",
+   "canon": "https://vega-baja.ilatekpr.com/en/reclutamiento-empleo-techos"
+  },
+  "t2BvgSipr8QunEaQCj4h": {
+   "estado": "ok",
+   "ruta": "/en/sellado-acrilico",
+   "canonAntes": "https://ilatekpr.com/en/acrylic-sealing",
+   "canon": "https://vega-baja.ilatekpr.com/en/acrylic-sealing"
+  },
+  "suu8caTJnjCI2UPgaBOV": {
+   "estado": "ok",
+   "ruta": "/comunidades-page",
+   "canonAntes": "https://ilatekpr.com/comunidades",
+   "canon": "https://vega-baja.ilatekpr.com/comunidades"
+  },
+  "lheHhWUBLbGfdJKtGs3c": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-cintron-page"
+  },
+  "KJyzS3FK6tzvYC6T8cgZ": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-windmar-page"
+  },
+  "GzaOBkMP81d3YdqiML0k": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/preguntas-frecuentes-page"
+  },
+  "UfIExgzoWEXWGYOw6BjW": {
+   "estado": "ok",
+   "ruta": "/en/techos-por-segmento",
+   "canonAntes": "https://ilatekpr.com/en/roofing-by-property-type",
+   "canon": "https://vega-baja.ilatekpr.com/en/roofing-by-property-type"
+  },
+  "ZjrdOMAwKKRwZTgEorzN": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-de-techos-y-canaletas",
+   "canonAntes": "https://ilatekpr.com/en/roof-and-gutter-cleaning",
+   "canon": "https://vega-baja.ilatekpr.com/en/roof-and-gutter-cleaning"
+  },
+  "JbUsuYAIxQQgGLVqq69z": {
+   "estado": "ok",
+   "ruta": "/gracias-por-agendar-365020",
+   "canonAntes": "https://ilatekpr.com/team-form",
+   "canon": "https://vega-baja.ilatekpr.com/team-form"
+  },
+  "oD5JBB409ZKjprnGQ8uw": {
+   "estado": "ok",
+   "ruta": "/techos-page",
+   "canonAntes": "https://ilatekpr.com/techos",
+   "canon": "https://vega-baja.ilatekpr.com/techos"
+  },
+  "xUZHfz1RAB3ESuvK8AMX": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintron-vs-windmar-page"
+  },
+  "Pi3x3xUfDMs8KzQ1IkFU": {
+   "estado": "ok",
+   "ruta": "/en/servicios-techos",
+   "canonAntes": "https://ilatekpr.com/en/roofing-services",
+   "canon": "https://vega-baja.ilatekpr.com/en/roofing-services"
+  },
+  "dXM4zYybisPwKenozZi0": {
+   "estado": "ok",
+   "ruta": "/en/garantia",
+   "canonAntes": "https://ilatekpr.com/en/warranty",
+   "canon": "https://vega-baja.ilatekpr.com/en/warranty"
+  },
+  "lLP1LRsnFsJHQRNtLqg8": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/acrilico-elastomerico-vs-membrana-asfaltica-page"
+  },
+  "HZQApfZbzBR0vgEe71eu": {
+   "estado": "ok",
+   "ruta": "/en/mantenimiento-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-maintenance",
+   "canon": "https://vega-baja.ilatekpr.com/en/roof-maintenance"
+  },
+  "wU6wpn93EK3LtSf2G4N8": {
+   "estado": "ok",
+   "ruta": "/en/inspeccion-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-inspection",
+   "canon": "https://vega-baja.ilatekpr.com/en/roof-inspection"
+  },
+  "Ksk7A9z5XtPB1am2blJk": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-industrial",
+   "canonAntes": "https://ilatekpr.com/en/industrial-cleaning",
+   "canon": "https://vega-baja.ilatekpr.com/en/industrial-cleaning"
+  },
+  "mKV0uu2qjNOa010QA9DC": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-repair",
+   "canon": "https://vega-baja.ilatekpr.com/en/roof-repair"
+  },
+  "3FVwONkITusTN3cCo7aN": {
+   "estado": "ok",
+   "ruta": "/en/lavado-a-presion-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-pressure-washing",
+   "canon": "https://vega-baja.ilatekpr.com/en/roof-pressure-washing"
+  },
+  "m7iJlGH86ZdTfmgQUN1B": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-541166",
+   "canonAntes": "https://ilatekpr.com/pintura-residencial",
+   "canon": "https://vega-baja.ilatekpr.com/pintura-residencial"
+  },
+  "GwqLE5yfFdhzrtEHt6pG": {
+   "estado": "ok",
+   "ruta": "/politica-page",
+   "canonAntes": "https://ilatekpr.com/politica",
+   "canon": "https://vega-baja.ilatekpr.com/politica"
+  },
+  "46cFEiLzrzFU1oPwLVDI": {
+   "estado": "ok",
+   "ruta": "/en/electrodomesticos",
+   "canonAntes": "https://ilatekpr.com/en/appliance-cleaning",
+   "canon": "https://vega-baja.ilatekpr.com/en/appliance-cleaning"
+  },
+  "VVw1akeBYsHUqZ7OqAAL": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-de-goteras",
+   "canonAntes": "https://ilatekpr.com/en/leak-repair",
+   "canon": "https://vega-baja.ilatekpr.com/en/leak-repair"
+  },
+  "jNf5eRDaMC9CirQKN499": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-poliuretano",
+   "canonAntes": "https://ilatekpr.com/en/polyurethane-sealing",
+   "canon": "https://vega-baja.ilatekpr.com/en/polyurethane-sealing"
+  },
+  "3HJMkjzMzALpkDEjbThd": {
+   "estado": "ok",
+   "ruta": "/en/empozamiento-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-ponding",
+   "canon": "https://vega-baja.ilatekpr.com/en/roof-ponding"
+  },
+  "Y2aPMD5Wle0SV3Pnk9lY": {
+   "estado": "ok",
+   "ruta": "/en/servicios",
+   "canonAntes": "https://ilatekpr.com/en/services",
+   "canon": "https://vega-baja.ilatekpr.com/en/services"
+  },
+  "xcIC758xt68zprr39gmG": {
+   "estado": "sin-canonical",
+   "ruta": "/en/home-3806-page"
+  },
+  "z8aSRygaPM7FeBrmFk7t": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cuando-sellar-el-techo-en-puerto-rico-page"
+  },
+  "JdqubgrS4bkjECUVZ8j7": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-sealing",
+   "canon": "https://vega-baja.ilatekpr.com/en/roof-sealing"
+  },
+  "FSmX2xxIVO7HGyT7ZEnC": {
+   "estado": "sin-canonical",
+   "ruta": "/en/garantia-9006-page"
+  },
+  "nKfnpoMGijn7cDnDGVwG": {
+   "estado": "ok",
+   "ruta": "/en/recubrimiento-elastomerico",
+   "canonAntes": "https://ilatekpr.com/en/elastomeric-coating",
+   "canon": "https://vega-baja.ilatekpr.com/en/elastomeric-coating"
+  },
+  "xYRcL69W1xGiQL7vSZqY": {
+   "estado": "ok",
+   "ruta": "/en/membrana-asfaltica",
+   "canonAntes": "https://ilatekpr.com/en/asphalt-membrane",
+   "canon": "https://vega-baja.ilatekpr.com/en/asphalt-membrane"
+  }
+ },
+ "resumen": {
+  "total": 157,
+  "ok": 130,
+  "fallos": 0,
+  "sinCanonical": 27,
+  "yaCorrectos": 0,
+  "at": "2026-11-30T04:31:21.640Z"
+ }
+}

@@ -1,0 +1,11 @@
+Nombre en GHL: Sitio - Pintura Residencial
+Slug: pintura-residencial
+URL: https://ilatekpr.com/pintura-residencial
+Acción: CREAR
+Estado hoy: HTTP 404
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (291 KB, sha256 d6cacfd02ffb)
+Origen en el repo: servicios/pintura-residencial/es/landing-pages/ghl-pintura-residencial-landing.html
+Sección de clima: sí
+
+Dónde va: elemento Custom HTML/JavaScript → Custom Code → Open Code Editor.
+Se pega el archivo entero, tal cual. No añadir header ni footer global: ya vienen dentro.

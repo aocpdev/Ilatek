@@ -1,3 +1,614 @@
+<!-- ILATEK:INTERNAL-LINKS:START -->
+<style>
+/* A single, unframed logo. Keep its 52px slot inside the existing 64px bar.
+   The uniform white bar integrates the original white-backed asset without redrawing it. */
+#ilatek-nav .iln-shell{background:#fff}
+#ilatek-nav .iln-brand{flex:0 0 52px;width:52px;height:52px;gap:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+#ilatek-nav .iln-brand img{width:52px;height:52px;max-width:none;padding:0;border:0;border-radius:0;background:none;box-shadow:none;object-fit:contain}
+#ilatek-nav .iln-brand:focus-visible{outline:2px solid #009640;outline-offset:3px}
+/* Scroll-only glass button: same small footprint, with an edge on white surfaces. */
+#ilatek-nav.iln-compact>div.iln-shell{
+  width:64px;min-height:64px;height:64px;padding:0;gap:0;border-radius:20px;
+  border:1px solid rgba(17,22,75,.18);
+  background:linear-gradient(145deg,rgba(255,255,255,.88),rgba(244,247,252,.68));
+  -webkit-backdrop-filter:blur(14px) saturate(130%);backdrop-filter:blur(14px) saturate(130%);
+  box-shadow:0 4px 14px rgba(11,16,61,.10),inset 0 1px 0 rgba(255,255,255,.85);
+}
+#ilatek-nav.iln-compact>div.iln-shell:hover,#ilatek-nav.iln-compact>div.iln-shell:focus-within{
+  border-color:rgba(33,61,142,.68);box-shadow:0 5px 16px rgba(11,16,61,.13),inset 0 1px 0 rgba(255,255,255,.9);
+}
+#ilatek-nav.iln-compact .iln-shell .iln-brand{flex:1;width:100%;height:62px;justify-content:center;border-radius:19px;cursor:pointer}
+#ilatek-nav.iln-compact .iln-brand img{border-radius:13px}
+#ilatek-nav.iln-compact .iln-brand:focus-visible{outline:2px solid var(--iln-blue);outline-offset:3px}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  #ilatek-nav.iln-compact>div.iln-shell{background:rgba(255,255,255,.96)}
+}
+#ilatek-nav .iln-login{display:none}
+@media(min-width:1101px){
+  #ilatek-nav{--iln-item-gap:clamp(16px,1.6vw,24px)}
+  #ilatek-nav:not(.iln-compact) .iln-shell{gap:var(--iln-item-gap)}
+  #ilatek-nav .iln-shell .iln-links{position:static;left:auto;transform:none;margin:0 0 0 auto;gap:var(--iln-item-gap)}
+  #ilatek-nav .iln-shell .iln-links>a,#ilatek-nav .iln-links .iln-trigger{padding:10px 0;min-height:44px}
+  #ilatek-nav .iln-shell .iln-login{display:inline-flex;align-items:center;flex:none;min-height:44px;padding:10px 0;font-size:14px;font-weight:700;white-space:nowrap}
+  #ilatek-nav .iln-login:hover{color:var(--iln-blue)}
+  #ilatek-nav .iln-shell .iln-ctawrap,#ilatek-nav .iln-shell>.iln-cta{margin-left:0;flex:none}
+  #ilatek-nav.iln-compact .iln-links,#ilatek-nav.iln-compact .iln-shell .iln-login{display:none}
+}
+/* Both menu glyphs occupy the same grid cell. The close SVG lives inside a span;
+   positioning that SVG absolutely used to offset it outside the button center. */
+#ilatek-nav .iln-burger{flex:0 0 44px;min-width:44px;min-height:44px;padding:0;line-height:1;appearance:none}
+#ilatek-nav .iln-burger svg{position:static;display:block;width:22px;height:22px;grid-area:1 / 1;pointer-events:none}
+#ilatek-nav .iln-burger>.iln-ic-x{display:grid;place-items:center;grid-area:1 / 1;width:22px;height:22px;pointer-events:none;transition:opacity .22s ease,transform .26s ease}
+@media(max-width:1100px){
+  #ilatek-nav .iln-shell{gap:8px}
+  #ilatek-nav .iln-burger{margin-left:auto}
+}
+@media(prefers-reduced-motion:reduce){#ilatek-nav .iln-burger>.iln-ic-x{transition:none}}
+/* Fixed navigation occupies no document flow. Reserve its real height once,
+   then leave 32 / 48 / 64px of breathing room above service-hero content. */
+body:has(#ilatek-nav) :is(.il-hero,.ilr-hero,.ilc2-hero,.ilsx-hero,.ilt-hero){
+  padding-top:calc(var(--ilatek-menu-bottom,78px) + 64px) !important;
+}
+/* The cinematic Home keeps its centered composition and a safe top inset. */
+body:has(#ilatek-nav) .mshero-inner{
+  padding-top:max(clamp(96px,11vw,160px),calc(var(--ilatek-menu-bottom,78px) + 64px)) !important;
+}
+@media(max-width:1100px){
+  body:has(#ilatek-nav) :is(.il-hero,.ilr-hero,.ilc2-hero,.ilsx-hero,.ilt-hero){padding-top:calc(var(--ilatek-menu-bottom,78px) + 48px) !important}
+  body:has(#ilatek-nav) .mshero-inner{padding-top:max(96px,calc(var(--ilatek-menu-bottom,78px) + 48px)) !important}
+}
+@media(max-width:560px){
+  body:has(#ilatek-nav) :is(.il-hero,.ilr-hero,.ilc2-hero,.ilsx-hero,.ilt-hero){padding-top:calc(var(--ilatek-menu-bottom,78px) + 32px) !important}
+  body:has(#ilatek-nav) .mshero-inner{padding-top:max(96px,calc(var(--ilatek-menu-bottom,78px) + 32px)) !important}
+}
+/* Inline vectors survive font loading, language changes and generic GHL SVG rules. */
+#ilatek-cobertura-dir .icd-nav{min-width:44px;min-height:44px;flex-shrink:0;line-height:1}
+#ilatek-cobertura-dir .icd-nav svg{display:block !important;width:22px !important;height:22px !important;max-width:none;fill:none !important;stroke:currentColor !important;pointer-events:none}
+#ilatek-cobertura-dir .icd-nav:focus-visible{outline:2px solid #00b94f;outline-offset:4px}
+#ilatek-cobertura-dir [hidden]{display:none !important}
+@media(prefers-reduced-motion:reduce){html:has(#ilatek-nav){scroll-behavior:auto !important}}
+
+/* Acciones y enlaces de acción: el relieve conserva su fondo original. */
+:is(.iln-cta,.iln-drawer-cta,.ilt-button,.ilc2-button,.ilt3-btn,.ilcg-btn,.ilr-button,.ilcm-btn,.il-button,.ms-cta,.mshero-btn,.ilsx-button,.ilh-btn,.ilcl-retry,.pcq__calendar-retry,.pcq__secondary,.pcq__back,.pcq__next,.pcq__primary,.pcq__summary-lines>a):not(:disabled){
+  box-shadow:inset 0 1px 0 #ffffff59,inset 0 -2px 0 #0003,0 1px 2px #0006,0 8px 24px -6px rgba(0,185,79,.45) !important;
+}
+:is(.iln-cta,.iln-drawer-cta,.ilt-button,.ilc2-button,.ilt3-btn,.ilcg-btn,.ilr-button,.ilcm-btn,.il-button,.ms-cta,.mshero-btn,.ilsx-button,.ilh-btn,.ilcl-retry,.pcq__calendar-retry,.pcq__secondary,.pcq__back,.pcq__next,.pcq__primary,.pcq__summary-lines>a):active:not(:disabled){
+  transform:translateY(1px) !important;
+  box-shadow:inset 0 2px 4px #0004 !important;
+}
+
+/* ILATEK · Reglas móviles globales, tomadas del bloque de clima del Home.
+   1) Todo control táctil mide al menos 44 × 44 px (el clima usa 48 px en los
+      campos y 50 px en el botón; 44 es el mínimo táctil del sitio).
+   2) Las acciones de tarjeta que hoy bajan de 44 px en el teléfono recuperan
+      esa altura sin cambiar su texto, color ni posición.
+   3) El foco de teclado se ve en todos los acordeones, también en las familias
+      de FAQ que no lo declaraban.
+   Solo presentación: no cambia copy, enlaces, orden, JSON-LD ni escritorio. */
+/* Si un custom value no llega a tiempo, el token largo se parte en vez de
+   empujar la página. En producción GHL lo sustituye antes de servir el HTML. */
+#ilatek-garantia .intro h1,
+#ilatek-priv .intro h1,
+#ilatek-tyc .intro h1{overflow-wrap:anywhere}
+summary{min-height:44px}
+summary:focus-visible{outline:2px solid #213d8e;outline-offset:-2px}
+@media (max-width:1100px){
+  .ilcm-btn,.ilcg-btn,
+  .il-reviews-tab,
+  .ilk-com__chip,.ilk-com__capa,.ilk-com__vista,.ilk-com__btn3d{min-height:44px !important}
+  .ilcl-unit button{min-width:44px;min-height:44px}
+}
+
+/* ILATEK · Escala tipográfica fluida para titulares.
+   SOLO presentación: no cambia texto, contenido, descripciones, jerarquía ni
+   distribución. Se inyecta con el resto del bloque compartido (links/runtime).
+
+   Reglas:
+   1) Titular de marca (Home) = UNA SOLA LÍNEA en cualquier ancho. El tamaño se
+      deriva del ancho disponible, no de un valor fijo, así que encoge en el
+      teléfono en vez de partirse en dos líneas.
+   2) Titulares de oración (héroes de categoría/servicio y la página de reseñas)
+      = tamaño proporcional al ancho del dispositivo con piso legible de 24px.
+      Nunca producen más líneas que el diseño actual, solo menos.
+   3) Desde 1101px no se altera ningún tamaño: manda el diseño aprobado. Cada
+      curva termina exactamente en el valor que la página ya usa a 1100px, de
+      modo que no hay salto al cruzar el punto de quiebre.
+
+   Divisor 11.2 = medida real del titular más largo en una línea
+   ("Ilatek Property Solution", Outfit 800, letter-spacing -0.045em: 10.86em a
+   280px) más 3% de margen. Al cargar sin la fuente web el respaldo Arial mide
+   12.7em, así que durante esos milisegundos el titular corto puede partirse en
+   dos líneas, pero nunca desborda el ancho de pantalla. */
+
+/* 1 · Titular de marca: una línea garantizada de 280px a 1920px.
+   min( <diseño actual>, <ancho disponible / medida del texto> ) — nunca agranda. */
+.mshero h1{
+  font-size:min(clamp(40px,6.2vw,82px),calc((100vw - 40px)/11.2)) !important;
+}
+
+/* 2 · Titulares de oración: misma curva que ya usa cada familia, con el piso
+   bajado a 24px. Al conservar el coeficiente vw y el tope (el valor de la
+   página a 1100px) el resultado nunca es mayor que el diseño aprobado: solo
+   encoge en los anchos donde antes el piso fijo ganaba. La transición a
+   ≥1101px es continua porque cada tope es el valor exacto de 1100px. */
+@media (max-width:1100px){
+  .ilt-hero h1,.ilc2-hero h1{
+    font-size:clamp(24px,5vw,55px) !important;
+  }
+  /* Las páginas de categoría usan .ilr-hero con 5vw. La página de reseñas ya es
+     fluida por su cuenta (3.5vw sobre un piso de 32px, 8vw en el teléfono), así
+     que se excluye: forzarla a 5vw le añadía una línea entre 700px y 1100px. */
+  .ilr-hero h1:not(#ilatek-resenas-lp *){
+    font-size:clamp(24px,5vw,55px) !important;
+  }
+  .il-hero h1{
+    font-size:clamp(24px,5.6vw,61.6px) !important;
+  }
+  .ilsx-hero h1{
+    font-size:clamp(24px,5.4vw,59.4px) !important;
+  }
+  .il-reviews-head h1,#ilatek-reviews-title{
+    font-size:clamp(24px,4.6vw,50.6px) !important;
+  }
+}
+
+/* ILATEK · Héroe canónico (referencia: /inspeccion-de-techos).
+   Solo presentación: la tarjeta de imagen se muestra en 16:9, como la
+   referencia, y los tres datos del héroe quedan en una sola fila bajo el CTA.
+   No cambia marcado, copy, enlaces ni el resto del diseño. */
+
+:is(.ilt-hero,.ilr-hero,.ilc2-hero,.ilsx-hero) :is(.ilt-hero-card,.ilr-hero-card,.ilc2-hero-card,.ilsx-hero-card){
+  height:auto!important;
+}
+
+:is(.ilt-hero,.ilr-hero,.ilc2-hero,.ilsx-hero) :is(.ilt-hero-card,.ilr-hero-card,.ilc2-hero-card,.ilsx-hero-card) img{
+  width:100%!important;
+  height:auto!important;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+
+:is(.ilt-hero-facts,.ilr-hero-facts,.ilc2-hero-facts){
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px 22px;
+  align-items:start;
+}
+
+@media (max-width:700px){
+  :is(.ilt-hero-facts,.ilr-hero-facts,.ilc2-hero-facts){
+    grid-template-columns:1fr!important;
+    gap:14px;
+  }
+}
+
+/* Héroe canónico reutilizable: mismas piezas y orden que la referencia
+   (kicker → H1 → párrafo → CTA + enlace → 3 datos → tarjeta 16:9). */
+.ilh-hero{padding:clamp(96px,8vw,118px) 0 clamp(52px,6vw,80px);background:linear-gradient(180deg,#f2f5fa,#fff 82%)}
+.ilh-shell{width:min(100% - 48px,1210px);margin:0 auto}
+.ilh-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.ilh-hero-copy{min-width:0}
+.ilh-kicker{display:inline-flex;align-items:center;gap:8px;font:700 12.5px/1 Manrope,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#1f3a6e}
+.ilh-kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:#00b94f;flex:0 0 auto}
+.ilh-hero h1{margin:18px 0 0;font-family:Outfit,Manrope,Arial,sans-serif;font-size:clamp(38px,4.7vw,70px);line-height:1.02;letter-spacing:-.03em;color:#11164b}
+.ilh-hero h1 em{font-style:normal;color:#009640}
+.ilh-sub{margin:22px 0 0;max-width:570px;color:#5b6273;font-size:17.5px;line-height:1.7}
+.ilh-sub b{color:#11164b}
+.ilh-actions{display:flex;align-items:center;gap:26px;margin-top:34px;flex-wrap:wrap}
+.ilh-btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:10px;background:#00b94f;color:#fff!important;font:800 14.5px/1.25 Manrope,Arial,sans-serif;letter-spacing:.02em;text-decoration:none;box-shadow:0 14px 30px rgba(0,185,79,.24)}
+.ilh-btn:hover,.ilh-btn:focus-visible{background:#009640}
+.ilh-link{font-weight:800;color:#1f3a6e;border-bottom:2px solid #00b94f;text-decoration:none}
+.ilh-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 22px;margin:38px 0 0;padding:26px 0 0;border-top:1px solid #e3e7f0}
+.ilh-facts b{display:block;font-family:Outfit,Manrope,Arial,sans-serif;font-size:26px;font-weight:800;letter-spacing:-.03em;color:#11164b}
+.ilh-facts b i{color:#00b94f;font-style:normal}
+.ilh-facts span{display:block;margin-top:4px;color:#6a7180;font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.ilh-card{position:relative;margin:0;border-radius:24px;overflow:hidden;box-shadow:0 30px 70px rgba(17,22,75,.18)}
+.ilh-card img,.ilh-card video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:24px}
+.ilh-badge{position:absolute;left:18px;bottom:18px;display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:14px;background:rgba(13,18,70,.62);border:1px solid rgba(255,255,255,.28);color:#fff;font:800 12.5px/1 Manrope,Arial,sans-serif;letter-spacing:.04em}
+.ilh-badge i{width:8px;height:8px;border-radius:50%;background:#00b94f;font-style:normal}
+
+@media (max-width:1100px){
+  .ilh-hero h1{font-size:clamp(26px,5vw,55px)!important}
+}
+@media (max-width:900px){
+  .ilh-hero-grid{grid-template-columns:1fr;gap:36px}
+}
+@media (max-width:700px){
+  .ilh-facts{grid-template-columns:1fr;gap:14px}
+  .ilh-hero{padding-top:clamp(88px,14vw,104px)}
+}
+
+/* Guard móvil: el drawer del nav no debe crear scroll horizontal en páginas con héroe canónico. */
+html:has(.ilh-hero), html:has(.ilt-hero), html:has(.ilr-hero), html:has(.ilc2-hero),
+body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-hero){overflow-x:clip}
+
+</style>
+<script>
+(function (w) {
+  'use strict';
+  w.__ilatekLang = new RegExp('^/en(?:/|$)').test((w.location && w.location.pathname) || '') ? 'en' : 'es';
+  if (w.ILATEK_LINKS) return;
+  var TOKEN = '{' + '{custom_values.website_url}' + '}';
+  var FALLBACK = 'https://ilatekpr.com';
+  function normalize(value) {
+    var raw = String(value || '').trim();
+    if (!raw || raw.startsWith('/') || /[{}\s<>"'\\]/.test(raw)) return '';
+    if (/^[a-z][a-z\d+.-]*:/i.test(raw) && !/^https?:\/\//i.test(raw)) return '';
+    try {
+      var u = new URL(/^https?:\/\//i.test(raw) ? raw : 'https://' + raw);
+      if (u.username || u.password || u.search || u.hash || !u.hostname.includes('.')) return '';
+      // Conserva http solo en el preview local; en producción todo sale https.
+      if (u.protocol === 'http:' && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(u.hostname)) u.protocol = 'https:';
+      return u.origin + u.pathname.replace(/\/+$/, '');
+    } catch (e) { return ''; }
+  }
+  function bridge() {
+    if (!w.document) return '';
+    // Axel's resolver owns the custom values; when it is present this contract
+    // asks it instead of parsing the carrier on its own (the 7-slot paragraph
+    // used to be rejected here).
+    var api = w.ILATEK_BRIDGE;
+    if (api && typeof api.slot === 'function') {
+      var resolved = normalize(api.slot(3));
+      if (resolved) return resolved;
+    }
+    var nodes = w.document.querySelectorAll('.dv-ghl-values, #dv-ghl-values');
+    var values = [];
+    for (var i = 0; i < nodes.length; i++) {
+      var parts = nodes[i].textContent.split('|||DV|||');
+      // 6 slots (legacy) and 7 slots (with pixel_id) are both valid carriers.
+      if (parts.length < 6) continue;
+      var value = normalize(parts[3]);
+      if (value && values.indexOf(value) < 0) values.push(value);
+    }
+    return values.length === 1 ? values[0] : '';
+  }
+  function base(value) { return bridge() || normalize(value) || FALLBACK; }
+  function join(value, pathname) {
+    var root = base(value), suffix = String(pathname || '/');
+    if (!suffix.startsWith('/') || suffix.startsWith('//')) return root + '/';
+    // Support an existing base-path once without changing the service path.
+    var prefix = new URL(root).pathname.replace(/\/$/, '');
+    if (prefix && (suffix === prefix || suffix.startsWith(prefix + '/'))) return new URL(root).origin + suffix;
+    return root + suffix;
+  }
+  function replace(text, key, value) {
+    var out = String(text || '');
+    if (key !== TOKEN) return out.split(key).join(value);
+    var root = base(value);
+    return out.split('https://' + TOKEN).join(root).split('http://' + TOKEN).join(root).split(TOKEN).join(root);
+  }
+  // Language of the page decides the language of every shared menu/footer link:
+  // /en/... -> English twin, everything else -> Spanish. Two real slug changes
+  // exist today (home root and comunidades/communities).
+  var EN_SLUG = {"home":"home","airbnb-turnover":"airbnb-turnover","alfombras":"carpet-cleaning","canaletas-y-bajantes":"gutters-and-downspouts","comunidades":"communities","conocenos":"about","electrodomesticos":"appliance-cleaning","empozamiento-de-techos":"roof-ponding","garantia":"warranty","impermeabilizacion-de-techos":"roof-waterproofing","inspeccion-de-techos":"roof-inspection","inspeccion-y-mantenimiento-de-techos":"roof-inspection-and-maintenance","instalacion-y-reemplazo-de-techos":"roof-installation-and-replacement","lavado-a-presion":"pressure-washing","lavado-a-presion-techos":"roof-pressure-washing","limpieza-comercial":"commercial-cleaning","limpieza-de-mudanza":"move-in-move-out-cleaning","limpieza-de-techos-y-canaletas":"roof-and-gutter-cleaning","limpieza-estandar":"standard-cleaning","limpieza-industrial":"industrial-cleaning","limpieza-profunda":"deep-cleaning","limpieza-residencial":"residential-cleaning","mantenimiento-de-techos":"roof-maintenance","membrana-asfaltica":"asphalt-membrane","organizacion":"home-organization","politica":"privacy-policy","post-construccion":"post-construction-cleaning","recubrimiento-elastomerico":"elastomeric-coating","reparacion-de-filtraciones":"seepage-repair","reparacion-de-goteras":"leak-repair","reparacion-de-grietas-techos":"roof-crack-repair","reparacion-de-techos":"roof-repair","reparacion-post-huracan":"post-hurricane-roof-repair","resenas":"reviews","sellado-acrilico":"acrylic-sealing","sellado-de-poliuretano":"polyurethane-sealing","sellado-de-silicona":"silicone-sealing","sellado-de-techos":"roof-sealing","sellado-de-techos-comercial":"commercial-roof-sealing","sellado-de-techos-industrial":"industrial-roof-sealing","sellado-de-techos-residencial":"residential-roof-sealing","servicios":"services","servicios-techos":"roofing-services","techos":"roofing","techos-de-asfalto":"asphalt-shingle-roofs","techos-de-concreto":"concrete-roofs","techos-de-madera":"wood-roofs","techos-de-teja":"tile-roofs","techos-de-zinc":"zinc-roofs","techos-planos":"flat-roofs","techos-por-segmento":"roofing-by-property-type","terminos":"terms-and-conditions","tragaluces":"skylights","ventanas":"window-cleaning","pintura-residencial":"residential-painting","politica-de-privacidad":"privacy-policy","terminos-y-condiciones":"terms-and-conditions"};
+  var ES_SLUG = {"home":"home","airbnb-turnover":"airbnb-turnover","carpet-cleaning":"alfombras","gutters-and-downspouts":"canaletas-y-bajantes","communities":"comunidades","about":"conocenos","appliance-cleaning":"electrodomesticos","roof-ponding":"empozamiento-de-techos","warranty":"garantia","roof-waterproofing":"impermeabilizacion-de-techos","roof-inspection":"inspeccion-de-techos","roof-inspection-and-maintenance":"inspeccion-y-mantenimiento-de-techos","roof-installation-and-replacement":"instalacion-y-reemplazo-de-techos","pressure-washing":"lavado-a-presion","roof-pressure-washing":"lavado-a-presion-techos","commercial-cleaning":"limpieza-comercial","move-in-move-out-cleaning":"limpieza-de-mudanza","roof-and-gutter-cleaning":"limpieza-de-techos-y-canaletas","standard-cleaning":"limpieza-estandar","industrial-cleaning":"limpieza-industrial","deep-cleaning":"limpieza-profunda","residential-cleaning":"limpieza-residencial","roof-maintenance":"mantenimiento-de-techos","asphalt-membrane":"membrana-asfaltica","home-organization":"organizacion","privacy-policy":"politica","post-construction-cleaning":"post-construccion","elastomeric-coating":"recubrimiento-elastomerico","seepage-repair":"reparacion-de-filtraciones","leak-repair":"reparacion-de-goteras","roof-crack-repair":"reparacion-de-grietas-techos","roof-repair":"reparacion-de-techos","post-hurricane-roof-repair":"reparacion-post-huracan","reviews":"resenas","acrylic-sealing":"sellado-acrilico","polyurethane-sealing":"sellado-de-poliuretano","silicone-sealing":"sellado-de-silicona","roof-sealing":"sellado-de-techos","commercial-roof-sealing":"sellado-de-techos-comercial","industrial-roof-sealing":"sellado-de-techos-industrial","residential-roof-sealing":"sellado-de-techos-residencial","services":"servicios","roofing-services":"servicios-techos","roofing":"techos","asphalt-shingle-roofs":"techos-de-asfalto","concrete-roofs":"techos-de-concreto","wood-roofs":"techos-de-madera","tile-roofs":"techos-de-teja","zinc-roofs":"techos-de-zinc","flat-roofs":"techos-planos","roofing-by-property-type":"techos-por-segmento","terms-and-conditions":"terminos","skylights":"tragaluces","window-cleaning":"ventanas","residential-painting":"pintura-residencial"};
+  function swapSlug(path, map) {
+    var parts = path.split('/'), i = parts.length - 1;
+    if (parts[i] && map[parts[i]]) parts[i] = map[parts[i]];
+    return parts.join('/') || '/';
+  }
+  function splitAnchor(value) {
+    var i = String(value || '').indexOf('#');
+    return i < 0 ? [String(value || ''), ''] : [value.slice(0, i) || '/', value.slice(i)];
+  }
+  // These are shared actions, not localized landing pages. Prefixing them with
+  // /en/ would create a 404 because GHL only publishes the Spanish action page.
+  var GLOBAL_PATHS = {
+    '/cotizacion': 1, '/cotizacion-techos': 1, '/cotizacion-pintura': 1,
+    '/reclutamiento-empleo': 1, '/reclutamiento-empleo-techos': 1, '/servico': 1
+  };
+  function toEnglish(pathname) {
+    if (!pathname || pathname.charAt(0) !== '/') return pathname;
+    var parts = splitAnchor(pathname), path = parts[0].replace(/\/+$/, '') || '/';
+    if (/^\/en(?:\/|$)/.test(path)) return pathname;
+    if (GLOBAL_PATHS[path]) return pathname;
+    path = swapSlug(path, EN_SLUG);
+    return (path === '/' ? '/en/home' : '/en' + path) + parts[1];
+  }
+  function toSpanish(pathname) {
+    if (!pathname || pathname.charAt(0) !== '/') return pathname;
+    var parts = splitAnchor(pathname), path = parts[0].replace(/\/+$/, '') || '/';
+    if (!/^\/en(?:\/|$)/.test(path)) return pathname;
+    path = path.replace(/^\/en(?=\/|$)/, '') || '/';
+    path = swapSlug(path, ES_SLUG);
+    if (path === '/home') path = '/';
+    return path + parts[1];
+  }
+  w.ILATEK_LINKS = { normalize: normalize, base: base, join: join, replace: replace, toEnglish: toEnglish, toSpanish: toSpanish };
+  if (!w.document) return;
+  var doc = w.document, queued = false;
+  function refresh() {
+    queued = false;
+    var isEn = /^\/en(?:\/|$)/.test(w.location.pathname);
+    var nodes = doc.querySelectorAll('a[data-ilatek-path]');
+    for (var i = 0; i < nodes.length; i++) {
+      var a = nodes[i], root = a.closest('[data-website-url]');
+      var value = root && root.getAttribute('data-website-url');
+      if (!normalize(value)) {
+        var declared = doc.querySelector('[data-website-url]');
+        value = declared && declared.getAttribute('data-website-url');
+      }
+      // GHL may resolve the href even when the surrounding data attribute is absent.
+      if (!normalize(value)) {
+        try { value = new URL(a.getAttribute('href')).origin; } catch (e) {}
+      }
+      var path = a.getAttribute('data-ilatek-path');
+      var url = join(value, isEn ? toEnglish(path) : toSpanish(path));
+      try { var u = new URL(url); if (u.hostname === w.location.hostname) url = w.location.protocol + '//' + u.host + u.pathname + u.search + u.hash; } catch (e) {}
+      if (a.getAttribute('href') !== url) a.setAttribute('href', url);
+    }
+  }
+  function schedule() {
+    if (!queued) { queued = true; (w.requestAnimationFrame || w.setTimeout)(refresh); }
+  }
+  if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', refresh, { once: true });
+  else schedule();
+  // The bridge resolves as soon as the values exist; re-run then, not on a timer.
+  w.addEventListener('ilatek:values', schedule);
+  // One observer shared across menu/footer/page, including late GHL bridge values.
+  if (w.MutationObserver) new w.MutationObserver(schedule).observe(doc.documentElement, {
+    childList: true, subtree: true, characterData: true,
+    attributes: true, attributeFilter: ['data-website-url', 'data-ilatek-path']
+  });
+  doc.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-ilatek-anchor]');
+    if (!a || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || a.target === '_blank') return;
+    var id = a.getAttribute('data-ilatek-anchor');
+    var target = id && doc.getElementById(id);
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  });
+})(window);
+
+/* ILATEK: interruptor ES/EN.
+   Aplica el idioma a la copia bilingüe, resuelve los dos destinos del toggle y
+   mantiene el usuario en el mismo subdominio/municipio. No cambia el idioma por
+   prefijo de dominio: la ruta /en/ es la que decide. */
+(function (w) {
+  'use strict';
+  if (!w.document || !w.ILATEK_LINKS) return;
+  var doc = w.document, queued = false;
+  var links = w.ILATEK_LINKS;
+  function pageProtocol(url) {
+    try {
+      var u = new URL(url);
+      if (u.hostname === w.location.hostname) return w.location.protocol + '//' + u.host + u.pathname + u.search + u.hash;
+    } catch (e) {}
+    return url;
+  }
+  function siteValue(a) {
+    var root = a.closest('[data-website-url]');
+    var value = root && root.getAttribute('data-website-url');
+    if (!links.normalize(value)) {
+      var declared = doc.querySelector('[data-website-url]');
+      value = declared && declared.getAttribute('data-website-url');
+    }
+    if (!links.normalize(value)) {
+      try { value = new URL(a.getAttribute('href')).origin; } catch (e) {}
+    }
+    return value;
+  }
+  function applyLanguage(isEn) {
+    var lang = isEn ? 'en' : 'es';
+    w.__ilatekLang = lang;
+    if (doc.documentElement.lang !== lang) doc.documentElement.lang = lang;
+    // Logos, social icons and other image metadata carry their English value in
+    // data-en-alt / data-en-title; they do not need a data-es/data-en text copy.
+    var attrNodes = doc.querySelectorAll('[data-en-alt],[data-en-title]');
+    for (var n = 0; n < attrNodes.length; n++) {
+      var attrEl = attrNodes[n];
+      if (isEn) {
+        if (attrEl.hasAttribute('data-en-alt')) attrEl.setAttribute('alt', attrEl.getAttribute('data-en-alt'));
+        if (attrEl.hasAttribute('data-en-title')) attrEl.setAttribute('title', attrEl.getAttribute('data-en-title'));
+      } else {
+        if (attrEl.hasAttribute('data-es-alt')) attrEl.setAttribute('alt', attrEl.getAttribute('data-es-alt'));
+        if (attrEl.hasAttribute('data-es-title')) attrEl.setAttribute('title', attrEl.getAttribute('data-es-title'));
+      }
+    }
+    var nodes = doc.querySelectorAll('[data-es][data-en]');
+    for (var i = 0; i < nodes.length; i++) {
+      var el = nodes[i];
+      var value = isEn ? el.getAttribute('data-en') : el.getAttribute('data-es');
+      if (value == null) continue;
+      var attr = el.getAttribute('data-attr');
+      if (attr) {
+        if (el.getAttribute(attr) !== value) el.setAttribute(attr, value);
+        continue;
+      }
+      if (isEn && el.hasAttribute('data-en-alt') && el.getAttribute('alt') !== el.getAttribute('data-en-alt')) {
+        el.setAttribute('alt', el.getAttribute('data-en-alt'));
+      }
+      if (isEn && el.hasAttribute('data-en-title') && el.getAttribute('title') !== el.getAttribute('data-en-title')) {
+        el.setAttribute('title', el.getAttribute('data-en-title'));
+      }
+      // Solo hojas: los contenedores conservan su marcado y ya vienen traducidos
+      // estáticamente en la página inglesa.
+      if (!el.children.length && el.textContent !== value) el.textContent = value;
+    }
+  }
+  function refreshLanguageLinks(isEn) {
+    var wrap = doc.getElementById('iln-lang');
+    if (!wrap) return;
+    var nav = doc.getElementById('ilatek-nav');
+    var ready = nav && nav.getAttribute('data-en-ready');
+    if (!isEn && ready && ready !== 'all') {
+      var target = links.toEnglish(w.location.pathname).split('#')[0];
+      var allowed = ready.split(/\s+/).filter(Boolean);
+      wrap.hidden = allowed.length > 0 && allowed.indexOf(target) < 0;
+    } else {
+      wrap.hidden = false;
+    }
+    var current = w.location.pathname + w.location.search + w.location.hash;
+    var esTarget = links.toSpanish(current), enTarget = links.toEnglish(current);
+    var anchors = doc.querySelectorAll('[data-ilatek-lang-link]');
+    for (var i = 0; i < anchors.length; i++) {
+      var a = anchors[i], kind = a.getAttribute('data-ilatek-lang-link');
+      var destination = kind === 'en' ? enTarget : esTarget;
+      var value = siteValue(a);
+      if (links.normalize(value)) {
+        var url = pageProtocol(links.join(value, destination));
+        if (a.getAttribute('href') !== url) a.setAttribute('href', url);
+      }
+      var active = (kind === 'en') === isEn;
+      if (active) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+      var span = a.querySelector('span');
+      if (span) {
+        var pressed = active ? 'true' : 'false';
+        if (span.getAttribute('aria-pressed') !== pressed) span.setAttribute('aria-pressed', pressed);
+      }
+    }
+  }
+  function localizeCoverageLinks(isEn) {
+    if (!isEn) return;
+    var anchors = doc.querySelectorAll('#ilatek-cobertura-dir a[href]');
+    for (var i = 0; i < anchors.length; i++) {
+      var a = anchors[i];
+      try {
+        var u = new URL(a.getAttribute('href'));
+        if (!/(^|\.)ilatekpr\.com$/i.test(u.hostname)) continue;
+        var path = links.toEnglish(u.pathname);
+        if (path !== u.pathname) {
+          u.pathname = path;
+          a.setAttribute('href', u.href);
+        }
+      } catch (e) {}
+    }
+  }
+  function localizePagination(isEn) {
+    var label = doc.querySelector('.icd-page');
+    if (!label) return;
+    var text = label.textContent.trim();
+    var match = text.match(/^(?:Página|Page)\s+(\d+)\s+(?:de|of)\s+(\d+)$/);
+    if (match) {
+      var next = (isEn ? 'Page ' : 'Página ') + match[1] + (isEn ? ' of ' : ' de ') + match[2];
+      if (text !== next) label.textContent = next;
+      return;
+    }
+    if (isEn && /^0 resultados$/i.test(text)) label.textContent = '0 results';
+    else if (!isEn && /^0 results$/i.test(text)) label.textContent = '0 resultados';
+  }
+  function refresh() {
+    queued = false;
+    var isEn = /^\/en(?:\/|$)/.test(w.location.pathname);
+    applyLanguage(isEn);
+    refreshLanguageLinks(isEn);
+    localizeCoverageLinks(isEn);
+    localizePagination(isEn);
+  }
+  function schedule() {
+    if (!queued) {
+      queued = true;
+      (w.requestAnimationFrame || w.setTimeout)(refresh);
+    }
+  }
+  if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', refresh, { once: true });
+  else schedule();
+  w.addEventListener('ilatek:values', schedule);
+  w.addEventListener('ilatek:lang', schedule);
+  if (w.MutationObserver) new w.MutationObserver(schedule).observe(doc.documentElement, {
+    childList: true, subtree: true, characterData: true,
+    attributes: true, attributeFilter: ['data-website-url', 'data-en-ready']
+  });
+})(window);
+
+/* Delta System image/metadata binder. Templates survive existing page resolvers. */
+(function(w){
+  'use strict';
+  if(w.ILATEK_GEO)return;
+  var token='{'+'{custom_values.business__county_name}'+'}',doc=w.document;
+  function clean(v){v=String(v||'').replace(/\u00a0/g,' ').trim();return /\{\{|\}\}/.test(v)?'':v}
+  function county(){
+    // Axel's resolver is the single source for the custom values; delegate to it
+    // so the 7-slot paragraph (and the title/subdomain channels) keep working.
+    var api=w.ILATEK_BRIDGE;
+    if(api&&typeof api.county==='function'){var resolved=clean(api.county());if(resolved)return resolved}
+    var declared=doc.querySelectorAll('.dv-ghl-values,#dv-ghl-values'),nodes=declared.length?declared:doc.querySelectorAll('p'),values=[];
+    for(var i=0;i<nodes.length;i++){
+      var parts=nodes[i].textContent.split('|||DV|||');
+      if(parts.length<6)continue;
+      nodes[i].style.display='none';nodes[i].setAttribute('aria-hidden','true');
+      var value=clean(parts[0]);if(value&&values.indexOf(value)<0)values.push(value);
+    }
+    if(values.length===1)return values[0];
+    // Conflicting bridges are not selected arbitrarily; use the known generic fallback.
+    if(values.length>1)return 'Puerto Rico';
+    var roots=doc.querySelectorAll('[data-location-label]');
+    for(var j=0;j<roots.length;j++){var v=clean(roots[j].getAttribute('data-location-label'));if(v)return v}
+    return 'Puerto Rico';
+  }
+  function enc(s){return encodeURIComponent(s).replace(/'/g,'%27')}
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+  function image(src,alt,title){
+    // No resolved locality is interpolated into innerHTML. Resolution uses setAttribute below.
+    return '<img src="'+esc(src)+'" alt="'+esc(alt)+'" title="'+esc(title)+'" data-ilatek-local-alt="'+enc(alt)+'" data-ilatek-local-title="'+enc(title)+'" loading="lazy" decoding="async">';
+  }
+  w.ILATEK_GEO={county:county,image:image};
+  var queued=false,titleTemplates=new WeakMap();
+  function refresh(){
+    queued=false;
+    var location=county(),lang=doc.documentElement.lang==='en'?'en':'es';
+    var isEn=new RegExp('^/en(?:/|$)').test(w.location.pathname);
+    var els=doc.querySelectorAll('[data-ilatek-local-alt],[data-ilatek-local-title],[data-ilatek-local-content]');
+    for(var i=0;i<els.length;i++){
+      var el=els[i];
+      // La gemela inglesa conserva su alt/title bilingüe ya escrito; no se
+      // reinyecta la plantilla española del municipio.
+      if(isEn&&(el.hasAttribute('data-en-alt')||el.hasAttribute('data-en-title')))continue;
+      ['alt','title','content'].forEach(function(name){
+        var encoded=el.getAttribute('data-ilatek-local-'+name+'-'+lang)||el.getAttribute('data-ilatek-local-'+name);
+        if(!encoded)return;
+        var template;try{template=decodeURIComponent(encoded)}catch(e){return}
+        var value=template.split(token).join(location);
+        if(el.getAttribute(name)!==value)el.setAttribute(name,value);
+      });
+    }
+    var titles=doc.querySelectorAll('title');
+    for(var t=0;t<titles.length;t++){
+      var node=titles[t];if(node.closest('svg'))continue;
+      if(!titleTemplates.has(node)&&node.textContent.indexOf(token)>=0)titleTemplates.set(node,node.textContent);
+      if(titleTemplates.has(node)){var text=titleTemplates.get(node).split(token).join(location);if(node.textContent!==text)node.textContent=text}
+    }
+  }
+  function schedule(){if(!queued){queued=true;w.requestAnimationFrame(refresh)}}
+  if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',refresh,{once:true});else schedule();
+  w.addEventListener('ilatek:lang',schedule);
+  w.addEventListener('ilatek:values',schedule);
+  if(w.MutationObserver)new w.MutationObserver(schedule).observe(doc.documentElement,{childList:true,subtree:true,characterData:true,
+    attributes:true,attributeFilter:['alt','title','content','lang','data-location-label']});
+})(window);
+
+/* Measure only the fixed bar, not its expanded drawer. No scroll-driven spacing. */
+(function(w,d){
+  if(w.ILATEK_LAYOUT)return;
+  w.ILATEK_LAYOUT=true;
+  var bar,frame,observer;
+  function measure(){
+    frame=0;
+    if(!bar||!bar.isConnected)return;
+    var bottom=Math.ceil(bar.getBoundingClientRect().bottom);
+    if(bottom>0&&bottom<300)d.documentElement.style.setProperty('--ilatek-menu-bottom',bottom+'px');
+  }
+  function queue(){if(!frame)frame=w.requestAnimationFrame(measure)}
+  function start(){
+    bar=d.querySelector('#ilatek-nav .iln-shell');
+    if(!bar)return;
+    if(observer)observer.disconnect();
+    measure();
+    if(w.ResizeObserver)new ResizeObserver(queue).observe(bar);
+    w.addEventListener('resize',queue,{passive:true});
+    if(d.fonts&&d.fonts.ready)d.fonts.ready.then(queue);
+  }
+  function boot(){
+    if(d.querySelector('#ilatek-nav .iln-shell'))start();
+    else{observer=new MutationObserver(start);observer.observe(d.documentElement,{childList:true,subtree:true})}
+  }
+  if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
+})(window,document);
+
+</script>
+<!-- ILATEK:INTERNAL-LINKS:END -->
 <!-- Componente: mapa de regiones y municipios · Ilatek (home)
      MapLibre GL se carga bajo demanda cuando el bloque entra en pantalla.
      MapLibre es la misma API que Mapbox GL pero sin token: los mosaicos
@@ -37,42 +648,42 @@
     <article class="ilk-zonas__region" id="metro">
       <h3>Área Metropolitana</h3>
       <ul>
-        <li><a href="#san-juan">San Juan</a></li><li><a href="#bayamon">Bayamón</a></li><li><a href="#carolina">Carolina</a></li><li><a href="#guaynabo">Guaynabo</a></li><li><a href="#catano">Cataño</a></li><li><a href="#trujillo-alto">Trujillo Alto</a></li><li><a href="#toa-baja">Toa Baja</a></li><li><a href="#toa-alta">Toa Alta</a></li><li><a href="#loiza">Loíza</a></li><li><a href="#caguas">Caguas</a></li><li><a href="#gurabo">Gurabo</a></li><li><a href="#cidra">Cidra</a></li><li><a href="#aguas-buenas">Aguas Buenas</a></li>
+        <li><a href="https://{{custom_values.website_url}}/home#san-juan" data-ilatek-path="/home#san-juan" data-ilatek-anchor="san-juan">San Juan</a></li><li><a href="https://{{custom_values.website_url}}/home#bayamon" data-ilatek-path="/home#bayamon" data-ilatek-anchor="bayamon">Bayamón</a></li><li><a href="https://{{custom_values.website_url}}/home#carolina" data-ilatek-path="/home#carolina" data-ilatek-anchor="carolina">Carolina</a></li><li><a href="https://{{custom_values.website_url}}/home#guaynabo" data-ilatek-path="/home#guaynabo" data-ilatek-anchor="guaynabo">Guaynabo</a></li><li><a href="https://{{custom_values.website_url}}/home#catano" data-ilatek-path="/home#catano" data-ilatek-anchor="catano">Cataño</a></li><li><a href="https://{{custom_values.website_url}}/home#trujillo-alto" data-ilatek-path="/home#trujillo-alto" data-ilatek-anchor="trujillo-alto">Trujillo Alto</a></li><li><a href="https://{{custom_values.website_url}}/home#toa-baja" data-ilatek-path="/home#toa-baja" data-ilatek-anchor="toa-baja">Toa Baja</a></li><li><a href="https://{{custom_values.website_url}}/home#toa-alta" data-ilatek-path="/home#toa-alta" data-ilatek-anchor="toa-alta">Toa Alta</a></li><li><a href="https://{{custom_values.website_url}}/home#loiza" data-ilatek-path="/home#loiza" data-ilatek-anchor="loiza">Loíza</a></li><li><a href="https://{{custom_values.website_url}}/home#caguas" data-ilatek-path="/home#caguas" data-ilatek-anchor="caguas">Caguas</a></li><li><a href="https://{{custom_values.website_url}}/home#gurabo" data-ilatek-path="/home#gurabo" data-ilatek-anchor="gurabo">Gurabo</a></li><li><a href="https://{{custom_values.website_url}}/home#cidra" data-ilatek-path="/home#cidra" data-ilatek-anchor="cidra">Cidra</a></li><li><a href="https://{{custom_values.website_url}}/home#aguas-buenas" data-ilatek-path="/home#aguas-buenas" data-ilatek-anchor="aguas-buenas">Aguas Buenas</a></li>
       </ul>
     </article>
 
     <article class="ilk-zonas__region" id="norte">
       <h3>Norte</h3>
       <ul>
-        <li><a href="#arecibo">Arecibo</a></li><li><a href="#barceloneta">Barceloneta</a></li><li><a href="#manati">Manatí</a></li><li><a href="#vega-baja">Vega Baja</a></li><li><a href="#vega-alta">Vega Alta</a></li><li><a href="#dorado">Dorado</a></li><li><a href="#hatillo">Hatillo</a></li><li><a href="#camuy">Camuy</a></li><li><a href="#quebradillas">Quebradillas</a></li><li><a href="#isabela">Isabela</a></li><li><a href="#utuado">Utuado</a></li><li><a href="#florida">Florida</a></li>
+        <li><a href="https://{{custom_values.website_url}}/home#arecibo" data-ilatek-path="/home#arecibo" data-ilatek-anchor="arecibo">Arecibo</a></li><li><a href="https://{{custom_values.website_url}}/home#barceloneta" data-ilatek-path="/home#barceloneta" data-ilatek-anchor="barceloneta">Barceloneta</a></li><li><a href="https://{{custom_values.website_url}}/home#manati" data-ilatek-path="/home#manati" data-ilatek-anchor="manati">Manatí</a></li><li><a href="https://{{custom_values.website_url}}/home#vega-baja" data-ilatek-path="/home#vega-baja" data-ilatek-anchor="vega-baja">Vega Baja</a></li><li><a href="https://{{custom_values.website_url}}/home#vega-alta" data-ilatek-path="/home#vega-alta" data-ilatek-anchor="vega-alta">Vega Alta</a></li><li><a href="https://{{custom_values.website_url}}/home#dorado" data-ilatek-path="/home#dorado" data-ilatek-anchor="dorado">Dorado</a></li><li><a href="https://{{custom_values.website_url}}/home#hatillo" data-ilatek-path="/home#hatillo" data-ilatek-anchor="hatillo">Hatillo</a></li><li><a href="https://{{custom_values.website_url}}/home#camuy" data-ilatek-path="/home#camuy" data-ilatek-anchor="camuy">Camuy</a></li><li><a href="https://{{custom_values.website_url}}/home#quebradillas" data-ilatek-path="/home#quebradillas" data-ilatek-anchor="quebradillas">Quebradillas</a></li><li><a href="https://{{custom_values.website_url}}/home#isabela" data-ilatek-path="/home#isabela" data-ilatek-anchor="isabela">Isabela</a></li><li><a href="https://{{custom_values.website_url}}/home#utuado" data-ilatek-path="/home#utuado" data-ilatek-anchor="utuado">Utuado</a></li><li><a href="https://{{custom_values.website_url}}/home#florida" data-ilatek-path="/home#florida" data-ilatek-anchor="florida">Florida</a></li>
       </ul>
     </article>
 
     <article class="ilk-zonas__region" id="este">
       <h3>Este</h3>
       <ul>
-        <li><a href="#rio-grande">Río Grande</a></li><li><a href="#luquillo">Luquillo</a></li><li><a href="#fajardo">Fajardo</a></li><li><a href="#ceiba">Ceiba</a></li><li><a href="#naguabo">Naguabo</a></li><li><a href="#humacao">Humacao</a></li><li><a href="#juncos">Juncos</a></li><li><a href="#san-lorenzo">San Lorenzo</a></li><li><a href="#las-piedras">Las Piedras</a></li><li><a href="#canovanas">Canóvanas</a></li><li><a href="#culebra">Culebra</a></li><li><a href="#vieques">Vieques</a></li><li><a href="#yabucoa">Yabucoa</a></li><li><a href="#maunabo">Maunabo</a></li>
+        <li><a href="https://{{custom_values.website_url}}/home#rio-grande" data-ilatek-path="/home#rio-grande" data-ilatek-anchor="rio-grande">Río Grande</a></li><li><a href="https://{{custom_values.website_url}}/home#luquillo" data-ilatek-path="/home#luquillo" data-ilatek-anchor="luquillo">Luquillo</a></li><li><a href="https://{{custom_values.website_url}}/home#fajardo" data-ilatek-path="/home#fajardo" data-ilatek-anchor="fajardo">Fajardo</a></li><li><a href="https://{{custom_values.website_url}}/home#ceiba" data-ilatek-path="/home#ceiba" data-ilatek-anchor="ceiba">Ceiba</a></li><li><a href="https://{{custom_values.website_url}}/home#naguabo" data-ilatek-path="/home#naguabo" data-ilatek-anchor="naguabo">Naguabo</a></li><li><a href="https://{{custom_values.website_url}}/home#humacao" data-ilatek-path="/home#humacao" data-ilatek-anchor="humacao">Humacao</a></li><li><a href="https://{{custom_values.website_url}}/home#juncos" data-ilatek-path="/home#juncos" data-ilatek-anchor="juncos">Juncos</a></li><li><a href="https://{{custom_values.website_url}}/home#san-lorenzo" data-ilatek-path="/home#san-lorenzo" data-ilatek-anchor="san-lorenzo">San Lorenzo</a></li><li><a href="https://{{custom_values.website_url}}/home#las-piedras" data-ilatek-path="/home#las-piedras" data-ilatek-anchor="las-piedras">Las Piedras</a></li><li><a href="https://{{custom_values.website_url}}/home#canovanas" data-ilatek-path="/home#canovanas" data-ilatek-anchor="canovanas">Canóvanas</a></li><li><a href="https://{{custom_values.website_url}}/home#culebra" data-ilatek-path="/home#culebra" data-ilatek-anchor="culebra">Culebra</a></li><li><a href="https://{{custom_values.website_url}}/home#vieques" data-ilatek-path="/home#vieques" data-ilatek-anchor="vieques">Vieques</a></li><li><a href="https://{{custom_values.website_url}}/home#yabucoa" data-ilatek-path="/home#yabucoa" data-ilatek-anchor="yabucoa">Yabucoa</a></li><li><a href="https://{{custom_values.website_url}}/home#maunabo" data-ilatek-path="/home#maunabo" data-ilatek-anchor="maunabo">Maunabo</a></li>
       </ul>
     </article>
 
     <article class="ilk-zonas__region" id="sur">
       <h3>Sur</h3>
       <ul>
-        <li><a href="#guayama">Guayama</a></li><li><a href="#arroyo">Arroyo</a></li><li><a href="#patillas">Patillas</a></li><li><a href="#salinas">Salinas</a></li><li><a href="#coamo">Coamo</a></li><li><a href="#santa-isabel">Santa Isabel</a></li><li><a href="#juana-diaz">Juana Díaz</a></li><li><a href="#ponce">Ponce</a></li><li><a href="#penuelas">Peñuelas</a></li><li><a href="#guayanilla">Guayanilla</a></li><li><a href="#yauco">Yauco</a></li><li><a href="#guanica">Guánica</a></li>
+        <li><a href="https://{{custom_values.website_url}}/home#guayama" data-ilatek-path="/home#guayama" data-ilatek-anchor="guayama">Guayama</a></li><li><a href="https://{{custom_values.website_url}}/home#arroyo" data-ilatek-path="/home#arroyo" data-ilatek-anchor="arroyo">Arroyo</a></li><li><a href="https://{{custom_values.website_url}}/home#patillas" data-ilatek-path="/home#patillas" data-ilatek-anchor="patillas">Patillas</a></li><li><a href="https://{{custom_values.website_url}}/home#salinas" data-ilatek-path="/home#salinas" data-ilatek-anchor="salinas">Salinas</a></li><li><a href="https://{{custom_values.website_url}}/home#coamo" data-ilatek-path="/home#coamo" data-ilatek-anchor="coamo">Coamo</a></li><li><a href="https://{{custom_values.website_url}}/home#santa-isabel" data-ilatek-path="/home#santa-isabel" data-ilatek-anchor="santa-isabel">Santa Isabel</a></li><li><a href="https://{{custom_values.website_url}}/home#juana-diaz" data-ilatek-path="/home#juana-diaz" data-ilatek-anchor="juana-diaz">Juana Díaz</a></li><li><a href="https://{{custom_values.website_url}}/home#ponce" data-ilatek-path="/home#ponce" data-ilatek-anchor="ponce">Ponce</a></li><li><a href="https://{{custom_values.website_url}}/home#penuelas" data-ilatek-path="/home#penuelas" data-ilatek-anchor="penuelas">Peñuelas</a></li><li><a href="https://{{custom_values.website_url}}/home#guayanilla" data-ilatek-path="/home#guayanilla" data-ilatek-anchor="guayanilla">Guayanilla</a></li><li><a href="https://{{custom_values.website_url}}/home#yauco" data-ilatek-path="/home#yauco" data-ilatek-anchor="yauco">Yauco</a></li><li><a href="https://{{custom_values.website_url}}/home#guanica" data-ilatek-path="/home#guanica" data-ilatek-anchor="guanica">Guánica</a></li>
       </ul>
     </article>
 
     <article class="ilk-zonas__region" id="oeste">
       <h3>Oeste (Porta del Sol)</h3>
       <ul>
-        <li><a href="#cabo-rojo">Cabo Rojo</a></li><li><a href="#lajas">Lajas</a></li><li><a href="#san-german">San Germán</a></li><li><a href="#hormigueros">Hormigueros</a></li><li><a href="#sabana-grande">Sabana Grande</a></li><li><a href="#mayaguez">Mayagüez</a></li><li><a href="#aguada">Aguada</a></li><li><a href="#aguadilla">Aguadilla</a></li><li><a href="#moca">Moca</a></li><li><a href="#aniasco">Añasco</a></li><li><a href="#rincon">Rincón</a></li><li><a href="#las-marias">Las Marías</a></li><li><a href="#maricao">Maricao</a></li><li><a href="#san-sebastian">San Sebastián</a></li>
+        <li><a href="https://{{custom_values.website_url}}/home#cabo-rojo" data-ilatek-path="/home#cabo-rojo" data-ilatek-anchor="cabo-rojo">Cabo Rojo</a></li><li><a href="https://{{custom_values.website_url}}/home#lajas" data-ilatek-path="/home#lajas" data-ilatek-anchor="lajas">Lajas</a></li><li><a href="https://{{custom_values.website_url}}/home#san-german" data-ilatek-path="/home#san-german" data-ilatek-anchor="san-german">San Germán</a></li><li><a href="https://{{custom_values.website_url}}/home#hormigueros" data-ilatek-path="/home#hormigueros" data-ilatek-anchor="hormigueros">Hormigueros</a></li><li><a href="https://{{custom_values.website_url}}/home#sabana-grande" data-ilatek-path="/home#sabana-grande" data-ilatek-anchor="sabana-grande">Sabana Grande</a></li><li><a href="https://{{custom_values.website_url}}/home#mayaguez" data-ilatek-path="/home#mayaguez" data-ilatek-anchor="mayaguez">Mayagüez</a></li><li><a href="https://{{custom_values.website_url}}/home#aguada" data-ilatek-path="/home#aguada" data-ilatek-anchor="aguada">Aguada</a></li><li><a href="https://{{custom_values.website_url}}/home#aguadilla" data-ilatek-path="/home#aguadilla" data-ilatek-anchor="aguadilla">Aguadilla</a></li><li><a href="https://{{custom_values.website_url}}/home#moca" data-ilatek-path="/home#moca" data-ilatek-anchor="moca">Moca</a></li><li><a href="https://{{custom_values.website_url}}/home#aniasco" data-ilatek-path="/home#aniasco" data-ilatek-anchor="aniasco">Añasco</a></li><li><a href="https://{{custom_values.website_url}}/home#rincon" data-ilatek-path="/home#rincon" data-ilatek-anchor="rincon">Rincón</a></li><li><a href="https://{{custom_values.website_url}}/home#las-marias" data-ilatek-path="/home#las-marias" data-ilatek-anchor="las-marias">Las Marías</a></li><li><a href="https://{{custom_values.website_url}}/home#maricao" data-ilatek-path="/home#maricao" data-ilatek-anchor="maricao">Maricao</a></li><li><a href="https://{{custom_values.website_url}}/home#san-sebastian" data-ilatek-path="/home#san-sebastian" data-ilatek-anchor="san-sebastian">San Sebastián</a></li>
       </ul>
     </article>
 
     <article class="ilk-zonas__region" id="central">
       <h3>Región Central (Cordillera)</h3>
       <ul>
-        <li><a href="#orocovis">Orocovis</a></li><li><a href="#morovis">Morovis</a></li><li><a href="#ciales">Ciales</a></li><li><a href="#corozal">Corozal</a></li><li><a href="#naranjito">Naranjito</a></li><li><a href="#comerio">Comerío</a></li><li><a href="#barranquitas">Barranquitas</a></li><li><a href="#aibonito">Aibonito</a></li><li><a href="#cayey">Cayey</a></li><li><a href="#villalba">Villalba</a></li><li><a href="#jayuya">Jayuya</a></li><li><a href="#adjuntas">Adjuntas</a></li><li><a href="#lares">Lares</a></li>
+        <li><a href="https://{{custom_values.website_url}}/home#orocovis" data-ilatek-path="/home#orocovis" data-ilatek-anchor="orocovis">Orocovis</a></li><li><a href="https://{{custom_values.website_url}}/home#morovis" data-ilatek-path="/home#morovis" data-ilatek-anchor="morovis">Morovis</a></li><li><a href="https://{{custom_values.website_url}}/home#ciales" data-ilatek-path="/home#ciales" data-ilatek-anchor="ciales">Ciales</a></li><li><a href="https://{{custom_values.website_url}}/home#corozal" data-ilatek-path="/home#corozal" data-ilatek-anchor="corozal">Corozal</a></li><li><a href="https://{{custom_values.website_url}}/home#naranjito" data-ilatek-path="/home#naranjito" data-ilatek-anchor="naranjito">Naranjito</a></li><li><a href="https://{{custom_values.website_url}}/home#comerio" data-ilatek-path="/home#comerio" data-ilatek-anchor="comerio">Comerío</a></li><li><a href="https://{{custom_values.website_url}}/home#barranquitas" data-ilatek-path="/home#barranquitas" data-ilatek-anchor="barranquitas">Barranquitas</a></li><li><a href="https://{{custom_values.website_url}}/home#aibonito" data-ilatek-path="/home#aibonito" data-ilatek-anchor="aibonito">Aibonito</a></li><li><a href="https://{{custom_values.website_url}}/home#cayey" data-ilatek-path="/home#cayey" data-ilatek-anchor="cayey">Cayey</a></li><li><a href="https://{{custom_values.website_url}}/home#villalba" data-ilatek-path="/home#villalba" data-ilatek-anchor="villalba">Villalba</a></li><li><a href="https://{{custom_values.website_url}}/home#jayuya" data-ilatek-path="/home#jayuya" data-ilatek-anchor="jayuya">Jayuya</a></li><li><a href="https://{{custom_values.website_url}}/home#adjuntas" data-ilatek-path="/home#adjuntas" data-ilatek-anchor="adjuntas">Adjuntas</a></li><li><a href="https://{{custom_values.website_url}}/home#lares" data-ilatek-path="/home#lares" data-ilatek-anchor="lares">Lares</a></li>
       </ul>
     </article>
 
@@ -138,7 +749,7 @@
           style: ESTILO,
           center: [-66.45, 18.22],
           zoom: 7.6,
-          attributionControl: { compact: true }
+          attributionControl: false
         });
         mapa.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
         mapa.scrollZoom.disable();

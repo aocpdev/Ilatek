@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:16:43.880Z",
+ "pageId": "MWM8uoNNDlE3XBYcz0On",
+ "title": "Communities We Serve in {{custom_values.county_name_and_state}} | Ilatek Property Solution",
+ "desc": "Ilatek serves all 78 municipalities of {{custom_values.county_name_and_state}}. Find your town and request roof repair, sealing or cleaning service.",
+ "before": {
+  "title": "Communities We Serve in {{custom_values.business__county_name}} | Ilatek",
+  "desc": "Ilatek serves all 78 municipalities of {{custom_values.business__county_name}}. Find your town and request roof repair, sealing or cleaning service."
+ },
+ "applied": true,
+ "status": "ok"
+}

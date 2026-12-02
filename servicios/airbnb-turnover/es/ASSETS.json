@@ -16,13 +16,21 @@
   ],
   "socialImage": {
     "role": "social-image",
-    "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/382b9f73-438b-432b-a38d-f00c150169f0.webp",
-    "file": "assets/meta-image.webp",
+    "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/airbnb-turnover-1200.webp",
+    "file": "assets/social/airbnb-turnover-1200.webp",
     "status": "local-copy",
     "bytes": 110306,
     "sha256": "6ce753796f8a554dddb9a9e2500032aa1bb3895fde7ced1f520dc8ae8f4f9551"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/airbnb-turnover-1200.webp",
+      "file": "assets/social/airbnb-turnover-1200.webp",
+      "status": "local-copy",
+      "bytes": 110306,
+      "sha256": "6ce753796f8a554dddb9a9e2500032aa1bb3895fde7ced1f520dc8ae8f4f9551"
+    },
     {
       "role": "social-image",
       "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/382b9f73-438b-432b-a38d-f00c150169f0.webp",

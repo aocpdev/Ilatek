@@ -1,0 +1,150 @@
+{
+  "page": "sellado-de-poliuretano",
+  "source": "servicios/sellado-de-poliuretano/en/landing-pages/polyurethane-sealing.en.html",
+  "policy": "Copias locales de medios referenciados en HTML, CSS y JS, incluidos fallbacks. URLs de producción conservadas. No incluye contenido remoto interno de widgets, fuentes o calendarios.",
+  "externalDependencies": [
+    "https://fonts.googleapis.com",
+    "https://fonts.gstatic.com",
+    "https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=Outfit:wght@500..800&display=swap",
+    "https://reputationhub.site/reputation/widgets/review_widget/8OxUENFVM60EKzqsTcoD?widgetId=6ac3eb680432b6ce3f30b035",
+    "https://reputationhub.site/reputation/assets/review-widget.js",
+    "https://reputationhub.site/reputation/widgets/review_widget/8OxUENFVM60EKzqsTcoD",
+    "https://reputationhub.site/reputation/widgets/review_widget/8OxUENFVM60EKzqsTcoD?widgetId=6ab060ce32d0d3c755f9fd73",
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+  ],
+  "socialImage": {
+    "role": "social-image",
+    "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/sellado-de-poliuretano-1200.webp",
+    "file": "assets/social/sellado-de-poliuretano-1200.webp",
+    "status": "local-copy",
+    "bytes": 61870,
+    "sha256": "8e56f2510ba6be1cba1063a740ed00719256bf7d6f54aa9f517cb0a8d310db0f"
+  },
+  "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/sellado-de-poliuretano-1200.webp",
+      "file": "assets/social/sellado-de-poliuretano-1200.webp",
+      "status": "local-copy",
+      "bytes": 61870,
+      "sha256": "8e56f2510ba6be1cba1063a740ed00719256bf7d6f54aa9f517cb0a8d310db0f"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
+      "file": "assets/media/ilatek-logo-256.webp",
+      "status": "local-copy",
+      "bytes": 3508,
+      "sha256": "f0467871f9db38df440d6f306ec3f65858712df979a1834e0cdc08ba9f7494ab"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ab044d04091fa65e69921f6.png",
+      "file": "assets/media/6ab044d04091fa65e69921f6.png",
+      "status": "local-copy",
+      "bytes": 285753,
+      "sha256": "07483408d81cc25288d6f1d2a2b589bacb9d8e0f82031fbfc948df6ea2cdea89"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/poliuretano-1.webp",
+      "file": "assets/media/reemplazos/poliuretano-1.webp",
+      "status": "local-copy",
+      "bytes": 204144,
+      "sha256": "8e83509ccb2ae3872b13f992613a0ad2ea0a9760300c28793c6feedbd9b46eac"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/poliuretano-1.webp",
+      "file": "assets/respaldo/reemplazos/poliuretano-1.webp",
+      "status": "local-optimized-backup",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/poliuretano-1.webp",
+      "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
+      "bytes": 204144,
+      "sha256": "8e83509ccb2ae3872b13f992613a0ad2ea0a9760300c28793c6feedbd9b46eac"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6aa1c05dd953a0128b5348c2.jpg",
+      "file": "assets/media/6aa1c05dd953a0128b5348c2.jpg",
+      "status": "local-copy",
+      "bytes": 47405,
+      "sha256": "ef08a502c10ce3e19c444e9e24de0589310f57605eca4970d571b84960f15d5f"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/facebook-dark.svg",
+      "file": "assets/media/facebook-dark.svg",
+      "status": "local-copy",
+      "bytes": 644,
+      "sha256": "d67203dca5e696a2d9bcaf83844988165915d3c1370fd36f2f134c36ddd1b863"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/instagram-dark.svg",
+      "file": "assets/media/instagram-dark.svg",
+      "status": "local-copy",
+      "bytes": 3168,
+      "sha256": "8ef7e9a8436742bfe57825bee517fe582ec04973df68bd8779ffdc11f85e9465"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/youtube-dark.svg",
+      "file": "assets/media/youtube-dark.svg",
+      "status": "local-copy",
+      "bytes": 941,
+      "sha256": "4bebe72147bfd89f46554899dc5228e3436d48bac1ce52da439c14ff7f62d7ba"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/tiktok-dark.svg",
+      "file": "assets/media/tiktok-dark.svg",
+      "status": "local-copy",
+      "bytes": 540,
+      "sha256": "e78b0bf421b7fd09098cf116d730fdce901325671567a826aacfdd2a45718283"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/x-dark.svg",
+      "file": "assets/media/x-dark.svg",
+      "status": "local-copy",
+      "bytes": 304,
+      "sha256": "e14af0e3efa09e9f60f9d0e61e9fd22d78d5ea48462b84f915d80c1d40595103"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/linkedin-dark.svg",
+      "file": "assets/media/linkedin-dark.svg",
+      "status": "local-copy",
+      "bytes": 991,
+      "sha256": "fcb0be50b1029bb4a00d11cfe830b96dd3e35db800437843be0d5cd87a1e1c28"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://stcdn.leadconnectorhq.com/funnel/icons/dark/pinterest-dark.svg",
+      "file": "assets/media/pinterest-dark.svg",
+      "status": "local-copy",
+      "bytes": 1434,
+      "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp",
+      "file": "assets/media/reparacion.webp",
+      "status": "local-copy",
+      "bytes": 171682,
+      "sha256": "81364101ee74707073384d82a5032b98e3f78ce9228899651ce0117aedf1fcbc"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/poliuretano-2.webp",
+      "file": "assets/media/reemplazos/poliuretano-2.webp",
+      "status": "local-copy",
+      "bytes": 248598,
+      "sha256": "f742eb8596dfadc5242c34a8ded82994f0e5ddbc4fe58b456fa02eb7af76b81c"
+    }
+  ],
+  "language": "en",
+  "canonical": "https://{{custom_values.website_url}}/en/polyurethane-sealing",
+  "note": "Assets compartidos con la página española; el HTML inglés vive en servicios/sellado-de-poliuretano/en/landing-pages/polyurethane-sealing.en.html."
+}

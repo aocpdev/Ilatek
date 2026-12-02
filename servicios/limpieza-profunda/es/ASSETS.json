@@ -16,13 +16,21 @@
   ],
   "socialImage": {
     "role": "social-image",
-    "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/b04bad86-a8ab-46a5-ac22-11c86f307254.webp",
-    "file": "assets/meta-image.webp",
+    "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-profunda-1200.webp",
+    "file": "assets/social/limpieza-profunda-1200.webp",
     "status": "local-copy",
-    "bytes": 109996,
-    "sha256": "5e7f79e8ebe2c91043210b4eeba682ce44884ad5b38b8845c3b3422fe986be6f"
+    "bytes": 78968,
+    "sha256": "dd2442c6fa45852ced4c211adad108ccd79908d9e802881581bd45753409e191"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-profunda-1200.webp",
+      "file": "assets/social/limpieza-profunda-1200.webp",
+      "status": "local-copy",
+      "bytes": 78968,
+      "sha256": "dd2442c6fa45852ced4c211adad108ccd79908d9e802881581bd45753409e191"
+    },
     {
       "role": "social-image",
       "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/b04bad86-a8ab-46a5-ac22-11c86f307254.webp",

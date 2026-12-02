@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:43:55.513Z",
+ "pageId": "dPNvuhHdBGNYTc30vAKA",
+ "title": "Zinc and Metal Roof Repair in {{custom_values.county_name_and_state}} | Ilatek",
+ "desc": "Zinc and metal roof repair from $250 in {{custom_values.county_name_and_state}}. Rust treatment, seam and fastener sealing, elastomeric coating and warranty on every job.",
+ "before": {
+  "title": "Zinc and Metal Roof Repair in {{custom_values.business__county_name}} | Ilatek",
+  "desc": "Zinc and metal roof repair from $250 in {{custom_values.business__county_name}}. Rust treatment, seam and fastener sealing, elastomeric coating and warranty on every job."
+ },
+ "applied": true,
+ "status": "ok"
+}

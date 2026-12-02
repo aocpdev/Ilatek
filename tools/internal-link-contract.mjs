@@ -5,7 +5,7 @@ import { localizeHtml } from './location-contract.mjs';
 import { responsiveHtml } from './responsive-contract.mjs';
 export const TOKEN = '{{custom_values.website_url}}';
 export const PREFIX = 'https://' + TOKEN;
-const runtime = ['internal-links.js','location-values.js','responsive-layout.js'].map(file=>fs.readFileSync(path.join(ROOT,'src/compartido',file),'utf8')).join('\n');
+const runtime = ['internal-links.js','language-toggle.js','location-values.js','responsive-layout.js'].map(file=>fs.readFileSync(path.join(ROOT,'src/compartido',file),'utf8')).join('\n');
 // Shared CSS in cascade order: layout/navigation fixes, then the fluid headline scale.
 const css=['responsive-layout.css','fluid-type.css','hero-layout.css'].map(f=>fs.readFileSync(path.join(ROOT,'src/compartido',f),'utf8')).join('\n');
 const block = '<!-- ILATEK:INTERNAL-LINKS:START -->\n<style>\n'+css+'\n</style>\n<script>\n'+runtime+'\n</script>\n<!-- ILATEK:INTERNAL-LINKS:END -->\n';
@@ -26,7 +26,10 @@ export function normalizeTemplates(text) {
 }
 function anchor(tag, pagePath) {
   // This deliberately excludes SVG <use>, external links, mailto and tel.
-  if (/\bdata-ilatek-path=/.test(tag)) return tag;
+  // El toggle ES/EN calcula su propio href en el runtime del menú: si el
+  // contrato le añadiera data-ilatek-path, el bucle genérico lo pisaría y el
+  // enlace español acabaría apuntando al inglés en las páginas /en/.
+  if (/\bdata-ilatek-path=/.test(tag) || /\bdata-ilatek-lang-link=/.test(tag)) return tag;
   return tag.replace(/\bhref\s*=\s*(["'])(.*?)\1/s, (all,q,value)=>{
     let suffix, section = '';
     if(value.startsWith(PREFIX)) suffix=value.slice(PREFIX.length)||'/';
@@ -37,7 +40,9 @@ function anchor(tag, pagePath) {
     else return all;
     if(!suffix.startsWith('/')) suffix='/'+suffix;
     const esc=s=>s.replace(/&(?!(?:amp|quot|#\d+);)/g,'&amp;').replace(/"/g,'&quot;');
-    return `href=${q}${PREFIX}${suffix}${q} data-ilatek-path="${esc(suffix)}"${section ? ` data-ilatek-anchor="${esc(section)}"` : ''}`;
+    // Cotización es una acción global: dominio raíz, nunca el subdominio.
+    const origin=/^\/(?:cotizacion|cotizacion-techos|cotizacion-pintura|reclutamiento-empleo|reclutamiento-empleo-techos)(?:[?#]|$)/.test(suffix)?'https://ilatekpr.com':PREFIX;
+    return `href=${q}${origin}${suffix}${q} data-ilatek-path="${esc(suffix)}"${section ? ` data-ilatek-anchor="${esc(section)}"` : ''}`;
   });
 }
 function scriptFix(code) {

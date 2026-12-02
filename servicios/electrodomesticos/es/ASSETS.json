@@ -16,13 +16,21 @@
   ],
   "socialImage": {
     "role": "social-image",
-    "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/f4c32f44-a8b2-434a-bcda-512c6255d834.webp",
-    "file": "assets/meta-image.webp",
+    "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/electrodomesticos-1200.webp",
+    "file": "assets/social/electrodomesticos-1200.webp",
     "status": "local-copy",
-    "bytes": 92886,
-    "sha256": "ae84a0573935654aee9a30560bfd15292a9d854a14ca2a0d1ef526bd1e7b109e"
+    "bytes": 92846,
+    "sha256": "57c8d291923f8f61ebe4135d3ab144afb7cc9ecb8d18a7c98b97415db517ccbd"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/electrodomesticos-1200.webp",
+      "file": "assets/social/electrodomesticos-1200.webp",
+      "status": "local-copy",
+      "bytes": 92846,
+      "sha256": "57c8d291923f8f61ebe4135d3ab144afb7cc9ecb8d18a7c98b97415db517ccbd"
+    },
     {
       "role": "social-image",
       "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/f4c32f44-a8b2-434a-bcda-512c6255d834.webp",

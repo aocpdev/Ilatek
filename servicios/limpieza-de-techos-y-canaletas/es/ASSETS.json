@@ -15,12 +15,20 @@
   "socialImage": {
     "role": "social-image",
     "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-de-techos-y-canaletas-1200.webp",
-    "file": "assets/meta-image.webp",
+    "file": "assets/social/limpieza-de-techos-y-canaletas-1200.webp",
     "status": "local-copy",
-    "bytes": 103586,
-    "sha256": "42cc6eb3c1f7ce8bc885e106b73034380d4bdf4ecbecd789bafc53209bc375fd"
+    "bytes": 103604,
+    "sha256": "15b25a864790ff0f7c3e508ff324ac5de27a8eb2d1949dc054d808023f3db12d"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-de-techos-y-canaletas-1200.webp",
+      "file": "assets/social/limpieza-de-techos-y-canaletas-1200.webp",
+      "status": "local-copy",
+      "bytes": 103604,
+      "sha256": "15b25a864790ff0f7c3e508ff324ac5de27a8eb2d1949dc054d808023f3db12d"
+    },
     {
       "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
@@ -39,19 +47,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ee150d6ea53dbd5044.webp",
-      "file": "assets/media/6ac046ee150d6ea53dbd5044.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/canaletas-1.webp",
+      "file": "assets/media/reemplazos/canaletas-1.webp",
       "status": "local-copy",
-      "bytes": 51976,
-      "sha256": "527d871016849998a8f716e4489ea774cf926a3764cc4603e5a26a7048c3d83c"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
+      "bytes": 184110,
+      "sha256": "37b7471cfcf2b8748062860945d2a23ec9c45b22b0a3f7fd9f3b6d0bc764c2fe"
     },
     {
       "role": "media-or-fallback",
@@ -118,12 +118,20 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "social-image",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-de-techos-y-canaletas-1200.webp",
-      "file": "assets/meta-image.webp",
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp",
+      "file": "assets/media/reparacion.webp",
       "status": "local-copy",
-      "bytes": 103586,
-      "sha256": "42cc6eb3c1f7ce8bc885e106b73034380d4bdf4ecbecd789bafc53209bc375fd"
+      "bytes": 171682,
+      "sha256": "81364101ee74707073384d82a5032b98e3f78ce9228899651ce0117aedf1fcbc"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/canaletas-2.webp",
+      "file": "assets/media/reemplazos/canaletas-2.webp",
+      "status": "local-copy",
+      "bytes": 180432,
+      "sha256": "874ef75d54cc6e5a4b20a58238074eaf6a2697d2a53da46500da3c5b95bd052b"
     }
   ]
 }

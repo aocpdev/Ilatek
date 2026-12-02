@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:47:36.604Z",
+ "pageId": "Ghk9jUTdyL8JRz4b1zTG",
+ "title": "Residential Painting in {{custom_values.county_name_and_state}} | Ilatek Property Solution",
+ "desc": "Residential painting in {{custom_values.county_name_and_state}} from $250: interior and exterior preparation, patching and a clean finish.",
+ "before": {
+  "title": "Residential Painting in {{custom_values.business__county_name}} | Ilatek",
+  "desc": "Residential painting in {{custom_values.business__county_name}} from $250: interior and exterior preparation, patching and a clean finish."
+ },
+ "applied": true,
+ "status": "ok"
+}

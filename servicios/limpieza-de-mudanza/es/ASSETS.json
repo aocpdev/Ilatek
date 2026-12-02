@@ -16,13 +16,21 @@
   ],
   "socialImage": {
     "role": "social-image",
-    "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6a373d24-46a8-4a0b-a36b-d203c2b515c1.webp",
-    "file": "assets/meta-image.webp",
+    "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-de-mudanza-1200.webp",
+    "file": "assets/social/limpieza-de-mudanza-1200.webp",
     "status": "local-copy",
-    "bytes": 72980,
-    "sha256": "a2fb6080e4fcb4eaefcbbbf3deef3ae16a897cd9080c4acec2178e35fb780f97"
+    "bytes": 73382,
+    "sha256": "802d74c2a0170dd6fbd2ba75add6e1ab0d8b80b0e90575255fdd8f82ef11393d"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-de-mudanza-1200.webp",
+      "file": "assets/social/limpieza-de-mudanza-1200.webp",
+      "status": "local-copy",
+      "bytes": 73382,
+      "sha256": "802d74c2a0170dd6fbd2ba75add6e1ab0d8b80b0e90575255fdd8f82ef11393d"
+    },
     {
       "role": "social-image",
       "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6a373d24-46a8-4a0b-a36b-d203c2b515c1.webp",

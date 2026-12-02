@@ -1,0 +1,13 @@
+{
+  "source": "techos/ghl-techos-head-seo.html",
+  "language": "es",
+  "status": "plantilla-local-delta-system",
+  "metaTagTitle": "Pintura Residencial en {{custom_values.business__county_name}} | Ilatek Techos",
+  "metaTagDescription": "Pintura residencial en {{custom_values.business__county_name}} para interiores y exteriores. Preparamos, protegemos y renovamos tu casa con acabados duraderos. Cotiza sin compromiso. 78 municipios.",
+  "metaTagImage": "https://files.leadconnectorhq.com/file/6b07d98e514e625d6aa40c4c/pintura-residencial-ilatek-hero.jpg",
+  "locationCustomValue": "{{custom_values.business__county_name}}",
+  "metaTagImageAlt": "Pintura Residencial en {{custom_values.business__county_name}} | Ilatek Techos",
+  "canonical": "https://{{custom_values.website_url}}/pintura-residencial",
+  "socialImageFile": "assets/meta-image.webp",
+  "publication": "No modificada en GHL; verificar el HEAD publicado."
+}

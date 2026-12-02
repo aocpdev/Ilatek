@@ -245,7 +245,7 @@ export const impermeabilizacion = [
     },
     faq: [
       { q: '¿Cuánto cuesta reparar un techo de zinc?', a: 'La reparación y sellado de techos de zinc de Ilatek <b>comienza desde $250</b>, incluyendo tratamiento anticorrosivo y sellado de uniones. La visita o inspección cuesta $50 y se descuenta del total del servicio.' },
-      { q: '¿Por qué se oxida tan rápido el zinc en Puerto Rico?', a: 'Por el <b>aire salino de la costa, la humedad y la lluvia constante</b>. Sin recubrimiento protector, el zinc se perfora en pocos años y comienza a gotear.' },
+      { q: '¿Por qué se oxida tan rápido el zinc en {{custom_values.business__county_name}}?', a: 'Por el <b>aire salino de la costa, la humedad y la lluvia constante</b>. Sin recubrimiento protector, el zinc se perfora en pocos años y comienza a gotear.' },
       { q: '¿Se puede reparar un techo de zinc oxidado?', a: '<b>Si el óxido es superficial o puntual, sí</b>: se trata y se protege. Si ya perforó grandes áreas, evaluamos sustituir las láminas dañadas. Te lo decimos claro.' },
       { q: '¿Qué sellador se usa en techos de zinc?', a: 'Usamos <b>selladores y recubrimientos específicos para metal</b>, con tratamiento anticorrosivo previo, porque un sellador para concreto no adhiere bien al zinc.' },
       { q: '¿Cómo sellan las uniones entre láminas?', a: 'Aplicamos <b>sellador flexible en los traslapes</b> y reponemos tornillos y arandelas de sellado para que el agua no pase por las uniones ni por las fijaciones.' },

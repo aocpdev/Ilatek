@@ -3,11 +3,13 @@
   data-clima-county="{{custom_values.county_name_and_state}}"
   data-clima-family="limpieza"
   data-clima-service="Limpieza y Techos"
+  data-clima-pick="mantenimiento de techo y limpieza en exteriores"
   data-clima-dest="/cotizacion"
-  data-clima-base="https://{{custom_values.website_url}}"
+  data-clima-base="https://ilatekpr.com"
   data-clima-webhook="https://services.leadconnectorhq.com/hooks/8OxUENFVM60EKzqsTcoD/webhook-trigger/58Mcw8HwICP6Mjo2Wchf">
     <style>
     #ilatek-clima{--aw-blue:#0A84FF;--aw-sky:#4A9ADE;--aw-deep:#1C5AA6;--aw-ink:#ffffff;--aw-soft:rgba(255,255,255,.74);--aw-line:rgba(255,255,255,.18);--aw-glass:rgba(255,255,255,.12);
+      --ilcl-rec-bg:rgba(255,255,255,.10);--ilcl-rec-bd:rgba(255,255,255,.16);--ilcl-rec-accent:#30D158;--ilcl-rec-k:rgba(255,255,255,.74);--ilcl-rec-ink:rgba(255,255,255,.94);
       --uv-0:#34C759;--uv-1:#FFD60A;--uv-2:#FF9F0A;--uv-3:#FF3B30;--uv-4:#BF5AF2;
       --rn-0:#64D2FF;--rn-1:#32ADE6;--rn-2:#0A84FF;--rn-3:#BF5AF2;
       --wd-0:#30D158;--wd-1:#FFD60A;--wd-2:#FF9F0A;--wd-3:#FF453A;
@@ -16,11 +18,12 @@
       font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Segoe UI",Manrope,system-ui,sans-serif;
       -webkit-font-smoothing:antialiased}
     #ilatek-clima *{box-sizing:border-box}
-    #ilatek-clima .ilcl-shell{max-width:1080px;margin:0 auto}
+    #ilatek-clima .ilcl-shell{max-width:1080px;width:100%;margin:0 auto}
     #ilatek-clima .ilcl-head{max-width:640px;margin:0 0 18px}
     #ilatek-clima .ilcl-eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:inherit;font-weight:600;font-size:10px;line-height:1;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);border:1px solid var(--aw-line);border-radius:999px;padding:6px 11px;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
     #ilatek-clima h2{margin:10px 0 6px;font-family:inherit;font-size:clamp(22px,2.5vw,31px);line-height:1.12;letter-spacing:-.02em;font-weight:600}
     #ilatek-clima .ilcl-sub{margin:0;color:var(--aw-soft);font-size:15px;line-height:1.55}
+    #ilatek-clima .ilcl-head h2{font-size:clamp(15px,4.4vw,26px);line-height:1.16;white-space:nowrap;letter-spacing:-.025em}
     #ilatek-clima .ilcl-body{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:14px;min-height:352px}
     #ilatek-clima.ilcl-loading .ilcl-body{opacity:.55;transition:opacity .3s ease}
 
@@ -127,7 +130,7 @@
     #ilatek-clima .ilcl-body.is-in .ilcl-panel>*:nth-child(4){animation-delay:.22s}
     #ilatek-clima .ilcl-body.is-in .ilcl-insight{animation:awFade .5s ease .28s both}
 
-    @media(min-width:901px){#ilatek-clima .ilcl-now{align-self:start}}
+    @media(min-width:901px){#ilatek-clima .ilcl-now{align-self:stretch}}
     @media(max-width:900px){
       #ilatek-clima .ilcl-body{grid-template-columns:1fr}
       #ilatek-clima .ilcl-days{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -141,9 +144,12 @@
     @media(prefers-reduced-motion:reduce){
       #ilatek-clima *{animation:none!important;transition:none!important}}</style>
 <style>
-  /* Balance: la tarjeta de hoy iguala la altura de la columna derecha */
+  /* Balance: las dos columnas terminan a la misma altura y el panel derecho reparte
+     su aire entre bloques, así ninguna tarjeta queda desproporcionada ni con un
+     hueco muerto al pie. */
   #ilatek-clima .ilcl-body{align-items:stretch}
-  #ilatek-clima .ilcl-now{height:100%;min-height:0}
+  #ilatek-clima .ilcl-now{min-height:0}
+  @media(min-width:901px){#ilatek-clima .ilcl-panel{justify-content:space-between}}
   /* Texto dinámico entre el widget y el formulario */
   #ilatek-clima .ilcl-insight{padding-top:20px}
   #ilatek-clima .ilcl-cal{margin:20px 0 0}
@@ -161,7 +167,7 @@
     <header class="ilcl-head">
       <span class="ilcl-eyebrow"><span aria-hidden="true">☀</span><span data-es="Clima y decisión de servicio" data-en="Weather & service timing">Clima y decisión de servicio</span></span>
       <h2 id="ilcl-h"><span data-es="El tiempo en" data-en="The weather in">El tiempo en</span> <span class="ilcl-county">{{custom_values.county_name_and_state}}</span></h2>
-      <p class="ilcl-sub" data-es="Datos de Open-Meteo para tu municipio: lluvia por hora, UV, viento y la ventana del día en que conviene trabajar." data-en="Open-Meteo data for your town: hourly rain, UV, wind and the window of the day when the work makes sense.">Datos de Open-Meteo para tu municipio: lluvia por hora, UV, viento y la ventana del día en que conviene trabajar.</p>
+      <p class="ilcl-sub" data-es="Clima en vivo y la mejor hora para tu limpieza, sellado, mantenimiento o reparación de techos, según tu municipio." data-en="Live weather and the best time for your cleaning, sealing, maintenance or roof repair service, based on your town.">Clima en vivo y la mejor hora para tu limpieza, sellado, mantenimiento o reparación de techos, según tu municipio.</p>
     </header>
 
     <div class="ilcl-body ilcl-loading" aria-busy="true">
@@ -185,28 +191,16 @@
           <div class="ilcl-chip"><span data-es="Índice UV" data-en="UV index">Índice UV</span><b class="ilcl-uv">—</b></div>
           <div class="ilcl-chip"><span data-es="Nubosidad" data-en="Cloud cover">Nubosidad</span><b class="ilcl-cloudc">—</b></div>
         </div>
-        <div class="ilcl-rec">
-          <span class="ilcl-rec-k" data-es="Recomendación" data-en="Recommendation">Recomendación</span>
-          <p class="ilcl-rec-t">—</p>
-        </div>
         <span class="ilcl-upd"></span>
       </div>
 
       <div class="ilcl-panel">
         <div class="ilcl-window"><span class="ilcl-win-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg></span><span class="ilcl-win-txt">—</span></div>
 
-        <div class="ilcl-chart">
-          <div class="ilcl-chart-head">
-            <h3 data-es="Próximas 18 horas" data-en="Next 18 hours">Próximas 18 horas</h3>
-            <div class="ilcl-legend">
-              <span><i style="background:#E53210"></i><span data-es="Temperatura" data-en="Temperature">Temperatura</span></span>
-              <span><i style="background:#4A9BE6"></i><span data-es="Prob. de lluvia" data-en="Rain chance">Prob. de lluvia</span></span>
-            </div>
-          </div>
-          <svg class="ilcl-svg" viewBox="0 0 720 190" role="img" tabindex="0" aria-label="Gráfico de temperatura y probabilidad de lluvia por hora"></svg>
-          <div class="ilcl-tip" aria-hidden="true"></div>
+        <div class="ilcl-rec">
+          <span class="ilcl-rec-k" data-es="Recomendación" data-en="Recommendation">Recomendación</span>
+          <p class="ilcl-rec-t">—</p>
         </div>
-
         <div class="ilcl-days" role="tablist" aria-label="Pronóstico por día"></div>
 
         <div class="ilcl-detail" role="tabpanel" aria-live="polite"></div>
@@ -224,9 +218,11 @@
     if(!root||root.getAttribute('data-ilcl-ready'))return;
     root.setAttribute('data-ilcl-ready','1');
 
-    var RAW=(root.getAttribute('data-clima-county')||'').trim();
+    var RAW=((window.ILATEK_BRIDGE&&window.ILATEK_BRIDGE.county&&window.ILATEK_BRIDGE.county())||root.getAttribute('data-clima-county')||'').trim();
     var FAMILY=root.getAttribute('data-clima-family')||'limpieza';
     var SERVICE=root.getAttribute('data-clima-service')||'';
+    var PICKLIST=(root.getAttribute('data-clima-services')||'').split('|').map(function(v){return v.trim()}).filter(Boolean);
+    var PICK=(root.getAttribute('data-clima-pick')||'').trim()||(PICKLIST.length?PICKLIST[Math.floor(Math.random()*PICKLIST.length)]:SERVICE);
     var DEST=root.getAttribute('data-clima-dest')||'/cotizacion';
     var BASE=(root.getAttribute('data-clima-base')||'').replace(/\/+$/,'').replace(/\{\{|\}\}/g,'');
     if(!/^https?:\/\/[^\s]/i.test(BASE))BASE=location.origin;
@@ -294,11 +290,10 @@
         sunrise:'Sale el sol',sunset:'Se pone el sol',rainSum:'Lluvia del día',rainHours:'Horas con lluvia',gustMax:'Rachas máx.',uvMax:'UV máx.',
         uv0:'Bajo',uv1:'Moderado',uv2:'Alto',uv3:'Muy alto',uv4:'Extremo',
         wd0:'Flojo',wd1:'Moderado',wd2:'Fuerte',wd3:'Muy fuerte',
-        dayAdvice:'%s: %d%% de lluvia y %s de UV. %s',
-        dry:'Ventana buena: sin lluvia alta a la vista, ideal para inspección y trabajo en el techo.',
-        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 de depósito para agendar, descontable del total del servicio y separar la fecha.',
-        wetClean:'Con esta probabilidad de lluvia, mejor el trabajo interior hoy; el exterior lo movemos a la ventana más seca de la semana.',
-        dryClean:'Buen día para el exterior: ventanas, canaletas y lavado a presión rinden más sin lluvia.',
+        dry:'Buen día para %s: el techo está seco y no hay lluvia alta a la vista.',
+        wet:'Con %d%% de lluvia el techo no está seco: %s se agenda para la ventana más seca de la semana.',
+        wetClean:'Con %d%% de lluvia, %s se agenda para la ventana más seca de la semana.',
+        dryClean:'Buen día para %s: sin lluvia alta a la vista, se puede hacer hoy.',
         uvHi:'El índice UV está alto: conviene trabajar temprano y proteger la superficie.',
         bad:'No pudimos cargar el pronóstico. Puedes cotizar igual: te confirmamos la fecha con el clima a la vista.',
         needName:'Escribe tu nombre.',needPhone:'Escribe un teléfono válido.',sending:'Enviando…',err:'No pudimos enviar el formulario. Intenta de nuevo o llámanos.'},
@@ -308,15 +303,88 @@
         sunrise:'Sunrise',sunset:'Sunset',rainSum:'Rain today',rainHours:'Rain hours',gustMax:'Max gusts',uvMax:'UV max',
         uv0:'Low',uv1:'Moderate',uv2:'High',uv3:'Very high',uv4:'Extreme',
         wd0:'Light',wd1:'Moderate',wd2:'Strong',wd3:'Very strong',
-        dayAdvice:'%s: %d%% rain and %s UV. %s',
-        dry:'Good window: no high rain risk, ideal for inspection and roof work.',
-        wet:'Not a sealing day: the roof has to be dry. Use it for the $50 inspection (deducted from the total) and to hold your date.',
-        wetClean:'With this rain chance, keep it indoors today; we move the exterior to the driest window of the week.',
-        dryClean:'Good day outside: windows, gutters and pressure washing perform better without rain.',
+        dry:'Good day for %s: the roof is dry and there is no high rain risk.',
+        wet:'With %d%% rain the roof is not dry: %s moves to the driest window of the week.',
+        wetClean:'With %d%% rain, %s moves to the driest window of the week.',
+        dryClean:'Good day for %s: no high rain risk, it can be done today.',
         uvHi:'UV is high: start early and protect the surface.',
         bad:'We could not load the forecast. You can still get a quote: we confirm the date with the weather in hand.',
         needName:'Enter your name.',needPhone:'Enter a valid phone.',sending:'Sending…',err:'We could not send the form. Try again or call us.'}
     };
+    /* Variables de la recomendación: una frase por estado del cielo, familia de
+       servicio e idioma. El estado es el mismo que tiñe la sección (skyFor) y la
+       frase se ajusta con UV, calor, viento y humedad. */
+    var RECV={
+      es:{
+        techos:{
+          'clear-day':'Cielo despejado y techo seco: hoy es buen día para %s.',
+          'clear-night':'Noche despejada y techo seco: %s puede agendarse sin riesgo de lluvia.',
+          partly:'Parcialmente nublado y sin lluvia alta a la vista: %s puede hacerse hoy.',
+          cloud:'Nublado pero seco: hay margen para %s antes de que llegue la lluvia.',
+          fog:'Niebla y humedad en el techo: conviene esperar a media mañana para %s.',
+          rain:'Con %d% de lluvia el techo no está seco: %s pasa a la ventana más seca de la semana.',
+          storm:'Tormenta en el pronóstico: %s se reprograma y revisamos filtraciones cuando seque.'
+        },
+        limpieza:{
+          'clear-day':'Cielo despejado: hoy es buen día para %s.',
+          'clear-night':'Noche despejada: %s se agenda para la primera hora de la mañana.',
+          partly:'Parcialmente nublado y sin lluvia alta: %s puede hacerse hoy.',
+          cloud:'Nublado pero seco: buen margen para %s durante el día.',
+          fog:'Niebla y humedad: para %s conviene esperar a media mañana.',
+          rain:'Con %d% de lluvia, %s se agenda para la ventana más seca de la semana.',
+          storm:'Tormenta en el pronóstico: %s se reprograma para el próximo día seco.'
+        },
+        mod:{uv:'El índice UV está alto: conviene trabajar temprano y proteger la superficie.',heat:'Con %s conviene empezar temprano e hidratar al equipo.',wind:'Rachas fuertes: aseguramos equipo y telas antes de empezar.',humid:'Humedad alta: la superficie tarda más en secar.'}
+      },
+      en:{
+        techos:{
+          'clear-day':'Clear sky and a dry roof: today is a good day for %s.',
+          'clear-night':'Clear night and a dry roof: %s can be booked with no rain risk.',
+          partly:'Partly cloudy with no high rain risk: %s can be done today.',
+          cloud:'Overcast but dry: there is room for %s before the rain arrives.',
+          fog:'Fog and moisture on the roof: better to wait until mid-morning for %s.',
+          rain:'With %d% rain the roof is not dry: %s moves to the driest window of the week.',
+          storm:'Storm in the forecast: %s is rescheduled and we check for leaks once it dries.'
+        },
+        limpieza:{
+          'clear-day':'Clear sky: today is a good day for %s.',
+          'clear-night':'Clear night: %s is booked for first thing in the morning.',
+          partly:'Partly cloudy with no high rain risk: %s can be done today.',
+          cloud:'Overcast but dry: good room for %s during the day.',
+          fog:'Fog and moisture: for %s it is better to wait until mid-morning.',
+          rain:'With %d% rain, %s moves to the driest window of the week.',
+          storm:'Storm in the forecast: %s moves to the next dry day.'
+        },
+        mod:{uv:'UV is high: start early and protect the surface.',heat:'At %s, start early and keep the crew hydrated.',wind:'Strong gusts: we secure equipment and tarps before starting.',humid:'High humidity: the surface takes longer to dry.'}
+      }
+    };
+
+    /* El texto de la tarjeta se arma con las variables de arriba: estado del cielo,
+       servicio activo, lluvia del día y ajustes por UV, calor, viento o humedad. */
+    function recText(){
+      var cur=DATA.current||{}, day=DATA.daily||{}, i=DAY||0;
+      var codes=day.weather_code||[], code=(codes[i]==null?cur.weather_code:codes[i]);
+      var pop=Math.round((day.precipitation_probability_max||[])[i]||0);
+      var uv=(day.uv_index_max||[])[i], gust=(day.wind_gusts_10m_max||[])[i];
+      var temp=cur.temperature_2m, hum=cur.relative_humidity_2m, mod={};
+      var pack=RECV[lang()]||RECV.es;
+      var fam=pack[FAMILY]||pack.limpieza;
+      mod=pack.mod||{};
+      var msg=(fam[skyFor(code,cur.is_day!==0)]||fam['clear-day']);
+      /* El servicio sale de PICK cuando la página tiene selector; las variantes
+         sin selector (p. ej. comunidades) usan SERVICE directamente. */
+      var svc=(typeof PICK!=='undefined'&&PICK)||SERVICE||'tu servicio';
+      msg=msg.split('%s').join(String(svc).toLowerCase()).split('%d').join(String(pop));
+      var extras=[];
+      if((uv||0)>=9&&mod.uv)extras.push(mod.uv);
+      if(temp>=90&&mod.heat)extras.push(mod.heat.split('%s').join(tempTxt(temp)+UNIT));
+      if((gust||0)>=25&&mod.wind)extras.push(mod.wind);
+      if((hum||0)>=85&&mod.humid)extras.push(mod.humid);
+      /* Un solo ajuste: la recomendación se lee de un vistazo y no estira la banda. */
+      if(extras.length)msg+=' '+extras[0];
+      return msg;
+    }
+
     var CODES={0:['Despejado','Clear'],1:['Mayormente despejado','Mostly clear'],2:['Parcialmente nublado','Partly cloudy'],3:['Nublado','Overcast'],45:['Niebla','Fog'],48:['Niebla','Fog'],51:['Llovizna','Drizzle'],53:['Llovizna','Drizzle'],55:['Llovizna','Drizzle'],56:['Llovizna helada','Freezing drizzle'],57:['Llovizna helada','Freezing drizzle'],61:['Lluvia','Rain'],63:['Lluvia','Rain'],65:['Lluvia fuerte','Heavy rain'],66:['Lluvia helada','Freezing rain'],67:['Lluvia helada','Freezing rain'],71:['Nieve','Snow'],73:['Nieve','Snow'],75:['Nieve','Snow'],77:['Nieve','Snow'],80:['Aguaceros','Showers'],81:['Aguaceros','Showers'],82:['Aguaceros fuertes','Heavy showers'],85:['Nieve','Snow'],86:['Nieve','Snow'],95:['Tormenta','Thunderstorm'],96:['Tormenta','Thunderstorm'],99:['Tormenta fuerte','Severe storm']};
 
     var ICONS={
@@ -506,6 +574,7 @@
 
     var lastNarrow=null;
     function drawChart(){
+      if(!svg||!tip)return;
       var hr=DATA.hourly||{}, times=hr.time||[];
       if(!times.length){svg.innerHTML='';return;}
       var now=new Date();
@@ -612,7 +681,7 @@
           +'<span class="ilcl-hi">'+tempTxt(day.temperature_2m_max[i])+'</span>'
           +'<span class="ilcl-lo">'+tempTxt(day.temperature_2m_min[i])+'</span>'
           +'<span class="ilcl-pop" style="--pop-dot:'+RNCOL[rainIdx(pop)]+'">'+pop+'%</span>';
-        b.onclick=(function(idx){return function(){DAY=idx;try{sessionStorage.setItem('ilatek-clima:day:'+LABEL,String(idx));}catch(e){}renderDays();renderDetail();};})(i);
+        b.onclick=(function(idx){return function(){DAY=idx;try{sessionStorage.setItem('ilatek-clima:day:'+LABEL,String(idx));}catch(e){}renderDays();renderDetail();renderInsight();};})(i);
         daysEl.appendChild(b);
       }
     }
@@ -621,18 +690,14 @@
       var day=DATA.daily||{}, i=DAY;
       var uv=(day.uv_index_max||[])[i], gust=(day.wind_gusts_10m_max||[])[i];
       var rsum=(day.precipitation_sum||[])[i], rhours=(day.precipitation_hours||[])[i];
-      var pop=(day.precipitation_probability_max||[])[i];
       var ui=uvIdx(uv), wi=windIdx(gust);
-      var advise = FAMILY==='techos'
-        ? ((pop||0)>=50?t('wet'):t('dry'))
-        : ((pop||0)>=60?t('wetClean'):t('dryClean'));
       var sunrise=(day.sunrise||[])[i], sunset=(day.sunset||[])[i];
       detailEl.innerHTML=
         '<div><span>'+t('sunrise')+'</span><b><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:3px"><path d="M3 17h18"/><path d="M7 17a5 5 0 0 1 10 0"/><path d="M12 7.2V3"/><path d="M9.8 5.2 12 3l2.2 2.2"/></svg>'+hourLabel(sunrise||'')+'</b></div>'
         +'<div><span>'+t('sunset')+'</span><b><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:3px"><path d="M3 17h18"/><path d="M7 17a5 5 0 0 1 10 0"/><path d="M12 3v4.2"/><path d="M9.8 5.2 12 7.4l2.2-2.2"/></svg>'+hourLabel(sunset||'')+'</b></div>'
         +'<div><span>'+t('uvMax')+'</span><b><span class="ilcl-dot" style="background:'+UVCOL[ui]+';width:8px;height:8px;border-radius:50%;display:inline-block"></span>'+(uv==null?'—':fmt(uv))+'</b></div>'
         +'<div><span>'+t('gustMax')+'</span><b><span class="ilcl-dot" style="background:'+WDCOL[wi]+';width:8px;height:8px;border-radius:50%;display:inline-block"></span>'+fmt(gust)+' mph</b></div>'
-        +'<div class="ilcl-wide"><span style="display:inline">'+t('rainSum')+': </span><b style="display:inline">'+(rsum==null?'—':(rsum*0.0393701).toFixed(2)+' in')+'</b> · <span style="display:inline">'+t('rainHours')+': </span><b style="display:inline">'+fmt(rhours)+'</b><br>'+advise+'</div>';
+        +'<div class="ilcl-wide"><span style="display:inline">'+t('rainSum')+': </span><b style="display:inline">'+(rsum==null?'—':(rsum*0.0393701).toFixed(2)+' in')+'</b> · <span style="display:inline">'+t('rainHours')+': </span><b style="display:inline">'+fmt(rhours)+'</b></div>';
     }
 
     function bestWindow(){
@@ -666,17 +731,11 @@
     }
 
     function renderInsight(){
-      var cur=DATA.current||{}, day=DATA.daily||{};
-      var popToday=(day.precipitation_probability_max||[])[0];
-      var uvToday=(day.uv_index_max||[])[0];
-      var wet=(popToday||0)>=50||(cur.precipitation||0)>0.4;
-      var msg=(FAMILY==='techos')?(wet?t('wet'):t('dry')):((popToday||0)>=60?t('wetClean'):t('dryClean'));
-      if((uvToday||0)>=9)msg+=' '+t('uvHi');
+      var msg=recText();
       var ins=root.querySelector('.ilcl-insight');
-      ins.innerHTML='<b>'+LABEL+':</b> '+msg;
+      if(ins){ins.innerHTML='<b>'+LABEL+':</b> '+msg;ins.hidden=false;}
       var rec=root.querySelector('.ilcl-rec-t');
       if(rec)rec.textContent=msg;
-      ins.hidden=false;
     }
 
     var dayInit=false;
@@ -699,7 +758,7 @@
       root.setAttribute('data-ilcl-state','fallback');
     }
 
-    var refreshing=false,lastLoad=0;
+    var refreshing=false,lastLoad=0,ATTEMPTS=0;
     async function run(force){
       var cached=cacheGet(LABEL);
       if(cached&&!force){lastLoad=Date.now();render({name:cached.name||LABEL},cached.data);syncCounties(cached.name);return;}
@@ -710,9 +769,14 @@
         var f=await forecast(g.lat,g.lon);
         cacheSet(LABEL,{name:g.name,data:f});
         lastLoad=Date.now();
+        ATTEMPTS=0;
         render(g,f);
         syncCounties(g.name);
-      }catch(e){ if(!cached)fail(); }
+      }catch(e){
+        if(cached)return;
+        if(ATTEMPTS<2){ATTEMPTS++;setTimeout(function(){run(force);},ATTEMPTS===1?2000:6000);}
+        else fail();
+      }
       finally{refreshing=false;}
     }
 
@@ -762,8 +826,9 @@
       if('requestIdleCallback' in window)requestIdleCallback(function(){run();},{timeout:1500});
       else setTimeout(run,0);
     }
-    if(document.readyState==='complete')startClima();
-    else window.addEventListener('load',startClima,{once:true});
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',startClima,{once:true});
+    else startClima();
+    setTimeout(function(){if(!DATA)startClima();},4000);
     // datos siempre frescos, sin intervención manual
     setInterval(function(){ if(!document.hidden)run(true); },REFRESH);
     document.addEventListener('visibilitychange',function(){
@@ -877,21 +942,19 @@
       applyLang();
       if(root.getAttribute('data-ilcl-state')==='ok'&&DATA){renderNow();drawChart();renderDays();renderDetail();renderWindow();renderInsight();}
     });
-    /* fallback: si el nav no emite ilatek:lang, re-sincronizamos al pulsar el toggle */
+    /* fallback: re-sincronizamos al volver a la página */
     (function(){
       function resync(){
         applyLang();
         if(root.getAttribute('data-ilcl-state')==='ok'&&DATA){renderNow();drawChart();renderDays();renderDetail();renderWindow();renderInsight();}
       }
-      var tb=document.querySelector('.iln-lang');
-      if(tb)tb.addEventListener('click',function(){setTimeout(resync,80)});
       window.addEventListener('pageshow',function(){setTimeout(resync,80)});
     })();
     applyLang();
   })();
   </script>
 <style>
-  /* --- UI nativa iOS: cielo despejado, panel blanco de recomendación, formulario inset grouped --- */
+  /* --- UI nativa iOS: cielo despejado, recomendación en vidrio azul, formulario inset grouped --- */
   /* El color de la sección sigue al clima (paleta de cielo de iOS) */
   #ilatek-clima{transition:background .55s ease}
   #ilatek-clima[data-sky="clear-day"]{background:linear-gradient(180deg,#4A9ADE 0%,#2A72C4 52%,#1C5AA6 100%)}
@@ -901,19 +964,27 @@
   #ilatek-clima[data-sky="storm"]{background:linear-gradient(180deg,#55617A 0%,#39465C 52%,#1E2838 100%)}
   #ilatek-clima[data-sky="fog"]{background:linear-gradient(180deg,#B0BCC6 0%,#8394A1 52%,#5C6B77 100%)}
   #ilatek-clima[data-sky="clear-night"]{background:linear-gradient(180deg,#22355A 0%,#152643 52%,#0A1526 100%)}
+  /* La tarjeta de recomendación se tiñe con el mismo estado del cielo (variables) */
+  #ilatek-clima[data-sky="partly"]{--ilcl-rec-bg:rgba(190,220,250,.16);--ilcl-rec-bd:rgba(220,240,255,.26);--ilcl-rec-accent:#64D2FF}
+  #ilatek-clima[data-sky="cloud"]{--ilcl-rec-bg:rgba(210,220,230,.14);--ilcl-rec-bd:rgba(235,242,248,.24);--ilcl-rec-accent:#9AAEC2}
+  #ilatek-clima[data-sky="fog"]{--ilcl-rec-bg:rgba(215,225,232,.16);--ilcl-rec-bd:rgba(240,245,250,.26);--ilcl-rec-accent:#B0BCC6}
+  #ilatek-clima[data-sky="rain"]{--ilcl-rec-bg:rgba(130,180,220,.18);--ilcl-rec-bd:rgba(190,225,255,.30);--ilcl-rec-accent:#64D2FF}
+  #ilatek-clima[data-sky="storm"]{--ilcl-rec-bg:rgba(160,170,220,.18);--ilcl-rec-bd:rgba(205,210,255,.30);--ilcl-rec-accent:#BF5AF2}
+  #ilatek-clima[data-sky="clear-night"]{--ilcl-rec-bg:rgba(60,95,160,.32);--ilcl-rec-bd:rgba(150,185,255,.26);--ilcl-rec-accent:#64D2FF}
   #ilatek-clima .ilcl-now[data-sky]{background:linear-gradient(165deg,rgba(255,255,255,.26),rgba(255,255,255,.09))}
   /* ajustes móviles al final del bloque, más abajo */
   #ilatek-clima .ilcl-upd{margin-top:10px}
   #ilatek-clima .ilcl-insight{display:none}
   #ilatek-clima[data-ilcl-state="fallback"] .ilcl-insight{display:block;padding-top:20px}
-  #ilatek-clima .ilcl-rec{margin-top:auto;background:#fff;border-radius:20px;padding:14px 16px;min-height:133px;
-    display:flex;flex-direction:column;gap:6px;box-shadow:0 10px 24px rgba(9,32,63,.18);position:relative;z-index:1}
+  /* La recomendación vive en la columna derecha, una sola vez, con el vidrio del
+     panel y el acento del clima en la variable. */
+  #ilatek-clima .ilcl-rec{margin:0;background:var(--ilcl-rec-bg);border:1px solid var(--ilcl-rec-bd);border-left:3px solid var(--ilcl-rec-accent);border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:5px;position:relative;z-index:1;transition:background .55s ease,border-color .55s ease}
   #ilatek-clima .ilcl-cond{min-height:20px}
   #ilatek-clima .ilcl-chip b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:18px}
   /* Municipio: el visitante elige su pueblo y el bloque se adapta (clima, recomendación y calendario) */
   #ilatek-clima .ilcl-fields select[name="county"]{cursor:pointer;font-weight:500;color:#1D1D1F}
-  #ilatek-clima .ilcl-rec-k{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#6E6E73}
-  #ilatek-clima .ilcl-rec-t{margin:0;font-size:14.5px;line-height:1.45;color:#1D1D1F;min-height:42px}
+  #ilatek-clima .ilcl-rec-k{font-size:10px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ilcl-rec-k)}
+  #ilatek-clima .ilcl-rec-t{margin:0;font-size:13.5px;line-height:1.5;color:var(--ilcl-rec-ink)}
   
   #ilatek-clima .ilcl-fields{grid-template-columns:1fr 1fr;gap:14px}
   #ilatek-clima .ilcl-fields label{display:flex;flex-direction:column;gap:6px;min-width:0}

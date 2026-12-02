@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:15:25.772Z",
+ "pageId": "fJ9VcC68m2RriabvERkp",
+ "title": "Comunidades en {{custom_values.county_name_and_state}} | Ilatek Property Solution",
+ "desc": "Mapa de las 556 comunidades de {{custom_values.county_name_and_state}} con página propia: 1.112 páginas de sellado de techo y limpieza en los 78 municipios.",
+ "before": {
+  "title": "Comunidades en {{custom_values.business__county_name}} | Ilatek",
+  "desc": "Mapa de las 556 comunidades de Puerto Rico con página propia: 1.112 páginas de sellado de techo y limpieza en los 78 municipios."
+ },
+ "applied": true,
+ "status": "ok"
+}

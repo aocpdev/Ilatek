@@ -1,0 +1,12 @@
+Nombre en GHL: Sitio - Cleaning Airbnb and Rentals in {{custom_values.business__county_name}} EN
+Slug: en/airbnb-turnover
+URL: https://ilatekpr.com/en/airbnb-turnover
+Acción: CREAR
+Idioma: EN
+Idioma del artefacto: en
+Origen en el repo: servicios/airbnb-turnover/en/landing-pages/airbnb-turnover.en.html
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html
+Par español: /airbnb-turnover
+hreflang: es-PR /airbnb-turnover · en-US /en/airbnb-turnover · x-default /airbnb-turnover
+Notas: Página inglesa nueva, generada desde la española actual. Mismos custom values, clima y footer del Home. No publicar todavía.
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (304 KB, sha256 4d7cdd35d51a)

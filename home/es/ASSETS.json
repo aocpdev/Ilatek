@@ -8,6 +8,7 @@
     "https://fonts.googleapis.com",
     "https://fonts.gstatic.com",
     "https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=Outfit:wght@500..800&display=swap",
+    "https://www.youtube-nocookie.com/embed/yFt7eY_thIs?autoplay=1&mute=1&playsinline=1&rel=0&modestbranding=1&iv_load_policy=3",
     "https://link.msgsndr.com/widget/booking/",
     "https://reputationhub.site/reputation/widgets/review_widget/8OxUENFVM60EKzqsTcoD?widgetId=6ac3eb680432b6ce3f30b035",
     "https://reputationhub.site/reputation/assets/review-widget.js",
@@ -17,13 +18,21 @@
   ],
   "socialImage": {
     "role": "social-image",
-    "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/befb03bd-a721-4b0d-916e-5f25a59f8cd8.webp",
-    "file": "assets/meta-image.webp",
+    "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/home-1200.webp",
+    "file": "assets/social/home-1200.webp",
     "status": "local-copy",
-    "bytes": 126046,
-    "sha256": "1c6cc95c88dfa9f6657ee4af3d58aa63e94863bc4d7fca17494b004bfc19f8c8"
+    "bytes": 125726,
+    "sha256": "eac7ba736e6835dd5cd6ae85f3225d8b03b2b836bea8b22b26be89453322556c"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/home-1200.webp",
+      "file": "assets/social/home-1200.webp",
+      "status": "local-copy",
+      "bytes": 125726,
+      "sha256": "eac7ba736e6835dd5cd6ae85f3225d8b03b2b836bea8b22b26be89453322556c"
+    },
     {
       "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
@@ -82,27 +91,19 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/mantenimiento-2.webp",
+      "file": "assets/media/reemplazos/mantenimiento-2.webp",
       "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
+      "bytes": 177614,
+      "sha256": "73b4eca2d31f60a13f565785bd5a09184145f28410f50b6277db8aff08d82d28"
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046fa2c503e697d5ff288.webp",
-      "file": "assets/media/6ac046fa2c503e697d5ff288.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/mantenimiento-1.webp",
+      "file": "assets/media/reemplazos/mantenimiento-1.webp",
       "status": "local-copy",
-      "bytes": 81080,
-      "sha256": "a561177f1f3c638eb4687e505fd38a72c1466175109818a77707f0709c5b60ff"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f8f30b488137bfa4ee.webp",
-      "file": "assets/media/6ac046f8f30b488137bfa4ee.webp",
-      "status": "local-copy",
-      "bytes": 78024,
-      "sha256": "a7d6b1b283ac7b21a45d7d8ced3f67ee71f124eb3ce2491a32663144c5f50792"
+      "bytes": 157678,
+      "sha256": "4e35b5b29a573e701c357be1360444165a165ce9cbde64ada1318e49db2791ad"
     },
     {
       "role": "media-or-fallback",
@@ -162,11 +163,19 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/limpieza/Limpieza%20Residencial%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-      "file": "assets/media/Limpieza%20Residencial%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
+      "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_512/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ab0aa1430b0f957ccb1b27d.png",
+      "file": "assets/media/6ab0aa1430b0f957ccb1b27d.png",
       "status": "local-copy",
-      "bytes": 737629,
-      "sha256": "a90c371ab1e475b03d546f871fffd053ed05725f346fbb9008faf2169379d0d2"
+      "bytes": 2147127,
+      "sha256": "544c5ba9936b3ef9ac3de7187a433af0eab1976e25d533662b76d319cb084e8d"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ab0aa1430b0f957ccb1b27d.png",
+      "file": "assets/media/6ab0aa1430b0f957ccb1b27d.png",
+      "status": "local-copy",
+      "bytes": 2147127,
+      "sha256": "544c5ba9936b3ef9ac3de7187a433af0eab1976e25d533662b76d319cb084e8d"
     },
     {
       "role": "media-or-fallback",
@@ -183,94 +192,6 @@
       "status": "local-copy",
       "bytes": 799577,
       "sha256": "0767ba048ca7c28339881a0648d4115be37ddd65759d9f39903029cafd0cebd6"
-    },
-    {
-      "role": "video",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8f952bd6bb710ca0fd582.mp4",
-      "file": "assets/media/6ac8f952bd6bb710ca0fd582.mp4",
-      "status": "local-copy",
-      "bytes": 4371922,
-      "sha256": "985755813a8e6b91d77f24f4cc8f852ac48250e10a03f9793a5e3516bc2fbb46"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8582c89da6e6f9bc73a2a.jpg",
-      "file": "assets/media/6ac8582c89da6e6f9bc73a2a.jpg",
-      "status": "local-copy",
-      "bytes": 777451,
-      "sha256": "fa91e8e61b024f3daec47fb4c020842f82cae369ed889a1ed6762667179cce17"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8582ec478ac55355c45ae.jpg",
-      "file": "assets/media/6ac8582ec478ac55355c45ae.jpg",
-      "status": "local-copy",
-      "bytes": 692091,
-      "sha256": "ec1e6075c7c10d3cad6b2971885c458541b3a4335213c1fc21629cf81e895334"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8582ccc7a5a2b73475cdd.jpg",
-      "file": "assets/media/6ac8582ccc7a5a2b73475cdd.jpg",
-      "status": "local-copy",
-      "bytes": 623338,
-      "sha256": "b0b7d5063feb7499db4316acaf1410b009714227ee39df3047f3fe1d7c7562b2"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8582b89da6e6f9bc739d2.jpg",
-      "file": "assets/media/6ac8582b89da6e6f9bc739d2.jpg",
-      "status": "local-copy",
-      "bytes": 737127,
-      "sha256": "1a03e051d22a8f257fbd4914809470dca58bc3fd3d0a7468b5ea4981266b2a11"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8582ecc7a5a2b73475d41.jpg",
-      "file": "assets/media/6ac8582ecc7a5a2b73475d41.jpg",
-      "status": "local-copy",
-      "bytes": 743813,
-      "sha256": "ba4d524db6ef0d961b91ae11b0006a21778b62f1044316e6163508a09cc30047"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8582c89da6e6f9bc73a1f.jpg",
-      "file": "assets/media/6ac8582c89da6e6f9bc73a1f.jpg",
-      "status": "local-copy",
-      "bytes": 741174,
-      "sha256": "11d7602a2a3756c51824466476e749857f6fb5d24e7f0fc761580b3abc6d843c"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac979a3c478ac553579cf86.jpg",
-      "file": "assets/media/6ac979a3c478ac553579cf86.jpg",
-      "status": "local-copy",
-      "bytes": 783502,
-      "sha256": "354f1b7b7184f5add30915d4455ae69533ebbaf0c352fef8bedefa63029e3121"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8582acc7a5a2b73475c6d.jpg",
-      "file": "assets/media/6ac8582acc7a5a2b73475c6d.jpg",
-      "status": "local-copy",
-      "bytes": 865411,
-      "sha256": "df44af2b8e12940cb34efb9e013d3cdca35248226ed8914475c37f86040af48b"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8582c195f9172ed03aaa3.jpg",
-      "file": "assets/media/6ac8582c195f9172ed03aaa3.jpg",
-      "status": "local-copy",
-      "bytes": 694180,
-      "sha256": "d1127b02adb9edff4b922404f37bbb2fb2e6abf1b14f01c6e9ee2b64efcf29c3"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8582f195f9172ed03ab19.jpg",
-      "file": "assets/media/6ac8582f195f9172ed03ab19.jpg",
-      "status": "local-copy",
-      "bytes": 718792,
-      "sha256": "6f131003e87c4c06d22e66afa65d64719abba3c55df8ca8abccc3ce14b8c394f"
     },
     {
       "role": "media-or-fallback",
@@ -351,6 +272,22 @@
       "status": "local-copy",
       "bytes": 126046,
       "sha256": "1c6cc95c88dfa9f6657ee4af3d58aa63e94863bc4d7fca17494b004bfc19f8c8"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/limpieza/Limpieza%20Residencial%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
+      "file": "assets/media/Limpieza%20Residencial%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
+      "status": "local-copy",
+      "bytes": 737629,
+      "sha256": "a90c371ab1e475b03d546f871fffd053ed05725f346fbb9008faf2169379d0d2"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp",
+      "file": "assets/media/reparacion.webp",
+      "status": "local-copy",
+      "bytes": 171682,
+      "sha256": "81364101ee74707073384d82a5032b98e3f78ce9228899651ce0117aedf1fcbc"
     }
   ]
 }

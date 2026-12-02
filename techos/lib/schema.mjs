@@ -87,7 +87,7 @@ function aggregateRating() {
 }
 
 export function bizSchema(page) {
-  const base = page.slug === 'techos' ? URL_TOKEN + '/home' : URL_TOKEN + '/' + page.slug;
+  const base = URL_TOKEN + '/' + page.slug;
   const bizId = base + '/#service';
   const svcId = base + '/#service-offer';
   const webId = URL_TOKEN + '/#website';
@@ -147,7 +147,7 @@ export function bizSchema(page) {
   };
 
   const hubItems = page.slug === 'techos'
-    ? [{ name: 'Techos', slug: 'home' }].concat(
+    ? [{ name: 'Techos', slug: 'techos' }].concat(
         (page.directory || []).flatMap((cat) => [
           { name: cat.name, slug: cat.slug },
           ...(cat.children || []).map((ch) => ({ name: ch.name, slug: ch.slug })),
@@ -157,7 +157,7 @@ export function bizSchema(page) {
   const itemList = hubItems.length
     ? {
         '@type': 'ItemList',
-        '@id': URL_TOKEN + '/home/#servicios',
+        '@id': base + '/#servicios',
         name: (page.extra && page.extra.title) || 'Servicios de techos de Ilatek',
         numberOfItems: hubItems.length,
         itemListElement: hubItems.map((it, i) => ({
@@ -250,7 +250,7 @@ export function faqSchema(page) {
   return '<script type="application/ld+json">\n' + j({
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    '@id': URL_TOKEN + '/' + (page.slug === 'techos' ? 'home' : page.slug) + '/#faq',
+    '@id': URL_TOKEN + '/' + page.slug + '/#faq',
     mainEntity: page.faq.map((f) => ({
       '@type': 'Question',
       name: f.q,

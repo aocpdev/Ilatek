@@ -83,7 +83,7 @@ export const META = {
     serviceName: 'Sellado de Techos en Puerto Rico',
     serviceDesc: 'Sellado de techos residenciales, comerciales e industriales en Puerto Rico: silicona 100%, membrana asfáltica, elastomérico, poliuretano y acrílico labor desde $250.',
     whyQ: '¿Por qué elegir Ilatek Techos para sellar tu techo?',
-    whyA: 'Aplicamos el sistema completo de 5 pasos —remoción, limpieza, empozamientos, primer y membrana— y recomendamos el sellador correcto para tu superficie, con labor desde $250 y garantía escrita. Así evitas pagar dos veces por el mismo techo. <a href="https://{{custom_values.website_url}}/cotizacion">Reserva tu agenda con $50 descontables del total</a>.',
+    whyA: 'Aplicamos el sistema completo de 5 pasos —remoción, limpieza, empozamientos, primer y membrana— y recomendamos el sellador correcto para tu superficie, con labor desde $250 y garantía escrita. Así evitas pagar dos veces por el mismo techo. <a href="https://ilatekpr.com/cotizacion">Reserva tu agenda con $50 descontables del total</a>.',
   },
   'sellado-de-silicona': {
     benTitle: 'La silicona 100% es el sellado que más dura.',

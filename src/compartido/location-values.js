@@ -5,10 +5,14 @@
   var token='{'+'{custom_values.business__county_name}'+'}',doc=w.document;
   function clean(v){v=String(v||'').replace(/\u00a0/g,' ').trim();return /\{\{|\}\}/.test(v)?'':v}
   function county(){
+    // Axel's resolver is the single source for the custom values; delegate to it
+    // so the 7-slot paragraph (and the title/subdomain channels) keep working.
+    var api=w.ILATEK_BRIDGE;
+    if(api&&typeof api.county==='function'){var resolved=clean(api.county());if(resolved)return resolved}
     var declared=doc.querySelectorAll('.dv-ghl-values,#dv-ghl-values'),nodes=declared.length?declared:doc.querySelectorAll('p'),values=[];
     for(var i=0;i<nodes.length;i++){
       var parts=nodes[i].textContent.split('|||DV|||');
-      if(parts.length!==6)continue;
+      if(parts.length<6)continue;
       nodes[i].style.display='none';nodes[i].setAttribute('aria-hidden','true');
       var value=clean(parts[0]);if(value&&values.indexOf(value)<0)values.push(value);
     }
@@ -30,9 +34,13 @@
   function refresh(){
     queued=false;
     var location=county(),lang=doc.documentElement.lang==='en'?'en':'es';
+    var isEn=new RegExp('^/en(?:/|$)').test(w.location.pathname);
     var els=doc.querySelectorAll('[data-ilatek-local-alt],[data-ilatek-local-title],[data-ilatek-local-content]');
     for(var i=0;i<els.length;i++){
       var el=els[i];
+      // La gemela inglesa conserva su alt/title bilingüe ya escrito; no se
+      // reinyecta la plantilla española del municipio.
+      if(isEn&&(el.hasAttribute('data-en-alt')||el.hasAttribute('data-en-title')))continue;
       ['alt','title','content'].forEach(function(name){
         var encoded=el.getAttribute('data-ilatek-local-'+name+'-'+lang)||el.getAttribute('data-ilatek-local-'+name);
         if(!encoded)return;
@@ -51,6 +59,7 @@
   function schedule(){if(!queued){queued=true;w.requestAnimationFrame(refresh)}}
   if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',refresh,{once:true});else schedule();
   w.addEventListener('ilatek:lang',schedule);
+  w.addEventListener('ilatek:values',schedule);
   if(w.MutationObserver)new w.MutationObserver(schedule).observe(doc.documentElement,{childList:true,subtree:true,characterData:true,
     attributes:true,attributeFilter:['alt','title','content','lang','data-location-label']});
 })(window);

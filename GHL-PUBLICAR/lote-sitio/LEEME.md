@@ -1,11 +1,11 @@
 # Lote de republicación — sitio Ilatek (GHL)
 
-108 páginas reales, una carpeta por página en `por-pagina/`. Todo listo para copiar y pegar.
+109 páginas reales, una carpeta por página en `por-pagina/`. Todo listo para copiar y pegar.
 
 - **49 para REPUBLICAR**: hoy responden 200 con el HTML viejo (menú sin `/blog`, toggle en botón, clima sin luna).
-- **59 para CREAR**: hoy dan 404 (las rutas `/en/*`, `/comunidades` y `/en/communities`).
+- **60 para CREAR**: hoy dan 404 (las rutas `/en/*`, `/comunidades` y `/en/communities`).
 
-Los 158 archivos del repositorio con menú y footer se reducen a estas 108 rutas: los otros 50 son variantes, copias o envoltorios de la misma ruta y **no se pegan** como páginas aparte. Están en `00-VARIANTES.csv` con su motivo, y la variante elegida para cada página es la columna `archivo_fuente` del checklist.
+Los 159 archivos del repositorio con menú y footer se reducen a estas 109 rutas: los otros 50 son variantes, copias o envoltorios de la misma ruta y **no se pegan** como páginas aparte. Están en `00-VARIANTES.csv` con su motivo, y la variante elegida para cada página es la columna `archivo_fuente` del checklist.
 
 ## Dos archivos por carpeta
 

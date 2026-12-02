@@ -1,0 +1,156 @@
+{
+  "roof": {
+    "¿Cuánto cuesta reparar un techo en {{custom_values.county_name_and_state}}?": {
+      "q": "How much does roof repair cost in {{custom_values.county_name_and_state}}?",
+      "a": "Roof repairs at Ilatek start at <b>$250</b> for targeted leak and crack work. The final price depends on the size of the area, the roof type (concrete, zinc or asphalt) and the scope of the repair. Use the quote tool and get your real number in minutes."
+    },
+    "¿La inspección del techo tiene costo?": {
+      "q": "Does the roof inspection have a cost?",
+      "a": "The initial roof evaluation costs <b>$50, deducted from the total service</b>: we go up, identify the problem and explain what it needs — with no obligation to hire."
+    },
+    "¿Qué tipos de techo reparan?": {
+      "q": "What roof types do you repair?",
+      "a": "We repair concrete (slab), zinc and metal, asphalt shingle, tile, wood and flat membrane roofs. Each material requires a different treatment and sealant; we define it during the inspection."
+    },
+    "¿Cómo sé si mi techo necesita reparación?": {
+      "q": "How do I know if my roof needs repair?",
+      "a": "Clear signs: moisture stains on the ceiling, leaks during rain, displaced shingles or panels, visible rust, bubbles on the sealed roof and a musty smell in the attic or second floor."
+    },
+    "¿Cuánto tarda una reparación de techo?": {
+      "q": "How long does a roof repair take?",
+      "a": "Most targeted repairs are completed in <b>one day</b>. Larger jobs — panel replacement, slope correction or post-hurricane repair — can take 1 to 3 days; we give you the estimated time in the quote."
+    },
+    "¿El trabajo de reparación de techos tiene garantía por escrito?": {
+      "q": "Does the roof repair work have a written warranty?",
+      "a": "Yes. Every job is delivered with a <b>written labor warranty</b>. If the problem returns within the covered period, we come back to fix it at no cost."
+    },
+    "¿Atienden emergencias de goteras?": {
+      "q": "Do you handle leak emergencies?",
+      "a": "Yes: we handle <b>emergencies and scheduled work</b>. If your roof is leaking now, we prioritize the visit to stop the water before it damages the interior. Book with the <b>$50 deposit</b>, deducted from the total service."
+    },
+    "¿Por qué reparar con Ilatek Techos?": {
+      "q": "Why repair with Ilatek Techos?",
+      "a": "Honest diagnosis, certified materials, a written price <b>from $250</b>, booking with a <b>$50 deposit</b> deducted from the total service, a labor warranty and coverage across all <b>78 municipalities</b> — backed by Ilatek in {{custom_values.county_name_and_state}}."
+    },
+    "¿Por qué elegir Ilatek Techos para reparar tu techo?": {
+      "q": "Why choose Ilatek Techos to repair your roof?",
+      "a": "We locate the real cause of the leak instead of covering the stain, use the right sealant for concrete, zinc or asphalt, and deliver a <b>written labor warranty</b> — from $250 per repair, booked with a <b>$50 deposit</b> deducted from the total service."
+    },
+    "¿Qué formas de pago aceptan para la reparación de techos en {{custom_values.county_name_and_state}}?": {
+      "q": "What payment methods do you accept for roof repair in {{custom_values.county_name_and_state}}?",
+      "a": "We accept cash, ATH Móvil and bank transfer. A <b>$50 deposit</b> is required to reserve the service date, <b>deducted from the total service</b>. Quotes are free and the price is in writing before we start."
+    },
+    "¿Cuál es el proceso de la reparación de techos, paso a paso?": {
+      "q": "What is the roof repair process, step by step?",
+      "a": "First, book with the <b>$50 deposit</b>, deducted from the total service, to inspect the roof and find the real cause. Then we prepare the surface and fix the open points: cracks, joints, edges, drains and ponding. Next we apply the system for your surface (100% silicone, asphalt membrane, elastomeric, polyurethane or acrylic) and close with a final review before handover."
+    },
+    "¿Cada cuánto debo programar reparación de techos en {{custom_values.county_name_and_state}}?": {
+      "q": "How often should I schedule roof repair in {{custom_values.county_name_and_state}}?",
+      "a": "Professional recommendation: <b>inspect once a year</b>, clean gutters and drains every 3 to 6 months, and <b>inspect after every hurricane</b>. The Caribbean sun and salt breeze are harder than rain, and an open edge fixed in time costs far less than a leak."
+    },
+    "¿Hacen reparación de techos en {{custom_values.county_name_and_state}}?": {
+      "q": "Do you repair roofs in {{custom_values.county_name_and_state}}?",
+      "a": "Yes. Ilatek covers all <b>78 municipalities of Puerto Rico</b>, including {{custom_values.county_name_and_state}} and its area. We serve Monday to Saturday, 8:00 a.m. to 6:00 p.m., and you confirm your date when you quote."
+    },
+    "¿Cómo reservo la reparación de techos en {{custom_values.county_name_and_state}} y cuánto tengo que dejar?": {
+      "q": "How do I book roof repair in {{custom_values.county_name_and_state}} and how much do I need to leave?",
+      "a": "Quotes are <b>free</b>. A <b>$50 deposit</b> is required to reserve the date, <b>deducted from the total service</b>: it is not an extra charge. We ask for it to assure you that we are a <b>responsible company</b>: your date is reserved and the team is set aside for your job, not for whoever calls first."
+    },
+    "¿La reparación tiene garantía?": {
+      "q": "Does the repair carry a warranty?",
+      "a": "Yes. Every job is delivered with a written labor warranty. If the problem returns within the covered period, we come back and fix it at no charge."
+    }
+  },
+  "clean": {
+    "¿Cuánto cuesta la limpieza de una casa en {{custom_values.county_name_and_state}}?": {
+      "q": "How much does house cleaning cost in {{custom_values.county_name_and_state}}?",
+      "a": "Residential cleaning at Ilatek starts <b>from $250</b>, both standard and deep: the total depends on your home's size and condition. Quotes are free and you get your exact price in writing in minutes, with no obligation."
+    },
+    "¿Qué incluye la limpieza residencial en {{custom_values.county_name_and_state}}?": {
+      "q": "What does residential cleaning include in {{custom_values.county_name_and_state}}?",
+      "a": "It includes the kitchen (surfaces and countertop), full bathrooms, bedrooms (beds made and dusting), living room, dining room, common areas and swept and mopped floors. You can add extras such as the inside of the fridge, windows or carpets from the quote tool."
+    },
+    "¿Cada cuánto conviene una limpieza de casa profesional en {{custom_values.county_name_and_state}}?": {
+      "q": "How often should I schedule professional house cleaning in {{custom_values.county_name_and_state}}?",
+      "a": "Most of our clients choose a <b>biweekly</b> frequency: it keeps the home always ready without overloading the budget. Weekly works better with children or pets; monthly is ideal as background maintenance. If it is your first time, we start with a deep cleaning and then maintain with standard."
+    },
+    "¿Cubren limpieza de casas en todo {{custom_values.county_name_and_state}}?": {
+      "q": "Do you cover house cleaning throughout {{custom_values.county_name_and_state}}?",
+      "a": "Yes. Ilatek covers all <b>78 municipalities of Puerto Rico</b>, including {{custom_values.county_name_and_state}} and its metro area. Book from the quote tool and confirm your date in minutes."
+    },
+    "¿Tengo que poner productos o equipos para la limpieza de mi casa?": {
+      "q": "Do I need to provide products or equipment for my house cleaning?",
+      "a": "No. The Ilatek team arrives with <b>all professional products and equipment</b>, safe for children and pets. We only need access to your home at the agreed time."
+    },
+    "¿Cómo reservo mi limpieza en {{custom_values.county_name_and_state}} y cuánto tengo que pagar para separar la fecha?": {
+      "q": "How do I book my cleaning in {{custom_values.county_name_and_state}} and how much do I need to pay to reserve the date?",
+      "a": "Quotes are free and do not commit you to anything. A <b>$50 deposit</b> is required to reserve the service date, and that $50 is deducted from your service total: it is not an extra charge, it is part of what you will pay. We do it this way to assure you that we are a <b>responsible company</b>: the date is reserved for you and the team is set aside for your home, not for whoever calls first. We serve Monday to Saturday, 8:00 a.m. to 6:00 p.m."
+    },
+    "¿Limpian apartamentos pequeños y también casas grandes en {{custom_values.county_name_and_state}}?": {
+      "q": "Do you clean small apartments and large houses in {{custom_values.county_name_and_state}}?",
+      "a": "Both. The price adjusts to the real size of your space: a studio pays less than a three-bedroom home, with the same care and the same team. No inflated flat rates for small apartments."
+    },
+    "¿Por qué elegir Ilatek para la limpieza de casas en {{custom_values.county_name_and_state}}?": {
+      "q": "Why choose Ilatek for house cleaning in {{custom_values.county_name_and_state}}?",
+      "a": "We are a responsible Puerto Rican company: a written price before we start, a <b>$50 booking deposit</b> deducted from the total service instead of surprise charges, a punctual and reliable team, and coverage across all <b>78 municipalities</b>. Thousands of clean homes in {{custom_values.county_name_and_state}} back us."
+    },
+    "¿Qué formas de pago aceptan para limpieza Residencial?": {
+      "q": "What payment methods do you accept for residential cleaning?",
+      "a": "We accept cash, ATH Móvil and bank transfer. A <b>$50 deposit</b> is required to reserve the service date, <b>deducted from the total service</b>. Quotes are free and the price is in writing before we start."
+    },
+    "¿Cuánto tarda limpieza Residencial?": {
+      "q": "How long does residential cleaning take?",
+      "a": "It depends on the size and the preparation the area needs: a surface in good condition is not the same as one that needs prior work. The timeframe is given to you <b>in writing in the quote</b>, before booking, along with the scope of work."
+    },
+    "¿El trabajo de limpieza residencial tiene garantía por escrito?": {
+      "q": "Does residential cleaning work have a written warranty?",
+      "a": "Yes. We deliver a <b>written labor warranty</b>, with certified materials. The scope and conditions are in your quote before we start, and if any of the work fails, we come back to review it."
+    },
+    "¿Cuánto se cobra por limpiar una casa en {{custom_values.business__county_name}}?": {
+      "q": "How much does house cleaning cost in {{custom_values.business__county_name}}?",
+      "a": "It depends on the size and type of cleaning. Ilatek charges <b>from $250</b> for regular cleaning and <b>from $250</b> for deep cleaning — no surprises. Use the Ilatek quote tool to see your real price in minutes before booking."
+    },
+    "¿Qué incluye el servicio de limpieza residencial?": {
+      "q": "What does residential cleaning include?",
+      "a": "It includes the kitchen (surfaces and countertop), full bathrooms, bedrooms (beds made and dusting), living room, dining room, common areas and swept and mopped floors. You can add extras such as the inside of the fridge, windows or carpets from the quote tool."
+    },
+    "¿Cada cuánto conviene limpiar la casa profesionalmente?": {
+      "q": "How often should I have my house professionally cleaned?",
+      "a": "Most of our clients choose a <b>biweekly</b> frequency: it keeps the home ready without overloading the budget. Weekly works best with children or pets; monthly is ideal as background maintenance."
+    },
+    "¿Cubren mi área en {{custom_values.business__county_name}}?": {
+      "q": "Do you cover my area in {{custom_values.business__county_name}}?",
+      "a": "Yes. Ilatek covers all <b>78 municipalities of Puerto Rico</b>, including {{custom_values.business__county_name}} and its metro area. Book from the quote tool and confirm your date in minutes."
+    },
+    "¿Necesito dejar productos o equipos listos?": {
+      "q": "Do I need to provide products or equipment?",
+      "a": "No. The Ilatek team arrives with <b>all professional products and equipment</b>, safe for children and pets. We only need access to your home at the agreed time."
+    },
+    "¿Cómo reservo y qué depósito piden?": {
+      "q": "How do I book, and what deposit is required?",
+      "a": "Get a quote, choose your date and book with a <b>$50 deposit</b> deducted from your service. We serve Monday to Saturday, 8:00 a.m. to 6:00 p.m., and you confirm everything in the same booking flow."
+    },
+    "¿Limpian apartamentos pequeños o solo casas?": {
+      "q": "Do you clean small apartments or only houses?",
+      "a": "Both. Per-service pricing means a studio and a large house get the same fair treatment: you pay for your home’s real space, not inflated flat rates."
+    },
+    "¿Por qué elegir Ilatek para la limpieza de mi hogar?": {
+      "q": "Why choose Ilatek for my home cleaning?",
+      "a": "Transparent per-service pricing, an instant quote, coverage across all 78 municipalities and a professional team that arrives with everything. Thousands of square feet cleaned in {{custom_values.business__county_name}} back us."
+    }
+  },
+  "home": {
+    "¿Qué formas de pago aceptan para Ilatek Property Solution en {{custom_values.business__county_name}}?": {
+      "q": "What payment methods do you accept for Ilatek Property Solution in {{custom_values.business__county_name}}?",
+      "a": "We accept cash, ATH Móvil and bank transfer. A <b>$50 deposit</b> is required to reserve the service date, <b>deducted from the total service</b>. Quotes are free and the price is in writing before we start."
+    },
+    "¿Hacen limpieza y techos en {{custom_values.business__county_name}}?": {
+      "q": "Do you provide cleaning and roofing in {{custom_values.business__county_name}}?",
+      "a": "Yes. Ilatek covers all <b>78 municipalities of Puerto Rico</b>, including {{custom_values.county_name_and_state}} and its area. We serve Monday to Saturday, 8:00 a.m. to 6:00 p.m., and you confirm your date when you quote."
+    },
+    "¿Cómo reservo Ilatek Property Solution en {{custom_values.business__county_name}} y cuánto tengo que dejar?": {
+      "q": "How do I book Ilatek Property Solution in {{custom_values.business__county_name}} and how much do I need to leave?",
+      "a": "Quotes are <b>free</b>. A <b>$50 deposit</b> is required to reserve the date, <b>deducted from the total service</b>: it is not an extra charge. We ask for it to assure you that we are a <b>responsible company</b>: your date is reserved and the team is set aside for your job, not for whoever calls first."
+    }
+  }
+}

@@ -15,12 +15,20 @@
   "socialImage": {
     "role": "social-image",
     "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/sellado-de-techos-residencial-1200.webp",
-    "file": "assets/meta-image.webp",
+    "file": "assets/social/sellado-de-techos-residencial-1200.webp",
     "status": "local-copy",
-    "bytes": 81878,
-    "sha256": "108a32df0233daa20a4ebc12a8a39c10cbc1180c5554623c8b94031e216f6319"
+    "bytes": 81910,
+    "sha256": "5e99039c9af0f4ee1df0fdc6bc0b86caeea10a2a1c9c99b8e30f74c432a44c42"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/sellado-de-techos-residencial-1200.webp",
+      "file": "assets/social/sellado-de-techos-residencial-1200.webp",
+      "status": "local-copy",
+      "bytes": 81910,
+      "sha256": "5e99039c9af0f4ee1df0fdc6bc0b86caeea10a2a1c9c99b8e30f74c432a44c42"
+    },
     {
       "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
@@ -39,19 +47,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac0427e0edabbe5a4a724d7.webp",
-      "file": "assets/media/6ac0427e0edabbe5a4a724d7.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/residencial-1.webp",
+      "file": "assets/media/reemplazos/residencial-1.webp",
       "status": "local-copy",
-      "bytes": 153606,
-      "sha256": "b405d72b22145f94bf9f9d93f1efabde06529e9a47b6813e0c889946c627c334"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
+      "bytes": 189818,
+      "sha256": "881dfc3725af406040cb385b93e091d9fc169abe78e3da45876e82840843d321"
     },
     {
       "role": "media-or-fallback",
@@ -118,12 +118,20 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "social-image",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/sellado-de-techos-residencial-1200.webp",
-      "file": "assets/meta-image.webp",
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp",
+      "file": "assets/media/reparacion.webp",
       "status": "local-copy",
-      "bytes": 81878,
-      "sha256": "108a32df0233daa20a4ebc12a8a39c10cbc1180c5554623c8b94031e216f6319"
+      "bytes": 171682,
+      "sha256": "81364101ee74707073384d82a5032b98e3f78ce9228899651ce0117aedf1fcbc"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/residencial-2.webp",
+      "file": "assets/media/reemplazos/residencial-2.webp",
+      "status": "local-copy",
+      "bytes": 254820,
+      "sha256": "cefa1b04d9af1e99348870f5e46ec951bf394a82eb918e0b59a3595eeec7b7f4"
     }
   ]
 }

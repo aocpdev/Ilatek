@@ -16,13 +16,21 @@
   ],
   "socialImage": {
     "role": "social-image",
-    "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/054918b4-0f69-4220-8a82-262d1a539d3e.webp",
-    "file": "assets/meta-image.webp",
+    "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-comercial-1200.webp",
+    "file": "assets/social/limpieza-comercial-1200.webp",
     "status": "local-copy",
-    "bytes": 98686,
-    "sha256": "e48774eaaa569e547403ee7c05b5999b0b0d633caae4ca3790030be1ca7a111f"
+    "bytes": 90302,
+    "sha256": "509618a0d8516b84f81433a835d01e97ada951a9b940e461cee6695388ba6bd0"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/limpieza-comercial-1200.webp",
+      "file": "assets/social/limpieza-comercial-1200.webp",
+      "status": "local-copy",
+      "bytes": 90302,
+      "sha256": "509618a0d8516b84f81433a835d01e97ada951a9b940e461cee6695388ba6bd0"
+    },
     {
       "role": "social-image",
       "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/054918b4-0f69-4220-8a82-262d1a539d3e.webp",

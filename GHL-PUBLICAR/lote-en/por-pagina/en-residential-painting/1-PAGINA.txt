@@ -1,0 +1,12 @@
+Nombre en GHL: Sitio - Residential Painting in {{custom_values.business__county_name}} EN
+Slug: en/residential-painting
+URL: https://ilatekpr.com/en/residential-painting
+Acción: CREAR
+Idioma: EN
+Idioma del artefacto: en
+Origen en el repo: servicios/pintura-residencial/en/landing-pages/residential-painting.en.html
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html
+Par español: /pintura-residencial
+hreflang: es-PR /pintura-residencial · en-US /en/residential-painting · x-default /pintura-residencial
+Notas: Página inglesa nueva, generada desde la española actual. Mismos custom values, clima y footer del Home. No publicar todavía.
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (292 KB, sha256 8fb86e676b86)

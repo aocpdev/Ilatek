@@ -84,13 +84,13 @@
       #ilatek-mapa-comunidades .ilk-com__card-cta{display:inline-flex;align-items:center;gap:6px;margin-top:3px;padding:8px 16px;border:0;border-radius:999px;background:var(--green);color:#fff;font:800 12.5px/1 Manrope,Arial,sans-serif;transition:background .2s,transform .2s}
       #ilatek-mapa-comunidades .ilk-com__card-cta:hover,#ilatek-mapa-comunidades .ilk-com__card-cta:focus-visible{background:#009640;transform:translateY(-1px);text-decoration:none}
       .ilk-com__mapa .maplibregl-ctrl-group{border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(16,25,75,.18)}
-      .ilk-com__mapa .maplibregl-ctrl-attrib{font-size:11px}
+      .ilk-com__mapa .maplibregl-ctrl-attrib{display:none!important}.ilk-com__mapa .maplibregl-ctrl-bottom-right{display:none!important}
       /* Selector de servicio (vista), abajo a la izquierda del mapa. */
       .ilk-com__views{position:absolute;left:14px;bottom:14px;z-index:5;display:flex;gap:4px;padding:5px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.97);box-shadow:0 10px 26px rgba(16,25,75,.2)}
-      .ilk-com__vista{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border:0;border-radius:999px;background:transparent;color:var(--ink);font:700 12.5px/1.2 Manrope,Arial,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+      .ilk-com__vista{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border:1px solid transparent;border-radius:999px;background:transparent;color:var(--ink);font:700 12.5px/1.2 Manrope,Arial,sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
       .ilk-com__vista svg{width:14px;height:14px;flex:0 0 auto}
       .ilk-com__vista:hover{color:var(--blue)}
-      .ilk-com__vista.is-active{background:var(--ink);color:#fff}
+      .ilk-com__vista.is-active{background:transparent;color:var(--ink);border-color:var(--green)}
       /* Mini tutorial (paso a paso), primera carga de la sesion. */
       .ilk-com__tuto{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:7;width:min(88%,330px);padding:16px 16px 12px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.98);box-shadow:0 24px 60px rgba(16,25,75,.24);text-align:left}
       .ilk-com__tuto-x{position:absolute;top:8px;right:8px;width:28px;height:28px;border:0;border-radius:50%;background:var(--mist);color:var(--muted);font:700 15px/1 Manrope,Arial,sans-serif;cursor:pointer}
@@ -112,7 +112,7 @@
         #ilk-com-chips{flex-wrap:nowrap;justify-content:flex-start;width:100%;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;-ms-overflow-style:none;padding:2px}
         #ilk-com-chips::-webkit-scrollbar{display:none}
         .ilk-com__chip{flex:0 0 auto;scroll-snap-align:start;white-space:nowrap}}
-      @media(max-width:560px){.ilk-com__views{left:10px;bottom:10px;padding:4px}.ilk-com__vista{padding:7px 10px;font-size:12px}.ilk-com__tuto{width:min(92%,300px)}.ilk-com__mapa{height:320px;border-radius:16px}/* La leyenda ya viaja a la mitad y con padding de 10px desde la regla base:         en movil solo se ajusta su ancla para no chocar con los controles. */#ilatek-mapa-comunidades .ilk-com__leyenda{left:8px;top:8px}}</style>
+      @media(max-width:560px){.ilk-com__views{left:8px;bottom:10px;padding:2px;gap:2px}.ilk-com__vista{padding:4px 6px;font-size:10px;gap:3px;white-space:nowrap}.ilk-com__vista svg{width:10px;height:10px}.ilk-com__tuto{width:min(92%,300px)}.ilk-com__mapa{height:320px;border-radius:16px}/* La leyenda ya viaja a la mitad y con padding de 10px desde la regla base:         en movil solo se ajusta su ancla para no chocar con los controles. */#ilatek-mapa-comunidades .ilk-com__leyenda{left:8px;top:8px}}</style>
 
     <div class="ilk-com__shell">
       <header class="ilk-com__head il-reveal">
@@ -408,7 +408,7 @@
             container:lienzo,
             style:ESTILO,
             center:[-66.45,18.15],zoom:7.1,
-            attributionControl:{compact:true}
+            attributionControl:false
           });
           mapa.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');
           mapa.scrollZoom.disable();

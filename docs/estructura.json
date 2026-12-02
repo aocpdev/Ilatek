@@ -83,7 +83,7 @@
       "folder": "home",
       "file": "home/es/landing-pages/ghl-home-multiservicios.html",
       "original": "home-page/ghl-home-multiservicios.html",
-      "originalSha256": "90cd312e79834e79b54c6c0150b30dbb8b36d3a7f24a6c02ac4c20e085904ace",
+      "originalSha256": "cfedc18c79d2905a7e2b41ba295c080e238743c81b3d05dce062d7f9cbbf1136",
       "status": "existente",
       "english": "selector-integrado"
     },
@@ -94,7 +94,7 @@
       "folder": "servicios/airbnb-turnover",
       "file": "servicios/airbnb-turnover/es/landing-pages/ghl-airbnb-turnover-landing.html",
       "original": "home-page/ghl-airbnb-turnover-landing.html",
-      "originalSha256": "16d44ddbac0899207324a98653faf4067c65da7a94fda0e5406aed819dbb078f",
+      "originalSha256": "ca71c69d383511ac4bb5cb4d6a5ff9ee3ed503dc3410c49454d09c44c69b498e",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -105,7 +105,7 @@
       "folder": "servicios/alfombras",
       "file": "servicios/alfombras/es/landing-pages/ghl-alfombras-landing.html",
       "original": "home-page/ghl-alfombras-landing.html",
-      "originalSha256": "41ac7871300af0d2b5d8652749b0b6475e0e78a84fb9742ca203378589cd123f",
+      "originalSha256": "3f922cbea616486a0b7f1a50f78e3ae3f5d6d91ae82fa78e0c0e4093217075d4",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -116,7 +116,7 @@
       "folder": "servicios/electrodomesticos",
       "file": "servicios/electrodomesticos/es/landing-pages/ghl-electrodomesticos-landing.html",
       "original": "home-page/ghl-electrodomesticos-landing.html",
-      "originalSha256": "6dc3b7511ad8820f0c5666d34dbbab1a3ac3d936620fb47c98564d93b331032a",
+      "originalSha256": "176f2ac14ce77cfc891410bdfa179f604590c7edcceebd80a7c37b2a80d19c09",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -127,7 +127,7 @@
       "folder": "servicios/lavado-a-presion",
       "file": "servicios/lavado-a-presion/es/landing-pages/ghl-lavado-a-presion-landing.html",
       "original": "home-page/ghl-lavado-a-presion-landing.html",
-      "originalSha256": "8566cfe0f46522b04fbe12631e557f4338dbd436e6344952ea46b087131a5f82",
+      "originalSha256": "697860dc1f05dfe36d8606e3f52d5fb7ac3f18b553f10b3ccbb6c7a44fa17485",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -138,7 +138,7 @@
       "folder": "categorias/limpieza-comercial",
       "file": "categorias/limpieza-comercial/es/landing-pages/ghl-limpieza-comercial-landing.html",
       "original": "home-page/ghl-limpieza-comercial-landing.html",
-      "originalSha256": "13babd9cc4894e993bcbe954f6994a940f2cf9fc4f3dc42d1d4297d51ac4f308",
+      "originalSha256": "d6caf745b32f956e98decfc6051be75382ef14d4c03f535b09875a4fd0475598",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -149,7 +149,7 @@
       "folder": "servicios/limpieza-de-mudanza",
       "file": "servicios/limpieza-de-mudanza/es/landing-pages/ghl-limpieza-de-mudanza-landing.html",
       "original": "home-page/ghl-limpieza-de-mudanza-landing.html",
-      "originalSha256": "9e6d45f415490bf2c7d344bb7490b57f5d9063c6dd3cde0d0fa298d13a31fbdf",
+      "originalSha256": "c2a01b5fc307b6c4c3aa0773cef3e9d1940f2e08e35941b09cb55fb097bee32f",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -160,7 +160,7 @@
       "folder": "servicios/limpieza-estandar",
       "file": "servicios/limpieza-estandar/es/landing-pages/ghl-limpieza-estandar-landing.html",
       "original": "home-page/ghl-limpieza-estandar-landing.html",
-      "originalSha256": "720dc8a4653da15f78f8bb303a4a1c619c18218bde7eda2a4f2f94d8631e2c17",
+      "originalSha256": "42a5d1e2f7b10759fe34868b742938d7760272afd1ab859fcab38e8c1cefb511",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -171,7 +171,7 @@
       "folder": "categorias/limpieza-industrial",
       "file": "categorias/limpieza-industrial/es/landing-pages/ghl-limpieza-industrial-landing.html",
       "original": "home-page/ghl-limpieza-industrial-landing.html",
-      "originalSha256": "86003c52adbb4c02565fac884cb793afc7793872109b2774b039ed98bb68858d",
+      "originalSha256": "d3b203f9d78b1bb25794d7265598f5038c6fb2c1baff9a78145bf0d0bf7f4c89",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -182,7 +182,7 @@
       "folder": "servicios/limpieza-profunda",
       "file": "servicios/limpieza-profunda/es/landing-pages/ghl-limpieza-profunda-landing.html",
       "original": "home-page/ghl-limpieza-profunda-landing.html",
-      "originalSha256": "13b177ff4d69b85a43030219efd95f85b8b87ad05640ad867e137f6979037965",
+      "originalSha256": "7e640c5d41dd718d3316380b2f93b94f47dff0cec26ac93b0eb4ed646f6cec9a",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -193,7 +193,7 @@
       "folder": "categorias/limpieza-residencial",
       "file": "categorias/limpieza-residencial/es/landing-pages/ghl-limpieza-residencial-landing.html",
       "original": "home-page/ghl-limpieza-residencial-landing.html",
-      "originalSha256": "f9875a7490ccc40d0871f16f87b4f2126bd5dae528fbd394c273e25a1ca3c9da",
+      "originalSha256": "be8d8169fc1a04ef784e9ed80d04a1087028af8266ca5eaf6ab50fae80b37954",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -204,7 +204,7 @@
       "folder": "servicios/organizacion",
       "file": "servicios/organizacion/es/landing-pages/ghl-organizacion-landing.html",
       "original": "home-page/ghl-organizacion-landing.html",
-      "originalSha256": "8d4696d25a588526934192f07bf7fb8f1a82cd2f9b65fe41d15eabc2a8d12b4f",
+      "originalSha256": "83f503d6d7ec1c4106eeebe44185649cda3bfa8a0b36355a606cb5489964392e",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -215,7 +215,7 @@
       "folder": "servicios/post-construccion",
       "file": "servicios/post-construccion/es/landing-pages/ghl-post-construccion-landing.html",
       "original": "home-page/ghl-post-construccion-landing.html",
-      "originalSha256": "c6a638cd814b1de8ab93c87add259db07ba15b43bb80dc6ee0a75edb3c9077b1",
+      "originalSha256": "8a5d3e03ecad6772a0691c279d3120c6b9d9a16f52192fc069847f25fce3c787",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -226,7 +226,7 @@
       "folder": "categorias/limpieza",
       "file": "categorias/limpieza/es/landing-pages/ghl-servicios-landing.html",
       "original": "home-page/ghl-servicios-landing.html",
-      "originalSha256": "a95594fb1e687d5703a4058357e623fb2b42ffe721305e4536d171d9a48ea0c9",
+      "originalSha256": "a204555b199655c9fcd39cb3184923fc52872c6220daeb8ca04e8af37fab0a11",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -237,7 +237,7 @@
       "folder": "servicios/ventanas",
       "file": "servicios/ventanas/es/landing-pages/ghl-ventanas-landing.html",
       "original": "home-page/ghl-ventanas-landing.html",
-      "originalSha256": "a6b62263ee6caf637bb87d6a5832965f04292ce8624601edf68cf269b25f6152",
+      "originalSha256": "27f5d3ae3d7df9b58a2e84d6d29a1a83aa27daf56fa736af1d1a9e322ddeb05a",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -248,7 +248,7 @@
       "folder": "servicios/canaletas-y-bajantes",
       "file": "servicios/canaletas-y-bajantes/es/landing-pages/ghl-canaletas-y-bajantes-landing.html",
       "original": "techos/ghl-canaletas-y-bajantes-landing.html",
-      "originalSha256": "8ec2b0d41fbf1f2ebb4446e1f8b7a866c56f07988c710abdebadd99068c5159a",
+      "originalSha256": "a3daee88bc36326fd567b19d647153ebf2bad6b803a5b7a4e50ecd9130c887fd",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -259,7 +259,7 @@
       "folder": "servicios/empozamiento-de-techos",
       "file": "servicios/empozamiento-de-techos/es/landing-pages/ghl-empozamiento-de-techos-landing.html",
       "original": "techos/ghl-empozamiento-de-techos-landing.html",
-      "originalSha256": "cc903ec641935776c348d7b3d88da00e77a1cc077251299c369ff7df24801ffe",
+      "originalSha256": "3508dbd72d74aec2c4a90bb8f4c889a03c2a37e262b5431222148dc34b81c38f",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -270,7 +270,7 @@
       "folder": "categorias/impermeabilizacion-de-techos",
       "file": "categorias/impermeabilizacion-de-techos/es/landing-pages/ghl-impermeabilizacion-de-techos-landing.html",
       "original": "techos/ghl-impermeabilizacion-de-techos-landing.html",
-      "originalSha256": "865c9aaafd9da712a06a15de3f623d46b133f610edd6eddf9ba8a97028b9eb6e",
+      "originalSha256": "20eae3e178301dc61b8ccfb2959723ade57f604f9a1745733fcfa671b01f27b6",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -281,7 +281,7 @@
       "folder": "servicios/inspeccion-de-techos",
       "file": "servicios/inspeccion-de-techos/es/landing-pages/ghl-inspeccion-de-techos-landing.html",
       "original": "techos/ghl-inspeccion-de-techos-landing.html",
-      "originalSha256": "d91e6ca5ab99d909ecab2c1830e7bd7725d1adf324b8fd53d1d2b4ffb873a07e",
+      "originalSha256": "a0532f4cd1604d6ebd02d2a5f429fd5db22822da85b2fd0d724661dcada4e781",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -292,7 +292,7 @@
       "folder": "categorias/inspeccion-y-mantenimiento-de-techos",
       "file": "categorias/inspeccion-y-mantenimiento-de-techos/es/landing-pages/ghl-inspeccion-y-mantenimiento-de-techos-landing.html",
       "original": "techos/ghl-inspeccion-y-mantenimiento-de-techos-landing.html",
-      "originalSha256": "5d3198f3626b8e990b1ee003cc9e66f79b915f5fd28bd290a104b1ae9c63d581",
+      "originalSha256": "7c957abc49a4c4864471b62b5a1892933dbf3a80d84093bd5bbf3ad0abd75687",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -303,7 +303,7 @@
       "folder": "servicios/instalacion-y-reemplazo-de-techos",
       "file": "servicios/instalacion-y-reemplazo-de-techos/es/landing-pages/ghl-instalacion-y-reemplazo-de-techos-landing.html",
       "original": "techos/ghl-instalacion-y-reemplazo-de-techos-landing.html",
-      "originalSha256": "c57d5ed2454ba61692bf23fe7d9b4ca714b8011d617b06708c534f18c46b001f",
+      "originalSha256": "ddb7dc31f542633d8818c33232eb536fe021f7317c26df08008b798cdbd30adf",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -314,7 +314,7 @@
       "folder": "servicios/lavado-a-presion-techos",
       "file": "servicios/lavado-a-presion-techos/es/landing-pages/ghl-lavado-a-presion-techos-landing.html",
       "original": "techos/ghl-lavado-a-presion-techos-landing.html",
-      "originalSha256": "12e6a20163e1bdeb4bea6047ee3db92e61aad835e5cbaa62f9b43c80e2cc6584",
+      "originalSha256": "ce03215e2e960dd5c6604a2e0d1a588775d2ac67f6c9a74b5187dc0bb6d9d4f9",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -325,7 +325,7 @@
       "folder": "servicios/limpieza-de-techos-y-canaletas",
       "file": "servicios/limpieza-de-techos-y-canaletas/es/landing-pages/ghl-limpieza-de-techos-y-canaletas-landing.html",
       "original": "techos/ghl-limpieza-de-techos-y-canaletas-landing.html",
-      "originalSha256": "c5734fb509e53390d21ac7083aff655a0d8ef766e9949a8ce724c5cc2c8c1b5a",
+      "originalSha256": "7c327f6edc10c2beca3b46395aabe18081487be446ade6bd084c1484545f4c5b",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -336,7 +336,7 @@
       "folder": "servicios/mantenimiento-de-techos",
       "file": "servicios/mantenimiento-de-techos/es/landing-pages/ghl-mantenimiento-de-techos-landing.html",
       "original": "techos/ghl-mantenimiento-de-techos-landing.html",
-      "originalSha256": "3ce96cba5eef3006bde33b172ee7e6c613cd99de302a3da0ee690e1e8ac99ed5",
+      "originalSha256": "cfa7af27061e75c29bd83648844708e76a81316ef99f748d322aaee986a2e13c",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -347,7 +347,7 @@
       "folder": "servicios/membrana-asfaltica",
       "file": "servicios/membrana-asfaltica/es/landing-pages/ghl-membrana-asfaltica-landing.html",
       "original": "techos/ghl-membrana-asfaltica-landing.html",
-      "originalSha256": "36f871d78087e88798be338a8de582a45035c706a0919afe5aef6a4a2d1ae76c",
+      "originalSha256": "c7ef7c44e6ed38557a83f4e25580b1ca4bccb171b6df5c1c9754eaa6ccbd22bc",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -358,7 +358,7 @@
       "folder": "servicios/recubrimiento-elastomerico",
       "file": "servicios/recubrimiento-elastomerico/es/landing-pages/ghl-recubrimiento-elastomerico-landing.html",
       "original": "techos/ghl-recubrimiento-elastomerico-landing.html",
-      "originalSha256": "c839f0a4bed4fa3d91e50c9b83ce3924b46ea7b55a5abe2996daf02a70136261",
+      "originalSha256": "124c4eef69f8eddb4aecdcd2f28aef0baa874731b7243017d9e07e2f92f11b33",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -369,7 +369,7 @@
       "folder": "servicios/reparacion-de-filtraciones",
       "file": "servicios/reparacion-de-filtraciones/es/landing-pages/ghl-reparacion-de-filtraciones-landing.html",
       "original": "techos/ghl-reparacion-de-filtraciones-landing.html",
-      "originalSha256": "0a114787c3602d6f2fe4d2bf6257c02956a81640719bc71771d4c9a272750b47",
+      "originalSha256": "14e663e96f6699fd5bcf5b85aec63a14947c229871fb0fd15a1844d235b21727",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -380,7 +380,7 @@
       "folder": "servicios/reparacion-de-goteras",
       "file": "servicios/reparacion-de-goteras/es/landing-pages/ghl-reparacion-de-goteras-landing.html",
       "original": "techos/ghl-reparacion-de-goteras-landing.html",
-      "originalSha256": "1d4504a3dd231d18c5f94e4101bf79044bf4a11d548b9f0af6cdfca1b9fadd96",
+      "originalSha256": "ab38a8e1bb12d5a0850b9240eb83dd68c448f3d2c0bb670134fdf0002d2c5b71",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -391,7 +391,7 @@
       "folder": "servicios/reparacion-de-grietas-techos",
       "file": "servicios/reparacion-de-grietas-techos/es/landing-pages/ghl-reparacion-de-grietas-techos-landing.html",
       "original": "techos/ghl-reparacion-de-grietas-techos-landing.html",
-      "originalSha256": "df976fab3411b99a56c77aa3c7372984759f7fa104205cc9618b3942e4d83d4b",
+      "originalSha256": "9697edbe222d7ec9d18aeec36ec0e45b70faa9f964aad5e7c20f85fa2fddd2f6",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -402,7 +402,7 @@
       "folder": "categorias/reparacion-de-techos",
       "file": "categorias/reparacion-de-techos/es/landing-pages/ghl-reparacion-de-techos-landing.html",
       "original": "techos/ghl-reparacion-de-techos-landing.html",
-      "originalSha256": "efaba05972e0ad9f41e33f91338f0ab30e3cbbbfebc54812b1fe58bc2ff59c98",
+      "originalSha256": "2aec71c62167f72a6f475c78dfb158b476a01e54eb657317ff2ac790c1f9e168",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -413,7 +413,7 @@
       "folder": "servicios/reparacion-post-huracan",
       "file": "servicios/reparacion-post-huracan/es/landing-pages/ghl-reparacion-post-huracan-landing.html",
       "original": "techos/ghl-reparacion-post-huracan-landing.html",
-      "originalSha256": "b987426beb1f544a85dd3c52008429b1db89bcf68456dd6cdbb352a0207415a7",
+      "originalSha256": "c892a84e59adb0791a43f3f0f35484a9e42ce9a99bd677ee7a2a644e62e4eb2d",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -424,7 +424,7 @@
       "folder": "servicios/sellado-acrilico",
       "file": "servicios/sellado-acrilico/es/landing-pages/ghl-sellado-acrilico-landing.html",
       "original": "techos/ghl-sellado-acrilico-landing.html",
-      "originalSha256": "7fe528b43b6b83cc1e3dbe83fe20be612ff32df48ed943953b7898bf0c56c880",
+      "originalSha256": "c08466839a180dc2784f7d14abb97d669b191073f50e1d52ccb8550b144063bc",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -435,7 +435,7 @@
       "folder": "servicios/sellado-de-poliuretano",
       "file": "servicios/sellado-de-poliuretano/es/landing-pages/ghl-sellado-de-poliuretano-landing.html",
       "original": "techos/ghl-sellado-de-poliuretano-landing.html",
-      "originalSha256": "c30ce0620efb242174e2fdd065c6bd5193f4755c21ef82c5a6028d07551348ee",
+      "originalSha256": "7599fae739fb3a53f23c2212ac530d582636d8b3558936431112e36c82086d1f",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -446,7 +446,7 @@
       "folder": "servicios/sellado-de-silicona",
       "file": "servicios/sellado-de-silicona/es/landing-pages/ghl-sellado-de-silicona-landing.html",
       "original": "techos/ghl-sellado-de-silicona-landing.html",
-      "originalSha256": "56966ae08609c38a31d5d1c45ed211eb2b13b3b8bcea6940d39343c8869f9d6b",
+      "originalSha256": "ba9a2acb5638bffeaf0c31a9f174d4fbd3246f7309de9320a70ca67cf462e967",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -457,7 +457,7 @@
       "folder": "servicios/sellado-de-techos-comercial",
       "file": "servicios/sellado-de-techos-comercial/es/landing-pages/ghl-sellado-de-techos-comercial-landing.html",
       "original": "techos/ghl-sellado-de-techos-comercial-landing.html",
-      "originalSha256": "2052392baace53d0ae41a45c5a9ae510f8dc486ada9d8a1621d814f4c165a1fc",
+      "originalSha256": "e04d89d055d30d62fba7ab63bcea1bfa6b7624157b3b853876235d789b0ead84",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -468,7 +468,7 @@
       "folder": "servicios/sellado-de-techos-industrial",
       "file": "servicios/sellado-de-techos-industrial/es/landing-pages/ghl-sellado-de-techos-industrial-landing.html",
       "original": "techos/ghl-sellado-de-techos-industrial-landing.html",
-      "originalSha256": "1da7d11efa10a74c89777ff8711abae270d9061bec6a65b308a28c869a51d1cf",
+      "originalSha256": "4405bc9f414dc167d0fd0cd02e5eac59207c7c97cac36ca49ba021f004f1cab3",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -479,7 +479,7 @@
       "folder": "categorias/sellado-de-techos",
       "file": "categorias/sellado-de-techos/es/landing-pages/ghl-sellado-de-techos-landing.html",
       "original": "techos/ghl-sellado-de-techos-landing.html",
-      "originalSha256": "280bccb4a8744d59045b017272cf110aefe7420fe9e0ca31b498328e03649add",
+      "originalSha256": "701a69552a71b260287cc0cd8481fe24869b4f2627c8e97d2a22f1c29a4551e6",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -490,7 +490,7 @@
       "folder": "servicios/sellado-de-techos-residencial",
       "file": "servicios/sellado-de-techos-residencial/es/landing-pages/ghl-sellado-de-techos-residencial-landing.html",
       "original": "techos/ghl-sellado-de-techos-residencial-landing.html",
-      "originalSha256": "7f847a198767b2eb42b0acc9ab2a81683ac1cfdca27d877c560f5895bd8ab581",
+      "originalSha256": "42993b5e23d9a4850f293c746a25fa663ca3ac0373407f5505eb5c4bf55ef9fc",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -501,7 +501,7 @@
       "folder": "servicios/techos-de-asfalto",
       "file": "servicios/techos-de-asfalto/es/landing-pages/ghl-techos-de-asfalto-landing.html",
       "original": "techos/ghl-techos-de-asfalto-landing.html",
-      "originalSha256": "366905fa5f4b9a1d33a604531e7c24bd2404b16375bccdf724aa4eb4ae96887b",
+      "originalSha256": "8193a39a678f7735c3edc677f2cda7c46f599bcc1ae3796306f4152706f5863b",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -512,7 +512,7 @@
       "folder": "servicios/techos-de-concreto",
       "file": "servicios/techos-de-concreto/es/landing-pages/ghl-techos-de-concreto-landing.html",
       "original": "techos/ghl-techos-de-concreto-landing.html",
-      "originalSha256": "d01ff9926e1eb3ed1d6c68f45712f51cf7391dfefc357b8de34685291360aa0d",
+      "originalSha256": "1a5d170c6bdcd766c8b00176b66d5973f5c150ac44646071163bff9c59ac05dd",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -523,7 +523,7 @@
       "folder": "servicios/techos-de-madera",
       "file": "servicios/techos-de-madera/es/landing-pages/ghl-techos-de-madera-landing.html",
       "original": "techos/ghl-techos-de-madera-landing.html",
-      "originalSha256": "409d361d818ac28810904cd9162cbb87230a56c63fc3c81c10115c1805af1a5d",
+      "originalSha256": "2871dd8fedb66a32ef37ecdaf4aaf5ef3e618d217a7cd83224979fb3eb327f3f",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -534,7 +534,7 @@
       "folder": "servicios/techos-de-teja",
       "file": "servicios/techos-de-teja/es/landing-pages/ghl-techos-de-teja-landing.html",
       "original": "techos/ghl-techos-de-teja-landing.html",
-      "originalSha256": "6b76395cb4e5ef0bf972a4ada1e63690731efe91e3030e1dff2a5723e2ae5ec8",
+      "originalSha256": "3c6b2743d8ed849b1a40ff4016ba2c5b3226039fb4336e156967337d51c5258e",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -545,7 +545,7 @@
       "folder": "servicios/techos-de-zinc",
       "file": "servicios/techos-de-zinc/es/landing-pages/ghl-techos-de-zinc-landing.html",
       "original": "techos/ghl-techos-de-zinc-landing.html",
-      "originalSha256": "c62b516aeba500a3733ac064aaa7271c5b10b14bf5e7fc8f0d166a5368fe62a3",
+      "originalSha256": "85d444e0aa78df679660bbfc315991f00c668d6c2b0c96a9fa36eac6bb093bb9",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -556,7 +556,7 @@
       "folder": "categorias/techos",
       "file": "categorias/techos/es/landing-pages/ghl-techos-landing.html",
       "original": "techos/ghl-techos-landing.html",
-      "originalSha256": "ac110972ee24a0e2a89f468102d96dc9f9b4eb9b1b5df7f072d6254e6d7044b7",
+      "originalSha256": "fd61ed687e4ed300a1ea860b572387af21d6ebfcf5873118b3d70e5ff5c9f5a1",
       "status": "legacy-canonical-home",
       "english": "sin-landing-independiente"
     },
@@ -567,7 +567,7 @@
       "folder": "servicios/techos-planos",
       "file": "servicios/techos-planos/es/landing-pages/ghl-techos-planos-landing.html",
       "original": "techos/ghl-techos-planos-landing.html",
-      "originalSha256": "8f9308b0b045e627ce22f0b8f03396428124fa2a0719c6654edcc05567637c25",
+      "originalSha256": "97305029711f1247d8a51fbe10a5a4cd64f4bae1ebb30b2a88cebb283d623d58",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -578,7 +578,7 @@
       "folder": "categorias/techos-por-segmento",
       "file": "categorias/techos-por-segmento/es/landing-pages/ghl-techos-por-segmento-landing.html",
       "original": "techos/ghl-techos-por-segmento-landing.html",
-      "originalSha256": "df0d081ae5509510e42037f26305c2b4f5cfff353dc185b5259b550e1d12f9f4",
+      "originalSha256": "c0b80ec2dcff39a01713fa6e8692068066381628c0a3728384c80df2680c9865",
       "status": "existente",
       "english": "sin-landing-independiente"
     },
@@ -589,8 +589,30 @@
       "folder": "servicios/tragaluces",
       "file": "servicios/tragaluces/es/landing-pages/ghl-tragaluces-landing.html",
       "original": "techos/ghl-tragaluces-landing.html",
-      "originalSha256": "0762c8ed86c78abaa29712c1fc2288e9405d25f9ac2fb6af1efc5213e21ece67",
+      "originalSha256": "af2745d7ff2e10ba7aa73c9a67bde5c84e1ab7606a6533e0703d3916f258b9f8",
       "status": "existente",
+      "english": "sin-landing-independiente"
+    },
+    {
+      "slug": "conocenos",
+      "group": "home",
+      "category": null,
+      "folder": "conocenos",
+      "file": "conocenos/es/landing-pages/conocenos.html",
+      "original": "conocenos/es/landing-pages/conocenos.html",
+      "originalSha256": "a3fc0813da473243ee2c0c7a9da4dfdfeef7eda8f392dad667652f3e03c9114b",
+      "status": "nueva",
+      "english": "sin-landing-independiente"
+    },
+    {
+      "slug": "pintura-residencial",
+      "group": "techos",
+      "category": "pintura",
+      "folder": "servicios/pintura-residencial",
+      "file": "servicios/pintura-residencial/es/landing-pages/ghl-pintura-residencial-landing.html",
+      "original": "servicios/pintura-residencial/es/landing-pages/ghl-pintura-residencial-landing.html",
+      "originalSha256": "8f2c0b4320d807a214f6ea0832a74c223e0237a58d0f7b172608c0e4cbd3cd61",
+      "status": "nueva",
       "english": "sin-landing-independiente"
     }
   ]

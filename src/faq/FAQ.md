@@ -36,7 +36,8 @@ La copia visible es la fuente de verdad: no se reescribe salvo que el H3 esté r
 ```bash
 node Ilatek/src/faq/faq-engine.mjs emit   # extrae el copy visible → faq-source.mjs
 node Ilatek/src/faq/faq-engine.mjs build  # genera grid + schema y verifica
-node Ilatek/src/faq/faq-parity.mjs        # escanea las 52 páginas de las dos carpetas
+npm run test:faq                          # copia exacta + paridad de los artefactos servidos
+node Ilatek/src/faq/faq-parity.mjs        # barrido de todo el proyecto (histórico incluido)
 ```
 
 Esperado: `respuestas_divergentes=0; items_sin_pregunta=0` y `build` idempotente.

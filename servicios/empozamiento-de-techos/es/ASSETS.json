@@ -15,12 +15,20 @@
   "socialImage": {
     "role": "social-image",
     "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/empozamiento-de-techos-1200.webp",
-    "file": "assets/meta-image.webp",
+    "file": "assets/social/empozamiento-de-techos-1200.webp",
     "status": "local-copy",
-    "bytes": 53676,
-    "sha256": "73b26e5ad5090eea76d4f18ca7572d056dd99f4d5b33b3d3cc71921d58b35fe9"
+    "bytes": 54938,
+    "sha256": "f55f64439675e3e75fa59e80819deac99dcca79d6e86741ffe235f2bb15ea425"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/empozamiento-de-techos-1200.webp",
+      "file": "assets/social/empozamiento-de-techos-1200.webp",
+      "status": "local-copy",
+      "bytes": 54938,
+      "sha256": "f55f64439675e3e75fa59e80819deac99dcca79d6e86741ffe235f2bb15ea425"
+    },
     {
       "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
@@ -39,47 +47,39 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046fb3b8e61adf5632061.webp",
-      "file": "assets/media/6ac046fb3b8e61adf5632061.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/empozamiento-1.webp",
+      "file": "assets/media/reemplazos/empozamiento-1.webp",
       "status": "local-copy",
-      "bytes": 153300,
-      "sha256": "1c864c0446d900aab0b5fd77089511e6fdfe445774aae9c11fc4460222df81bd"
+      "bytes": 213428,
+      "sha256": "9cc8d11b393e0e20f220bebfc9e2158bb307267fe7d7453074587d335c190f22"
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/empozamiento-2.webp",
+      "file": "assets/media/reemplazos/empozamiento-2.webp",
       "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
+      "bytes": 143558,
+      "sha256": "eb5e1a6f26a7042d5ebe8c1cf6c57046f7e1645cef06515b78d3ee545ca32e7a"
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046fb7bca8cd20c402253.webp",
-      "file": "assets/media/6ac046fb7bca8cd20c402253.webp",
-      "status": "local-copy",
-      "bytes": 155930,
-      "sha256": "c4ec50fc68668d78c625b676d3de85fc10a4dfed0951214fc672edde492dc39d"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046fb3b8e61adf5632061.jpg",
-      "file": "assets/respaldo/6ac046fb3b8e61adf5632061.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/empozamiento-1.webp",
+      "file": "assets/respaldo/reemplazos/empozamiento-1.webp",
       "status": "local-optimized-backup",
-      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046fb3b8e61adf5632061.webp",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/empozamiento-1.webp",
       "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
-      "bytes": 90560,
-      "sha256": "1d5262631caacdbbeda25a2f259da74b6b6522f33d31f5681836dc60f7c8262c"
+      "bytes": 213428,
+      "sha256": "9cc8d11b393e0e20f220bebfc9e2158bb307267fe7d7453074587d335c190f22"
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046fb7bca8cd20c402253.jpg",
-      "file": "assets/respaldo/6ac046fb7bca8cd20c402253.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/empozamiento-2.webp",
+      "file": "assets/respaldo/reemplazos/empozamiento-2.webp",
       "status": "local-optimized-backup",
-      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046fb7bca8cd20c402253.webp",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/empozamiento-2.webp",
       "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
-      "bytes": 109822,
-      "sha256": "3edb029c35f571b39d8b0b23dd4764c4974ca2e339689fbd1c2553af3ce0504f"
+      "bytes": 143558,
+      "sha256": "eb5e1a6f26a7042d5ebe8c1cf6c57046f7e1645cef06515b78d3ee545ca32e7a"
     },
     {
       "role": "media-or-fallback",
@@ -146,12 +146,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "social-image",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/empozamiento-de-techos-1200.webp",
-      "file": "assets/meta-image.webp",
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp",
+      "file": "assets/media/reparacion.webp",
       "status": "local-copy",
-      "bytes": 53676,
-      "sha256": "73b26e5ad5090eea76d4f18ca7572d056dd99f4d5b33b3d3cc71921d58b35fe9"
+      "bytes": 171682,
+      "sha256": "81364101ee74707073384d82a5032b98e3f78ce9228899651ce0117aedf1fcbc"
     }
   ]
 }

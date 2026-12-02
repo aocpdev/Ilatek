@@ -15,12 +15,20 @@
   "socialImage": {
     "role": "social-image",
     "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/reparacion-post-huracan-1200.webp",
-    "file": "assets/meta-image.webp",
+    "file": "assets/social/reparacion-post-huracan-1200.webp",
     "status": "local-copy",
-    "bytes": 48646,
-    "sha256": "bd00afe138e19a03c7c400da36148cf4c323f7578f489691f90f6edc6ce61136"
+    "bytes": 47922,
+    "sha256": "0acff0f656f0f1814fd1164c85b82f1afa759583671404d023094da3fc8df37a"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/reparacion-post-huracan-1200.webp",
+      "file": "assets/social/reparacion-post-huracan-1200.webp",
+      "status": "local-copy",
+      "bytes": 47922,
+      "sha256": "0acff0f656f0f1814fd1164c85b82f1afa759583671404d023094da3fc8df37a"
+    },
     {
       "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
@@ -39,29 +47,21 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f83b8e61adf5632035.webp",
-      "file": "assets/media/6ac046f83b8e61adf5632035.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/huracan-1.webp",
+      "file": "assets/media/reemplazos/huracan-1.webp",
       "status": "local-copy",
-      "bytes": 254294,
-      "sha256": "d2b87795575fe0ba15c31dba063d84319c2d81df7a761a488b6fdfd0484ed5f2"
+      "bytes": 161250,
+      "sha256": "0f7966b5b3406cd2dd0f9483e2fcafab05075ed288bee8592b18cde8b63df558"
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046f83b8e61adf5632035.jpg",
-      "file": "assets/respaldo/6ac046f83b8e61adf5632035.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/huracan-1.webp",
+      "file": "assets/respaldo/reemplazos/huracan-1.webp",
       "status": "local-optimized-backup",
-      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f83b8e61adf5632035.webp",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/huracan-1.webp",
       "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
-      "bytes": 64362,
-      "sha256": "d428eb8c222714d99c579c4dc97bc8c463c6ce6a12729469a06a2e4d67236885"
+      "bytes": 161250,
+      "sha256": "0f7966b5b3406cd2dd0f9483e2fcafab05075ed288bee8592b18cde8b63df558"
     },
     {
       "role": "media-or-fallback",
@@ -128,12 +128,20 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "social-image",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/reparacion-post-huracan-1200.webp",
-      "file": "assets/meta-image.webp",
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp",
+      "file": "assets/media/reparacion.webp",
       "status": "local-copy",
-      "bytes": 48646,
-      "sha256": "bd00afe138e19a03c7c400da36148cf4c323f7578f489691f90f6edc6ce61136"
+      "bytes": 171682,
+      "sha256": "81364101ee74707073384d82a5032b98e3f78ce9228899651ce0117aedf1fcbc"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/huracan-2.webp",
+      "file": "assets/media/reemplazos/huracan-2.webp",
+      "status": "local-copy",
+      "bytes": 103932,
+      "sha256": "3e3c60500180bc8966a44eeb072fcac88e856ff2817be327e9dcd923a628b3f5"
     }
   ]
 }

@@ -16,13 +16,21 @@
   ],
   "socialImage": {
     "role": "social-image",
-    "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/f8e6d1c1-5828-4d76-b845-8cc428bfa1c5.webp",
-    "file": "assets/meta-image.webp",
+    "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/organizacion-1200.webp",
+    "file": "assets/social/organizacion-1200.webp",
     "status": "local-copy",
-    "bytes": 109444,
-    "sha256": "79d1a4631297bd86585d05fcdd1c3ca68a9409bac8dc6cfdae485dced0e37e2f"
+    "bytes": 109026,
+    "sha256": "d5d7c25f54a64e50f80f659e325df74b3e1b3db8ef897dba990c63b154254787"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/organizacion-1200.webp",
+      "file": "assets/social/organizacion-1200.webp",
+      "status": "local-copy",
+      "bytes": 109026,
+      "sha256": "d5d7c25f54a64e50f80f659e325df74b3e1b3db8ef897dba990c63b154254787"
+    },
     {
       "role": "social-image",
       "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/f8e6d1c1-5828-4d76-b845-8cc428bfa1c5.webp",

@@ -1,0 +1,18 @@
+{
+  "source": "servicios/inspeccion-de-techos/en/landing-pages/roof-inspection.en.html",
+  "language": "en",
+  "status": "plantilla-local-delta-system",
+  "metaTagTitle": "Roof Inspection in {{custom_values.business__county_name}} | Ilatek Techos",
+  "metaTagDescription": "Roof Inspection in {{custom_values.business__county_name}} from $250. Instant quote, clear written pricing and a $50 deposit deducted from the total. Coverage across all 78 municipalities.",
+  "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/inspeccion-de-techos-1200.webp",
+  "locationCustomValue": "{{custom_values.business__county_name}}",
+  "metaTagImageAlt": "Roof Inspection in {{custom_values.business__county_name}} — Ilatek",
+  "canonical": "https://{{custom_values.website_url}}/en/roof-inspection",
+  "socialImageFile": "assets/social/inspeccion-de-techos-1200.webp",
+  "alternates": {
+    "es-PR": "https://{{custom_values.website_url}}/inspeccion-de-techos",
+    "en-US": "https://{{custom_values.website_url}}/en/roof-inspection",
+    "x-default": "https://{{custom_values.website_url}}/inspeccion-de-techos"
+  },
+  "publication": "Pendiente de publicar en GHL; no modifica la página española."
+}

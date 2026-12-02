@@ -10,9 +10,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { shellPath } from './page-shell.mjs';
+import { LANG_PAGES, enFileFor } from './lang-map.mjs';
 
 const ROOT = process.cwd();
-const DIR = ROOT + '/GHL-PUBLICAR/lote-sitio/por-pagina';
+const ROOTS = [ROOT + '/GHL-PUBLICAR/lote-sitio/por-pagina', ROOT + '/GHL-PUBLICAR/lote-en/por-pagina'];
 const CHECK = process.argv.includes('--check');
 const md5 = (s) => crypto.createHash('md5').update(s).digest('hex').slice(0, 8);
 
@@ -37,14 +39,25 @@ const footerUnit = (html) => {
 // Una página solo cumple si su unidad es idéntica a la de su shell: no hay
 // exenciones y cualquier cambio dentro de un shell sigue rompiendo la auditoría.
 const readUnit = (file, extract) => extract(fs.readFileSync(ROOT + file, 'utf8'));
+// El menú EN es el mismo componente traducido: solo cambian los dos enlaces
+// ES/EN del toggle, que apuntan a la pareja de cada página. Se normalizan para
+// comparar la estructura traducida sin aceptar un menú distinto.
+const normalizeLangHrefs = (nav) =>
+  nav.replace(/<a\b[^>]*\bdata-ilatek-lang-link=["'][^"']+["'][^>]*>/gi, (tag) =>
+    tag.replace(/\bhref=(["'])[^"']*\1/i, 'href="{{LANG_HREF}}"'));
 const shells = {
   es: { nav: readUnit('/componentes/ghl-nav-embed.html', navUnit), footer: readUnit('/ghl-footer-embed.html', footerUnit) },
+  en: {
+    nav: normalizeLangHrefs(readUnit('/home/en/landing-pages/home.en.html', navUnit)),
+    footer: readUnit('/home/en/landing-pages/home.en.html', footerUnit),
+  },
 };
-const shellOf = () => 'es';
+const shellOf = (rel) => /(^|\/)en\/landing-pages\//.test(rel) || /\.en\.html$/.test(rel) ? 'en' : 'es';
 
 const rows = [];
 const bad = [];
 
+for (const DIR of ROOTS) {
 for (const name of fs.readdirSync(DIR).sort()) {
   const dir = path.join(DIR, name);
   if (!fs.statSync(dir).isDirectory()) continue;
@@ -74,11 +87,58 @@ for (const name of fs.readdirSync(DIR).sort()) {
   const shell = shellOf(rel);
   const canonNavH = md5(shells[shell].nav), canonFootH = md5(shells[shell].footer);
   if ((after.match(/id="ilatek-nav"/g) || []).length !== 1) problems.push('nav != 1');
-  if (md5(navUnit(after)) !== canonNavH) problems.push('nav != canónico ' + canonNavH + ' (' + shell + ')');
+  const navH = shell === 'en' ? md5(normalizeLangHrefs(navUnit(after))) : md5(navUnit(after));
+  if (navH !== canonNavH) problems.push('nav != canónico ' + canonNavH + ' (' + shell + ')');
   if ((after.match(/id="ilatek-footer"/g) || []).length !== 1) problems.push('pie != 1');
   if (md5(footerUnit(after)) !== canonFootH) problems.push('pie ' + md5(footerUnit(after)) + ' != ' + canonFootH + ' (' + shell + ')');
-  // El sitio es solo español: ni blog ni conmutador de idioma en ningún artefacto.
-  if (/<a\b[^>]*data-ilatek-lang-link/.test(after)) problems.push('toggle de idioma');
+  // El menú compartido lleva exactamente un grupo ES/EN con dos enlaces reales.
+  const langGroups = (after.match(/id="iln-lang"/g) || []).length;
+  const langLinks = (after.match(/data-ilatek-lang-link=/g) || []).length;
+  if (langGroups !== 1 || langLinks !== 2) problems.push(`toggle ES/EN ${langGroups}/${langLinks}`);
+  if (!/data-en-ready="all"/.test(after)) problems.push('toggle sin data-en-ready=all');
+  // Pareja positiva: la ruta del artefacto debe tener gemela y HEAD hreflang.
+  const route = shellPath(rel);
+  const pair = LANG_PAGES.find((p) => p.es === route || p.en === route);
+  if (pair) {
+    const esFile = pair.source, enFile = enFileFor(pair);
+    if (!fs.existsSync(path.join(ROOT, esFile))) problems.push(`falta ES ${esFile}`);
+    if (!fs.existsSync(path.join(ROOT, enFile))) problems.push(`falta EN ${enFile}`);
+    const headOf = (file) => {
+      if (/categorias\/techos\/es\/landing-pages\/servicios-techos\.html$/.test(file)) return 'categorias/techos/es/servicios-techos.HEAD-TEMPLATE.html';
+      if (/categorias\/techos\/en\/landing-pages\/roofing-services\.en\.html$/.test(file)) return 'categorias/techos/en/roofing-services.HEAD-TEMPLATE.html';
+      let dir = path.dirname(path.join(ROOT, file));
+      for (let i = 0; i < 6; i++) {
+        const h = path.join(dir, 'HEAD-TEMPLATE.html');
+        if (fs.existsSync(h)) return h;
+        const up = path.dirname(dir);
+        if (up === dir) break;
+        dir = up;
+      }
+      return path.join(ROOT, file);
+    };
+    const own = 'https://{{custom_values.website_url}}' + (route === '/' ? '/' : route);
+    const h = fs.readFileSync(headOf(rel), 'utf8');
+    const canon = (/<link\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["']/i.exec(h) || [])[1] || '';
+    const alternates = [...h.matchAll(/<link\b[^>]*rel=["']alternate["'][^>]*hreflang=["']([^"']+)["'][^>]*href=["']([^"']+)["']/gi)];
+    if (canon !== own) problems.push(`canonical ${canon || 'ausente'} != ${own}`);
+    for (const lang of ['es-PR', 'en-US', 'x-default']) {
+      if (!alternates.some((m) => m[1] === lang && m[2] === (lang === 'en-US' ? 'https://{{custom_values.website_url}}' + pair.en : 'https://{{custom_values.website_url}}' + pair.es))) {
+        problems.push(`hreflang ${lang} ausente o incorrecto`);
+      }
+    }
+    // En las gemelas EN, el toggle estático debe apuntar a la pareja real de
+    // esta página; el runtime lo refresca, pero el HTML servido también debe ser
+    // correcto para un crawler. Las páginas ES conservan el toggle canónico.
+    if (shell === 'en') {
+      const langAnchors = [...after.matchAll(/<a\b[^>]*\bdata-ilatek-lang-link=["']([^"']+)["'][^>]*>/gi)]
+        .map((m) => ({ lang: m[1], href: (m[0].match(/\bhref=["']([^"']+)["']/i) || [])[1] || '' }));
+      for (const [lang, expectedPath] of [['es', pair.es], ['en', pair.en]]) {
+        const anchor = langAnchors.find((a) => a.lang === lang);
+        const expected = 'https://{{custom_values.website_url}}' + expectedPath;
+        if (!anchor || anchor.href !== expected) problems.push(`toggle ${lang} ${anchor ? anchor.href : 'sin href'} != ${expected}`);
+      }
+    }
+  }
   if (/<a\b[^>]*href="[^"]*\/blog/.test(after)) problems.push('enlace al blog');
   if (!/ILATEK:INTERNAL-LINKS:START/.test(after)) problems.push('runtime sin contrato');
   if (/gtInject|translate_a\/element\.js/.test(after)) problems.push('google translate');
@@ -113,10 +173,11 @@ for (const name of fs.readdirSync(DIR).sort()) {
   const sha = crypto.createHash('sha256').update(after).digest('hex').slice(0, 12);
   const kb = Math.round(bytes / 1024);
   if (!CHECK) {
-    const txt = info.replace(
-      /Archivo a pegar: 2-CODIGO-CUSTOM-HTML\.html \([^)]*\)/,
-      `Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (${kb} KB, sha256 ${sha})`,
-    );
+    const marker = /Archivo a pegar: 2-CODIGO-CUSTOM-HTML\.html \([^)]*\)/;
+    const line = `Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (${kb} KB, sha256 ${sha})`;
+    const txt = marker.test(info)
+      ? info.replace(marker, line)
+      : `${info.trimEnd()}\n${line}\n`;
     if (txt !== info) fs.writeFileSync(infoPath, txt);
   } else {
     const declared = /Archivo a pegar: 2-CODIGO-CUSTOM-HTML\.html \((\d+) KB, sha256 ([0-9a-f]+)\)/.exec(info);
@@ -126,6 +187,7 @@ for (const name of fs.readdirSync(DIR).sort()) {
 
   rows.push({ name, rel, bytes });
   if (problems.length) bad.push(`${name}: ${problems.join(', ')}`);
+}
 }
 
 console.log(JSON.stringify({

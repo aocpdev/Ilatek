@@ -15,12 +15,20 @@
   "socialImage": {
     "role": "social-image",
     "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/reparacion-de-filtraciones-1200.webp",
-    "file": "assets/meta-image.webp",
+    "file": "assets/social/reparacion-de-filtraciones-1200.webp",
     "status": "local-copy",
-    "bytes": 69980,
-    "sha256": "ebb4b6af23cd73d205e69a8a257fdef7ce2cb59a3fc0e2dfeb35e198456af7ab"
+    "bytes": 69800,
+    "sha256": "c32fa9fdc702ab85c49450ef6e450f117a9c40b1c8a13754e2d3887786ebc4c0"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/reparacion-de-filtraciones-1200.webp",
+      "file": "assets/social/reparacion-de-filtraciones-1200.webp",
+      "status": "local-copy",
+      "bytes": 69800,
+      "sha256": "c32fa9fdc702ab85c49450ef6e450f117a9c40b1c8a13754e2d3887786ebc4c0"
+    },
     {
       "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
@@ -39,47 +47,39 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046fc8493229874263a03.webp",
-      "file": "assets/media/6ac046fc8493229874263a03.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/filtraciones-1.webp",
+      "file": "assets/media/reemplazos/filtraciones-1.webp",
       "status": "local-copy",
-      "bytes": 121190,
-      "sha256": "c186141026715a2df4809881321644dfbd2e3a5604c934702ab45b2a530b02b3"
+      "bytes": 153804,
+      "sha256": "22a2933297fee14762bcb4915b30305859fe75168c822954bcc79c2d07f20680"
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/filtraciones-2.webp",
+      "file": "assets/media/reemplazos/filtraciones-2.webp",
       "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
+      "bytes": 189924,
+      "sha256": "6b97298bfed54833e59fdfc3828dd17830782cb8d88cc969be8da042b9cc6546"
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046fb84932298742639df.webp",
-      "file": "assets/media/6ac046fb84932298742639df.webp",
-      "status": "local-copy",
-      "bytes": 168980,
-      "sha256": "0e4492d61fe36e361718221f1695e091764553b2c751f8848543b05029db6667"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046fc8493229874263a03.jpg",
-      "file": "assets/respaldo/6ac046fc8493229874263a03.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/filtraciones-1.webp",
+      "file": "assets/respaldo/reemplazos/filtraciones-1.webp",
       "status": "local-optimized-backup",
-      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046fc8493229874263a03.webp",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/filtraciones-1.webp",
       "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
-      "bytes": 81654,
-      "sha256": "1ea4416dbf9a8618c585be57193078798baccfe32d9181500eb47c6fe266b7e2"
+      "bytes": 153804,
+      "sha256": "22a2933297fee14762bcb4915b30305859fe75168c822954bcc79c2d07f20680"
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046fb84932298742639df.jpg",
-      "file": "assets/respaldo/6ac046fb84932298742639df.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/filtraciones-2.webp",
+      "file": "assets/respaldo/reemplazos/filtraciones-2.webp",
       "status": "local-optimized-backup",
-      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046fb84932298742639df.webp",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/filtraciones-2.webp",
       "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
-      "bytes": 47686,
-      "sha256": "d9a789984dbea064f874c971c281299a60c964837bf4dba3f61d65f57bab388c"
+      "bytes": 189924,
+      "sha256": "6b97298bfed54833e59fdfc3828dd17830782cb8d88cc969be8da042b9cc6546"
     },
     {
       "role": "media-or-fallback",
@@ -146,12 +146,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "social-image",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/reparacion-de-filtraciones-1200.webp",
-      "file": "assets/meta-image.webp",
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp",
+      "file": "assets/media/reparacion.webp",
       "status": "local-copy",
-      "bytes": 69980,
-      "sha256": "ebb4b6af23cd73d205e69a8a257fdef7ce2cb59a3fc0e2dfeb35e198456af7ab"
+      "bytes": 171682,
+      "sha256": "81364101ee74707073384d82a5032b98e3f78ce9228899651ce0117aedf1fcbc"
     }
   ]
 }

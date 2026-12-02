@@ -8,6 +8,20 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..');
 const plan = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/social/plan.json'), 'utf8'));
+// El blog no forma parte del lote publicable actual: no tiene carpetas en
+// GHL-PUBLICAR/lote-sitio/por-pagina, no está en sitemap.xml y el preview no
+// sirve rutas /blog. Sus tarjetas históricas se validan como WebP, pero no se
+// les exige el HEAD que no existe. Cualquier tarjeta NO-blog fuera del lote sí
+// falla: así una página publicable no puede quedarse sin verificar por error.
+const LOTE = path.join(ROOT, 'GHL-PUBLICAR/lote-sitio/por-pagina');
+const loteSlugs = new Set();
+for (const dir of fs.readdirSync(LOTE)) {
+  const info = path.join(LOTE, dir, '1-PAGINA.txt');
+  if (!fs.existsSync(info)) continue;
+  const raw = (/^Slug:\s*(.*)$/m.exec(fs.readFileSync(info, 'utf8')) || [])[1] || '';
+  const slug = raw.trim();
+  loteSlugs.add(slug === '(raíz)' || slug === '/' ? '' : slug.replace(/^\/+|\/+$/g, ''));
+}
 // El HEAD SEO no puede servir la tarjeta desde jsDelivr (este repo da 404 ahí),
 // así que cada tarjeta se publica en la Media Library de GHL y el mapa de
 // subidas es la fuente de verdad de la URL que debe llevar el bloque.
@@ -21,6 +35,7 @@ const MEDIA = (() => {
 })();
 
 let failures = 0;
+const outOfLot = [];
 const fail = (slug, msg) => { failures++; console.error(`✗ ${slug}: ${msg}`); };
 
 // Medidas del WebP sin dependencias: VP8 (con pérdida), VP8L y VP8X.
@@ -56,6 +71,14 @@ for (const card of plan.cards) {
   if (!size) fail(card.name, 'no es un WebP válido');
   else if (size.width !== 1200 || size.height !== 630) fail(card.name, `mide ${size.width}×${size.height}`);
 
+  // El plan histórico llama /home al Home; el lote lo publica en la raíz.
+  const cardSlug = card.path === '/' || card.path === '/home' ? '' : String(card.path || '').replace(/^\/+|\/+$/g, '');
+  if (!loteSlugs.has(cardSlug)) {
+    if (!card.name.startsWith('blog-')) fail(card.name, `tarjeta fuera del lote publicable (${card.path}) y no es blog-*`);
+    else outOfLot.push(card.name);
+    continue;
+  }
+
   const headPath = path.join(ROOT, card.head);
   if (!fs.existsSync(headPath)) { fail(card.name, `falta el HEAD ${card.head}`); continue; }
   const text = fs.readFileSync(headPath, 'utf8');
@@ -81,7 +104,10 @@ const names = plan.cards.map((c) => c.name);
 const dup = names.filter((n, i) => names.indexOf(n) !== i);
 if (dup.length) { failures++; console.error('✗ tarjetas duplicadas:', dup.slice(0, 5).join(', ')); }
 
-console.log(`\nTarjetas sociales: ${plan.cards.length} páginas · fallos: ${failures}`);
+const inLot = plan.cards.length - outOfLot.length;
+console.log(`\nTarjetas sociales: ${plan.cards.length} páginas · ${inLot} en lote · ${outOfLot.length} fuera del lote`);
 console.log(`  WebP 1200×630 existentes: ${plan.cards.filter((c) => fs.existsSync(path.join(ROOT, c.card))).length}/${plan.cards.length}`);
+console.log(`  HEAD/meta verificados: ${inLot}/${inLot} tarjetas del lote`);
+if (outOfLot.length) console.log(`  Fuera del lote: ${outOfLot.length} tarjetas blog-*; el blog no está en sitemap, preview ni por-pagina.`);
 if (failures) process.exitCode = 1;
-else console.log('✓ OK: cada página tiene tarjeta propia y su HEAD apunta a ella.');
+else console.log('✓ OK: cada página publicable tiene tarjeta propia y su HEAD apunta a ella.');

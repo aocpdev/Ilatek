@@ -1,0 +1,12 @@
+Nombre en GHL: Sitio - Roofing in {{custom_values.business__county_name}} EN
+Slug: en/roofing
+URL: https://ilatekpr.com/en/roofing
+Acción: CREAR
+Idioma: EN
+Idioma del artefacto: en
+Origen en el repo: categorias/techos/en/landing-pages/roofing.en.html
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html
+Par español: /techos
+hreflang: es-PR /techos · en-US /en/roofing · x-default /techos
+Notas: Página inglesa nueva, generada desde la española actual. Mismos custom values, clima y footer del Home. No publicar todavía.
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (362 KB, sha256 cfac93e0f7c5)

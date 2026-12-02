@@ -1,0 +1,18 @@
+{
+  "source": "garantia/en/landing-pages/warranty.en.html",
+  "language": "en",
+  "status": "plantilla-local-delta-system",
+  "metaTagTitle": "Service Warranty | Ilatek",
+  "metaTagDescription": "Ilatek written service warranty: what it covers, its conditions and how to request support for roof or cleaning work.",
+  "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/garantia-1200.webp",
+  "locationCustomValue": "{{custom_values.business__county_name}}",
+  "metaTagImageAlt": "Service Warranty — Ilatek",
+  "canonical": "https://{{custom_values.website_url}}/en/warranty",
+  "socialImageFile": "assets/social/garantia-1200.webp",
+  "alternates": {
+    "es-PR": "https://{{custom_values.website_url}}/garantia",
+    "en-US": "https://{{custom_values.website_url}}/en/warranty",
+    "x-default": "https://{{custom_values.website_url}}/garantia"
+  },
+  "publication": "Pendiente de publicar en GHL; no modifica la página española."
+}

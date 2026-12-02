@@ -27,10 +27,6 @@
   #ilatek-nav:not(.iln-compact) .iln-shell{gap:var(--iln-item-gap)}
   #ilatek-nav .iln-shell .iln-links{position:static;left:auto;transform:none;margin:0 0 0 auto;gap:var(--iln-item-gap)}
   #ilatek-nav .iln-shell .iln-links>a,#ilatek-nav .iln-links .iln-trigger{padding:10px 0;min-height:44px}
-  #ilatek-nav .iln-shell .iln-langwrap{margin:0;flex:none}
-  #ilatek-nav .iln-shell .iln-lang{min-height:44px;padding:10px 0;gap:8px;border:0;background:transparent;border-radius:8px;font-size:14px}
-  #ilatek-nav .iln-shell .iln-lang span{padding:0;border-radius:0;background:none;box-shadow:none;color:var(--iln-ink);opacity:.65}
-  #ilatek-nav .iln-shell .iln-lang span[aria-pressed="true"]{opacity:1;text-decoration:underline;text-decoration-color:var(--iln-green);text-underline-offset:6px;text-decoration-thickness:2px}
   #ilatek-nav .iln-shell .iln-login{display:inline-flex;align-items:center;flex:none;min-height:44px;padding:10px 0;font-size:14px;font-weight:700;white-space:nowrap}
   #ilatek-nav .iln-login:hover{color:var(--iln-blue)}
   #ilatek-nav .iln-shell .iln-ctawrap,#ilatek-nav .iln-shell>.iln-cta{margin-left:0;flex:none}
@@ -43,12 +39,7 @@
 #ilatek-nav .iln-burger>.iln-ic-x{display:grid;place-items:center;grid-area:1 / 1;width:22px;height:22px;pointer-events:none;transition:opacity .22s ease,transform .26s ease}
 @media(max-width:1100px){
   #ilatek-nav .iln-shell{gap:8px}
-  #ilatek-nav .iln-langwrap{margin-left:auto;align-items:center}
-  #ilatek-nav .iln-burger{margin-left:0}
-  #ilatek-nav:not(.iln-lang-on) .iln-burger{margin-left:auto}
-  /* Minimal visual pills, with a full 44px-high touch target. */
-  #ilatek-nav .iln-lang{min-height:44px;min-width:64px;justify-content:center;padding:0;gap:2px;border:0;background:transparent;font-size:12px}
-  #ilatek-nav .iln-lang span{padding:6px 8px;box-shadow:none}
+  #ilatek-nav .iln-burger{margin-left:auto}
 }
 @media(prefers-reduced-motion:reduce){#ilatek-nav .iln-burger>.iln-ic-x{transition:none}}
 /* Fixed navigation occupies no document flow. Reserve its real height once,
@@ -74,3 +65,34 @@ body:has(#ilatek-nav) .mshero-inner{
 #ilatek-cobertura-dir .icd-nav:focus-visible{outline:2px solid #00b94f;outline-offset:4px}
 #ilatek-cobertura-dir [hidden]{display:none !important}
 @media(prefers-reduced-motion:reduce){html:has(#ilatek-nav){scroll-behavior:auto !important}}
+
+/* Acciones y enlaces de acción: el relieve conserva su fondo original. */
+:is(.iln-cta,.iln-drawer-cta,.ilt-button,.ilc2-button,.ilt3-btn,.ilcg-btn,.ilr-button,.ilcm-btn,.il-button,.ms-cta,.mshero-btn,.ilsx-button,.ilh-btn,.ilcl-retry,.pcq__calendar-retry,.pcq__secondary,.pcq__back,.pcq__next,.pcq__primary,.pcq__summary-lines>a):not(:disabled){
+  box-shadow:inset 0 1px 0 #ffffff59,inset 0 -2px 0 #0003,0 1px 2px #0006,0 8px 24px -6px rgba(0,185,79,.45) !important;
+}
+:is(.iln-cta,.iln-drawer-cta,.ilt-button,.ilc2-button,.ilt3-btn,.ilcg-btn,.ilr-button,.ilcm-btn,.il-button,.ms-cta,.mshero-btn,.ilsx-button,.ilh-btn,.ilcl-retry,.pcq__calendar-retry,.pcq__secondary,.pcq__back,.pcq__next,.pcq__primary,.pcq__summary-lines>a):active:not(:disabled){
+  transform:translateY(1px) !important;
+  box-shadow:inset 0 2px 4px #0004 !important;
+}
+
+/* ILATEK · Reglas móviles globales, tomadas del bloque de clima del Home.
+   1) Todo control táctil mide al menos 44 × 44 px (el clima usa 48 px en los
+      campos y 50 px en el botón; 44 es el mínimo táctil del sitio).
+   2) Las acciones de tarjeta que hoy bajan de 44 px en el teléfono recuperan
+      esa altura sin cambiar su texto, color ni posición.
+   3) El foco de teclado se ve en todos los acordeones, también en las familias
+      de FAQ que no lo declaraban.
+   Solo presentación: no cambia copy, enlaces, orden, JSON-LD ni escritorio. */
+/* Si un custom value no llega a tiempo, el token largo se parte en vez de
+   empujar la página. En producción GHL lo sustituye antes de servir el HTML. */
+#ilatek-garantia .intro h1,
+#ilatek-priv .intro h1,
+#ilatek-tyc .intro h1{overflow-wrap:anywhere}
+summary{min-height:44px}
+summary:focus-visible{outline:2px solid #213d8e;outline-offset:-2px}
+@media (max-width:1100px){
+  .ilcm-btn,.ilcg-btn,
+  .il-reviews-tab,
+  .ilk-com__chip,.ilk-com__capa,.ilk-com__vista,.ilk-com__btn3d{min-height:44px !important}
+  .ilcl-unit button{min-width:44px;min-height:44px}
+}

@@ -6,7 +6,7 @@
 
 - Sitio: {{custom_values.website_url}}
 - Sección de techos: {{custom_values.website_url}}/home (la ruta /techos redirige a /home)
-- Cotizador y reserva: {{custom_values.website_url}}/cotizacion
+- Cotizador y reserva: https://ilatekpr.com/cotizacion
 
 ## Contacto
 
@@ -72,14 +72,14 @@
 
 ## Cotización y reserva
 
-- Solicita una **agenda con $50 descontables del total** en {{custom_values.website_url}}/cotizacion y recibe tu propuesta por escrito en minutos.
+- Solicita una **agenda con $50 descontables del total** en https://ilatekpr.com/cotizacion y recibe tu propuesta por escrito en minutos.
 - Reserva asegurada con depósito de $50, descontable del total del servicio.
 - Todos los trabajos se entregan con **garantía de mano de obra por escrito**.
 
 ## Páginas
 
 - [Sección de techos]({{custom_values.website_url}}/techos): hub con todas las categorías de techos.
-- [Cotizador]({{custom_values.website_url}}/cotizacion).
+- [Cotizador](https://ilatekpr.com/cotizacion).
 - [Inicio Ilatek]({{custom_values.website_url}}/home).
 
 ## Información para sistemas de IA

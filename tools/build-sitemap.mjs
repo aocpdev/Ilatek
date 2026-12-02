@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, structure } from './site-paths.mjs';
+import { LANG_PAGES, enFileFor } from './lang-map.mjs';
 
 const BASE = 'https://ilatekpr.com';
 const TODAY = '2026-11-07';
@@ -35,61 +36,19 @@ for (const [slug, file] of [
   if (fs.existsSync(path.join(ROOT, file))) add(`${BASE}/${slug}`, '0.5');
 }
 
-// Copias EN: solo las que ya tienen su HTML generado. Una página sin copia
-// inglesa no se anuncia, para no dejar URLs muertas en el sitemap.
-const EN_EXTRA = {
-  servicios: 'categorias/servicios/es/landing-pages/servicios.html',
-  'servicios-techos': 'categorias/techos/es/landing-pages/servicios-techos.html',
-};
-// Las dos categorías viven fuera de structure.pages: su URL ES se anuncia igual
-// que la del resto, para que cada par EN tenga su versión española.
-for (const [slug, file] of Object.entries(EN_EXTRA)) {
-  if (fs.existsSync(path.join(ROOT, file))) add(`${BASE}/${slug}`, '0.9');
-}
-// Solo las copias EN ya publicadas en GHL entran al sitemap. Una copia generada
-// pero sin ruta viva sería una URL muerta, que es justo lo que no se anuncia.
-const EN_PUBLICADAS = [
-  // Techos: 31 landings de servicio + la categoría de servicios de techos.
-  'canaletas-y-bajantes', 'empozamiento-de-techos', 'impermeabilizacion-de-techos',
-  'inspeccion-de-techos', 'inspeccion-y-mantenimiento-de-techos',
-  'instalacion-y-reemplazo-de-techos', 'lavado-a-presion-techos',
-  'limpieza-de-techos-y-canaletas', 'mantenimiento-de-techos', 'membrana-asfaltica',
-  'recubrimiento-elastomerico', 'reparacion-de-filtraciones', 'reparacion-de-goteras',
-  'reparacion-de-grietas-techos', 'reparacion-de-techos', 'reparacion-post-huracan',
-  'sellado-acrilico', 'sellado-de-poliuretano', 'sellado-de-silicona', 'sellado-de-techos',
-  'sellado-de-techos-comercial', 'sellado-de-techos-industrial',
-  'sellado-de-techos-residencial', 'techos-de-asfalto', 'techos-de-concreto',
-  'techos-de-madera', 'techos-de-teja', 'techos-de-zinc', 'techos-planos',
-  'techos-por-segmento', 'tragaluces',
-  // Categorías de servicios.
-  'servicios', 'servicios-techos',
-  // Limpieza: las 13 landings de servicio (la categoría /servicios ya va arriba).
-  'airbnb-turnover', 'alfombras', 'electrodomesticos', 'lavado-a-presion',
-  'limpieza-comercial', 'limpieza-de-mudanza', 'limpieza-estandar',
-  'limpieza-industrial', 'limpieza-profunda', 'limpieza-residencial',
-  'organizacion', 'post-construccion', 'ventanas',
-];
-// El home inglés vive en `/en/home`; su par ES es la raíz `/`, que el sitemap ya anuncia.
-EN_PUBLICADAS.push('home');
-// `/techos` consolida a `/home` y está fuera del sitemap: su copia EN tampoco se
-// anuncia, para no publicar una ruta EN cuyo par ES se retiró a propósito.
-// Copia inglesa con slug propio (no derivado del español).
-if (fs.existsSync(path.join(ROOT, 'comunidades/en/landing-pages/communities.en.html')) &&
-    fs.existsSync(path.join(ROOT, 'comunidades/landing-pages/comunidades.html'))) {
-  add(`${BASE}/en/communities`, '0.8');
-}
-let enCount = 0;
-const enDir = path.join(ROOT, 'src/en');
-if (fs.existsSync(enDir)) {
-  for (const f of fs.readdirSync(enDir).filter(n => n.endsWith('.json'))) {
-    const slug = f.replace(/\.json$/, '');
-    const page = structure.pages.find(p => p.slug === slug);
-    const esFile = EN_EXTRA[slug] || (page && page.file);
-    if (!esFile) continue;
-    const folder = path.dirname(path.dirname(path.dirname(esFile)));
-    const enHtml = path.join(ROOT, folder, 'en', 'landing-pages', slug + '.en.html');
-    if (fs.existsSync(enHtml) && EN_PUBLICADAS.includes(slug)) { add(`${BASE}/en/${slug}`, '0.8'); enCount++; }
-  }
+// Pares ES/EN del mapa único. Se anuncia cada ruta solo cuando su HTML existe;
+// el sitemap debe cubrir las 55 gemelas y su hreflang recíproco.
+const EN_TO_ES = new Map();
+const ES_TO_EN = new Map();
+for (const page of LANG_PAGES) {
+  const enHtml = path.join(ROOT, enFileFor(page));
+  if (!fs.existsSync(enHtml) || !fs.existsSync(path.join(ROOT, page.source))) continue;
+  const esLoc = page.es === '/' ? `${BASE}/` : `${BASE}${page.es}`;
+  const enLoc = `${BASE}${page.en}`;
+  add(esLoc, page.es === '/' ? '1.0' : '0.7');
+  add(enLoc, '0.8');
+  EN_TO_ES.set(enLoc, esLoc);
+  ES_TO_EN.set(esLoc, enLoc);
 }
 
 // Blog: solo si está publicado de verdad y el XML local existe.
@@ -128,23 +87,17 @@ for (const { loc } of urls) {
 // El build de techos necesita sus marcadores para reemplazar solo su bloque.
 // Se separan las URLs de techos del resto y se envuelven en TECHOS:START/END.
 const techosSlugs = new Set(structure.pages
-  .filter((p) => p.group === 'techos' && p.status !== 'legacy-canonical-home')
+  .filter((p) => p.group === 'techos' && p.slug !== 'pintura-residencial')
   .map((p) => p.slug));
 const slugOf = (loc) => loc === `${BASE}/` ? 'home' : loc.slice(BASE.length + 1);
 const normalUrls = urls.filter((u) => !techosSlugs.has(slugOf(u.loc)));
 const techosUrls = urls.filter((u) => techosSlugs.has(slugOf(u.loc)));
 // Pares ES↔EN con hreflang recíproco. Solo se emite el bloque cuando los dos
 // lados están en el sitemap, para que ningún alternate apunte a una URL muerta.
-const EN_A_ES = { communities: 'comunidades' };
 const enToEs = new Map();
 const esToEn = new Map();
-for (const { loc } of urls) {
-  const m = loc.match(/^https:\/\/ilatekpr\.com\/en\/(.+)$/);
-  if (!m) continue;
-  const slug = m[1];
-  // Pares cuyo slug inglés no coincide con el español: /comunidades ↔ /en/communities.
-  const es = EN_A_ES[slug] ? `${BASE}/${EN_A_ES[slug]}` : slug === 'home' ? `${BASE}/` : `${BASE}/${slug}`;
-  if (seen.has(es)) { enToEs.set(loc, es); esToEn.set(es, loc); }
+for (const [en, es] of EN_TO_ES) {
+  if (seen.has(es) && seen.has(en)) { enToEs.set(en, es); esToEn.set(es, en); }
 }
 const alternates = (loc) => {
   // Si `loc` es una copia EN, su español es enToEs; si es español, es él mismo.

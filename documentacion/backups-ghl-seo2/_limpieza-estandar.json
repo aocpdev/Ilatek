@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:24:16.975Z",
+ "pageId": "ts0xky5IxLT8ML1oooEN",
+ "title": "Limpieza Estándar en {{custom_values.county_name_and_state}} | Ilatek Property Solution",
+ "desc": "Limpieza estándar en {{custom_values.county_name_and_state}} desde $250: mantenimiento regular del hogar, cocina, baños y dormitorios.",
+ "before": {
+  "title": "Limpieza Estándar en {{custom_values.business__county_name}} | Ilatek",
+  "desc": "Limpieza estándar en Puerto Rico desde $250: mantenimiento regular del hogar, cocina, baños y dormitorios."
+ },
+ "applied": true,
+ "status": "ok"
+}

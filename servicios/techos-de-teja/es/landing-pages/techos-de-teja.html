@@ -29,10 +29,6 @@
   #ilatek-nav:not(.iln-compact) .iln-shell{gap:var(--iln-item-gap)}
   #ilatek-nav .iln-shell .iln-links{position:static;left:auto;transform:none;margin:0 0 0 auto;gap:var(--iln-item-gap)}
   #ilatek-nav .iln-shell .iln-links>a,#ilatek-nav .iln-links .iln-trigger{padding:10px 0;min-height:44px}
-  #ilatek-nav .iln-shell .iln-langwrap{margin:0;flex:none}
-  #ilatek-nav .iln-shell .iln-lang{min-height:44px;padding:10px 0;gap:8px;border:0;background:transparent;border-radius:8px;font-size:14px}
-  #ilatek-nav .iln-shell .iln-lang span{padding:0;border-radius:0;background:none;box-shadow:none;color:var(--iln-ink);opacity:.65}
-  #ilatek-nav .iln-shell .iln-lang span[aria-pressed="true"]{opacity:1;text-decoration:underline;text-decoration-color:var(--iln-green);text-underline-offset:6px;text-decoration-thickness:2px}
   #ilatek-nav .iln-shell .iln-login{display:inline-flex;align-items:center;flex:none;min-height:44px;padding:10px 0;font-size:14px;font-weight:700;white-space:nowrap}
   #ilatek-nav .iln-login:hover{color:var(--iln-blue)}
   #ilatek-nav .iln-shell .iln-ctawrap,#ilatek-nav .iln-shell>.iln-cta{margin-left:0;flex:none}
@@ -45,12 +41,7 @@
 #ilatek-nav .iln-burger>.iln-ic-x{display:grid;place-items:center;grid-area:1 / 1;width:22px;height:22px;pointer-events:none;transition:opacity .22s ease,transform .26s ease}
 @media(max-width:1100px){
   #ilatek-nav .iln-shell{gap:8px}
-  #ilatek-nav .iln-langwrap{margin-left:auto;align-items:center}
-  #ilatek-nav .iln-burger{margin-left:0}
-  #ilatek-nav:not(.iln-lang-on) .iln-burger{margin-left:auto}
-  /* Minimal visual pills, with a full 44px-high touch target. */
-  #ilatek-nav .iln-lang{min-height:44px;min-width:64px;justify-content:center;padding:0;gap:2px;border:0;background:transparent;font-size:12px}
-  #ilatek-nav .iln-lang span{padding:6px 8px;box-shadow:none}
+  #ilatek-nav .iln-burger{margin-left:auto}
 }
 @media(prefers-reduced-motion:reduce){#ilatek-nav .iln-burger>.iln-ic-x{transition:none}}
 /* Fixed navigation occupies no document flow. Reserve its real height once,
@@ -76,6 +67,37 @@ body:has(#ilatek-nav) .mshero-inner{
 #ilatek-cobertura-dir .icd-nav:focus-visible{outline:2px solid #00b94f;outline-offset:4px}
 #ilatek-cobertura-dir [hidden]{display:none !important}
 @media(prefers-reduced-motion:reduce){html:has(#ilatek-nav){scroll-behavior:auto !important}}
+
+/* Acciones y enlaces de acción: el relieve conserva su fondo original. */
+:is(.iln-cta,.iln-drawer-cta,.ilt-button,.ilc2-button,.ilt3-btn,.ilcg-btn,.ilr-button,.ilcm-btn,.il-button,.ms-cta,.mshero-btn,.ilsx-button,.ilh-btn,.ilcl-retry,.pcq__calendar-retry,.pcq__secondary,.pcq__back,.pcq__next,.pcq__primary,.pcq__summary-lines>a):not(:disabled){
+  box-shadow:inset 0 1px 0 #ffffff59,inset 0 -2px 0 #0003,0 1px 2px #0006,0 8px 24px -6px rgba(0,185,79,.45) !important;
+}
+:is(.iln-cta,.iln-drawer-cta,.ilt-button,.ilc2-button,.ilt3-btn,.ilcg-btn,.ilr-button,.ilcm-btn,.il-button,.ms-cta,.mshero-btn,.ilsx-button,.ilh-btn,.ilcl-retry,.pcq__calendar-retry,.pcq__secondary,.pcq__back,.pcq__next,.pcq__primary,.pcq__summary-lines>a):active:not(:disabled){
+  transform:translateY(1px) !important;
+  box-shadow:inset 0 2px 4px #0004 !important;
+}
+
+/* ILATEK · Reglas móviles globales, tomadas del bloque de clima del Home.
+   1) Todo control táctil mide al menos 44 × 44 px (el clima usa 48 px en los
+      campos y 50 px en el botón; 44 es el mínimo táctil del sitio).
+   2) Las acciones de tarjeta que hoy bajan de 44 px en el teléfono recuperan
+      esa altura sin cambiar su texto, color ni posición.
+   3) El foco de teclado se ve en todos los acordeones, también en las familias
+      de FAQ que no lo declaraban.
+   Solo presentación: no cambia copy, enlaces, orden, JSON-LD ni escritorio. */
+/* Si un custom value no llega a tiempo, el token largo se parte en vez de
+   empujar la página. En producción GHL lo sustituye antes de servir el HTML. */
+#ilatek-garantia .intro h1,
+#ilatek-priv .intro h1,
+#ilatek-tyc .intro h1{overflow-wrap:anywhere}
+summary{min-height:44px}
+summary:focus-visible{outline:2px solid #213d8e;outline-offset:-2px}
+@media (max-width:1100px){
+  .ilcm-btn,.ilcg-btn,
+  .il-reviews-tab,
+  .ilk-com__chip,.ilk-com__capa,.ilk-com__vista,.ilk-com__btn3d{min-height:44px !important}
+  .ilcl-unit button{min-width:44px;min-height:44px}
+}
 
 /* ILATEK · Escala tipográfica fluida para titulares.
    SOLO presentación: no cambia texto, contenido, descripciones, jerarquía ni
@@ -202,9 +224,9 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
 
 </style>
 <script>
-/* ILATEK: one shared URL contract; inlined into standalone GHL embeds. */
 (function (w) {
   'use strict';
+  w.__ilatekLang = new RegExp('^/en(?:/|$)').test((w.location && w.location.pathname) || '') ? 'en' : 'es';
   if (w.ILATEK_LINKS) return;
   var TOKEN = '{' + '{custom_values.website_url}' + '}';
   var FALLBACK = 'https://ilatekpr.com';
@@ -215,16 +237,27 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
     try {
       var u = new URL(/^https?:\/\//i.test(raw) ? raw : 'https://' + raw);
       if (u.username || u.password || u.search || u.hash || !u.hostname.includes('.')) return '';
-      return 'https://' + u.host + u.pathname.replace(/\/+$/, '');
+      // Conserva http solo en el preview local; en producción todo sale https.
+      if (u.protocol === 'http:' && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(u.hostname)) u.protocol = 'https:';
+      return u.origin + u.pathname.replace(/\/+$/, '');
     } catch (e) { return ''; }
   }
   function bridge() {
     if (!w.document) return '';
+    // Axel's resolver owns the custom values; when it is present this contract
+    // asks it instead of parsing the carrier on its own (the 7-slot paragraph
+    // used to be rejected here).
+    var api = w.ILATEK_BRIDGE;
+    if (api && typeof api.slot === 'function') {
+      var resolved = normalize(api.slot(3));
+      if (resolved) return resolved;
+    }
     var nodes = w.document.querySelectorAll('.dv-ghl-values, #dv-ghl-values');
     var values = [];
     for (var i = 0; i < nodes.length; i++) {
       var parts = nodes[i].textContent.split('|||DV|||');
-      if (parts.length !== 6) continue;
+      // 6 slots (legacy) and 7 slots (with pixel_id) are both valid carriers.
+      if (parts.length < 6) continue;
       var value = normalize(parts[3]);
       if (value && values.indexOf(value) < 0) values.push(value);
     }
@@ -248,8 +281,8 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
   // Language of the page decides the language of every shared menu/footer link:
   // /en/... -> English twin, everything else -> Spanish. Two real slug changes
   // exist today (home root and comunidades/communities).
-  var EN_SLUG = { comunidades: 'communities', 'politica-de-privacidad': 'politica', 'terminos-y-condiciones': 'terminos' };
-  var ES_SLUG = { communities: 'comunidades' };
+  var EN_SLUG = {"home":"home","airbnb-turnover":"airbnb-turnover","alfombras":"carpet-cleaning","canaletas-y-bajantes":"gutters-and-downspouts","comunidades":"communities","conocenos":"about","electrodomesticos":"appliance-cleaning","empozamiento-de-techos":"roof-ponding","garantia":"warranty","impermeabilizacion-de-techos":"roof-waterproofing","inspeccion-de-techos":"roof-inspection","inspeccion-y-mantenimiento-de-techos":"roof-inspection-and-maintenance","instalacion-y-reemplazo-de-techos":"roof-installation-and-replacement","lavado-a-presion":"pressure-washing","lavado-a-presion-techos":"roof-pressure-washing","limpieza-comercial":"commercial-cleaning","limpieza-de-mudanza":"move-in-move-out-cleaning","limpieza-de-techos-y-canaletas":"roof-and-gutter-cleaning","limpieza-estandar":"standard-cleaning","limpieza-industrial":"industrial-cleaning","limpieza-profunda":"deep-cleaning","limpieza-residencial":"residential-cleaning","mantenimiento-de-techos":"roof-maintenance","membrana-asfaltica":"asphalt-membrane","organizacion":"home-organization","politica":"privacy-policy","post-construccion":"post-construction-cleaning","recubrimiento-elastomerico":"elastomeric-coating","reparacion-de-filtraciones":"seepage-repair","reparacion-de-goteras":"leak-repair","reparacion-de-grietas-techos":"roof-crack-repair","reparacion-de-techos":"roof-repair","reparacion-post-huracan":"post-hurricane-roof-repair","resenas":"reviews","sellado-acrilico":"acrylic-sealing","sellado-de-poliuretano":"polyurethane-sealing","sellado-de-silicona":"silicone-sealing","sellado-de-techos":"roof-sealing","sellado-de-techos-comercial":"commercial-roof-sealing","sellado-de-techos-industrial":"industrial-roof-sealing","sellado-de-techos-residencial":"residential-roof-sealing","servicios":"services","servicios-techos":"roofing-services","techos":"roofing","techos-de-asfalto":"asphalt-shingle-roofs","techos-de-concreto":"concrete-roofs","techos-de-madera":"wood-roofs","techos-de-teja":"tile-roofs","techos-de-zinc":"zinc-roofs","techos-planos":"flat-roofs","techos-por-segmento":"roofing-by-property-type","terminos":"terms-and-conditions","tragaluces":"skylights","ventanas":"window-cleaning","pintura-residencial":"residential-painting","politica-de-privacidad":"privacy-policy","terminos-y-condiciones":"terms-and-conditions"};
+  var ES_SLUG = {"home":"home","airbnb-turnover":"airbnb-turnover","carpet-cleaning":"alfombras","gutters-and-downspouts":"canaletas-y-bajantes","communities":"comunidades","about":"conocenos","appliance-cleaning":"electrodomesticos","roof-ponding":"empozamiento-de-techos","warranty":"garantia","roof-waterproofing":"impermeabilizacion-de-techos","roof-inspection":"inspeccion-de-techos","roof-inspection-and-maintenance":"inspeccion-y-mantenimiento-de-techos","roof-installation-and-replacement":"instalacion-y-reemplazo-de-techos","pressure-washing":"lavado-a-presion","roof-pressure-washing":"lavado-a-presion-techos","commercial-cleaning":"limpieza-comercial","move-in-move-out-cleaning":"limpieza-de-mudanza","roof-and-gutter-cleaning":"limpieza-de-techos-y-canaletas","standard-cleaning":"limpieza-estandar","industrial-cleaning":"limpieza-industrial","deep-cleaning":"limpieza-profunda","residential-cleaning":"limpieza-residencial","roof-maintenance":"mantenimiento-de-techos","asphalt-membrane":"membrana-asfaltica","home-organization":"organizacion","privacy-policy":"politica","post-construction-cleaning":"post-construccion","elastomeric-coating":"recubrimiento-elastomerico","seepage-repair":"reparacion-de-filtraciones","leak-repair":"reparacion-de-goteras","roof-crack-repair":"reparacion-de-grietas-techos","roof-repair":"reparacion-de-techos","post-hurricane-roof-repair":"reparacion-post-huracan","reviews":"resenas","acrylic-sealing":"sellado-acrilico","polyurethane-sealing":"sellado-de-poliuretano","silicone-sealing":"sellado-de-silicona","roof-sealing":"sellado-de-techos","commercial-roof-sealing":"sellado-de-techos-comercial","industrial-roof-sealing":"sellado-de-techos-industrial","residential-roof-sealing":"sellado-de-techos-residencial","services":"servicios","roofing-services":"servicios-techos","roofing":"techos","asphalt-shingle-roofs":"techos-de-asfalto","concrete-roofs":"techos-de-concreto","wood-roofs":"techos-de-madera","tile-roofs":"techos-de-teja","zinc-roofs":"techos-de-zinc","flat-roofs":"techos-planos","roofing-by-property-type":"techos-por-segmento","terms-and-conditions":"terminos","skylights":"tragaluces","window-cleaning":"ventanas","residential-painting":"pintura-residencial"};
   function swapSlug(path, map) {
     var parts = path.split('/'), i = parts.length - 1;
     if (parts[i] && map[parts[i]]) parts[i] = map[parts[i]];
@@ -259,10 +292,27 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
     var i = String(value || '').indexOf('#');
     return i < 0 ? [String(value || ''), ''] : [value.slice(0, i) || '/', value.slice(i)];
   }
+  // Las comunidades del mapa viven en el funnel (comunidades.ilatekpr.com),
+  // no en el website: solo cambia el slug del landing (/comunidades ->
+  // /en/communities). Las rutas internas del mapa se quedan en espanol.
+  function isCommunityFunnel(url) {
+    try { return /(^|\.)comunidades\.ilatekpr\.com$/i.test(new URL(url, w.location.href).hostname); }
+    catch (e) { return false; }
+  }
+  // La landing se traduce; las landings internas del mapa no existen en el
+  // website y viven en el funnel, asi que conservan su slug espanol.
+  function isCommunityPath(path) { return /^\/comunidades\//.test(path); }
+  // These are shared actions, not localized landing pages. Prefixing them with
+  // /en/ would create a 404 because GHL only publishes the Spanish action page.
+  var GLOBAL_PATHS = {
+    '/cotizacion': 1, '/cotizacion-techos': 1, '/cotizacion-pintura': 1,
+    '/reclutamiento-empleo': 1, '/reclutamiento-empleo-techos': 1, '/servico': 1
+  };
   function toEnglish(pathname) {
     if (!pathname || pathname.charAt(0) !== '/') return pathname;
     var parts = splitAnchor(pathname), path = parts[0].replace(/\/+$/, '') || '/';
     if (/^\/en(?:\/|$)/.test(path)) return pathname;
+    if (GLOBAL_PATHS[path] || isCommunityPath(path)) return pathname;
     path = swapSlug(path, EN_SLUG);
     return (path === '/' ? '/en/home' : '/en' + path) + parts[1];
   }
@@ -283,7 +333,9 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
     var isEn = /^\/en(?:\/|$)/.test(w.location.pathname);
     var nodes = doc.querySelectorAll('a[data-ilatek-path]');
     for (var i = 0; i < nodes.length; i++) {
-      var a = nodes[i], root = a.closest('[data-website-url]');
+      var a = nodes[i];
+      if (isCommunityFunnel(a.getAttribute('href') || '')) continue;
+      var root = a.closest('[data-website-url]');
       var value = root && root.getAttribute('data-website-url');
       if (!normalize(value)) {
         var declared = doc.querySelector('[data-website-url]');
@@ -294,7 +346,11 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
         try { value = new URL(a.getAttribute('href')).origin; } catch (e) {}
       }
       var path = a.getAttribute('data-ilatek-path');
-      var url = join(value, isEn ? toEnglish(path) : toSpanish(path));
+      var target = isEn ? toEnglish(path) : toSpanish(path);
+      // Cotización y empleo son globales: siempre https://ilatekpr.com, nunca el subdominio.
+      var action = target.split('#')[0].replace(/\/+$/, '');
+      var url = /^\/(?:cotizacion|cotizacion-techos|cotizacion-pintura|reclutamiento-empleo|reclutamiento-empleo-techos)$/.test(action) ? 'https://ilatekpr.com' + target : join(value, target);
+      try { var u = new URL(url); if (u.hostname === w.location.hostname) url = w.location.protocol + '//' + u.host + u.pathname + u.search + u.hash; } catch (e) {}
       if (a.getAttribute('href') !== url) a.setAttribute('href', url);
     }
   }
@@ -303,6 +359,8 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
   }
   if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', refresh, { once: true });
   else schedule();
+  // The bridge resolves as soon as the values exist; re-run then, not on a timer.
+  w.addEventListener('ilatek:values', schedule);
   // One observer shared across menu/footer/page, including late GHL bridge values.
   if (w.MutationObserver) new w.MutationObserver(schedule).observe(doc.documentElement, {
     childList: true, subtree: true, characterData: true,
@@ -319,6 +377,160 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
   });
 })(window);
 
+/* ILATEK: interruptor ES/EN.
+   Aplica el idioma a la copia bilingüe, resuelve los dos destinos del toggle y
+   mantiene el usuario en el mismo subdominio/municipio. No cambia el idioma por
+   prefijo de dominio: la ruta /en/ es la que decide. */
+(function (w) {
+  'use strict';
+  if (!w.document || !w.ILATEK_LINKS) return;
+  var doc = w.document, queued = false;
+  var links = w.ILATEK_LINKS;
+  function pageProtocol(url) {
+    try {
+      var u = new URL(url);
+      if (u.hostname === w.location.hostname) return w.location.protocol + '//' + u.host + u.pathname + u.search + u.hash;
+    } catch (e) {}
+    return url;
+  }
+  function siteValue(a) {
+    var root = a.closest('[data-website-url]');
+    var value = root && root.getAttribute('data-website-url');
+    if (!links.normalize(value)) {
+      var declared = doc.querySelector('[data-website-url]');
+      value = declared && declared.getAttribute('data-website-url');
+    }
+    if (!links.normalize(value)) {
+      try { value = new URL(a.getAttribute('href')).origin; } catch (e) {}
+    }
+    return value;
+  }
+  function applyLanguage(isEn) {
+    var lang = isEn ? 'en' : 'es';
+    w.__ilatekLang = lang;
+    if (doc.documentElement.lang !== lang) doc.documentElement.lang = lang;
+    // Logos, social icons and other image metadata carry their English value in
+    // data-en-alt / data-en-title; they do not need a data-es/data-en text copy.
+    var attrNodes = doc.querySelectorAll('[data-en-alt],[data-en-title]');
+    for (var n = 0; n < attrNodes.length; n++) {
+      var attrEl = attrNodes[n];
+      if (isEn) {
+        if (attrEl.hasAttribute('data-en-alt')) attrEl.setAttribute('alt', attrEl.getAttribute('data-en-alt'));
+        if (attrEl.hasAttribute('data-en-title')) attrEl.setAttribute('title', attrEl.getAttribute('data-en-title'));
+      } else {
+        if (attrEl.hasAttribute('data-es-alt')) attrEl.setAttribute('alt', attrEl.getAttribute('data-es-alt'));
+        if (attrEl.hasAttribute('data-es-title')) attrEl.setAttribute('title', attrEl.getAttribute('data-es-title'));
+      }
+    }
+    var nodes = doc.querySelectorAll('[data-es][data-en]');
+    for (var i = 0; i < nodes.length; i++) {
+      var el = nodes[i];
+      var value = isEn ? el.getAttribute('data-en') : el.getAttribute('data-es');
+      if (value == null) continue;
+      var attr = el.getAttribute('data-attr');
+      if (attr) {
+        if (el.getAttribute(attr) !== value) el.setAttribute(attr, value);
+        continue;
+      }
+      if (isEn && el.hasAttribute('data-en-alt') && el.getAttribute('alt') !== el.getAttribute('data-en-alt')) {
+        el.setAttribute('alt', el.getAttribute('data-en-alt'));
+      }
+      if (isEn && el.hasAttribute('data-en-title') && el.getAttribute('title') !== el.getAttribute('data-en-title')) {
+        el.setAttribute('title', el.getAttribute('data-en-title'));
+      }
+      // Solo hojas: los contenedores conservan su marcado y ya vienen traducidos
+      // estáticamente en la página inglesa.
+      if (!el.children.length && el.textContent !== value) el.textContent = value;
+    }
+  }
+  function refreshLanguageLinks(isEn) {
+    var wrap = doc.getElementById('iln-lang');
+    if (!wrap) return;
+    var nav = doc.getElementById('ilatek-nav');
+    var ready = nav && nav.getAttribute('data-en-ready');
+    if (!isEn && ready && ready !== 'all') {
+      var target = links.toEnglish(w.location.pathname).split('#')[0];
+      var allowed = ready.split(/\s+/).filter(Boolean);
+      wrap.hidden = allowed.length > 0 && allowed.indexOf(target) < 0;
+    } else {
+      wrap.hidden = false;
+    }
+    var current = w.location.pathname + w.location.search + w.location.hash;
+    var esTarget = links.toSpanish(current), enTarget = links.toEnglish(current);
+    var anchors = doc.querySelectorAll('[data-ilatek-lang-link]');
+    for (var i = 0; i < anchors.length; i++) {
+      var a = anchors[i], kind = a.getAttribute('data-ilatek-lang-link');
+      var destination = kind === 'en' ? enTarget : esTarget;
+      var value = siteValue(a);
+      if (links.normalize(value)) {
+        var url = pageProtocol(links.join(value, destination));
+        if (a.getAttribute('href') !== url) a.setAttribute('href', url);
+      }
+      var active = (kind === 'en') === isEn;
+      if (active) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+      var span = a.querySelector('span');
+      if (span) {
+        var pressed = active ? 'true' : 'false';
+        if (span.getAttribute('aria-pressed') !== pressed) span.setAttribute('aria-pressed', pressed);
+      }
+    }
+  }
+  function localizeCoverageLinks(isEn) {
+    if (!isEn) return;
+    var anchors = doc.querySelectorAll('#ilatek-cobertura-dir a[href]');
+    for (var i = 0; i < anchors.length; i++) {
+      var a = anchors[i];
+      try {
+        var u = new URL(a.getAttribute('href'));
+        // El mapa enlaza al funnel de comunidades; sus rutas internas no
+        // tienen gemela inglesa. Solo el landing cambia a /en/communities.
+        if (/(^|\.)comunidades\.ilatekpr\.com$/i.test(u.hostname)) continue;
+        if (!/(^|\.)ilatekpr\.com$/i.test(u.hostname)) continue;
+        var path = links.toEnglish(u.pathname);
+        if (path !== u.pathname) {
+          u.pathname = path;
+          a.setAttribute('href', u.href);
+        }
+      } catch (e) {}
+    }
+  }
+  function localizePagination(isEn) {
+    var label = doc.querySelector('.icd-page');
+    if (!label) return;
+    var text = label.textContent.trim();
+    var match = text.match(/^(?:Página|Page)\s+(\d+)\s+(?:de|of)\s+(\d+)$/);
+    if (match) {
+      var next = (isEn ? 'Page ' : 'Página ') + match[1] + (isEn ? ' of ' : ' de ') + match[2];
+      if (text !== next) label.textContent = next;
+      return;
+    }
+    if (isEn && /^0 resultados$/i.test(text)) label.textContent = '0 results';
+    else if (!isEn && /^0 results$/i.test(text)) label.textContent = '0 resultados';
+  }
+  function refresh() {
+    queued = false;
+    var isEn = /^\/en(?:\/|$)/.test(w.location.pathname);
+    applyLanguage(isEn);
+    refreshLanguageLinks(isEn);
+    localizeCoverageLinks(isEn);
+    localizePagination(isEn);
+  }
+  function schedule() {
+    if (!queued) {
+      queued = true;
+      (w.requestAnimationFrame || w.setTimeout)(refresh);
+    }
+  }
+  if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', refresh, { once: true });
+  else schedule();
+  w.addEventListener('ilatek:values', schedule);
+  w.addEventListener('ilatek:lang', schedule);
+  if (w.MutationObserver) new w.MutationObserver(schedule).observe(doc.documentElement, {
+    childList: true, subtree: true, characterData: true,
+    attributes: true, attributeFilter: ['data-website-url', 'data-en-ready']
+  });
+})(window);
+
 /* Delta System image/metadata binder. Templates survive existing page resolvers. */
 (function(w){
   'use strict';
@@ -326,10 +538,14 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
   var token='{'+'{custom_values.business__county_name}'+'}',doc=w.document;
   function clean(v){v=String(v||'').replace(/\u00a0/g,' ').trim();return /\{\{|\}\}/.test(v)?'':v}
   function county(){
+    // Axel's resolver is the single source for the custom values; delegate to it
+    // so the 7-slot paragraph (and the title/subdomain channels) keep working.
+    var api=w.ILATEK_BRIDGE;
+    if(api&&typeof api.county==='function'){var resolved=clean(api.county());if(resolved)return resolved}
     var declared=doc.querySelectorAll('.dv-ghl-values,#dv-ghl-values'),nodes=declared.length?declared:doc.querySelectorAll('p'),values=[];
     for(var i=0;i<nodes.length;i++){
       var parts=nodes[i].textContent.split('|||DV|||');
-      if(parts.length!==6)continue;
+      if(parts.length<6)continue;
       nodes[i].style.display='none';nodes[i].setAttribute('aria-hidden','true');
       var value=clean(parts[0]);if(value&&values.indexOf(value)<0)values.push(value);
     }
@@ -351,9 +567,13 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
   function refresh(){
     queued=false;
     var location=county(),lang=doc.documentElement.lang==='en'?'en':'es';
+    var isEn=new RegExp('^/en(?:/|$)').test(w.location.pathname);
     var els=doc.querySelectorAll('[data-ilatek-local-alt],[data-ilatek-local-title],[data-ilatek-local-content]');
     for(var i=0;i<els.length;i++){
       var el=els[i];
+      // La gemela inglesa conserva su alt/title bilingüe ya escrito; no se
+      // reinyecta la plantilla española del municipio.
+      if(isEn&&(el.hasAttribute('data-en-alt')||el.hasAttribute('data-en-title')))continue;
       ['alt','title','content'].forEach(function(name){
         var encoded=el.getAttribute('data-ilatek-local-'+name+'-'+lang)||el.getAttribute('data-ilatek-local-'+name);
         if(!encoded)return;
@@ -372,6 +592,7 @@ body:has(.ilh-hero), body:has(.ilt-hero), body:has(.ilr-hero), body:has(.ilc2-he
   function schedule(){if(!queued){queued=true;w.requestAnimationFrame(refresh)}}
   if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',refresh,{once:true});else schedule();
   w.addEventListener('ilatek:lang',schedule);
+  w.addEventListener('ilatek:values',schedule);
   if(w.MutationObserver)new w.MutationObserver(schedule).observe(doc.documentElement,{childList:true,subtree:true,characterData:true,
     attributes:true,attributeFilter:['alt','title','content','lang','data-location-label']});
 })(window);
@@ -541,7 +762,10 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
     while((t=walker.nextNode())){
       if(!t.nodeValue||t.nodeValue.indexOf('{'+'{')<0)continue;
       var tag=t.parentNode&&t.parentNode.nodeName;
-      if(tag==='SCRIPT'||tag==='STYLE')continue;
+      if(tag==='STYLE')continue;
+      // Los bloques JSON-LD también llevan custom values (FAQ, LocalBusiness): se
+      // resuelven aquí para que el schema no publique {{...}} crudos.
+      if(tag==='SCRIPT'&&!/application\/ld\+json/i.test((t.parentNode.getAttribute&&t.parentNode.getAttribute('type'))||''))continue;
       if(t.parentElement&&t.parentElement.closest('.dv-ghl-values,#dv-ghl-values'))continue;
       texts.push(t);
     }
@@ -1014,7 +1238,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
   Estilo cápsula flotante sticky + mega-panel de servicios por categoría + drawer móvil.
   Todo el menú de servicios está agrupado por categoría, con un ícono por servicio
   (sprite SVG inline, sin dependencias externas).
-  CTA: "Agenda tu Servicio" -> https://{{custom_values.website_url}}/cotizacion (limpieza) y https://{{custom_values.website_url}}/cotizacion-techos (techos)
+  CTA: "Agenda tu Servicio" -> https://ilatekpr.com/cotizacion (limpieza) y https://ilatekpr.com/cotizacion-techos (techos)
   SIN animaciones atadas al scroll: la cápsula es sticky y permanece; solo hay
   transiciones al abrir/cerrar el mega-panel y el drawer.
   En páginas distintas de /home, cambiar los anchors #ilatek-* por URLs completas,
@@ -1069,15 +1293,6 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
     .iln-cta:hover,.iln-cta:focus-visible{background:var(--iln-blue);transform:translateY(-2px);box-shadow:0 16px 34px rgba(33,61,142,.38)}
     .iln-cta:hover span:last-child,.iln-cta:focus-visible span:last-child{background:#fff;color:var(--iln-blue)}
     /* ————— Toggle de idioma es/en (auto-oculto sin [data-es] en la página) ————— */
-    .iln-langwrap{display:none;flex:none}
-    #ilatek-nav.iln-lang-on .iln-langwrap{display:inline-flex}
-    .iln-lang{display:inline-flex;align-items:center;border:1px solid var(--iln-line);border-radius:999px;background:rgba(255,255,255,.85);padding:2px;gap:2px;cursor:pointer;font:700 11px/1 Manrope,Arial,sans-serif;color:var(--iln-ink)}
-    .iln-lang:hover,.iln-lang:focus-visible{border-color:var(--iln-green)}
-    .iln-lang span{padding:5px 9px;border-radius:999px;transition:background .2s ease,color .2s ease,box-shadow .2s ease}
-    .iln-lang span[aria-pressed="true"]{background:var(--iln-ink);color:#fff;box-shadow:0 4px 10px rgba(11,16,61,.25)}
-    .iln-lang a{display:inline-flex;color:inherit;text-decoration:none;cursor:pointer}
-    .iln-lang a:focus-visible{outline:2px solid var(--iln-green);outline-offset:2px}
-    .iln-lang a[aria-current="true"]{cursor:default}
     /* MODO GLOBAL: normaliza la capa de auto-traducción de Google (sin banner ni controles visibles) */
     #ilatek-gt-host{display:none!important}
     body{top:0!important}
@@ -1158,7 +1373,7 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
       #ilatek-nav.iln-compact .iln-brand{gap:0}
       #ilatek-nav.iln-compact .iln-brand b{opacity:0;visibility:hidden;position:absolute;pointer-events:none}
       #ilatek-nav.iln-compact .iln-burger{display:none}
-      #ilatek-nav.iln-compact .iln-langwrap{display:none}}
+      }
     /* Contracción al logo al hacer scroll hacia abajo (solo desktop) */
     @media(min-width:1101px){
       .iln-shell{transition:width .32s cubic-bezier(.4,0,.2,1),padding .32s cubic-bezier(.4,0,.2,1),border-radius .32s ease,gap .32s ease,box-shadow .32s ease}
@@ -1172,7 +1387,6 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
       #ilatek-nav.iln-compact .iln-links{opacity:0;visibility:hidden;pointer-events:none}
       #ilatek-nav.iln-compact .iln-cta{position:absolute;right:12px;margin:0;opacity:0;visibility:hidden;pointer-events:none}
       #ilatek-nav.iln-compact .iln-ctawrap{position:absolute;right:12px;margin:0;opacity:0;visibility:hidden;pointer-events:none}
-      #ilatek-nav.iln-compact .iln-langwrap{display:none}
     }
     @media(prefers-reduced-motion:reduce){
       #ilatek-nav .iln-shell,#ilatek-nav .iln-mega,#ilatek-nav .iln-mega .iln-list li,#ilatek-nav .iln-drawer,#ilatek-nav .iln-veil,#ilatek-nav .iln-burger svg,#ilatek-nav .iln-acc-list,#ilatek-nav .iln-chev,#ilatek-nav .iln-drop,#ilatek-nav .iln-drop .iln-list a,#ilatek-nav .iln-trigger svg,#ilatek-nav .iln-brand b,#ilatek-nav .iln-links,#ilatek-nav .iln-cta{transition:none}}
@@ -1194,12 +1408,12 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
         <button class="iln-trigger" id="iln-empleos-trig" type="button" aria-expanded="false" aria-controls="iln-empleos" aria-haspopup="true"><span class="iln-t" data-es="Empleos" data-en="Jobs">Empleos</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
         <div class="iln-drop" id="iln-empleos" aria-labelledby="iln-empleos-trig">
           <ul class="iln-list">
-            <li><a href="https://{{custom_values.website_url}}/reclutamiento-empleo-techos" data-ilatek-path="/reclutamiento-empleo-techos"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-roof"></use></svg><span class="iln-t" data-es="Mantenimiento de Techos" data-en="Roof Maintenance">Mantenimiento de Techos</span></a></li>
-            <li><a href="https://{{custom_values.website_url}}/reclutamiento-empleo" data-ilatek-path="/reclutamiento-empleo"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-spark"></use></svg><span class="iln-t" data-es="Limpieza" data-en="Cleaning">Limpieza</span></a></li>
+            <li><a href="https://ilatekpr.com/reclutamiento-empleo-techos" data-ilatek-path="/reclutamiento-empleo-techos"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-roof"></use></svg><span class="iln-t" data-es="Mantenimiento de Techos" data-en="Roof Maintenance">Mantenimiento de Techos</span></a></li>
+            <li><a href="https://ilatekpr.com/reclutamiento-empleo" data-ilatek-path="/reclutamiento-empleo"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-spark"></use></svg><span class="iln-t" data-es="Limpieza" data-en="Cleaning">Limpieza</span></a></li>
           </ul>
         </div>
       </div>
-      <a href="https://{{custom_values.website_url}}/#ilatek-conocenos" data-ilatek-path="/#ilatek-conocenos" data-ilatek-anchor="ilatek-conocenos" data-es="Acerca de Nosotros" data-en="About Us">Acerca de Nosotros</a>
+      <a href="https://{{custom_values.website_url}}/conocenos" data-ilatek-path="/conocenos" data-es="Acerca de Nosotros" data-en="About Us">Acerca de Nosotros</a>
 
     </nav>
 
@@ -1208,8 +1422,8 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
       <button class="iln-cta" id="iln-agenda-trig" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="iln-agenda"><span class="iln-t" data-es="Agenda tu Servicio" data-en="Book Your Service">Agenda tu Servicio</span><span aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><use href="#iln-i-cal"></use></svg></span></button>
       <div class="iln-drop iln-agenda" id="iln-agenda" aria-labelledby="iln-agenda-trig">
         <ul class="iln-list">
-          <li><a href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-roof"></use></svg><span><span class="iln-t" data-es="Mantenimiento de Techos" data-en="Roof Maintenance">Mantenimiento de Techos</span><small class="iln-t" data-es="Reserva tu fecha y hora" data-en="Book your date &amp; time">Reserva tu fecha y hora</small></span></a></li>
-          <li><a href="https://{{custom_values.website_url}}/cotizacion" data-ilatek-path="/cotizacion"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-spark"></use></svg><span><span class="iln-t" data-es="Servicio de Limpieza" data-en="Cleaning Service">Servicio de Limpieza</span><small class="iln-t" data-es="Reserva tu fecha y hora" data-en="Book your date &amp; time">Reserva tu fecha y hora</small></span></a></li>
+          <li><a href="https://ilatekpr.com/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-roof"></use></svg><span><span class="iln-t" data-es="Mantenimiento de Techos" data-en="Roof Maintenance">Mantenimiento de Techos</span><small class="iln-t" data-es="Reserva tu fecha y hora" data-en="Book your date &amp; time">Reserva tu fecha y hora</small></span></a></li>
+          <li><a href="https://ilatekpr.com/cotizacion" data-ilatek-path="/cotizacion"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-spark"></use></svg><span><span class="iln-t" data-es="Servicio de Limpieza" data-en="Cleaning Service">Servicio de Limpieza</span><small class="iln-t" data-es="Reserva tu fecha y hora" data-en="Book your date &amp; time">Reserva tu fecha y hora</small></span></a></li>
         </ul>
       </div>
     </div>
@@ -1305,17 +1519,17 @@ ILATEK: CUSTOM VALUES PROTEGIDOS — FIN -->
       <div class="iln-acc-item">
         <button class="iln-acc-trigger" type="button" aria-expanded="false"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-briefcase"></use></svg><span class="iln-t" data-es="Empleos" data-en="Jobs">Empleos</span><svg class="iln-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
         <div class="iln-acc-list">
-          <a href="https://{{custom_values.website_url}}/reclutamiento-empleo-techos" data-ilatek-path="/reclutamiento-empleo-techos"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-roof"></use></svg><span class="iln-t" data-es="Mantenimiento de Techos" data-en="Roof Maintenance">Mantenimiento de Techos</span></a>
-          <a href="https://{{custom_values.website_url}}/reclutamiento-empleo" data-ilatek-path="/reclutamiento-empleo"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-spark"></use></svg><span class="iln-t" data-es="Limpieza" data-en="Cleaning">Limpieza</span></a>
+          <a href="https://ilatekpr.com/reclutamiento-empleo-techos" data-ilatek-path="/reclutamiento-empleo-techos"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-roof"></use></svg><span class="iln-t" data-es="Mantenimiento de Techos" data-en="Roof Maintenance">Mantenimiento de Techos</span></a>
+          <a href="https://ilatekpr.com/reclutamiento-empleo" data-ilatek-path="/reclutamiento-empleo"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-spark"></use></svg><span class="iln-t" data-es="Limpieza" data-en="Cleaning">Limpieza</span></a>
         </div>
       </div>
-      <a href="https://{{custom_values.website_url}}/#ilatek-conocenos" data-ilatek-path="/#ilatek-conocenos" data-ilatek-anchor="ilatek-conocenos"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-info"></use></svg><span class="iln-t" data-es="Acerca de Nosotros" data-en="About Us">Acerca de Nosotros</span></a>
+      <a href="https://{{custom_values.website_url}}/conocenos" data-ilatek-path="/conocenos"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-info"></use></svg><span class="iln-t" data-es="Acerca de Nosotros" data-en="About Us">Acerca de Nosotros</span></a>
       <a href="https://portal.ilatekpr.com" target="_blank" rel="noopener"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-portal"></use></svg>Login</a>
       <div class="iln-acc-item">
         <button class="iln-acc-trigger" type="button" aria-expanded="false" aria-controls="iln-drawer-agenda"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-cal"></use></svg><span class="iln-t" data-es="Agenda tu Servicio" data-en="Book Your Service">Agenda tu Servicio</span><svg class="iln-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-chev"></use></svg></button>
         <div class="iln-acc-list" id="iln-drawer-agenda">
-          <a href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-roof"></use></svg><span class="iln-t" data-es="Mantenimiento de Techos" data-en="Roof Maintenance">Mantenimiento de Techos</span></a>
-          <a href="https://{{custom_values.website_url}}/cotizacion" data-ilatek-path="/cotizacion"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-spark"></use></svg>Servicio de Limpieza</a>
+          <a href="https://ilatekpr.com/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-roof"></use></svg><span class="iln-t" data-es="Mantenimiento de Techos" data-en="Roof Maintenance">Mantenimiento de Techos</span></a>
+          <a href="https://ilatekpr.com/cotizacion" data-ilatek-path="/cotizacion"><svg class="iln-sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#iln-i-spark"></use></svg>Servicio de Limpieza</a>
         </div>
       </div>
     </div>
@@ -1803,7 +2017,7 @@ html,body{overflow-x:clip}</style>
           <h1 class="ilt-display">Reparación y Sellado de Techos de Teja en <em>{{custom_values.county_name_and_state}}</em>  desde $250.</h1>
           <p class="ilt-hero-sub">Las tejas son hermosas pero delicadas: una pieza suelta o un traslape abierto deja pasar el agua. Ilatek repara y sella techos de teja en {{custom_values.county_name_and_state}} <b>desde $250</b>, con cuidado de la pieza, cotización gratis y garantía escrita.</p>
           <div class="ilt-hero-actions">
-            <a class="ilt-button" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Solicita tu cotización</span><span aria-hidden="true">↗</span></a>
+            <a class="ilt-button" href="https://ilatekpr.com/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Solicita tu cotización</span><span aria-hidden="true">↗</span></a>
             <a class="ilt-text-link" href="https://{{custom_values.website_url}}/techos-de-teja#ilatek-techos-techos-de-teja-incluye" data-ilatek-path="/techos-de-teja#ilatek-techos-techos-de-teja-incluye" data-ilatek-anchor="ilatek-techos-techos-de-teja-incluye">Qué incluye el servicio ↓</a>
           </div>
           <div class="ilt-hero-facts">
@@ -1857,7 +2071,7 @@ html,body{overflow-x:clip}</style>
             <li><i>✓</i> Garantía por escrito del trabajo</li>
           </ul>
           <div class="ilt-hero-actions">
-            <a class="ilt-button" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Cotiza tu techo de teja</span><span aria-hidden="true">↗</span></a>
+            <a class="ilt-button" href="https://ilatekpr.com/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Cotiza tu techo de teja</span><span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <figure class="ilt-media ilt-reveal">
@@ -2111,7 +2325,7 @@ html,body{overflow-x:clip}</style>
     /* Utilidades compartidas del home (shell/eyebrow/display/reveal) */
     .il-shell{width:min(100% - 40px,1210px);margin:auto}.il-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.il-eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.il-eyebrow:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px rgba(0,185,79,.12)}.il-display{font-family:Outfit,Manrope,sans-serif;letter-spacing:-.06em}.il-reveal{transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}.il-reveal{opacity:0;transform:translateY(26px)}.il-reveal.is-visible{opacity:1;transform:none}@media(prefers-reduced-motion:reduce){.il-reveal{transition:none!important;opacity:1;transform:none}}
     /* Reviews */
-    .il-reviews{padding:112px 0;background:var(--paper)}.il-reviews-head{max-width:690px;margin:0 auto 48px;text-align:center}.il-reviews h2{margin:16px 0 0;font-size:clamp(42px,4.6vw,66px);font-weight:800;line-height:1.02}.il-reviews-head p{margin:18px auto 0;color:var(--muted);font-size:16px;line-height:1.65}.il-reviews-frame{min-height:320px;padding:16px;border:1px solid var(--line);border-radius:20px;background:var(--mist);box-shadow:0 20px 45px rgba(16,25,75,.08);overflow:hidden}.il-reviews-frame iframe{display:block;width:100%;min-height:720px;border:0;background:#fff;border-radius:12px}.il-reviews-tabs{display:flex;gap:7px;width:max-content;max-width:100%;margin:0 auto 18px;padding:5px;border:1px solid var(--line);border-radius:12px;background:var(--mist);overflow-x:auto;scrollbar-width:none}.il-reviews-tabs::-webkit-scrollbar{display:none}.il-reviews-tab{min-height:42px;padding:10px 18px;border:0;border-radius:8px;background:transparent;color:var(--muted);font:800 13px/1 Manrope,Arial,sans-serif;cursor:pointer;white-space:nowrap;transition:background .22s ease,color .22s ease}.il-reviews-tab:hover,.il-reviews-tab:focus-visible{color:var(--ink)}.il-reviews-tab[aria-selected=true]{background:var(--ink);color:#fff}.il-reviews-eyebrow{margin:0 auto 10px;text-align:center;color:var(--muted);font:800 12px/1 Manrope,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}.il-reviews-tab .il-sico{width:15px;height:15px;margin-right:6px;flex:none;color:currentColor}.il-review-panel[hidden]{display:none!important}@media(max-width:560px){.il-reviews-tabs{width:100%;gap:3px;flex-wrap:nowrap}.il-reviews-tab{flex:1 1 0;min-width:0;padding-inline:5px;font-size:11px;letter-spacing:-.1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.il-reviews-tab .il-sico{display:none}.il-reviews{padding:78px 0}.il-reviews-frame{padding:9px;border-radius:15px}.il-reviews-frame iframe{min-height:620px;border-radius:9px}}
+    .il-reviews{padding:112px 0;background:var(--paper)}.il-reviews-head{max-width:690px;margin:0 auto 48px;text-align:center}.il-reviews h2{margin:16px 0 0;font-size:clamp(42px,4.6vw,66px);font-weight:800;line-height:1.02}.il-reviews-head p{margin:18px auto 0;color:var(--muted);font-size:16px;line-height:1.65}.il-reviews-frame{min-height:320px;padding:16px;border:1px solid var(--line);border-radius:20px;background:var(--mist);box-shadow:0 20px 45px rgba(16,25,75,.08);overflow:hidden}.il-reviews-frame iframe{display:block;width:100%;border:0;background:#fff;border-radius:12px}.il-reviews-tabs{display:flex;gap:7px;width:max-content;max-width:100%;margin:0 auto 18px;padding:5px;border:1px solid var(--line);border-radius:12px;background:var(--mist);overflow-x:auto;scrollbar-width:none}.il-reviews-tabs::-webkit-scrollbar{display:none}.il-reviews-tab{min-height:42px;padding:10px 18px;border:0;border-radius:8px;background:transparent;color:var(--muted);font:800 13px/1 Manrope,Arial,sans-serif;cursor:pointer;white-space:nowrap;transition:background .22s ease,color .22s ease}.il-reviews-tab:hover,.il-reviews-tab:focus-visible{color:var(--ink)}.il-reviews-tab[aria-selected=true]{background:var(--ink);color:#fff}.il-reviews-eyebrow{margin:0 auto 10px;text-align:center;color:var(--muted);font:800 12px/1 Manrope,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}.il-reviews-tab .il-sico{width:15px;height:15px;margin-right:6px;flex:none;color:currentColor}.il-review-panel[hidden]{display:none!important}@media(max-width:560px){.il-reviews-tabs{width:100%;gap:3px;flex-wrap:nowrap}.il-reviews-tab{flex:1 1 0;min-width:0;padding-inline:5px;font-size:11px;letter-spacing:-.1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.il-reviews-tab .il-sico{display:none}.il-reviews{padding:78px 0}.il-reviews-frame{padding:9px;border-radius:15px}.il-reviews-frame iframe{border-radius:9px}}
     .il-reviews-tab .il-glogo{width:17px;height:17px;flex:none;margin-right:6px;display:inline-flex;align-items:center;justify-content:center;background:#fff;border-radius:50%;padding:2.5px;box-shadow:0 1px 3px rgba(11,16,61,.22)}.il-reviews-tab .il-glogo svg{width:100%;height:100%;display:block}</style>
 <!-- ILATEK:CLIMA:START -->
 <section id="ilatek-clima" class="ilcl" aria-labelledby="ilcl-h"
@@ -2119,10 +2333,11 @@ html,body{overflow-x:clip}</style>
   data-clima-family="techos"
   data-clima-service="Reparación y Sellado de Techos de Teja"
   data-clima-dest="/cotizacion-techos"
-  data-clima-base="https://{{custom_values.website_url}}"
+  data-clima-base="https://ilatekpr.com"
   data-clima-webhook="https://services.leadconnectorhq.com/hooks/8OxUENFVM60EKzqsTcoD/webhook-trigger/58Mcw8HwICP6Mjo2Wchf">
     <style>
     #ilatek-clima{--aw-blue:#0A84FF;--aw-sky:#4A9ADE;--aw-deep:#1C5AA6;--aw-ink:#ffffff;--aw-soft:rgba(255,255,255,.74);--aw-line:rgba(255,255,255,.18);--aw-glass:rgba(255,255,255,.12);
+      --ilcl-rec-bg:rgba(255,255,255,.10);--ilcl-rec-bd:rgba(255,255,255,.16);--ilcl-rec-accent:#30D158;--ilcl-rec-k:rgba(255,255,255,.74);--ilcl-rec-ink:rgba(255,255,255,.94);
       --uv-0:#34C759;--uv-1:#FFD60A;--uv-2:#FF9F0A;--uv-3:#FF3B30;--uv-4:#BF5AF2;
       --rn-0:#64D2FF;--rn-1:#32ADE6;--rn-2:#0A84FF;--rn-3:#BF5AF2;
       --wd-0:#30D158;--wd-1:#FFD60A;--wd-2:#FF9F0A;--wd-3:#FF453A;
@@ -2131,11 +2346,12 @@ html,body{overflow-x:clip}</style>
       font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Segoe UI",Manrope,system-ui,sans-serif;
       -webkit-font-smoothing:antialiased}
     #ilatek-clima *{box-sizing:border-box}
-    #ilatek-clima .ilcl-shell{max-width:1080px;margin:0 auto}
+    #ilatek-clima .ilcl-shell{max-width:1080px;width:100%;margin:0 auto}
     #ilatek-clima .ilcl-head{max-width:640px;margin:0 0 18px}
     #ilatek-clima .ilcl-eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:inherit;font-weight:600;font-size:10px;line-height:1;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);border:1px solid var(--aw-line);border-radius:999px;padding:6px 11px;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
     #ilatek-clima h2{margin:10px 0 6px;font-family:inherit;font-size:clamp(22px,2.5vw,31px);line-height:1.12;letter-spacing:-.02em;font-weight:600}
     #ilatek-clima .ilcl-sub{margin:0;color:var(--aw-soft);font-size:15px;line-height:1.55}
+    #ilatek-clima .ilcl-head h2{font-size:clamp(15px,4.4vw,26px);line-height:1.16;white-space:nowrap;letter-spacing:-.025em}
     #ilatek-clima .ilcl-body{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:14px;min-height:352px}
     #ilatek-clima.ilcl-loading .ilcl-body{opacity:.55;transition:opacity .3s ease}
 
@@ -2242,7 +2458,7 @@ html,body{overflow-x:clip}</style>
     #ilatek-clima .ilcl-body.is-in .ilcl-panel>*:nth-child(4){animation-delay:.22s}
     #ilatek-clima .ilcl-body.is-in .ilcl-insight{animation:awFade .5s ease .28s both}
 
-    @media(min-width:901px){#ilatek-clima .ilcl-now{align-self:start}}
+    @media(min-width:901px){#ilatek-clima .ilcl-now{align-self:stretch}}
     @media(max-width:900px){
       #ilatek-clima .ilcl-body{grid-template-columns:1fr}
       #ilatek-clima .ilcl-days{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -2256,9 +2472,12 @@ html,body{overflow-x:clip}</style>
     @media(prefers-reduced-motion:reduce){
       #ilatek-clima *{animation:none!important;transition:none!important}}</style>
 <style>
-  /* Balance: la tarjeta de hoy iguala la altura de la columna derecha */
+  /* Balance: las dos columnas terminan a la misma altura y el panel derecho reparte
+     su aire entre bloques, así ninguna tarjeta queda desproporcionada ni con un
+     hueco muerto al pie. */
   #ilatek-clima .ilcl-body{align-items:stretch}
-  #ilatek-clima .ilcl-now{height:100%;min-height:0}
+  #ilatek-clima .ilcl-now{min-height:0}
+  @media(min-width:901px){#ilatek-clima .ilcl-panel{justify-content:space-between}}
   /* Texto dinámico entre el widget y el formulario */
   #ilatek-clima .ilcl-insight{padding-top:20px}
   #ilatek-clima .ilcl-cal{margin:20px 0 0}
@@ -2276,7 +2495,7 @@ html,body{overflow-x:clip}</style>
     <header class="ilcl-head">
       <span class="ilcl-eyebrow"><span aria-hidden="true">☀</span><span data-es="Clima y decisión de servicio" data-en="Weather & service timing">Clima y decisión de servicio</span></span>
       <h2 id="ilcl-h"><span data-es="El tiempo en" data-en="The weather in">El tiempo en</span> <span class="ilcl-county">{{custom_values.county_name_and_state}}</span></h2>
-      <p class="ilcl-sub" data-es="Datos de Open-Meteo para tu municipio: lluvia por hora, UV, viento y la ventana del día en que conviene trabajar." data-en="Open-Meteo data for your town: hourly rain, UV, wind and the window of the day when the work makes sense.">Datos de Open-Meteo para tu municipio: lluvia por hora, UV, viento y la ventana del día en que conviene trabajar.</p>
+      <p class="ilcl-sub" data-es="Clima en vivo y la mejor hora para tu limpieza, sellado, mantenimiento o reparación de techos, según tu municipio." data-en="Live weather and the best time for your cleaning, sealing, maintenance or roof repair service, based on your town.">Clima en vivo y la mejor hora para tu limpieza, sellado, mantenimiento o reparación de techos, según tu municipio.</p>
     </header>
 
     <div class="ilcl-body ilcl-loading" aria-busy="true">
@@ -2300,28 +2519,16 @@ html,body{overflow-x:clip}</style>
           <div class="ilcl-chip"><span data-es="Índice UV" data-en="UV index">Índice UV</span><b class="ilcl-uv">—</b></div>
           <div class="ilcl-chip"><span data-es="Nubosidad" data-en="Cloud cover">Nubosidad</span><b class="ilcl-cloudc">—</b></div>
         </div>
-        <div class="ilcl-rec">
-          <span class="ilcl-rec-k" data-es="Recomendación" data-en="Recommendation">Recomendación</span>
-          <p class="ilcl-rec-t">—</p>
-        </div>
         <span class="ilcl-upd"></span>
       </div>
 
       <div class="ilcl-panel">
         <div class="ilcl-window"><span class="ilcl-win-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg></span><span class="ilcl-win-txt">—</span></div>
 
-        <div class="ilcl-chart">
-          <div class="ilcl-chart-head">
-            <h3 data-es="Próximas 18 horas" data-en="Next 18 hours">Próximas 18 horas</h3>
-            <div class="ilcl-legend">
-              <span><i style="background:#E53210"></i><span data-es="Temperatura" data-en="Temperature">Temperatura</span></span>
-              <span><i style="background:#4A9BE6"></i><span data-es="Prob. de lluvia" data-en="Rain chance">Prob. de lluvia</span></span>
-            </div>
-          </div>
-          <svg class="ilcl-svg" viewBox="0 0 720 190" role="img" tabindex="0" aria-label="Gráfico de temperatura y probabilidad de lluvia por hora"></svg>
-          <div class="ilcl-tip" aria-hidden="true"></div>
+        <div class="ilcl-rec">
+          <span class="ilcl-rec-k" data-es="Recomendación" data-en="Recommendation">Recomendación</span>
+          <p class="ilcl-rec-t">—</p>
         </div>
-
         <div class="ilcl-days" role="tablist" aria-label="Pronóstico por día"></div>
 
         <div class="ilcl-detail" role="tabpanel" aria-live="polite"></div>
@@ -2339,9 +2546,11 @@ html,body{overflow-x:clip}</style>
     if(!root||root.getAttribute('data-ilcl-ready'))return;
     root.setAttribute('data-ilcl-ready','1');
 
-    var RAW=(root.getAttribute('data-clima-county')||'').trim();
+    var RAW=((window.ILATEK_BRIDGE&&window.ILATEK_BRIDGE.county&&window.ILATEK_BRIDGE.county())||root.getAttribute('data-clima-county')||'').trim();
     var FAMILY=root.getAttribute('data-clima-family')||'limpieza';
     var SERVICE=root.getAttribute('data-clima-service')||'';
+    var PICKLIST=(root.getAttribute('data-clima-services')||'').split('|').map(function(v){return v.trim()}).filter(Boolean);
+    var PICK=(root.getAttribute('data-clima-pick')||'').trim()||(PICKLIST.length?PICKLIST[Math.floor(Math.random()*PICKLIST.length)]:SERVICE);
     var DEST=root.getAttribute('data-clima-dest')||'/cotizacion';
     var BASE=(root.getAttribute('data-clima-base')||'').replace(/\/+$/,'').replace(/\{\{|\}\}/g,'');
     if(!/^https?:\/\/[^\s]/i.test(BASE))BASE=location.origin;
@@ -2409,11 +2618,10 @@ html,body{overflow-x:clip}</style>
         sunrise:'Sale el sol',sunset:'Se pone el sol',rainSum:'Lluvia del día',rainHours:'Horas con lluvia',gustMax:'Rachas máx.',uvMax:'UV máx.',
         uv0:'Bajo',uv1:'Moderado',uv2:'Alto',uv3:'Muy alto',uv4:'Extremo',
         wd0:'Flojo',wd1:'Moderado',wd2:'Fuerte',wd3:'Muy fuerte',
-        dayAdvice:'%s: %d%% de lluvia y %s de UV. %s',
-        dry:'Ventana buena: sin lluvia alta a la vista, ideal para inspección y trabajo en el techo.',
-        wet:'Hoy no es día para sellar: el techo tiene que estar seco. Aprovecha para la agenda con $50 de depósito para agendar, descontable del total del servicio y separar la fecha.',
-        wetClean:'Con esta probabilidad de lluvia, mejor el trabajo interior hoy; el exterior lo movemos a la ventana más seca de la semana.',
-        dryClean:'Buen día para el exterior: ventanas, canaletas y lavado a presión rinden más sin lluvia.',
+        dry:'Buen día para %s: el techo está seco y no hay lluvia alta a la vista.',
+        wet:'Con %d%% de lluvia el techo no está seco: %s se agenda para la ventana más seca de la semana.',
+        wetClean:'Con %d%% de lluvia, %s se agenda para la ventana más seca de la semana.',
+        dryClean:'Buen día para %s: sin lluvia alta a la vista, se puede hacer hoy.',
         uvHi:'El índice UV está alto: conviene trabajar temprano y proteger la superficie.',
         bad:'No pudimos cargar el pronóstico. Puedes cotizar igual: te confirmamos la fecha con el clima a la vista.',
         needName:'Escribe tu nombre.',needPhone:'Escribe un teléfono válido.',sending:'Enviando…',err:'No pudimos enviar el formulario. Intenta de nuevo o llámanos.'},
@@ -2423,15 +2631,88 @@ html,body{overflow-x:clip}</style>
         sunrise:'Sunrise',sunset:'Sunset',rainSum:'Rain today',rainHours:'Rain hours',gustMax:'Max gusts',uvMax:'UV max',
         uv0:'Low',uv1:'Moderate',uv2:'High',uv3:'Very high',uv4:'Extreme',
         wd0:'Light',wd1:'Moderate',wd2:'Strong',wd3:'Very strong',
-        dayAdvice:'%s: %d%% rain and %s UV. %s',
-        dry:'Good window: no high rain risk, ideal for inspection and roof work.',
-        wet:'Not a sealing day: the roof has to be dry. Use it for the $50 inspection (deducted from the total) and to hold your date.',
-        wetClean:'With this rain chance, keep it indoors today; we move the exterior to the driest window of the week.',
-        dryClean:'Good day outside: windows, gutters and pressure washing perform better without rain.',
+        dry:'Good day for %s: the roof is dry and there is no high rain risk.',
+        wet:'With %d%% rain the roof is not dry: %s moves to the driest window of the week.',
+        wetClean:'With %d%% rain, %s moves to the driest window of the week.',
+        dryClean:'Good day for %s: no high rain risk, it can be done today.',
         uvHi:'UV is high: start early and protect the surface.',
         bad:'We could not load the forecast. You can still get a quote: we confirm the date with the weather in hand.',
         needName:'Enter your name.',needPhone:'Enter a valid phone.',sending:'Sending…',err:'We could not send the form. Try again or call us.'}
     };
+    /* Variables de la recomendación: una frase por estado del cielo, familia de
+       servicio e idioma. El estado es el mismo que tiñe la sección (skyFor) y la
+       frase se ajusta con UV, calor, viento y humedad. */
+    var RECV={
+      es:{
+        techos:{
+          'clear-day':'Cielo despejado y techo seco: hoy es buen día para %s.',
+          'clear-night':'Noche despejada y techo seco: %s puede agendarse sin riesgo de lluvia.',
+          partly:'Parcialmente nublado y sin lluvia alta a la vista: %s puede hacerse hoy.',
+          cloud:'Nublado pero seco: hay margen para %s antes de que llegue la lluvia.',
+          fog:'Niebla y humedad en el techo: conviene esperar a media mañana para %s.',
+          rain:'Con %d% de lluvia el techo no está seco: %s pasa a la ventana más seca de la semana.',
+          storm:'Tormenta en el pronóstico: %s se reprograma y revisamos filtraciones cuando seque.'
+        },
+        limpieza:{
+          'clear-day':'Cielo despejado: hoy es buen día para %s.',
+          'clear-night':'Noche despejada: %s se agenda para la primera hora de la mañana.',
+          partly:'Parcialmente nublado y sin lluvia alta: %s puede hacerse hoy.',
+          cloud:'Nublado pero seco: buen margen para %s durante el día.',
+          fog:'Niebla y humedad: para %s conviene esperar a media mañana.',
+          rain:'Con %d% de lluvia, %s se agenda para la ventana más seca de la semana.',
+          storm:'Tormenta en el pronóstico: %s se reprograma para el próximo día seco.'
+        },
+        mod:{uv:'El índice UV está alto: conviene trabajar temprano y proteger la superficie.',heat:'Con %s conviene empezar temprano e hidratar al equipo.',wind:'Rachas fuertes: aseguramos equipo y telas antes de empezar.',humid:'Humedad alta: la superficie tarda más en secar.'}
+      },
+      en:{
+        techos:{
+          'clear-day':'Clear sky and a dry roof: today is a good day for %s.',
+          'clear-night':'Clear night and a dry roof: %s can be booked with no rain risk.',
+          partly:'Partly cloudy with no high rain risk: %s can be done today.',
+          cloud:'Overcast but dry: there is room for %s before the rain arrives.',
+          fog:'Fog and moisture on the roof: better to wait until mid-morning for %s.',
+          rain:'With %d% rain the roof is not dry: %s moves to the driest window of the week.',
+          storm:'Storm in the forecast: %s is rescheduled and we check for leaks once it dries.'
+        },
+        limpieza:{
+          'clear-day':'Clear sky: today is a good day for %s.',
+          'clear-night':'Clear night: %s is booked for first thing in the morning.',
+          partly:'Partly cloudy with no high rain risk: %s can be done today.',
+          cloud:'Overcast but dry: good room for %s during the day.',
+          fog:'Fog and moisture: for %s it is better to wait until mid-morning.',
+          rain:'With %d% rain, %s moves to the driest window of the week.',
+          storm:'Storm in the forecast: %s moves to the next dry day.'
+        },
+        mod:{uv:'UV is high: start early and protect the surface.',heat:'At %s, start early and keep the crew hydrated.',wind:'Strong gusts: we secure equipment and tarps before starting.',humid:'High humidity: the surface takes longer to dry.'}
+      }
+    };
+
+    /* El texto de la tarjeta se arma con las variables de arriba: estado del cielo,
+       servicio activo, lluvia del día y ajustes por UV, calor, viento o humedad. */
+    function recText(){
+      var cur=DATA.current||{}, day=DATA.daily||{}, i=DAY||0;
+      var codes=day.weather_code||[], code=(codes[i]==null?cur.weather_code:codes[i]);
+      var pop=Math.round((day.precipitation_probability_max||[])[i]||0);
+      var uv=(day.uv_index_max||[])[i], gust=(day.wind_gusts_10m_max||[])[i];
+      var temp=cur.temperature_2m, hum=cur.relative_humidity_2m, mod={};
+      var pack=RECV[lang()]||RECV.es;
+      var fam=pack[FAMILY]||pack.limpieza;
+      mod=pack.mod||{};
+      var msg=(fam[skyFor(code,cur.is_day!==0)]||fam['clear-day']);
+      /* El servicio sale de PICK cuando la página tiene selector; las variantes
+         sin selector (p. ej. comunidades) usan SERVICE directamente. */
+      var svc=(typeof PICK!=='undefined'&&PICK)||SERVICE||'tu servicio';
+      msg=msg.split('%s').join(String(svc).toLowerCase()).split('%d').join(String(pop));
+      var extras=[];
+      if((uv||0)>=9&&mod.uv)extras.push(mod.uv);
+      if(temp>=90&&mod.heat)extras.push(mod.heat.split('%s').join(tempTxt(temp)+UNIT));
+      if((gust||0)>=25&&mod.wind)extras.push(mod.wind);
+      if((hum||0)>=85&&mod.humid)extras.push(mod.humid);
+      /* Un solo ajuste: la recomendación se lee de un vistazo y no estira la banda. */
+      if(extras.length)msg+=' '+extras[0];
+      return msg;
+    }
+
     var CODES={0:['Despejado','Clear'],1:['Mayormente despejado','Mostly clear'],2:['Parcialmente nublado','Partly cloudy'],3:['Nublado','Overcast'],45:['Niebla','Fog'],48:['Niebla','Fog'],51:['Llovizna','Drizzle'],53:['Llovizna','Drizzle'],55:['Llovizna','Drizzle'],56:['Llovizna helada','Freezing drizzle'],57:['Llovizna helada','Freezing drizzle'],61:['Lluvia','Rain'],63:['Lluvia','Rain'],65:['Lluvia fuerte','Heavy rain'],66:['Lluvia helada','Freezing rain'],67:['Lluvia helada','Freezing rain'],71:['Nieve','Snow'],73:['Nieve','Snow'],75:['Nieve','Snow'],77:['Nieve','Snow'],80:['Aguaceros','Showers'],81:['Aguaceros','Showers'],82:['Aguaceros fuertes','Heavy showers'],85:['Nieve','Snow'],86:['Nieve','Snow'],95:['Tormenta','Thunderstorm'],96:['Tormenta','Thunderstorm'],99:['Tormenta fuerte','Severe storm']};
 
     var ICONS={
@@ -2621,6 +2902,7 @@ html,body{overflow-x:clip}</style>
 
     var lastNarrow=null;
     function drawChart(){
+      if(!svg||!tip)return;
       var hr=DATA.hourly||{}, times=hr.time||[];
       if(!times.length){svg.innerHTML='';return;}
       var now=new Date();
@@ -2727,7 +3009,7 @@ html,body{overflow-x:clip}</style>
           +'<span class="ilcl-hi">'+tempTxt(day.temperature_2m_max[i])+'</span>'
           +'<span class="ilcl-lo">'+tempTxt(day.temperature_2m_min[i])+'</span>'
           +'<span class="ilcl-pop" style="--pop-dot:'+RNCOL[rainIdx(pop)]+'">'+pop+'%</span>';
-        b.onclick=(function(idx){return function(){DAY=idx;try{sessionStorage.setItem('ilatek-clima:day:'+LABEL,String(idx));}catch(e){}renderDays();renderDetail();};})(i);
+        b.onclick=(function(idx){return function(){DAY=idx;try{sessionStorage.setItem('ilatek-clima:day:'+LABEL,String(idx));}catch(e){}renderDays();renderDetail();renderInsight();};})(i);
         daysEl.appendChild(b);
       }
     }
@@ -2736,18 +3018,14 @@ html,body{overflow-x:clip}</style>
       var day=DATA.daily||{}, i=DAY;
       var uv=(day.uv_index_max||[])[i], gust=(day.wind_gusts_10m_max||[])[i];
       var rsum=(day.precipitation_sum||[])[i], rhours=(day.precipitation_hours||[])[i];
-      var pop=(day.precipitation_probability_max||[])[i];
       var ui=uvIdx(uv), wi=windIdx(gust);
-      var advise = FAMILY==='techos'
-        ? ((pop||0)>=50?t('wet'):t('dry'))
-        : ((pop||0)>=60?t('wetClean'):t('dryClean'));
       var sunrise=(day.sunrise||[])[i], sunset=(day.sunset||[])[i];
       detailEl.innerHTML=
         '<div><span>'+t('sunrise')+'</span><b><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:3px"><path d="M3 17h18"/><path d="M7 17a5 5 0 0 1 10 0"/><path d="M12 7.2V3"/><path d="M9.8 5.2 12 3l2.2 2.2"/></svg>'+hourLabel(sunrise||'')+'</b></div>'
         +'<div><span>'+t('sunset')+'</span><b><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:3px"><path d="M3 17h18"/><path d="M7 17a5 5 0 0 1 10 0"/><path d="M12 3v4.2"/><path d="M9.8 5.2 12 7.4l2.2-2.2"/></svg>'+hourLabel(sunset||'')+'</b></div>'
         +'<div><span>'+t('uvMax')+'</span><b><span class="ilcl-dot" style="background:'+UVCOL[ui]+';width:8px;height:8px;border-radius:50%;display:inline-block"></span>'+(uv==null?'—':fmt(uv))+'</b></div>'
         +'<div><span>'+t('gustMax')+'</span><b><span class="ilcl-dot" style="background:'+WDCOL[wi]+';width:8px;height:8px;border-radius:50%;display:inline-block"></span>'+fmt(gust)+' mph</b></div>'
-        +'<div class="ilcl-wide"><span style="display:inline">'+t('rainSum')+': </span><b style="display:inline">'+(rsum==null?'—':(rsum*0.0393701).toFixed(2)+' in')+'</b> · <span style="display:inline">'+t('rainHours')+': </span><b style="display:inline">'+fmt(rhours)+'</b><br>'+advise+'</div>';
+        +'<div class="ilcl-wide"><span style="display:inline">'+t('rainSum')+': </span><b style="display:inline">'+(rsum==null?'—':(rsum*0.0393701).toFixed(2)+' in')+'</b> · <span style="display:inline">'+t('rainHours')+': </span><b style="display:inline">'+fmt(rhours)+'</b></div>';
     }
 
     function bestWindow(){
@@ -2781,17 +3059,11 @@ html,body{overflow-x:clip}</style>
     }
 
     function renderInsight(){
-      var cur=DATA.current||{}, day=DATA.daily||{};
-      var popToday=(day.precipitation_probability_max||[])[0];
-      var uvToday=(day.uv_index_max||[])[0];
-      var wet=(popToday||0)>=50||(cur.precipitation||0)>0.4;
-      var msg=(FAMILY==='techos')?(wet?t('wet'):t('dry')):((popToday||0)>=60?t('wetClean'):t('dryClean'));
-      if((uvToday||0)>=9)msg+=' '+t('uvHi');
+      var msg=recText();
       var ins=root.querySelector('.ilcl-insight');
-      ins.innerHTML='<b>'+LABEL+':</b> '+msg;
+      if(ins){ins.innerHTML='<b>'+LABEL+':</b> '+msg;ins.hidden=false;}
       var rec=root.querySelector('.ilcl-rec-t');
       if(rec)rec.textContent=msg;
-      ins.hidden=false;
     }
 
     var dayInit=false;
@@ -2814,7 +3086,7 @@ html,body{overflow-x:clip}</style>
       root.setAttribute('data-ilcl-state','fallback');
     }
 
-    var refreshing=false,lastLoad=0;
+    var refreshing=false,lastLoad=0,ATTEMPTS=0;
     async function run(force){
       var cached=cacheGet(LABEL);
       if(cached&&!force){lastLoad=Date.now();render({name:cached.name||LABEL},cached.data);syncCounties(cached.name);return;}
@@ -2825,9 +3097,14 @@ html,body{overflow-x:clip}</style>
         var f=await forecast(g.lat,g.lon);
         cacheSet(LABEL,{name:g.name,data:f});
         lastLoad=Date.now();
+        ATTEMPTS=0;
         render(g,f);
         syncCounties(g.name);
-      }catch(e){ if(!cached)fail(); }
+      }catch(e){
+        if(cached)return;
+        if(ATTEMPTS<2){ATTEMPTS++;setTimeout(function(){run(force);},ATTEMPTS===1?2000:6000);}
+        else fail();
+      }
       finally{refreshing=false;}
     }
 
@@ -2877,8 +3154,9 @@ html,body{overflow-x:clip}</style>
       if('requestIdleCallback' in window)requestIdleCallback(function(){run();},{timeout:1500});
       else setTimeout(run,0);
     }
-    if(document.readyState==='complete')startClima();
-    else window.addEventListener('load',startClima,{once:true});
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',startClima,{once:true});
+    else startClima();
+    setTimeout(function(){if(!DATA)startClima();},4000);
     // datos siempre frescos, sin intervención manual
     setInterval(function(){ if(!document.hidden)run(true); },REFRESH);
     document.addEventListener('visibilitychange',function(){
@@ -2992,21 +3270,19 @@ html,body{overflow-x:clip}</style>
       applyLang();
       if(root.getAttribute('data-ilcl-state')==='ok'&&DATA){renderNow();drawChart();renderDays();renderDetail();renderWindow();renderInsight();}
     });
-    /* fallback: si el nav no emite ilatek:lang, re-sincronizamos al pulsar el toggle */
+    /* fallback: re-sincronizamos al volver a la página */
     (function(){
       function resync(){
         applyLang();
         if(root.getAttribute('data-ilcl-state')==='ok'&&DATA){renderNow();drawChart();renderDays();renderDetail();renderWindow();renderInsight();}
       }
-      var tb=document.querySelector('.iln-lang');
-      if(tb)tb.addEventListener('click',function(){setTimeout(resync,80)});
       window.addEventListener('pageshow',function(){setTimeout(resync,80)});
     })();
     applyLang();
   })();
   </script>
 <style>
-  /* --- UI nativa iOS: cielo despejado, panel blanco de recomendación, formulario inset grouped --- */
+  /* --- UI nativa iOS: cielo despejado, recomendación en vidrio azul, formulario inset grouped --- */
   /* El color de la sección sigue al clima (paleta de cielo de iOS) */
   #ilatek-clima{transition:background .55s ease}
   #ilatek-clima[data-sky="clear-day"]{background:linear-gradient(180deg,#4A9ADE 0%,#2A72C4 52%,#1C5AA6 100%)}
@@ -3016,19 +3292,27 @@ html,body{overflow-x:clip}</style>
   #ilatek-clima[data-sky="storm"]{background:linear-gradient(180deg,#55617A 0%,#39465C 52%,#1E2838 100%)}
   #ilatek-clima[data-sky="fog"]{background:linear-gradient(180deg,#B0BCC6 0%,#8394A1 52%,#5C6B77 100%)}
   #ilatek-clima[data-sky="clear-night"]{background:linear-gradient(180deg,#22355A 0%,#152643 52%,#0A1526 100%)}
+  /* La tarjeta de recomendación se tiñe con el mismo estado del cielo (variables) */
+  #ilatek-clima[data-sky="partly"]{--ilcl-rec-bg:rgba(190,220,250,.16);--ilcl-rec-bd:rgba(220,240,255,.26);--ilcl-rec-accent:#64D2FF}
+  #ilatek-clima[data-sky="cloud"]{--ilcl-rec-bg:rgba(210,220,230,.14);--ilcl-rec-bd:rgba(235,242,248,.24);--ilcl-rec-accent:#9AAEC2}
+  #ilatek-clima[data-sky="fog"]{--ilcl-rec-bg:rgba(215,225,232,.16);--ilcl-rec-bd:rgba(240,245,250,.26);--ilcl-rec-accent:#B0BCC6}
+  #ilatek-clima[data-sky="rain"]{--ilcl-rec-bg:rgba(130,180,220,.18);--ilcl-rec-bd:rgba(190,225,255,.30);--ilcl-rec-accent:#64D2FF}
+  #ilatek-clima[data-sky="storm"]{--ilcl-rec-bg:rgba(160,170,220,.18);--ilcl-rec-bd:rgba(205,210,255,.30);--ilcl-rec-accent:#BF5AF2}
+  #ilatek-clima[data-sky="clear-night"]{--ilcl-rec-bg:rgba(60,95,160,.32);--ilcl-rec-bd:rgba(150,185,255,.26);--ilcl-rec-accent:#64D2FF}
   #ilatek-clima .ilcl-now[data-sky]{background:linear-gradient(165deg,rgba(255,255,255,.26),rgba(255,255,255,.09))}
   /* ajustes móviles al final del bloque, más abajo */
   #ilatek-clima .ilcl-upd{margin-top:10px}
   #ilatek-clima .ilcl-insight{display:none}
   #ilatek-clima[data-ilcl-state="fallback"] .ilcl-insight{display:block;padding-top:20px}
-  #ilatek-clima .ilcl-rec{margin-top:auto;background:#fff;border-radius:20px;padding:14px 16px;min-height:133px;
-    display:flex;flex-direction:column;gap:6px;box-shadow:0 10px 24px rgba(9,32,63,.18);position:relative;z-index:1}
+  /* La recomendación vive en la columna derecha, una sola vez, con el vidrio del
+     panel y el acento del clima en la variable. */
+  #ilatek-clima .ilcl-rec{margin:0;background:var(--ilcl-rec-bg);border:1px solid var(--ilcl-rec-bd);border-left:3px solid var(--ilcl-rec-accent);border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:5px;position:relative;z-index:1;transition:background .55s ease,border-color .55s ease}
   #ilatek-clima .ilcl-cond{min-height:20px}
   #ilatek-clima .ilcl-chip b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:18px}
   /* Municipio: el visitante elige su pueblo y el bloque se adapta (clima, recomendación y calendario) */
   #ilatek-clima .ilcl-fields select[name="county"]{cursor:pointer;font-weight:500;color:#1D1D1F}
-  #ilatek-clima .ilcl-rec-k{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#6E6E73}
-  #ilatek-clima .ilcl-rec-t{margin:0;font-size:14.5px;line-height:1.45;color:#1D1D1F;min-height:42px}
+  #ilatek-clima .ilcl-rec-k{font-size:10px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ilcl-rec-k)}
+  #ilatek-clima .ilcl-rec-t{margin:0;font-size:13.5px;line-height:1.5;color:var(--ilcl-rec-ink)}
   
   #ilatek-clima .ilcl-fields{grid-template-columns:1fr 1fr;gap:14px}
   #ilatek-clima .ilcl-fields label{display:flex;flex-direction:column;gap:6px;min-width:0}
@@ -3134,7 +3418,7 @@ html,body{overflow-x:clip}</style>
             <h2 id="ilt-cta-title" class="ilt-display">Protege tu techo antes de la próxima lluvia.</h2>
             <p>Solicita tu cotización de reparación de techos de teja en {{custom_values.county_name_and_state}} y recibe precio claro y por escrito — con inspección incluida y cobertura en los 78 municipios de Puerto Rico.</p>
             <div class="ilt-cta-actions">
-              <a class="ilt-button" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Solicita tu cotización</span><span aria-hidden="true">↗</span></a>
+              <a class="ilt-button" href="https://ilatekpr.com/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span>Solicita tu cotización</span><span aria-hidden="true">↗</span></a>
               <small>Respuesta en minutos · Sin compromiso</small>
             </div>
           </div>
@@ -3196,7 +3480,7 @@ html,body{overflow-x:clip}</style>
         {
           "@type": "ImageObject",
           "url": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-          "contentUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbee8cc478ac5535ac053c.png",
+          "contentUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6acbee8cc478ac5535ac053c.webp",
           "width": 1200,
           "height": 675,
           "caption": "Techos de teja · Ilatek Techos"
@@ -3204,7 +3488,7 @@ html,body{overflow-x:clip}</style>
         {
           "@type": "ImageObject",
           "url": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-          "contentUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbee8c195f9172ed536a77.png",
+          "contentUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6acbee8c195f9172ed536a77.webp",
           "width": 1200,
           "height": 675,
           "caption": "Techos de teja · Ilatek Techos"
@@ -3330,7 +3614,7 @@ html,body{overflow-x:clip}</style>
         {
           "@type": "ImageObject",
           "url": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-          "contentUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbee8cc478ac5535ac053c.png",
+          "contentUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6acbee8cc478ac5535ac053c.webp",
           "width": 1200,
           "height": 675,
           "caption": "Techos de teja · Ilatek Techos"
@@ -3338,7 +3622,7 @@ html,body{overflow-x:clip}</style>
         {
           "@type": "ImageObject",
           "url": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
-          "contentUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbee8c195f9172ed536a77.png",
+          "contentUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6acbee8c195f9172ed536a77.webp",
           "width": 1200,
           "height": 675,
           "caption": "Techos de teja · Ilatek Techos"
@@ -3584,6 +3868,9 @@ html,body{overflow-x:clip}</style>
       -webkit-font-smoothing:antialiased;overflow-x:clip;
     }
     #ilatek-footer *{box-sizing:border-box}
+    /* El scroll termina en el pie: sin rebote ni arrastre más allá del último bloque. */
+    html,body{overscroll-behavior-y:contain}
+    body{margin-bottom:0}
     /* ILATEK · Footer full-width + responsive (overlay global) */
     #ilatek-footer,
     #ilatek-footer *{min-width:0}
@@ -3596,7 +3883,8 @@ html,body{overflow-x:clip}</style>
       #ilatek-footer{padding:26px 0 8px}
       #ilatek-footer .ilf-top{display:grid;grid-template-columns:1fr;row-gap:28px;padding:32px 20px;justify-items:center;border-radius:0}
       
-      #ilatek-footer .ilf-nav{display:grid;grid-template-columns:repeat(2,max-content);justify-content:center;gap:18px clamp(32px,9vw,80px);text-align:left;padding:0 4px}
+      #ilatek-footer .ilf-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));justify-content:center;gap:18px clamp(16px,5vw,56px);text-align:left;padding:0 4px;max-width:100%}
+      #ilatek-footer .ilf-list a,#ilatek-footer .ilf-list span{overflow-wrap:anywhere}
       #ilatek-footer .ilf-services{display:grid;grid-template-columns:1fr;gap:14px;padding:0 16px}
       #ilatek-footer .ilf-card{padding:24px 16px;border-radius:18px}
       
@@ -3655,6 +3943,10 @@ html,body{overflow-x:clip}</style>
     @media (max-width:900px){
       .ilf-services{grid-template-columns:1fr 1fr;width:min(100% - 24px,720px)}      .ilf-card{padding:32px 20px}      .ilf-top{grid-template-columns:1fr;row-gap:26px;padding:30px 26px;width:min(100% - 24px,760px)}
       }
+    /* Por debajo de 390px dos columnas de enlaces largos no caben: una sola. */
+    @media (max-width:390px){
+      #ilatek-footer .ilf-nav{grid-template-columns:1fr}
+    }
     @media (max-width:600px){
       #ilatek-footer{background:var(--ilf-bg-m);padding-left:10px;padding-right:10px}
       
@@ -3673,8 +3965,8 @@ html,body{overflow-x:clip}</style>
         <h2 id="ilf-menu-t" class="ilf-kicker"><svg class="ilf-ico" aria-hidden="true"><use href="#ilf-i-menu"></use></svg><span class="iln-t" data-es="Explora" data-en="Explore">Explora</span></h2>
         <ul class="ilf-list">
           <li><a href="https://{{custom_values.website_url}}/" data-ilatek-path="/"><span class="iln-t" data-es="Home" data-en="Home">Home</span></a></li>
-          <li><a href="https://{{custom_values.website_url}}/cotizacion" data-ilatek-path="/cotizacion"><span class="iln-t" data-es="Agenda tu Limpieza" data-en="Book Your Cleaning">Agenda tu Limpieza</span></a></li>
-          <li><a href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span class="iln-t" data-es="Agenda tu Servicio de Techos" data-en="Book Your Roof Service">Agenda tu Servicio de Techos</span></a></li>
+          <li><a href="https://ilatekpr.com/cotizacion" data-ilatek-path="/cotizacion"><span class="iln-t" data-es="Agenda tu Limpieza" data-en="Book Your Cleaning">Agenda tu Limpieza</span></a></li>
+          <li><a href="https://ilatekpr.com/cotizacion-techos" data-ilatek-path="/cotizacion-techos"><span class="iln-t" data-es="Agenda tu Servicio de Techos" data-en="Book Your Roof Service">Agenda tu Servicio de Techos</span></a></li>
           <li><a href="https://{{custom_values.website_url}}/servicios" data-ilatek-path="/servicios"><span class="iln-t" data-es="Conoce nuestros servicios de limpieza" data-en="See our cleaning services">Conoce nuestros servicios de limpieza</span></a></li>
           <li><a href="https://{{custom_values.website_url}}/techos" data-ilatek-path="/techos"><span class="iln-t" data-es="Conoce nuestros servicios de mantenimiento de techos" data-en="See our roof maintenance services">Conoce nuestros servicios de mantenimiento de techos</span></a></li>
         </ul>
@@ -3697,11 +3989,10 @@ html,body{overflow-x:clip}</style>
     <div class="ilf-bottom">
       <div class="ilf-social">
         <a href="{{custom_values.facebook_url}}" aria-label="Facebook" target="_blank" rel="noopener nofollow"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/facebook-dark.svg" alt="Facebook — servicio en {{custom_values.business__county_name}}" loading="lazy" decoding="async" data-ilatek-local-alt="Facebook%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" title="Facebook — servicio en {{custom_values.business__county_name}}" data-ilatek-local-title="Facebook%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
-        <a href="{{custom_values.instagram_url}}" aria-label="Instagram" target="_blank" rel="noopener nofollow"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/instagram-dark.svg" alt="Instagram — servicio en {{custom_values.business__county_name}}" loading="lazy" decoding="async" data-ilatek-local-alt="Instagram%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" title="Instagram — servicio en {{custom_values.business__county_name}}" data-ilatek-local-title="Instagram%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
+        <a href="https://www.instagram.com/ilatek.pr" aria-label="Instagram" target="_blank" rel="noopener nofollow"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/instagram-dark.svg" alt="Instagram — servicio en {{custom_values.business__county_name}}" loading="lazy" decoding="async" data-ilatek-local-alt="Instagram%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" title="Instagram — servicio en {{custom_values.business__county_name}}" data-ilatek-local-title="Instagram%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
         <a href="https://www.youtube.com/@Ilatekpr" aria-label="Youtube" target="_blank" rel="noopener noreferrer"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/youtube-dark.svg" alt="Youtube — servicio en {{custom_values.business__county_name}}" loading="lazy" decoding="async" data-ilatek-local-alt="Youtube%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" title="Youtube — servicio en {{custom_values.business__county_name}}" data-ilatek-local-title="Youtube%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
         <a href="https://www.tiktok.com/@ilatekpr" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/tiktok-dark.svg" alt="TikTok — servicio en {{custom_values.business__county_name}}" title="TikTok — servicio en {{custom_values.business__county_name}}" loading="lazy" decoding="async" data-ilatek-local-alt="TikTok%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" data-ilatek-local-title="TikTok%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
         <a href="https://x.com/ilatekpr" aria-label="X" target="_blank" rel="noopener noreferrer"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/x-dark.svg" alt="X — servicio en {{custom_values.business__county_name}}" title="X — servicio en {{custom_values.business__county_name}}" loading="lazy" decoding="async" data-ilatek-local-alt="X%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" data-ilatek-local-title="X%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
-        <a href="https://www.linkedin.com/in/ilatekpr" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/linkedin-dark.svg" alt="LinkedIn — servicio en {{custom_values.business__county_name}}" title="LinkedIn — servicio en {{custom_values.business__county_name}}" loading="lazy" decoding="async" data-ilatek-local-alt="LinkedIn%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" data-ilatek-local-title="LinkedIn%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
         <a href="https://www.pinterest.com/ilatekpr/" aria-label="Pinterest" target="_blank" rel="noopener noreferrer"><img src="https://stcdn.leadconnectorhq.com/funnel/icons/dark/pinterest-dark.svg" alt="Pinterest — servicio en {{custom_values.business__county_name}}" title="Pinterest — servicio en {{custom_values.business__county_name}}" loading="lazy" decoding="async" data-ilatek-local-alt="Pinterest%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D" data-ilatek-local-title="Pinterest%20%E2%80%94%20servicio%20en%20%7B%7Bcustom_values.business__county_name%7D%7D"></a>
       </div>
       <p class="ilf-credit">© 2026. <span class="iln-t" data-es="Made with ❤️ by" data-en="Made with ❤️ by">Made with ❤️ by</span> <a href="https://devasks.com/" target="_blank" rel="noopener noreferrer">Devasks</a></p>
@@ -3726,3 +4017,79 @@ html,body{overflow-x:clip}</style>
   </svg>
 </footer>
 <!-- ILATEK:SHELL:FOOTER:END -->
+<!-- ILATEK:REVIEWS-AUTOSIZE:START -->
+<script>
+(function(){
+  /* Auto-size del widget de resenas (ReputationHub): el widget publica su
+     altura real por postMessage al cargar. Aqui se aplica esa altura al iframe
+     y, cuando el ancho cambia (movil<->escritorio, rotacion o redimensionado),
+     se recarga el widget para que vuelva a medir el nuevo ancho. */
+  var root=document.getElementById('ilatek-reviews');
+  if(!root||root.getAttribute('data-il-autosize'))return;
+  root.setAttribute('data-il-autosize','1');
+  var frames=[].slice.call(root.querySelectorAll('iframe.lc_reviews_widget'));
+  if(!frames.length)return;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function isLive(f){return /^https?:/i.test(f.getAttribute('src')||'');}
+  function isVisible(f){return !!f.offsetParent;}
+  function widgetIdOf(f){
+    var m=/([?&])widgetId=([^&#]*)/.exec(f.getAttribute('src')||'');
+    return m?decodeURIComponent(m[2]):'';
+  }
+  function apply(f,h){
+    if(!(h>0))return;
+    if(!reduce)f.style.transition='height .28s ease';
+    f.style.minHeight='0px';
+    f.style.height=h+'px';
+    f.setAttribute('height',String(h));
+    f.setAttribute('data-il-h',String(h));
+  }
+
+  window.addEventListener('message',function(e){
+    if(e.origin!=='https://reputationhub.site')return;
+    var d=e.data;
+    if(!Array.isArray(d)||d[0]!=='lc.setHeight')return;
+    var p=d[1];
+    if(!p||p.id!=='lc_reviews_widget')return;
+    var h=parseInt(p.height,10); if(!h)return;
+    var live=frames.filter(isLive), hit=[];
+    if(p.widgetId)hit=live.filter(function(f){return widgetIdOf(f)===p.widgetId;});
+    if(!hit.length&&p.requestedWidgetId)hit=live.filter(function(f){return widgetIdOf(f)===p.requestedWidgetId;});
+    if(!hit.length)hit=live.filter(function(f){return !widgetIdOf(f);});
+    if(!hit.length)hit=live.filter(isVisible);
+    hit.forEach(function(f){apply(f,Math.max(h,240));});
+  },false);
+
+  frames.forEach(function(f){
+    if(!isLive(f))return;
+    f.setAttribute('data-il-src',f.getAttribute('src'));
+    f.setAttribute('data-il-w',String(Math.round(f.getBoundingClientRect().width)||0));
+    if(!f.getAttribute('data-il-h')&&!f.style.height)f.style.height='320px';
+  });
+
+  function refit(){
+    frames.forEach(function(f){
+      if(!isLive(f)||!isVisible(f))return;
+      var w=Math.round(f.getBoundingClientRect().width);
+      if(!w)return;
+      var prev=parseInt(f.getAttribute('data-il-w'),10)||0;
+      if(!prev){f.setAttribute('data-il-w',String(w));return;}
+      if(Math.abs(w-prev)<16)return;
+      f.setAttribute('data-il-w',String(w));
+      /* La altura anterior se mantiene hasta que llega la nueva: sin saltos. */
+      var base=f.getAttribute('data-il-src')||f.getAttribute('src');
+      f.setAttribute('src',base+(base.indexOf('?')>-1?'&':'?')+'ilr='+Date.now());
+    });
+  }
+  var t=null;
+  function queue(){clearTimeout(t);t=setTimeout(refit,350);}
+  window.addEventListener('resize',queue,false);
+  window.addEventListener('orientationchange',queue,false);
+  if(window.ResizeObserver){
+    var ro=new ResizeObserver(queue);
+    frames.forEach(function(f){if(f.parentElement)ro.observe(f.parentElement);});
+  }
+})();
+</script>
+<!-- ILATEK:REVIEWS-AUTOSIZE:END -->

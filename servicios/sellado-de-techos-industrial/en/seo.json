@@ -1,0 +1,18 @@
+{
+  "source": "servicios/sellado-de-techos-industrial/en/landing-pages/industrial-roof-sealing.en.html",
+  "language": "en",
+  "status": "plantilla-local-delta-system",
+  "metaTagTitle": "Industrial Roof Sealing in {{custom_values.business__county_name}} | Ilatek Techos",
+  "metaTagDescription": "Industrial Roof Sealing in {{custom_values.business__county_name}} from $250. Instant quote, clear written pricing and a $50 deposit deducted from the total. Coverage across all 78 municipalities.",
+  "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/sellado-de-techos-industrial-1200.webp",
+  "locationCustomValue": "{{custom_values.business__county_name}}",
+  "metaTagImageAlt": "Industrial Roof Sealing in {{custom_values.business__county_name}} — Ilatek",
+  "canonical": "https://{{custom_values.website_url}}/en/industrial-roof-sealing",
+  "socialImageFile": "assets/social/sellado-de-techos-industrial-1200.webp",
+  "alternates": {
+    "es-PR": "https://{{custom_values.website_url}}/sellado-de-techos-industrial",
+    "en-US": "https://{{custom_values.website_url}}/en/industrial-roof-sealing",
+    "x-default": "https://{{custom_values.website_url}}/sellado-de-techos-industrial"
+  },
+  "publication": "Pendiente de publicar en GHL; no modifica la página española."
+}

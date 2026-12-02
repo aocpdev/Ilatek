@@ -1,0 +1,25 @@
+{
+ "at": "2026-11-29T04:53:31.377Z",
+ "pageId": "3oFJfXKEtcfS76g9VRVl",
+ "canonical": "https://ilatekpr.com/en/wood-roofs",
+ "title": null,
+ "desc": "Wood roof sealing and protection from $250 in {{custom_values.business__county_name}}. UV-resistant coatings, rot and moisture control, written pricing and warranty on every job.",
+ "before": {
+  "title": "Wood Roof Sealing and Protection in Puerto Rico | Ilatek",
+  "desc": "Sealing and Protection of Wooden Roofs from $250 at Puerto Rico in Puerto Rico from $250.",
+  "canonical": "https://ilatekpr.com/en/techos-de-madera"
+ },
+ "descWas": "Sealing and Protection of Wooden Roofs from $250 at {{custom_values.business__county_name}} in {{custom_values.business__county_name}} from $250.",
+ "contentApplied": true,
+ "canonicalRows": [
+  "https://ilatekpr.com/en/wood-roofs"
+ ],
+ "status": "ok",
+ "live": {
+  "title": "Wood Roof Sealing and Protection in Puerto Rico | Ilatek",
+  "desc": "Wood roof sealing and protection from $250 in Puerto Rico. UV-resistant coatings, rot and moisture control, written pricing and warranty on every job.",
+  "canon": [
+   "https://ilatekpr.com/en/wood-roofs"
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+Nombre en GHL: Sitio - Residential Cleaning in {{custom_values.business__county_name}} EN
+Slug: en/residential-cleaning
+URL: https://ilatekpr.com/en/residential-cleaning
+Acción: CREAR
+Idioma: EN
+Idioma del artefacto: en
+Origen en el repo: categorias/limpieza-residencial/en/landing-pages/residential-cleaning.en.html
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html
+Par español: /limpieza-residencial
+hreflang: es-PR /limpieza-residencial · en-US /en/residential-cleaning · x-default /limpieza-residencial
+Notas: Página inglesa nueva, generada desde la española actual. Mismos custom values, clima y footer del Home. No publicar todavía.
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (304 KB, sha256 abb7aaa81d54)

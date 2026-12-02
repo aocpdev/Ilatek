@@ -111,7 +111,7 @@ const section = `${START}
       .ilk-com__pin{width:22px;height:22px;display:grid;place-items:center;color:var(--green);cursor:pointer;padding:0;background:none;border:0}
       .ilk-com__pin svg{width:22px;height:22px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.3))}
       .ilk-com__mapa .maplibregl-ctrl-group{border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(16,25,75,.18)}
-      .ilk-com__mapa .maplibregl-ctrl-attrib{font-size:11px}
+      .ilk-com__mapa .maplibregl-ctrl-attrib{display:none!important}.ilk-com__mapa .maplibregl-ctrl-bottom-right{display:none!important}
       .ilk-com__popup .maplibregl-popup-content{border-radius:14px;padding:14px 16px;font:500 14px/1.5 Manrope,Arial,sans-serif;color:var(--ink);box-shadow:0 18px 40px rgba(16,25,75,.22)}
       .ilk-com__popup .maplibregl-popup-content strong{display:block;margin-bottom:6px;font-family:Outfit,Manrope,sans-serif;font-size:16px}
       .ilk-com__popup .maplibregl-popup-content a{color:var(--blue);font-weight:700}
@@ -347,7 +347,7 @@ const section = `${START}
             container:lienzo,
             style:ESTILO,
             center:[-66.45,18.15],zoom:7.1,
-            attributionControl:{compact:true}
+            attributionControl:false
           });
           mapa.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');
           mapa.scrollZoom.disable();

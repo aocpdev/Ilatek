@@ -9,6 +9,7 @@ const RAW = 'https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/';
 // Copias WebP recomprimidas de las fotos de techos (ver techos/optimize-shots.mjs),
 // servidas desde el mismo pipeline de assets/optimized que el resto del sitio.
 const OPT = WEBP + 'techos/';
+const REEMPLAZOS = OPT + 'reemplazos/';
 
 // URL optimizada (WebP 1200 px) para una foto del CDN de GHL. El JPEG original
 // sigue siendo el respaldo del <img>, así que un archivo que falte no rompe nada.
@@ -16,8 +17,9 @@ const OPT = WEBP + 'techos/';
 // del remoto) se sirven por el transform de imágenes de GHL, siempre disponible
 // aunque el CDN filesafe exija headers de navegador.
 const LCTR = 'https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/';
-const SERVE_LCTR = new Set(['6ac8583f195f9172ed03ad7b.jpg', '6ac8583d89da6e6f9bc73cb9.jpg', '6ac85838c478ac55355c46f2.jpg', '6ac85838195f9172ed03ac13.jpg', '6ac8583a195f9172ed03ac5f.jpg', '6ac8583abbad531ac84495e2.jpg', '6ac85834cc7a5a2b73475e12.jpg', '6ac8583bcc7a5a2b73475f28.jpg', '6acbe8c9bd6bb710ca4fc13e.png', '6acbe8c9195f9172ed52d037.png', '6acbee8cc478ac5535ac053c.png', '6acbee8c195f9172ed536a77.png', '6acbef68c478ac5535ac18f0.png', '6acbf29abbad531ac8950f9b.png', '6acbf2dd195f9172ed53ce9a.png', '6acbf1fabd6bb710ca50a783.png', '6ac85834bbad531ac8449522.jpg', '6ac85834cc7a5a2b73475e01.jpg', '6ac72670c478ac55353c265b.jpg', '6acbf7e5bbad531ac89598d2.png', '6acbf9494770fb500bf7712f.png', '6acbf7e5bd6bb710ca513950.png', '6ac85839195f9172ed03ac3f.jpg', '6ac85838cc7a5a2b73475e82.jpg', '6ac72673d5f4a8af439f5d0e.jpg', '6acb112abd6bb710ca3fd406.png', '6ac85839c478ac55355c4729.jpg', '6ac72674c478ac55353c2708.jpg', '6ac8583bbbad531ac844963f.jpg', '6ac8583b195f9172ed03ac8b.jpg', '6ac72673195f9172ede3883e.jpg', '6ac8583bbbad531ac844964a.jpg', '6ac8583bcc7a5a2b73475f28.jpg', '6ac72673bbad531ac82477a4.jpg', '6ac8583c195f9172ed03acbf.jpg', '6ac8583ccc7a5a2b73475f64.jpg', '6ac72671d5f4a8af439f5cce.jpg']);
+const SERVE_LCTR = new Set(['6ac8583f195f9172ed03ad7b.jpg', '6ac8583d89da6e6f9bc73cb9.jpg', '6ac85838c478ac55355c46f2.jpg', '6ac85838195f9172ed03ac13.jpg', '6ac8583a195f9172ed03ac5f.jpg', '6ac8583abbad531ac84495e2.jpg', '6ac85834cc7a5a2b73475e12.jpg', '6ac8583bcc7a5a2b73475f28.jpg', '6acbe8c9bd6bb710ca4fc13e.png', '6acbe8c9195f9172ed52d037.png', '6acbee8cc478ac5535ac053c.png', '6acbee8c195f9172ed536a77.png', '6acbef68c478ac5535ac18f0.png', '6acbf29abbad531ac8950f9b.png', '6acbf2dd195f9172ed53ce9a.png', '6acbf1fabd6bb710ca50a783.png', '6ac85834bbad531ac8449522.jpg', '6ac85834cc7a5a2b73475e01.jpg', '6ac72670c478ac55353c265b.jpg',   '6acbf7e5bbad531ac89598d2.png', '6acbf7e5bd6bb710ca513950.png', '6ac85839195f9172ed03ac3f.jpg', '6ac85838cc7a5a2b73475e82.jpg', '6ac72673d5f4a8af439f5d0e.jpg', '6acb112abd6bb710ca3fd406.png', '6ac85839c478ac55355c4729.jpg', '6ac72674c478ac55353c2708.jpg', '6ac8583bbbad531ac844963f.jpg', '6ac8583b195f9172ed03ac8b.jpg', '6ac72673195f9172ede3883e.jpg', '6ac8583bbbad531ac844964a.jpg', '6ac8583bcc7a5a2b73475f28.jpg', '6ac72673bbad531ac82477a4.jpg', '6ac8583c195f9172ed03acbf.jpg', '6ac8583ccc7a5a2b73475f64.jpg', '6ac72671d5f4a8af439f5cce.jpg']);
 export function optimized(url) {
+  if (/^https?:\/\//i.test(url)) return url;
   const name = url.replace(CDN, '');
   if (SERVE_LCTR.has(name)) return LCTR + name;
   return OPT + name.replace(/\.[a-z]+$/i, '') + '.webp';
@@ -26,11 +28,11 @@ export function optimized(url) {
 export const ASSETS = {
   postconstruccion: ['svc-postconstruccion-800.webp', '6ab171a7de8ed1c29fac079f.jpg'],
   presion: ['svc-presion-800.webp', '6ab1756e966c1acf6d443f69.jpeg'],
-  comercial: ['limpieza-comercial-800.webp', '6ab0c2d44091fa65e6a436d3.png'],
-  industrial: ['limpieza-industrial-800.webp', '6ab0c2d4ff484614db70610c.png'],
-  residencial: ['limpieza-residencial-800.webp', '6ab0c2d4ff484614db70610b.png'],
+  comercial: ['svc-ventanas-800.webp', '6ab0c2d44091fa65e6a436d3.png'],
+  industrial: ['svc-presion-800.webp', '6ab0c2d4ff484614db70610c.png'],
+  residencial: ['svc-regular-800.webp', '6ab0c2d4ff484614db70610b.png'],
   conocenos: ['conocenos-900.webp', '6ab0a4884091fa65e6a1ce3d.jpg'],
-  profunda: ['limpieza-profunda-1000.webp', '6aac6cd7254a2c54081fa165.png'],
+  profunda: ['svc-profunda-800.webp', '6aac6cd7254a2c54081fa165.png'],
 };
 
 // Imágenes reales de la librería de medios de GHL (folder "Mantenimiento y Sellado
@@ -59,38 +61,39 @@ export const TECHOS_IMG_SOCIAL = {
   'sellado-acrilico': CDN + '6ac72671d5f4a8af439f5cce.jpg',
 };
 export const TECHOS_IMG = {
-  techos: { hero: CDN + '6ac046fe8493229874263a27.jpg', incl: CDN + '6ac046ecf30b488137bfa41c.jpg' },
-  'reparacion-de-techos': { hero: CDN + '6ac046f30edabbe5a4a763bc.jpg', incl: CDN + '6ac046fd02569bee7cbccca0.jpg' },
+  techos: { hero: RAWREPO + 'assets/services-images/techos/Todos%20los%20Servicios%20de%20Mantenimiento%20de%20Techos%20en%20Puerto%20Rico%20-%20Ilatek.jpg', incl: REEMPLAZOS + 'techos-equipo.webp', heroDims: { width: 1376, height: 768 } },
+  // Hero nombrado como el servicio: foto propia de Reparación de Techos (no la genérica de limpieza).
+  'reparacion-de-techos': { hero: RAWREPO + 'assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg', incl: REEMPLAZOS + 'reparacion-1.webp', heroDims: { width: 1376, height: 768 }, inclDims: { width: 1200, height: 896 } },
   'reparacion-de-goteras': { hero: CDN + '6ac8583bbbad531ac844963f.jpg', incl: CDN + '6ac8583b195f9172ed03ac8b.jpg', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1200, height: 675 } },
-  'reparacion-de-filtraciones': { hero: CDN + '6ac046fc8493229874263a03.jpg', incl: CDN + '6ac046fb84932298742639df.jpg' },
+  'reparacion-de-filtraciones': { hero: REEMPLAZOS + 'filtraciones-1.webp', incl: REEMPLAZOS + 'filtraciones-2.webp' },
   'reparacion-de-grietas-techos': { hero: CDN + '6ac8583bbbad531ac844964a.jpg', incl: CDN + '6ac8583bcc7a5a2b73475f28.jpg', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1200, height: 675 } },
-  'empozamiento-de-techos': { hero: CDN + '6ac046fb3b8e61adf5632061.jpg', incl: CDN + '6ac046fb7bca8cd20c402253.jpg' },
-  'reparacion-post-huracan': { hero: CDN + '6ac046f83b8e61adf5632035.jpg', incl: CDN + '6ac046f83b8e61adf5632035.jpg' },
+  'empozamiento-de-techos': { hero: REEMPLAZOS + 'empozamiento-1.webp', incl: REEMPLAZOS + 'empozamiento-2.webp' },
+  'reparacion-post-huracan': { hero: REEMPLAZOS + 'huracan-1.webp', incl: REEMPLAZOS + 'huracan-2.webp' },
   'sellado-de-techos': { hero: CDN + '6ac8583f195f9172ed03ad7b.jpg', incl: CDN + '6ac8583d89da6e6f9bc73cb9.jpg' },
-  'sellado-de-silicona': { hero: CDN + '6ac046f585f560d1666999aa.jpg', incl: CDN + '6ac046f585f560d1666999aa.jpg' },
-  'membrana-asfaltica': { hero: CDN + '6ac046f82c503e697d5ff24e.jpg', incl: CDN + '6ac046f82c503e697d5ff24e.jpg' },
-  'recubrimiento-elastomerico': { hero: '6ac046f302569bee7cbccbf4.webp', incl: '6ac046f302569bee7cbccbf4.webp' },
-  'sellado-de-poliuretano': { hero: CDN + '6ac046f28493229874263903.jpg', incl: CDN + '6ac046f28493229874263903.jpg' },
+  'sellado-de-silicona': { hero: REEMPLAZOS + 'silicona-1.webp', incl: REEMPLAZOS + 'silicona-2.webp' },
+  'membrana-asfaltica': { hero: REEMPLAZOS + 'membrana-1.webp', incl: REEMPLAZOS + 'membrana-2.webp' },
+  'recubrimiento-elastomerico': { hero: REEMPLAZOS + 'elastomerico-1.webp', incl: REEMPLAZOS + 'elastomerico-2.webp' },
+  'sellado-de-poliuretano': { hero: REEMPLAZOS + 'poliuretano-1.webp', incl: REEMPLAZOS + 'poliuretano-2.webp' },
   'sellado-acrilico': { hero: CDN + '6ac8583c195f9172ed03acbf.jpg', incl: CDN + '6ac8583ccc7a5a2b73475f64.jpg', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1200, height: 675 } },
-  'impermeabilizacion-de-techos': { hero: CDN + '6ac046f5849322987426393b.jpg', incl: CDN + '6ac046f802569bee7cbccc2c.jpg' },
+  'impermeabilizacion-de-techos': { hero: REEMPLAZOS + 'impermeabilizacion-1.webp', incl: REEMPLAZOS + 'impermeabilizacion-2.webp' },
   'techos-de-concreto': { hero: CDN + '6ac85834cc7a5a2b73475e12.jpg', incl: CDN + '6ac8583bcc7a5a2b73475f28.jpg', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1200, height: 675 } },
   'techos-planos': { hero: CDN + '6ac85834bbad531ac8449522.jpg', incl: CDN + '6ac85834cc7a5a2b73475e01.jpg', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1200, height: 675 } },
-  'techos-por-segmento': { hero: CDN + '6acbf7e5bbad531ac89598d2.png', incl: CDN + '6acbf9494770fb500bf7712f.png', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1200, height: 675 } },
+  'techos-por-segmento': { hero: CDN + '6acbf7e5bbad531ac89598d2.png', incl: REEMPLAZOS + 'industrial-1.webp', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1778, height: 1000 } },
   'techos-de-zinc': { hero: CDN + '6acbf29abbad531ac8950f9b.png', incl: CDN + '6acbf2dd195f9172ed53ce9a.png', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1200, height: 675 } },
-  'techos-de-asfalto': { hero: '6ac046f82c503e697d5ff24e.webp', incl: '6ac046ecf30b488137bfa41c.webp' },
+  'techos-de-asfalto': { hero: REEMPLAZOS + 'asfalto-1.webp', incl: REEMPLAZOS + 'asfalto-2.webp' },
   'techos-de-teja': { hero: CDN + '6acbee8cc478ac5535ac053c.png', incl: CDN + '6acbee8c195f9172ed536a77.png', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1200, height: 675 } },
   'techos-de-madera': { hero: CDN + '6acbe8c9bd6bb710ca4fc13e.png', incl: CDN + '6acbe8c9195f9172ed52d037.png', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1200, height: 675 } },
-  'sellado-de-techos-residencial': { hero: '6ac0427e0edabbe5a4a724d7.webp', incl: '6ac0427e0edabbe5a4a724d7.webp' },
-  'sellado-de-techos-comercial': { hero: CDN + '6ac046ee85f560d1666998eb.jpg', incl: CDN + '6ac046f00edabbe5a4a763a0.jpg' },
-  'sellado-de-techos-industrial': { hero: CDN + '6ac046ee0edabbe5a4a76380.jpg', incl: CDN + '6ac046ee849322987426388b.jpg' },
+  'sellado-de-techos-residencial': { hero: REEMPLAZOS + 'residencial-1.webp', incl: REEMPLAZOS + 'residencial-2.webp' },
+  'sellado-de-techos-comercial': { hero: REEMPLAZOS + 'comercial-1.webp', incl: REEMPLAZOS + 'comercial-2.webp' },
+  'sellado-de-techos-industrial': { hero: REEMPLAZOS + 'industrial-1.webp', incl: REEMPLAZOS + 'industrial-2.webp' },
   'inspeccion-y-mantenimiento-de-techos': { hero: CDN + '6ac85838195f9172ed03ac13.jpg', incl: CDN + '6ac85838c478ac55355c46f2.jpg', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1200, height: 675 } },
-  'inspeccion-de-techos': { hero: CDN + '6ac046ec0edabbe5a4a76342.jpg', incl: CDN + '6ac046ecf30b488137bfa41c.jpg' },
-  'mantenimiento-de-techos': { hero: CDN + '6ac046f98493229874263987.jpg', incl: CDN + '6ac046f8f30b488137bfa4ee.jpg' },
-  'limpieza-de-techos-y-canaletas': { hero: '6ac046ee150d6ea53dbd5044.webp', incl: '6ac046ee150d6ea53dbd5044.webp' },
+  'inspeccion-de-techos': { hero: REEMPLAZOS + 'inspeccion-1.webp', incl: REEMPLAZOS + 'inspeccion-2.webp' },
+  'mantenimiento-de-techos': { hero: REEMPLAZOS + 'mantenimiento-1.webp', incl: REEMPLAZOS + 'mantenimiento-2.webp' },
+  'limpieza-de-techos-y-canaletas': { hero: REEMPLAZOS + 'canaletas-1.webp', incl: REEMPLAZOS + 'canaletas-2.webp' },
   'canaletas-y-bajantes': { hero: CDN + '6ac8583a195f9172ed03ac5f.jpg', incl: CDN + '6ac8583abbad531ac84495e2.jpg', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1200, height: 675 } },
   'lavado-a-presion-techos': { hero: CDN + '6acb112abd6bb710ca3fd406.png', incl: CDN + '6ac85839c478ac55355c4729.jpg', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1200, height: 675 } },
   tragaluces: { hero: CDN + '6ac85839195f9172ed03ac3f.jpg', incl: CDN + '6ac85838cc7a5a2b73475e82.jpg', heroDims: { width: 1200, height: 675 }, inclDims: { width: 1200, height: 675 } },
-  'instalacion-y-reemplazo-de-techos': { hero: CDN + '6ac046f00edabbe5a4a763a0.jpg', incl: CDN + '6ac046ee849322987426388b.jpg' },
+  'instalacion-y-reemplazo-de-techos': { hero: REEMPLAZOS + 'instalacion-1.webp', incl: REEMPLAZOS + 'instalacion-2.webp' },
 };
 
 // Fotos relacionadas con un slug: la portada propia de la tarjeta mas las dos fotos

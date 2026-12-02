@@ -1,0 +1,12 @@
+Nombre en GHL: Sitio - Appliance Cleaning in {{custom_values.business__county_name}} EN
+Slug: en/appliance-cleaning
+URL: https://ilatekpr.com/en/appliance-cleaning
+Acción: CREAR
+Idioma: EN
+Idioma del artefacto: en
+Origen en el repo: servicios/electrodomesticos/en/landing-pages/appliance-cleaning.en.html
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html
+Par español: /electrodomesticos
+hreflang: es-PR /electrodomesticos · en-US /en/appliance-cleaning · x-default /electrodomesticos
+Notas: Página inglesa nueva, generada desde la española actual. Mismos custom values, clima y footer del Home. No publicar todavía.
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (304 KB, sha256 da0d163ce053)

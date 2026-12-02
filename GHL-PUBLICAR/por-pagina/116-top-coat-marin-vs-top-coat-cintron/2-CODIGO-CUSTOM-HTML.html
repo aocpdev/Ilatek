@@ -30,10 +30,6 @@
   #ilatek-nav:not(.iln-compact) .iln-shell{gap:var(--iln-item-gap)}
   #ilatek-nav .iln-shell .iln-links{position:static;left:auto;transform:none;margin:0 0 0 auto;gap:var(--iln-item-gap)}
   #ilatek-nav .iln-shell .iln-links>a,#ilatek-nav .iln-links .iln-trigger{padding:10px 0;min-height:44px}
-  #ilatek-nav .iln-shell .iln-langwrap{margin:0;flex:none}
-  #ilatek-nav .iln-shell .iln-lang{min-height:44px;padding:10px 0;gap:8px;border:0;background:transparent;border-radius:8px;font-size:14px}
-  #ilatek-nav .iln-shell .iln-lang span{padding:0;border-radius:0;background:none;box-shadow:none;color:var(--iln-ink);opacity:.65}
-  #ilatek-nav .iln-shell .iln-lang span[aria-pressed="true"]{opacity:1;text-decoration:underline;text-decoration-color:var(--iln-green);text-underline-offset:6px;text-decoration-thickness:2px}
   #ilatek-nav .iln-shell .iln-login{display:inline-flex;align-items:center;flex:none;min-height:44px;padding:10px 0;font-size:14px;font-weight:700;white-space:nowrap}
   #ilatek-nav .iln-login:hover{color:var(--iln-blue)}
   #ilatek-nav .iln-shell .iln-ctawrap,#ilatek-nav .iln-shell>.iln-cta{margin-left:0;flex:none}
@@ -46,12 +42,9 @@
 #ilatek-nav .iln-burger>.iln-ic-x{display:grid;place-items:center;grid-area:1 / 1;width:22px;height:22px;pointer-events:none;transition:opacity .22s ease,transform .26s ease}
 @media(max-width:1100px){
   #ilatek-nav .iln-shell{gap:8px}
-  #ilatek-nav .iln-langwrap{margin-left:auto;align-items:center}
   #ilatek-nav .iln-burger{margin-left:0}
-  #ilatek-nav:not(.iln-lang-on) .iln-burger{margin-left:auto}
+  #ilatek-nav .iln-burger{margin-left:auto}
   /* Minimal visual pills, with a full 44px-high touch target. */
-  #ilatek-nav .iln-lang{min-height:44px;min-width:64px;justify-content:center;padding:0;gap:2px;border:0;background:transparent;font-size:12px}
-  #ilatek-nav .iln-lang span{padding:6px 8px;box-shadow:none}
 }
 @media(prefers-reduced-motion:reduce){#ilatek-nav .iln-burger>.iln-ic-x{transition:none}}
 /* Fixed navigation occupies no document flow. Reserve its real height once,
@@ -813,7 +806,7 @@ body{margin:0}
       <a href="https://{{custom_values.website_url}}/blog/comunidades-y-servicios" data-ilatek-path="/blog/comunidades-y-servicios">Comunidades y servicios</a>
     </nav>
     <a class="ilbn-login" href="https://portal.ilatekpr.com" target="_blank" rel="noopener">Login</a>
-    <div class="ilbn-ctas"><a class="ilbn-cta" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos">Techos</a><a class="ilbn-cta ilbn-cta-alt" href="https://{{custom_values.website_url}}/cotizacion" data-ilatek-path="/cotizacion">Limpieza</a></div>
+    <div class="ilbn-ctas"><a class="ilbn-cta" href="https://ilatekpr.com/cotizacion-techos" data-ilatek-path="/cotizacion-techos">Techos</a><a class="ilbn-cta ilbn-cta-alt" href="https://ilatekpr.com/cotizacion" data-ilatek-path="/cotizacion">Limpieza</a></div>
     <span class="ilbn-lang" aria-disabled="true" title="Versión en inglés en preparación" lang="en">EN</span>
   </div>
 </section>
@@ -859,7 +852,7 @@ body{margin:0}
 </svg><figcaption>Corte del sistema, de la superficie a la losa.</figcaption></figure><div class="ilb-card ilb-card-visit">
   <h2>Revisión de tu techo</h2>
   <p class="ilb-card-lead">Un técnico sube al techo, revisa de dónde viene el agua y te dice qué necesita.</p>
-  <a class="ilb-card-cta" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos">Pedir revisión</a>
+  <a class="ilb-card-cta" href="https://ilatekpr.com/cotizacion-techos" data-ilatek-path="/cotizacion-techos">Pedir revisión</a>
   <p class="ilb-card-deposit">$50 de depósito descontable</p>
 </div></div>
   </div>
@@ -922,7 +915,7 @@ body{margin:0}
 <h2>Ilatek Property Solution frente a Marín Membrana y Cintrón Enterprise</h2>
 <p>No somos afiliados, distribuidores ni representantes de Marín Membrana y Cintrón Enterprise. Trabajamos con el sistema que tu techo necesita, no con el que tenemos que empujar este mes.</p><p>Antes de cotizar subimos al techo, revisamos la causa y te decimos si de verdad necesitas reemplazar o si el problema se corrige con menos. Si el sistema que pides no le conviene a tu losa, se avisa antes de empezar el trabajo.</p>
 <ul><li>Inspección en el techo, no por teléfono ni por foto.</li><li>Corrección de la causa: grietas, pendiente, remates y anclajes.</li><li>Cotización por escrito con área, sistema, número de manos y garantía.</li><li>Garantía escrita y documentación fotográfica del antes y el después.</li></ul>
-<p style="margin-top:18px"><a href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos" style="display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;border-radius:12px;background:#00b94f;color:#04240f;font-weight:800;text-decoration:none">Agendar inspección de techos</a></p>
+<p style="margin-top:18px"><a href="https://ilatekpr.com/cotizacion-techos" data-ilatek-path="/cotizacion-techos" style="display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;border-radius:12px;background:#00b94f;color:#04240f;font-weight:800;text-decoration:none">Agendar inspección de techos</a></p>
 </div>
 <section aria-labelledby="como-se-aplica">
 <h2 id="como-se-aplica">Cómo se aplica en un techo de Puerto Rico</h2>
@@ -974,7 +967,7 @@ body{margin:0}
 <div class="ilb-cta">
 <h2>Sella tu techo con membrana líquida, con garantía escrita</h2>
 <p>Cuéntanos qué techo tienes y qué está pasando. La inspección se hace en el techo y la cotización va por escrito, con el sistema, el número de manos y la garantía. Si tu techo no necesita lo que crees, te lo decimos.</p>
-<a class="ilb-btn" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos">Cotiza tu sellado con Ilatek</a>
+<a class="ilb-btn" href="https://ilatekpr.com/cotizacion-techos" data-ilatek-path="/cotizacion-techos">Cotiza tu sellado con Ilatek</a>
 </div>
 <div class="ilb-legal">
 <p>Ilatek Property Solution no es afiliado, distribuidor ni representante de <strong>Marín Membrana</strong>, <strong>Cintrón Enterprise</strong>. Los nombres comerciales y marcas citadas pertenecen a sus respectivos dueños y se mencionan solo con fines informativos y comparativos. Los precios son los publicados por cada empresa en su tienda o página pública el <time datetime="2026-11-04">4 de noviembre de 2026</time>, más IVU cuando así se indica, y pueden cambiar sin aviso. Este contenido no constituye una oferta de venta de esos productos ni una recomendación de compra.</p>
@@ -1004,7 +997,7 @@ body{margin:0}
     <button type="submit">Que me llamen</button>
     <p class="ilbc-msg" role="alert"></p>
   </form>
-  <a class="ilb-card-cta" href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos">Agendar inspección</a>
+  <a class="ilb-card-cta" href="https://ilatekpr.com/cotizacion-techos" data-ilatek-path="/cotizacion-techos">Agendar inspección</a>
   <script>
   /* ILATEK:BLOG-CLIMA — tarjeta de clima del blog (Open-Meteo, San Juan) */
   (function(){
@@ -1142,7 +1135,7 @@ body{margin:0}
         <li><a href="https://{{custom_values.website_url}}/impermeabilizacion-de-techos" data-ilatek-path="/impermeabilizacion-de-techos">Impermeabilización</a></li>
         <li><a href="https://{{custom_values.website_url}}/reparacion-de-goteras" data-ilatek-path="/reparacion-de-goteras">Reparación de goteras</a></li>
         <li><a href="https://{{custom_values.website_url}}/inspeccion-de-techos" data-ilatek-path="/inspeccion-de-techos">Inspección de techos</a></li>
-        <li><a href="https://{{custom_values.website_url}}/cotizacion-techos" data-ilatek-path="/cotizacion-techos">Cotización</a></li>
+        <li><a href="https://ilatekpr.com/cotizacion-techos" data-ilatek-path="/cotizacion-techos">Cotización</a></li>
       </ul>
     </nav>
   </div>
@@ -1199,3 +1192,79 @@ body{margin:0}
     });
   })();
   </script>
+<!-- ILATEK:REVIEWS-AUTOSIZE:START -->
+<script>
+(function(){
+  /* Auto-size del widget de resenas (ReputationHub): el widget publica su
+     altura real por postMessage al cargar. Aqui se aplica esa altura al iframe
+     y, cuando el ancho cambia (movil<->escritorio, rotacion o redimensionado),
+     se recarga el widget para que vuelva a medir el nuevo ancho. */
+  var root=document.getElementById('ilatek-reviews');
+  if(!root||root.getAttribute('data-il-autosize'))return;
+  root.setAttribute('data-il-autosize','1');
+  var frames=[].slice.call(root.querySelectorAll('iframe.lc_reviews_widget'));
+  if(!frames.length)return;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function isLive(f){return /^https?:/i.test(f.getAttribute('src')||'');}
+  function isVisible(f){return !!f.offsetParent;}
+  function widgetIdOf(f){
+    var m=/([?&])widgetId=([^&#]*)/.exec(f.getAttribute('src')||'');
+    return m?decodeURIComponent(m[2]):'';
+  }
+  function apply(f,h){
+    if(!(h>0))return;
+    if(!reduce)f.style.transition='height .28s ease';
+    f.style.minHeight='0px';
+    f.style.height=h+'px';
+    f.setAttribute('height',String(h));
+    f.setAttribute('data-il-h',String(h));
+  }
+
+  window.addEventListener('message',function(e){
+    if(e.origin!=='https://reputationhub.site')return;
+    var d=e.data;
+    if(!Array.isArray(d)||d[0]!=='lc.setHeight')return;
+    var p=d[1];
+    if(!p||p.id!=='lc_reviews_widget')return;
+    var h=parseInt(p.height,10); if(!h)return;
+    var live=frames.filter(isLive), hit=[];
+    if(p.widgetId)hit=live.filter(function(f){return widgetIdOf(f)===p.widgetId;});
+    if(!hit.length&&p.requestedWidgetId)hit=live.filter(function(f){return widgetIdOf(f)===p.requestedWidgetId;});
+    if(!hit.length)hit=live.filter(function(f){return !widgetIdOf(f);});
+    if(!hit.length)hit=live.filter(isVisible);
+    hit.forEach(function(f){apply(f,Math.max(h,240));});
+  },false);
+
+  frames.forEach(function(f){
+    if(!isLive(f))return;
+    f.setAttribute('data-il-src',f.getAttribute('src'));
+    f.setAttribute('data-il-w',String(Math.round(f.getBoundingClientRect().width)||0));
+    if(!f.getAttribute('data-il-h')&&!f.style.height)f.style.height='320px';
+  });
+
+  function refit(){
+    frames.forEach(function(f){
+      if(!isLive(f)||!isVisible(f))return;
+      var w=Math.round(f.getBoundingClientRect().width);
+      if(!w)return;
+      var prev=parseInt(f.getAttribute('data-il-w'),10)||0;
+      if(!prev){f.setAttribute('data-il-w',String(w));return;}
+      if(Math.abs(w-prev)<16)return;
+      f.setAttribute('data-il-w',String(w));
+      /* La altura anterior se mantiene hasta que llega la nueva: sin saltos. */
+      var base=f.getAttribute('data-il-src')||f.getAttribute('src');
+      f.setAttribute('src',base+(base.indexOf('?')>-1?'&':'?')+'ilr='+Date.now());
+    });
+  }
+  var t=null;
+  function queue(){clearTimeout(t);t=setTimeout(refit,350);}
+  window.addEventListener('resize',queue,false);
+  window.addEventListener('orientationchange',queue,false);
+  if(window.ResizeObserver){
+    var ro=new ResizeObserver(queue);
+    frames.forEach(function(f){if(f.parentElement)ro.observe(f.parentElement);});
+  }
+})();
+</script>
+<!-- ILATEK:REVIEWS-AUTOSIZE:END -->

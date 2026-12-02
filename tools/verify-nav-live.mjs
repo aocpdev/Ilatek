@@ -134,7 +134,10 @@ const medirEscritorio = (pg) => pg.evaluate(() => {
       visible: b.width > 0 && b.height > 0 && cs.display !== 'none' && cs.visibility !== 'hidden' && parseFloat(cs.opacity) > 0.05,
     };
   });
-  const t = document.querySelector('.iln-shell [data-ilatek-lang="toggle"], .iln-shell a.iln-lang, .iln-shell button.iln-lang, #iln-lang');
+  const t = document.querySelector('#iln-lang[data-ilatek-lang="toggle"], #iln-lang');
+  const langLinks = t ? [...t.querySelectorAll('[data-ilatek-lang-link]')] : [];
+  const ing = /^\/en(?:\/|$)/.test(location.pathname);
+  const other = langLinks.find((a) => a.getAttribute('data-ilatek-lang-link') === (ing ? 'es' : 'en'));
   let clicable = null;
   if (t) {
     const b = t.getBoundingClientRect();
@@ -146,22 +149,15 @@ const medirEscritorio = (pg) => pg.evaluate(() => {
     navScroll: nav.scrollWidth, navClient: nav.clientWidth,
     shellScroll: shell ? shell.scrollWidth : -1, shellClient: shell ? shell.clientWidth : -1,
     hijos,
-    toggles: document.querySelectorAll('[data-ilatek-lang="toggle"], .iln-shell a.iln-lang, .iln-shell button.iln-lang, #iln-lang').length,
+    toggles: document.querySelectorAll('#iln-lang[data-ilatek-lang="toggle"], #iln-lang').length,
     blogs: document.querySelectorAll('[data-ilatek-path="/blog"]').length,
-    marcaNueva: !!document.querySelector('[data-ilatek-lang="toggle"]'),
+    marcaNueva: !!document.querySelector('#iln-lang[data-ilatek-lang="toggle"]'),
     hijosTotal: nav.children.length,
     clicable,
-    destino: t ? (t.getAttribute('data-ilatek-path') || t.getAttribute('href') || '') : '',
-    destinoTipo: t ? t.tagName.toLowerCase() : null,
-    etiquetaToggle: t ? (t.getAttribute('aria-label') || t.getAttribute('title') || '') : '',
-    cambioIdioma: (() => {
-      if (!t || t.tagName === 'A') return null;
-      const antes = document.documentElement.lang;
-      t.click();
-      const despues = document.documentElement.lang;
-      if (antes !== despues) t.click();
-      return antes !== despues;
-    })(),
+    destino: other ? (other.getAttribute('data-ilatek-path') || other.getAttribute('href') || '') : '',
+    destinoTipo: other ? 'a' : null,
+    etiquetaToggle: other ? (other.getAttribute('aria-label') || other.getAttribute('title') || '') : '',
+    cambioIdioma: langLinks.length === 2 && !!langLinks.find((a) => a.getAttribute('aria-current') === 'page'),
   };
 });
 
@@ -193,7 +189,10 @@ const medirMovil = async (pg) => {
     });
     const nombres = nav ? [...nav.children].map((e) => norm(e.textContent)).filter(Boolean) : [];
     const primerNivel = nombres.filter((n) => enlaces.some((a) => norm(a.textContent) === n || norm(a.textContent).startsWith(n))).length;
-    const t = document.querySelector('[data-ilatek-lang="toggle"]');
+    const t = document.querySelector('#iln-lang[data-ilatek-lang="toggle"], #iln-lang');
+    const langLinks = t ? [...t.querySelectorAll('[data-ilatek-lang-link]')] : [];
+    const ing = /^\/en(?:\/|$)/.test(location.pathname);
+    const other = langLinks.find((a) => a.getAttribute('data-ilatek-lang-link') === (ing ? 'es' : 'en'));
     let clicable = null;
     if (t) {
       const b = t.getBoundingClientRect();
@@ -205,10 +204,10 @@ const medirMovil = async (pg) => {
       navScroll: drawer.scrollWidth, navClient: drawer.clientWidth,
       shellScroll: shell ? shell.scrollWidth : -1, shellClient: shell ? shell.clientWidth : -1,
       hijos, primerNivel, primerNivelTotal: nombres.length,
-      toggles: document.querySelectorAll('[data-ilatek-lang="toggle"], .iln-shell a.iln-lang, .iln-shell button.iln-lang, #iln-lang').length,
+      toggles: document.querySelectorAll('#iln-lang[data-ilatek-lang="toggle"], #iln-lang').length,
       blogs: document.querySelectorAll('[data-ilatek-path="/blog"]').length,
-      marcaNueva: !!document.querySelector('[data-ilatek-lang="toggle"]'),
-      clicable, destino: t ? (t.getAttribute('data-ilatek-path') || t.getAttribute('href') || '') : '',
+      marcaNueva: !!document.querySelector('#iln-lang[data-ilatek-lang="toggle"]'),
+      clicable, destino: other ? (other.getAttribute('data-ilatek-path') || other.getAttribute('href') || '') : '',
     };
   });
 };

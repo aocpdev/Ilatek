@@ -14,7 +14,7 @@ export const CLUSTERS = [reparacion, sellado, impermeabilizacion, segmentos, man
 
 export function buildTree() {
   const home = [{ name: 'Inicio', slug: '' }];
-  const techos = { name: 'Techos', slug: 'home' };
+  const techos = { name: 'Techos', slug: 'techos' };
   const breadcrumbs = { [hub.slug]: [...home, techos] };
 
   CLUSTERS.forEach((cluster) => {

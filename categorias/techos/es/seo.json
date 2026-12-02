@@ -7,7 +7,7 @@
   "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-1200.webp",
   "locationCustomValue": "{{custom_values.business__county_name}}",
   "metaTagImageAlt": "Reparación y Sellado de Techos en {{custom_values.business__county_name}} | Ilatek Techos",
-  "canonical": "https://{{custom_values.website_url}}/home",
+  "canonical": "https://{{custom_values.website_url}}/techos",
   "socialImageFile": "assets/meta-image.webp",
   "publication": "No modificada en GHL; verificar el HEAD publicado."
 }

@@ -39,10 +39,11 @@ for(const file of files){
   assert.equal(formatPage(html,publicPath(file),{headOnly:/HEAD-TEMPLATE|head-seo|head-original|performance-head/.test(file)}),html,`Not idempotent: ${file}`);
 }
 for(const page of buildTree()) audit(buildPage(page),'generated/'+page.slug);
-// El menú "Acerca de Nosotros" apunta a la sección Conócenos del Home: el destino
-// tiene que existir y ninguna copia puede conservar la ruta antigua (/limpieza),
-// que no corresponde a ninguna página del sitio.
+// El menú "Acerca de Nosotros" apunta a la landing /conocenos: el destino tiene
+// que existir y ninguna copia puede conservar la ruta antigua (/limpieza), que
+// no corresponde a ninguna página del sitio.
 const homeFile='home/es/landing-pages/ghl-home-multiservicios.html';
+assert.ok(fs.existsSync(ROOT+'/conocenos/es/landing-pages/conocenos.html'),'/conocenos: la landing del menú no existe');
 assert.equal((fs.readFileSync(ROOT+'/'+homeFile,'utf8').match(/id="ilatek-conocenos"/g)||[]).length,1,`${homeFile}: exactly one #ilatek-conocenos section`);
 let aboutMenuPages=0;
 for(const file of files){
@@ -57,7 +58,7 @@ for(const file of files){
   // El nav es una sola fuente: todas las copias comparten `/#ilatek-conocenos`.
   // En una copia EN el runtime lo reescribe a la sección del Home inglés
   // (`/en/home#ilatek-conocenos`), así que el destino efectivo es el correcto.
-  const aboutPath = '/#ilatek-conocenos';
+  const aboutPath = '/conocenos';
   if(isEnglish && enHome){
     assert.ok(html.includes("path === '/' ? '/en/home' : '/en' + path"),`${file}: el runtime EN no traduce el Home a /en/home`);
   }

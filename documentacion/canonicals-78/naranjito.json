@@ -1,0 +1,903 @@
+{
+ "slug": "naranjito",
+ "municipio": "Naranjito",
+ "locationId": "A9jQRtK9tywAe3RyixgL",
+ "paginas": {
+  "2vOupFFe7yhI5YTycjPK": {
+   "estado": "ok",
+   "ruta": "/sellado-acrilico",
+   "canonAntes": "https://ilatekpr.com/sellado-acrilico",
+   "canon": "https://naranjito.ilatekpr.com/sellado-acrilico"
+  },
+  "8pchdC3BSsWpvAzNl1dM": {
+   "estado": "ok",
+   "ruta": "/garantia",
+   "canonAntes": "https://ilatekpr.com/garantia",
+   "canon": "https://naranjito.ilatekpr.com/garantia"
+  },
+  "mVyRY42kqxfSCKj1d7KO": {
+   "estado": "ok",
+   "ruta": "/recubrimiento-elastomerico-",
+   "canonAntes": "https://ilatekpr.com/recubrimiento-elastomerico",
+   "canon": "https://naranjito.ilatekpr.com/recubrimiento-elastomerico"
+  },
+  "VIiwmtTUlRKKePblQjE6": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134",
+   "canonAntes": "https://ilatekpr.com/limpieza-de-mudanza",
+   "canon": "https://naranjito.ilatekpr.com/limpieza-de-mudanza"
+  },
+  "Q8mEa75sr2s9CVaDkkgi": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604",
+   "canonAntes": "https://ilatekpr.com/reparacion-post-huracan",
+   "canon": "https://naranjito.ilatekpr.com/reparacion-post-huracan"
+  },
+  "SoX4qbjFFf4YrPcZZagx": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-660721",
+   "canonAntes": "https://ilatekpr.com/servicios-techos",
+   "canon": "https://naranjito.ilatekpr.com/servicios-techos"
+  },
+  "cO9JZBsnpKchzP3kbHHP": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327",
+   "canonAntes": "https://ilatekpr.com/sellado-de-techos-comercial",
+   "canon": "https://naranjito.ilatekpr.com/sellado-de-techos-comercial"
+  },
+  "LJrxmwoCxwfmpCuHg52K": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-425218",
+   "canonAntes": "https://ilatekpr.com/canaletas-y-bajantes",
+   "canon": "https://naranjito.ilatekpr.com/canaletas-y-bajantes"
+  },
+  "iXlibbtmupQ5xMvBbuWx": {
+   "estado": "ok",
+   "ruta": "/inspeccion-de-techos-166235",
+   "canonAntes": "https://ilatekpr.com/inspeccion-de-techos",
+   "canon": "https://naranjito.ilatekpr.com/inspeccion-de-techos"
+  },
+  "Oli4WZ0Xs4mHGFBv0zse": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos",
+   "canonAntes": "https://ilatekpr.com/instalacion-y-reemplazo-de-techos",
+   "canon": "https://naranjito.ilatekpr.com/instalacion-y-reemplazo-de-techos"
+  },
+  "LUVFRjwDiTrq3O1PeMAA": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068",
+   "canonAntes": "https://ilatekpr.com/limpieza-industrial",
+   "canon": "https://naranjito.ilatekpr.com/limpieza-industrial"
+  },
+  "a0KfIZKHNxob3DGvMZD5": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-717950-474176-367840",
+   "canonAntes": "https://ilatekpr.com/error-ilatek-404",
+   "canon": "https://naranjito.ilatekpr.com/error-ilatek-404"
+  },
+  "zUotBRsrBOql8zcnit2u": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-717950-474176",
+   "canonAntes": "https://ilatekpr.com/reclutamiento-empleo-techos",
+   "canon": "https://naranjito.ilatekpr.com/reclutamiento-empleo-techos"
+  },
+  "mcPE9gXX6JjxsfIB6COL": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-909851-596296",
+   "canonAntes": "https://ilatekpr.com/cotizacion-techos",
+   "canon": "https://naranjito.ilatekpr.com/cotizacion-techos"
+  },
+  "y3VBoywXhrlw6cYDsudQ": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-764016",
+   "canonAntes": "https://ilatekpr.com/terminos-y-condiciones",
+   "canon": "https://naranjito.ilatekpr.com/terminos-y-condiciones"
+  },
+  "sfNyyCgT8DTQHA0Gs0jR": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360",
+   "canonAntes": "https://ilatekpr.com/limpieza-profunda",
+   "canon": "https://naranjito.ilatekpr.com/limpieza-profunda"
+  },
+  "bgKETOtgyB8rCVajVerx": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274",
+   "canonAntes": "https://ilatekpr.com/",
+   "canon": "https://naranjito.ilatekpr.com/"
+  },
+  "wXscp3fQLTqsmVqx1VKG": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177",
+   "canonAntes": "https://ilatekpr.com/ventanas",
+   "canon": "https://naranjito.ilatekpr.com/ventanas"
+  },
+  "oYe3mK2w5zLhEDPbE5ka": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073",
+   "canonAntes": "https://ilatekpr.com/sellado-de-techos-residencial",
+   "canon": "https://naranjito.ilatekpr.com/sellado-de-techos-residencial"
+  },
+  "c8Hb2eKFjHJI4eIvbbfm": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726-514031-519732-862879-613863",
+   "canonAntes": "https://ilatekpr.com/tragaluces",
+   "canon": "https://naranjito.ilatekpr.com/tragaluces"
+  },
+  "0rc2frcgQDRMPA2o7QyS": {
+   "estado": "ok",
+   "ruta": "/membrana-asfaltica-849756",
+   "canonAntes": "https://ilatekpr.com/membrana-asfaltica",
+   "canon": "https://naranjito.ilatekpr.com/membrana-asfaltica"
+  },
+  "lETWUdGudajLECM6BHBS": {
+   "estado": "ok",
+   "ruta": "/gracias-por-agendar",
+   "canonAntes": "https://ilatekpr.com/gracias-por-agendar",
+   "canon": "https://naranjito.ilatekpr.com/gracias-por-agendar"
+  },
+  "l9NK6vzyctDVk3Dh8Brf": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056",
+   "canonAntes": "https://ilatekpr.com/sellado-de-techos-industrial",
+   "canon": "https://naranjito.ilatekpr.com/sellado-de-techos-industrial"
+  },
+  "xFkZo3dg1em1E74tqpaD": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726-514031-519732-862879",
+   "canonAntes": "https://ilatekpr.com/techos-por-segmento",
+   "canon": "https://naranjito.ilatekpr.com/techos-por-segmento"
+  },
+  "aj05S9tO1XuJMG3yp1xW": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177-376384-361097",
+   "canonAntes": "https://ilatekpr.com/alfombras",
+   "canon": "https://naranjito.ilatekpr.com/alfombras"
+  },
+  "6UawhtPYa6P1BYSb5Dwd": {
+   "estado": "ok",
+   "ruta": "/limpieza",
+   "canonAntes": "https://ilatekpr.com/limpieza",
+   "canon": "https://naranjito.ilatekpr.com/limpieza"
+  },
+  "mJzndkCsOqGb4gvWdkpN": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-968530",
+   "canonAntes": "https://ilatekpr.com/lavado-a-presion-techos",
+   "canon": "https://naranjito.ilatekpr.com/lavado-a-presion-techos"
+  },
+  "2jEgIysSCHbeuXMxgAHl": {
+   "estado": "ok",
+   "ruta": "/inspeccion-y-mantenimiento-de-techos",
+   "canonAntes": "https://ilatekpr.com/inspeccion-y-mantenimiento-de-techos",
+   "canon": "https://naranjito.ilatekpr.com/inspeccion-y-mantenimiento-de-techos"
+  },
+  "wil96WVIkWezDlpyAvHG": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-909851",
+   "canonAntes": "https://ilatekpr.com",
+   "canon": "https://naranjito.ilatekpr.com/"
+  },
+  "sMpILpIYUVNASMvu2XqU": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726",
+   "canonAntes": "https://ilatekpr.com/techos-de-teja",
+   "canon": "https://naranjito.ilatekpr.com/techos-de-teja"
+  },
+  "g3HEMC4AC5YDMGPng4dL": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084",
+   "canonAntes": "https://ilatekpr.com/sellado-de-techos",
+   "canon": "https://naranjito.ilatekpr.com/sellado-de-techos"
+  },
+  "GvGWdhMRJPPHp5RMMVWB": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-425218-461235",
+   "canonAntes": "https://ilatekpr.com/empozamiento-de-techos",
+   "canon": "https://naranjito.ilatekpr.com/empozamiento-de-techos"
+  },
+  "53Gex4dbCKtScnXoXZVG": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482",
+   "canonAntes": "https://ilatekpr.com/limpieza-residencial",
+   "canon": "https://naranjito.ilatekpr.com/limpieza-residencial"
+  },
+  "6kS8fFpBdWAfclhqrxUj": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435",
+   "canonAntes": "https://ilatekpr.com/airbnb-turnover",
+   "canon": "https://naranjito.ilatekpr.com/airbnb-turnover"
+  },
+  "8dwuVVbDNLlDZZ5anY4C": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726-514031",
+   "canonAntes": "https://ilatekpr.com/techos-de-zinc",
+   "canon": "https://naranjito.ilatekpr.com/techos-de-zinc"
+  },
+  "1nikroBFkp58j368HopR": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887",
+   "canonAntes": "https://ilatekpr.com/sellado-de-silicona",
+   "canon": "https://naranjito.ilatekpr.com/sellado-de-silicona"
+  },
+  "M8Z874DuVkRuPaM1Q2HF": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177-376384-361097-796287",
+   "canonAntes": "https://ilatekpr.com/electrodomesticos",
+   "canon": "https://naranjito.ilatekpr.com/electrodomesticos"
+  },
+  "qZ8aJneYKd0y6Zf3PWQI": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575",
+   "canonAntes": "https://ilatekpr.com/post-construccion",
+   "canon": "https://naranjito.ilatekpr.com/post-construccion"
+  },
+  "MMsDQK6DkDdvsDFNI7k4": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177-376384",
+   "canonAntes": "https://ilatekpr.com/lavado-a-presion",
+   "canon": "https://naranjito.ilatekpr.com/lavado-a-presion"
+  },
+  "uF9a0AimmbnWbxDdZVSJ": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221",
+   "canonAntes": "https://ilatekpr.com/techos-de-madera",
+   "canon": "https://naranjito.ilatekpr.com/techos-de-madera"
+  },
+  "A6TtsnqaaOA91APN6wyx": {
+   "estado": "ok",
+   "ruta": "/sellado-de-poliuretano-293863",
+   "canonAntes": "https://ilatekpr.com/sellado-de-poliuretano",
+   "canon": "https://naranjito.ilatekpr.com/sellado-de-poliuretano"
+  },
+  "y0lZE7rk2wdJU6QAqV5N": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453",
+   "canonAntes": "https://ilatekpr.com/reparacion-de-techos",
+   "canon": "https://naranjito.ilatekpr.com/reparacion-de-techos"
+  },
+  "7fc1VH65MMUcvaR8bk3J": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-717950-953341",
+   "canonAntes": "https://ilatekpr.com/reclutamiento-empleo-gracias-por-aplicar",
+   "canon": "https://naranjito.ilatekpr.com/reclutamiento-empleo-gracias-por-aplicar"
+  },
+  "N8sGxGUK6ZaIHiJEITy9": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-764016-860159-970854",
+   "canonAntes": "https://ilatekpr.com/contactanos",
+   "canon": "https://naranjito.ilatekpr.com/contactanos"
+  },
+  "YbhFcY89nFZQ1E0rTjJI": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469",
+   "canonAntes": "https://ilatekpr.com/reparacion-de-filtraciones",
+   "canon": "https://naranjito.ilatekpr.com/reparacion-de-filtraciones"
+  },
+  "LjrUGZd66Vi996GTRgY7": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494",
+   "canonAntes": "https://ilatekpr.com/techos-de-concreto",
+   "canon": "https://naranjito.ilatekpr.com/techos-de-concreto"
+  },
+  "cqy0rpMOblPzrL8zRNOc": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726-514031-519732",
+   "canonAntes": "https://ilatekpr.com/techos-planos",
+   "canon": "https://naranjito.ilatekpr.com/techos-planos"
+  },
+  "CbL760Z73EegdgbwYBfp": {
+   "estado": "ok",
+   "ruta": "/resenas",
+   "canonAntes": "https://ilatekpr.com/resenas",
+   "canon": "https://naranjito.ilatekpr.com/resenas"
+  },
+  "fbp2wQLuRkSf1rFDLL2t": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320",
+   "canonAntes": "https://ilatekpr.com/servicios",
+   "canon": "https://naranjito.ilatekpr.com/servicios"
+  },
+  "lhqKFXIiASXWXWoGRV5X": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541",
+   "canonAntes": "https://ilatekpr.com/limpieza-comercial",
+   "canon": "https://naranjito.ilatekpr.com/limpieza-comercial"
+  },
+  "l4Y40B3xHsHQcLpBQSBS": {
+   "estado": "ok",
+   "ruta": "/limpieza-de-techos-y-canaletas-371600",
+   "canonAntes": "https://ilatekpr.com/limpieza-de-techos-y-canaletas",
+   "canon": "https://naranjito.ilatekpr.com/limpieza-de-techos-y-canaletas"
+  },
+  "UbgpRwblWVO3rKoYFUu4": {
+   "estado": "ok",
+   "ruta": "/reparacion-de-grietas-techos",
+   "canonAntes": "https://ilatekpr.com/reparacion-de-grietas-techos",
+   "canon": "https://naranjito.ilatekpr.com/reparacion-de-grietas-techos"
+  },
+  "NjwVv4FfEEmKQ5o5Ytvv": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177-376384-361097-796287-698597",
+   "canonAntes": "https://ilatekpr.com/organizacion",
+   "canon": "https://naranjito.ilatekpr.com/organizacion"
+  },
+  "VlK8TJzaOacElY2S2HrG": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035",
+   "canonAntes": "https://ilatekpr.com/mantenimiento-de-techos",
+   "canon": "https://naranjito.ilatekpr.com/mantenimiento-de-techos"
+  },
+  "XcLnF3zFaNglX1TpwYYE": {
+   "estado": "ok",
+   "ruta": "/reparacion-de-goteras",
+   "canonAntes": "https://ilatekpr.com/reparacion-de-goteras",
+   "canon": "https://naranjito.ilatekpr.com/reparacion-de-goteras"
+  },
+  "mMobcPAXE7WqDxjYCVhx": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944",
+   "canonAntes": "https://ilatekpr.com/techos-de-asfalto",
+   "canon": "https://naranjito.ilatekpr.com/techos-de-asfalto"
+  },
+  "U4lTZy2ZSkhhLxieGUdN": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-425218-461235-851822",
+   "canonAntes": "https://ilatekpr.com/impermeabilizacion-de-techos",
+   "canon": "https://naranjito.ilatekpr.com/impermeabilizacion-de-techos"
+  },
+  "PbxnY1s2q41andY8lz5E": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849",
+   "canonAntes": "https://ilatekpr.com/limpieza-estandar",
+   "canon": "https://naranjito.ilatekpr.com/limpieza-estandar"
+  },
+  "Ik6l0vro6gew7D8EG6SQ": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-717950",
+   "canonAntes": "https://ilatekpr.com/reclutamiento-empleo",
+   "canon": "https://naranjito.ilatekpr.com/reclutamiento-empleo"
+  },
+  "IFQa4HMZUumoe56zHkNl": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-764016-860159",
+   "canonAntes": "https://ilatekpr.com/politica-de-privacidad",
+   "canon": "https://naranjito.ilatekpr.com/politica-de-privacidad"
+  },
+  "1H8KrxUwOBNnYDBhqOku": {
+   "estado": "ok",
+   "ruta": "/en/inspeccion-y-mantenimiento-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-inspection-and-maintenance",
+   "canon": "https://naranjito.ilatekpr.com/en/roof-inspection-and-maintenance"
+  },
+  "nRQbwHOQZ6LdNfexoa0b": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-marin-membrana-page"
+  },
+  "uWSbleGPjPnimJpkHAZ2": {
+   "estado": "sin-canonical",
+   "ruta": "/admin-page"
+  },
+  "b8ilV21ZIUi79h7ecnAv": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-madera",
+   "canonAntes": "https://ilatekpr.com/en/wood-roofs",
+   "canon": "https://naranjito.ilatekpr.com/en/wood-roofs"
+  },
+  "H6tmApRz4qnRJe1rBB8G": {
+   "estado": "ok",
+   "ruta": "/en/ventanas",
+   "canonAntes": "https://ilatekpr.com/en/window-cleaning",
+   "canon": "https://naranjito.ilatekpr.com/en/window-cleaning"
+  },
+  "wGxDNgcZcmqGEhUxVhZC": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-asfalto",
+   "canonAntes": "https://ilatekpr.com/en/asphalt-shingle-roofs",
+   "canon": "https://naranjito.ilatekpr.com/en/asphalt-shingle-roofs"
+  },
+  "gr3aEDt30FcLFPpxG64p": {
+   "estado": "ok",
+   "ruta": "/en/instalacion-y-reemplazo-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-installation-and-replacement",
+   "canon": "https://naranjito.ilatekpr.com/en/roof-installation-and-replacement"
+  },
+  "eYAYcYzTVbGXevedfq3J": {
+   "estado": "ok",
+   "ruta": "/en/reclutamiento-empleo",
+   "canonAntes": "https://ilatekpr.com/en/reclutamiento-empleo",
+   "canon": "https://naranjito.ilatekpr.com/en/reclutamiento-empleo"
+  },
+  "pC3JNCsiM9rHbAQNIYO5": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-danosa-page"
+  },
+  "PEMdcenYEh1Ss6ne3doW": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cuanto-dura-el-sellado-de-un-techo-page"
+  },
+  "9UDrl3jf6HOWJFgk9tqY": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-de-filtraciones",
+   "canonAntes": "https://ilatekpr.com/en/seepage-repair",
+   "canon": "https://naranjito.ilatekpr.com/en/seepage-repair"
+  },
+  "iwPFYdR1x0j6jaJZj7yF": {
+   "estado": "ok",
+   "ruta": "/en/impermeabilizacion-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-waterproofing",
+   "canon": "https://naranjito.ilatekpr.com/en/roof-waterproofing"
+  },
+  "QgeMFRXmVBRNkFF85bqn": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/comunidades-y-servicios-page"
+  },
+  "jwmdP9BBduvlLvAtOBk3": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-304390",
+   "canonAntes": "https://ilatekpr.com/en/home",
+   "canon": "https://naranjito.ilatekpr.com/en/home"
+  },
+  "3aLRiCYqzIqGpsG09u7L": {
+   "estado": "ok",
+   "ruta": "/en/resenas",
+   "canonAntes": "https://ilatekpr.com/en/reviews",
+   "canon": "https://naranjito.ilatekpr.com/en/reviews"
+  },
+  "rwyctBiMcTxK6JKhPSMV": {
+   "estado": "ok",
+   "ruta": "/en/post-construccion",
+   "canonAntes": "https://ilatekpr.com/en/post-construction-cleaning",
+   "canon": "https://naranjito.ilatekpr.com/en/post-construction-cleaning"
+  },
+  "JsjVBRThRIHhX6D7MD66": {
+   "estado": "sin-canonical",
+   "ruta": "/garantia-6162-page"
+  },
+  "tzreWg0rVvJStwlTm046": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintronator-vs-duroseal-page"
+  },
+  "mDDZDhztSFMEwJSmy3wb": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-profunda",
+   "canonAntes": "https://ilatekpr.com/en/deep-cleaning",
+   "canon": "https://naranjito.ilatekpr.com/en/deep-cleaning"
+  },
+  "2yA5rnl6xJ7nAQMpwOxa": {
+   "estado": "ok",
+   "ruta": "/en/canaletas-y-bajantes",
+   "canonAntes": "https://ilatekpr.com/en/gutters-and-downspouts",
+   "canon": "https://naranjito.ilatekpr.com/en/gutters-and-downspouts"
+  },
+  "pHVKsUFp6tKPVmZoS8aR": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/como-elegir-contratista-de-sellado-en-puerto-rico-page"
+  },
+  "17mLiZ2E1LHnSyBt9VvG": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-909851-596296-506805",
+   "canonAntes": "https://ilatekpr.com",
+   "canon": "https://naranjito.ilatekpr.com/"
+  },
+  "CK6KrTmgVMneJxK82OTR": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-techos-comercial",
+   "canonAntes": "https://ilatekpr.com/en/commercial-roof-sealing",
+   "canon": "https://naranjito.ilatekpr.com/en/commercial-roof-sealing"
+  },
+  "1Wy43U9h7qvVdV03yhU7": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/comunidades-ilatekpr-como-funciona-page"
+  },
+  "jaFxBy2GtWhARiaPp8Gq": {
+   "estado": "ok",
+   "ruta": "/en/tragaluces",
+   "canonAntes": "https://ilatekpr.com/en/skylights",
+   "canon": "https://naranjito.ilatekpr.com/en/skylights"
+  },
+  "h5bSTKD46bUWzGXm8s8p": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-concreto",
+   "canonAntes": "https://ilatekpr.com/en/concrete-roofs",
+   "canon": "https://naranjito.ilatekpr.com/en/concrete-roofs"
+  },
+  "Pmbmxti7tdoQlgHn5wMq": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-teja",
+   "canonAntes": "https://ilatekpr.com/en/tile-roofs",
+   "canon": "https://naranjito.ilatekpr.com/en/tile-roofs"
+  },
+  "0mRQZ3rdH97n2PZqxbhh": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-post-huracan",
+   "canonAntes": "https://ilatekpr.com/en/post-hurricane-roof-repair",
+   "canon": "https://naranjito.ilatekpr.com/en/post-hurricane-roof-repair"
+  },
+  "rqmaWKcFw85mpkthODug": {
+   "estado": "ok",
+   "ruta": "/en/pintura-residencial-page",
+   "canonAntes": "https://ilatekpr.com/en/residential-painting",
+   "canon": "https://naranjito.ilatekpr.com/en/residential-painting"
+  },
+  "uQtZT0FlLzL6l2iOfKf4": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-techos-industrial",
+   "canonAntes": "https://ilatekpr.com/en/industrial-roof-sealing",
+   "canon": "https://naranjito.ilatekpr.com/en/industrial-roof-sealing"
+  },
+  "1zteV3BoaYr6ifDw6p6U": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintron-vs-lanco-page"
+  },
+  "6YDCAXkmtxtGuniEZ2qF": {
+   "estado": "ok",
+   "ruta": "/en/terminos",
+   "canonAntes": "https://ilatekpr.com/en/terms-and-conditions",
+   "canon": "https://naranjito.ilatekpr.com/en/terms-and-conditions"
+  },
+  "pq0s1uPwntGuEvKRBois": {
+   "estado": "ok",
+   "ruta": "/en/cotizacion",
+   "canonAntes": "https://ilatekpr.com/en/cotizacion",
+   "canon": "https://naranjito.ilatekpr.com/en/cotizacion"
+  },
+  "TNJb0hTzHosC9nwFH43m": {
+   "estado": "ok",
+   "ruta": "/en/politica",
+   "canonAntes": "https://ilatekpr.com/en/privacy-policy",
+   "canon": "https://naranjito.ilatekpr.com/en/privacy-policy"
+  },
+  "od8PXm4opl2dTITDVStG": {
+   "estado": "ok",
+   "ruta": "/en/techos-planos",
+   "canonAntes": "https://ilatekpr.com/en/flat-roofs",
+   "canon": "https://naranjito.ilatekpr.com/en/flat-roofs"
+  },
+  "0ikk7LD3k5BuiAX9RI3C": {
+   "estado": "ok",
+   "ruta": "/en/conocenos-page",
+   "canonAntes": "https://ilatekpr.com/en/about",
+   "canon": "https://naranjito.ilatekpr.com/en/about"
+  },
+  "RrXIj6jKa3enPMFCAuWg": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-comercial",
+   "canonAntes": "https://ilatekpr.com/en/commercial-cleaning",
+   "canon": "https://naranjito.ilatekpr.com/en/commercial-cleaning"
+  },
+  "Zw17f9wtlqv72XKsy5wZ": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cuanto-cuesta-sellar-un-techo-en-puerto-rico-page"
+  },
+  "GnXTfGDJIT18ZReFkAkh": {
+   "estado": "ok",
+   "ruta": "/terminos-page",
+   "canonAntes": "https://ilatekpr.com/terminos",
+   "canon": "https://naranjito.ilatekpr.com/terminos"
+  },
+  "e3LXCMOsThnfVEexxuCG": {
+   "estado": "ok",
+   "ruta": "/en/techos",
+   "canonAntes": "https://ilatekpr.com/en/roofing",
+   "canon": "https://naranjito.ilatekpr.com/en/roofing"
+  },
+  "8lwMe4rdNR4Zy3te9OUM": {
+   "estado": "ok",
+   "ruta": "/en/cotizacion-techos",
+   "canonAntes": "https://ilatekpr.com/en/cotizacion-techos",
+   "canon": "https://naranjito.ilatekpr.com/en/cotizacion-techos"
+  },
+  "lBmxvH5MhTF8TauG9vRR": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-134276-217799",
+   "canonAntes": "https://ilatekpr.com",
+   "canon": "https://naranjito.ilatekpr.com/"
+  },
+  "V7oOIr3TTK86imHGowQS": {
+   "estado": "ok",
+   "ruta": "/en/airbnb-turnover-page",
+   "canonAntes": "https://ilatekpr.com/en/airbnb-turnover",
+   "canon": "https://naranjito.ilatekpr.com/en/airbnb-turnover"
+  },
+  "DjqhEBt6QTwZFksXC3uU": {
+   "estado": "ok",
+   "ruta": "/en/communities-page",
+   "canonAntes": "https://ilatekpr.com/en/communities",
+   "canon": "https://naranjito.ilatekpr.com/en/communities"
+  },
+  "wK5PwnPZxZyUhi1BWill": {
+   "estado": "ok",
+   "ruta": "/blog/comparativas-page",
+   "canonAntes": "https://ilatekpr.com/blog/comparativas",
+   "canon": "https://naranjito.ilatekpr.com/blog/comparativas"
+  },
+  "vWrgTA5ksdjalvEcw7Je": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cuanto-cuesta-sellar-un-techo-de-1200-pies-page"
+  },
+  "XeYSFHKCWpwGy1nukuTu": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-estandar",
+   "canonAntes": "https://ilatekpr.com/en/standard-cleaning",
+   "canon": "https://naranjito.ilatekpr.com/en/standard-cleaning"
+  },
+  "8FAndLc31nlIa2Zbk0hr": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-soprema-page"
+  },
+  "gdVH2uzwSVih6LN2oU2Y": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-de-grietas-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-crack-repair",
+   "canon": "https://naranjito.ilatekpr.com/en/roof-crack-repair"
+  },
+  "e0QZ9Va1TCfVDX6DI545": {
+   "estado": "ok",
+   "ruta": "/en/blog",
+   "canonAntes": "https://ilatekpr.com/en/blog",
+   "canon": "https://naranjito.ilatekpr.com/en/blog"
+  },
+  "mo3GPmvfa1LThyFOrJtD": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintron-vs-danosa-page"
+  },
+  "nhtNsungE9HlqdONFFQx": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-lanco-page"
+  },
+  "tDzngJLAzxL5oLXIyT0Q": {
+   "estado": "ok",
+   "ruta": "/en/alfombras-page",
+   "canonAntes": "https://ilatekpr.com/en/carpet-cleaning",
+   "canon": "https://naranjito.ilatekpr.com/en/carpet-cleaning"
+  },
+  "yoQMaQuvpzykjjSwHvJg": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-de-mudanza",
+   "canonAntes": "https://ilatekpr.com/en/move-in-move-out-cleaning",
+   "canon": "https://naranjito.ilatekpr.com/en/move-in-move-out-cleaning"
+  },
+  "MfppI6dww12cFmj8b2Se": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-silicona-page",
+   "canonAntes": "https://ilatekpr.com/en/silicone-sealing",
+   "canon": "https://naranjito.ilatekpr.com/en/silicone-sealing"
+  },
+  "HdNEUFZnHM3RH5CsjKCo": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/acrilico-elastomerico-vs-tpo-pvc-page"
+  },
+  "mqon2IQhJBkiVsGCkv6R": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/acrilico-elastomerico-vs-sistema-multicapa-page"
+  },
+  "5gLXuzWfavTM8pNcd1ji": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-techos-residencial",
+   "canonAntes": "https://ilatekpr.com/en/residential-roof-sealing",
+   "canon": "https://naranjito.ilatekpr.com/en/residential-roof-sealing"
+  },
+  "YB9OsF04QLb0HqUfdVNW": {
+   "estado": "ok",
+   "ruta": "/en/organizacion",
+   "canonAntes": "https://ilatekpr.com/en/home-organization",
+   "canon": "https://naranjito.ilatekpr.com/en/home-organization"
+  },
+  "EAuQVH9Rpm999vE72cif": {
+   "estado": "ok",
+   "ruta": "/comunidades-page",
+   "canonAntes": "https://ilatekpr.com/comunidades",
+   "canon": "https://naranjito.ilatekpr.com/comunidades"
+  },
+  "I0msRfSaOLcAGEb7X66Y": {
+   "estado": "ok",
+   "ruta": "/en/reclutamiento-empleo-techos",
+   "canonAntes": "https://ilatekpr.com/en/reclutamiento-empleo-techos",
+   "canon": "https://naranjito.ilatekpr.com/en/reclutamiento-empleo-techos"
+  },
+  "zFYP7iN5fxjF5lhkdPLT": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-cintron-page"
+  },
+  "ZuY6RkMg9sfJKVAnxMub": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-de-techos-y-canaletas",
+   "canonAntes": "https://ilatekpr.com/en/roof-and-gutter-cleaning",
+   "canon": "https://naranjito.ilatekpr.com/en/roof-and-gutter-cleaning"
+  },
+  "iLfHwRpRdAXe0R79rTSp": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintron-vs-marin-membrana-page"
+  },
+  "0bcOTwLWKkJ8YbRMcJ9y": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/preguntas-frecuentes-page"
+  },
+  "dQkRx9E5JTX2TY8BaiWd": {
+   "estado": "ok",
+   "ruta": "/gracias-por-agendar-365020",
+   "canonAntes": "https://ilatekpr.com/team-form",
+   "canon": "https://naranjito.ilatekpr.com/team-form"
+  },
+  "6o0ZhBz5cWInaYnRn52e": {
+   "estado": "ok",
+   "ruta": "/techos-page",
+   "canonAntes": "https://ilatekpr.com/techos",
+   "canon": "https://naranjito.ilatekpr.com/techos"
+  },
+  "XxHaWqOIDZst5VLlIRP5": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-758379",
+   "canonAntes": "https://ilatekpr.com/conocenos",
+   "canon": "https://naranjito.ilatekpr.com/conocenos"
+  },
+  "yO4li0ZDi2gLjXqmeiPu": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-windmar-page"
+  },
+  "JfASdlV4fFWhzvjghMpt": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/acrilico-elastomerico-vs-membrana-liquida-page"
+  },
+  "0QGXKdZZRCRNb2o8l0Iz": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-residencial",
+   "canonAntes": "https://ilatekpr.com/en/residential-cleaning",
+   "canon": "https://naranjito.ilatekpr.com/en/residential-cleaning"
+  },
+  "XBuMpPUd3yFylt03KxOx": {
+   "estado": "ok",
+   "ruta": "/en/techos-por-segmento",
+   "canonAntes": "https://ilatekpr.com/en/roofing-by-property-type",
+   "canon": "https://naranjito.ilatekpr.com/en/roofing-by-property-type"
+  },
+  "Wawa767bOWKY6SEKJ6wm": {
+   "estado": "ok",
+   "ruta": "/en/lavado-a-presion",
+   "canonAntes": "https://ilatekpr.com/en/pressure-washing",
+   "canon": "https://naranjito.ilatekpr.com/en/pressure-washing"
+  },
+  "4rIpc1yus19wH14gDBIp": {
+   "estado": "ok",
+   "ruta": "/en/garantia",
+   "canonAntes": "https://ilatekpr.com/en/warranty",
+   "canon": "https://naranjito.ilatekpr.com/en/warranty"
+  },
+  "aMhsT3HF3hYZ6IZJf6PH": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-541166",
+   "canonAntes": "https://ilatekpr.com/pintura-residencial",
+   "canon": "https://naranjito.ilatekpr.com/pintura-residencial"
+  },
+  "K26Xm1dVidd8ePBaFxvx": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-zinc",
+   "canonAntes": "https://ilatekpr.com/en/zinc-roofs",
+   "canon": "https://naranjito.ilatekpr.com/en/zinc-roofs"
+  },
+  "0KRuXNNKj8e1g1WqD8mZ": {
+   "estado": "ok",
+   "ruta": "/politica-page",
+   "canonAntes": "https://ilatekpr.com/politica",
+   "canon": "https://naranjito.ilatekpr.com/politica"
+  },
+  "glrnm16q3KhtWKgdbjSr": {
+   "estado": "ok",
+   "ruta": "/en/sellado-acrilico",
+   "canonAntes": "https://ilatekpr.com/en/acrylic-sealing",
+   "canon": "https://naranjito.ilatekpr.com/en/acrylic-sealing"
+  },
+  "J15A16BCE7mws7NKqQZL": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintron-vs-windmar-page"
+  },
+  "tprFcoMdzHfkG1eLHzIY": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-poliuretano",
+   "canonAntes": "https://ilatekpr.com/en/polyurethane-sealing",
+   "canon": "https://naranjito.ilatekpr.com/en/polyurethane-sealing"
+  },
+  "eeYukVYWxzwUPNQFWEjn": {
+   "estado": "ok",
+   "ruta": "/en/inspeccion-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-inspection",
+   "canon": "https://naranjito.ilatekpr.com/en/roof-inspection"
+  },
+  "i8cBe3xL3pcwLUMunr37": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-industrial",
+   "canonAntes": "https://ilatekpr.com/en/industrial-cleaning",
+   "canon": "https://naranjito.ilatekpr.com/en/industrial-cleaning"
+  },
+  "0UJvRkjbtWtoo6bEucaj": {
+   "estado": "ok",
+   "ruta": "/en/servicios-techos",
+   "canonAntes": "https://ilatekpr.com/en/roofing-services",
+   "canon": "https://naranjito.ilatekpr.com/en/roofing-services"
+  },
+  "E8wdvRRicNTEoPYsaYO2": {
+   "estado": "ok",
+   "ruta": "/en/mantenimiento-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-maintenance",
+   "canon": "https://naranjito.ilatekpr.com/en/roof-maintenance"
+  },
+  "WkprOVJgeax6kXvWNRfM": {
+   "estado": "ok",
+   "ruta": "/en/electrodomesticos",
+   "canonAntes": "https://ilatekpr.com/en/appliance-cleaning",
+   "canon": "https://naranjito.ilatekpr.com/en/appliance-cleaning"
+  },
+  "I5nRRN157BVV3ennOv1U": {
+   "estado": "sin-canonical",
+   "ruta": "/en/home-3806-page"
+  },
+  "wGjUQosgbtGw7Fpy1Vjt": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/acrilico-elastomerico-vs-membrana-asfaltica-page"
+  },
+  "mXLQLMiapg9ihysSzzcR": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-repair",
+   "canon": "https://naranjito.ilatekpr.com/en/roof-repair"
+  },
+  "CaEFtQlhXANgsVyaYIPi": {
+   "estado": "ok",
+   "ruta": "/en/lavado-a-presion-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-pressure-washing",
+   "canon": "https://naranjito.ilatekpr.com/en/roof-pressure-washing"
+  },
+  "idbCYRFTE0s1zMDp26r0": {
+   "estado": "ok",
+   "ruta": "/en/servicios",
+   "canonAntes": "https://ilatekpr.com/en/services",
+   "canon": "https://naranjito.ilatekpr.com/en/services"
+  },
+  "sOeHax6kDeS4vkx56yYC": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-de-goteras",
+   "canonAntes": "https://ilatekpr.com/en/leak-repair",
+   "canon": "https://naranjito.ilatekpr.com/en/leak-repair"
+  },
+  "nN86iMQzMOo81cP2eeBd": {
+   "estado": "ok",
+   "ruta": "/en/empozamiento-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-ponding",
+   "canon": "https://naranjito.ilatekpr.com/en/roof-ponding"
+  },
+  "s15Zruketi4KXnjk4I3P": {
+   "estado": "ok",
+   "ruta": "/en/recubrimiento-elastomerico",
+   "canonAntes": "https://ilatekpr.com/en/elastomeric-coating",
+   "canon": "https://naranjito.ilatekpr.com/en/elastomeric-coating"
+  },
+  "S8WwvRAUi5laYLT8qN0l": {
+   "estado": "ok",
+   "ruta": "/en/membrana-asfaltica",
+   "canonAntes": "https://ilatekpr.com/en/asphalt-membrane",
+   "canon": "https://naranjito.ilatekpr.com/en/asphalt-membrane"
+  },
+  "bLFSrTjPown5bpAvNy1x": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-sealing",
+   "canon": "https://naranjito.ilatekpr.com/en/roof-sealing"
+  },
+  "zAuk9DG5eDrHxnNmzHAX": {
+   "estado": "sin-canonical",
+   "ruta": "/en/garantia-9006-page"
+  },
+  "XOoElpY1FDKizZ6FnMaw": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cuando-sellar-el-techo-en-puerto-rico-page"
+  }
+ },
+ "resumen": {
+  "total": 157,
+  "ok": 130,
+  "fallos": 0,
+  "sinCanonical": 27,
+  "yaCorrectos": 0,
+  "at": "2026-11-30T04:11:29.459Z"
+ }
+}

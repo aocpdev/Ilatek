@@ -1,0 +1,1920 @@
+{
+  "savedAt": "2026-11-29T19:33:13.898Z",
+  "locationId": "8OxUENFVM60EKzqsTcoD",
+  "funnel": {
+    "date_added": {
+      "_seconds": 1788986517,
+      "_nanoseconds": 387000000
+    },
+    "deleted": false,
+    "name": "Ilatek",
+    "order_form_version": 2,
+    "type": "website",
+    "created_by": "FdiFZJxlQk9CzJcLmxVH",
+    "location_id": "8OxUENFVM60EKzqsTcoD",
+    "url": "/ilatek",
+    "auto_generate_schema": true,
+    "domain_id": "QZDxOleOMKGldARTNIlV",
+    "is_optimise_page_load": true,
+    "is_live_payment_mode": true,
+    "description": "",
+    "require_credit_card": true,
+    "is_gdpr_compliant": false,
+    "image_optimization": true,
+    "favicon_url": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ab044d04091fa65e69921f6.png",
+    "tracking_code_body": "<!-- Google Tag Manager (noscript) -->\n<noscript><iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-PQMR2TDB\"\nheight=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe></noscript>\n<!-- End Google Tag Manager (noscript) -->\n\n\n<!-- Performance head (GoHighLevel) · desktop + mobile -->\n<link rel=\"dns-prefetch\" href=\"https://i.ytimg.com\">\n<link rel=\"dns-prefetch\" href=\"https://www.youtube-nocookie.com\">\n<style>\n  img, video, iframe, embed, object { max-width: 100%; height: auto; }\n  iframe[src*=\"youtube\"], iframe[src*=\"youtu.be\"] { aspect-ratio: 16 / 9; width: 100%; border: 0; }\n  .yt-facade { position: relative; display: block; aspect-ratio: 16 / 9; width: 100%; background: #000; cursor: pointer; overflow: hidden; -webkit-tap-highlight-color: transparent; }\n  .yt-facade img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }\n  .yt-facade .yt-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); min-width: 68px; height: 48px; padding: 0 14px; border-radius: 12px; background: rgba(0,0,0,.75); color: #fff; font: 22px/48px sans-serif; text-align: center; }\n  .yt-facade:focus-visible { outline: 3px solid #fff; outline-offset: -3px; }\n  .yt-facade iframe { position: absolute; inset: 0; width: 100%; height: 100%; }\n</style>\n<script>\n(function () {\n  var YT_SELECTOR = 'iframe[src*=\"youtube.com/embed/\"], iframe[src*=\"youtube-nocookie.com/embed/\"]';\n\n  if (!document.querySelector('meta[name=\"viewport\"]')) {\n    var v = document.createElement('meta');\n    v.name = 'viewport';\n    v.content = 'width=device-width, initial-scale=1';\n    document.head.appendChild(v);\n  }\n\n  function facade(f) {\n    var m = f.src.match(/embed\\/([\\w-]{11})/);\n    if (!m || f.closest('.yt-facade')) return;\n    var id = m[1];\n    var box = document.createElement('div');\n    box.className = 'yt-facade';\n    box.setAttribute('role', 'button');\n    box.setAttribute('tabindex', '0');\n    box.setAttribute('aria-label', 'Reproducir video');\n    var img = document.createElement('img');\n    img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';\n    img.alt = '';\n    img.loading = 'lazy';\n    img.decoding = 'async';\n    var play = document.createElement('span');\n    play.className = 'yt-play';\n    play.textContent = '▶';\n    box.appendChild(img);\n    box.appendChild(play);\n    function load() {\n      var ifr = document.createElement('iframe');\n      ifr.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1';\n      ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';\n      ifr.allowFullscreen = true;\n      box.innerHTML = '';\n      box.appendChild(ifr);\n      box.onclick = null;\n      box.onkeydown = null;\n    }\n    box.onclick = load;\n    box.onkeydown = function (e) {\n      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); load(); }\n    };\n    f.replaceWith(box);\n  }\n\n  function swapYouTube(root) {\n    if (root.matches && root.matches(YT_SELECTOR)) facade(root);\n    root.querySelectorAll(YT_SELECTOR).forEach(facade);\n  }\n\n  // Intercepta el iframe al insertarse, antes de que el navegador empiece a cargarlo\n  new MutationObserver(function (records) {\n    records.forEach(function (r) {\n      r.addedNodes.forEach(function (n) {\n        if (n.nodeType === 1) swapYouTube(n);\n      });\n    });\n  }).observe(document.documentElement, { childList: true, subtree: true });\n\n  function setup() {\n    document.querySelectorAll('img').forEach(function (img, i) {\n      if (!img.hasAttribute('decoding')) img.decoding = 'async';\n      if (i === 0) { img.fetchPriority = 'high'; img.loading = 'eager'; }\n      else if (!img.hasAttribute('loading')) img.loading = 'lazy';\n    });\n\n    document.querySelectorAll('iframe').forEach(function (f) {\n      if (!f.hasAttribute('loading')) f.loading = 'lazy';\n    });\n\n    swapYouTube(document);\n  }\n\n  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup);\n  else setup();\n})();\n</script>",
+    "updated_by": "FdiFZJxlQk9CzJcLmxVH",
+    "is_chat_widget_live": false,
+    "chat_widget_id": "",
+    "cookie_consent": "https://storage.googleapis.com/msgsndr/8OxUENFVM60EKzqsTcoD/funnel/XG0ggFh3pBPpA5s0Pe37/cookie-consent.json",
+    "tracking_code_head": "<!-- Google tag (gtag.js) -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-BTVFHT1X8G\"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-BTVFHT1X8G');\n</script>\n\n\n\n\n<script type=\"text/javascript\">\n    (function(c,l,a,r,i,t,y){\n        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};\n        t=l.createElement(r);t.async=1;t.src=\"https://www.clarity.ms/tag/\"+i;\n        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);\n    })(window, document, \"clarity\", \"script\", \"ymxpo370xz\");\n</script>\n\n\n\n\n\n\n\n<!-- Meta Pixel Code -->\n<script>\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNode.insertBefore(t,s)}(window, document,'script',\n'https://connect.facebook.net/en_US/fbevents.js');\nfbq('init', '2092249571384387');\nfbq('track', 'PageView');\n</script>\n<noscript><img height=\"1\" width=\"1\" style=\"display:none\"\nsrc=\"https://www.facebook.com/tr?id=2092249571384387&ev=PageView&noscript=1\"\n/></noscript>\n<!-- End Meta Pixel Code -->\n\n\n\n\n<!-- Google Tag Manager -->\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n})(window,document,'script','dataLayer','GTM-PQMR2TDB');</script>\n<!-- End Google Tag Manager -->\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<!-- ============================================================\n  ILATEK · PERFORMANCE HEAD CODE (site-wide) · v3\n  Pegar en: GHL → Settings → Tracking Code → HEADER\n  (aplica una sola vez a TODO el sitio: home + landings + servicios)\n\n  QUE ARREGLA (medido contra la pagina viva, PSI mobile 59 · LCP 11.7s):\n   1. Fuentes: 5 cadenas @import de Google Fonts (render-blocking) -> 1 solo\n      <link> canonico. (Los preconnect de fonts + images ya los emite GHL:\n      aqui NO se duplican, para no disparar el warning de \"more than 4 preconnect\".)\n   2. Video del hero duplicado: el builder de GHL inyecta su propio\n      <video class=\"bgVideo\"> con el MISMO mp4 (23MB bajado 2 veces).\n      Se elimina con MutationObserver DURANTE el parseo, antes de la descarga.\n   3. Imagenes under-the-fold eager -> loading=lazy posicional (mide el fold\n      real de cada dispositivo con innerHeight, funciona igual en movil/desktop).\n   4. Fallback de imagenes: si el CDN de webp (jsDelivr) falla, cada imagen cae\n      automaticamente al asset original del CDN de GHL.\n   5. Preload del poster del hero en el home (es el elemento LCP).\n============================================================= -->\n\n<!-- 1. Fuentes: UN solo request canónico reemplaza las 5 cadenas @import.\n     Manrope 400..800 + Outfit 500..800 cubren todos los pesos del sitio.\n     Se deja render-blocking (sin el truco media=\"print\"): el font-display:swap ya\n     viene en la URL y así se evita el salto de tipografía que sube el CLS. -->\n<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=Outfit:wght@500..800&display=swap\">\n\n<!-- 2. Único origen nuevo que el sitio no tenía: el CDN de assets optimizados\n     (12 imágenes webp + el video del hero de 1.17MB). Los preconnect de fonts\n     y del proxy de imágenes ya los emite GHL: no se duplican. -->\n<link rel=\"preconnect\" href=\"https://cdn.jsdelivr.net\" crossorigin>\n<link rel=\"dns-prefetch\" href=\"https://assets.cdn.filesafe.space\">\n\n<script>\n/* ILATEK perf v3 */\n(function () {\n  'use strict';\n\n  var CDN = 'https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/';\n\n  /* --- 0. Fallback de imágenes: nombre de archivo -> asset crudo del CDN de GHL.\n     Sólo se usa si el CDN de webp no responde (la página nunca queda sin imagen). */\n  var RAW = {\n    'svc-regular-800.webp': '6ab171ac825a8484f2dc1a14.jpg',\n    'svc-profunda-800.webp': '6ab171ac30b0f957ccc64f69.jpg',\n    'svc-mudanza-800.webp': '6ab171aac3c92dff4d1c4928.jpg',\n    'svc-airbnb-800.webp': '6ab171a930b0f957ccc64f11.jpg',\n    'svc-postconstruccion-800.webp': '6ab171a7de8ed1c29fac079f.jpg',\n    'svc-ventanas-800.webp': '6ab171a75de46047f1177c09.jpg',\n    'svc-presion-800.webp': '6ab1756e966c1acf6d443f69.jpeg',\n    'svc-alfombras-800.webp': '6ab171a75594d681a92aa4d7.jpg',\n    'svc-electrodomesticos-800.webp': '6ab171a7de8ed1c29fac07a0.jpg',\n    'svc-organizacion-800.webp': '6ab171a730b0f957ccc64ee1.jpg',\n    'conocenos-900.webp': '6ab0a4884091fa65e6a1ce3d.jpg',\n    'ilatek-logo-256.webp': '6aa1c05dd953a0128b5348c2.jpg',\n    'limpieza-residencial-800.webp': '6ab0c2d4ff484614db70610b.png',\n    'limpieza-comercial-800.webp': '6ab0c2d44091fa65e6a436d3.png',\n    'limpieza-industrial-800.webp': '6ab0c2d4ff484614db70610c.png',\n    'limpieza-profunda-1000.webp': '6aac6cd7254a2c54081fa165.png',\n    'luis-cardec-512.webp': '6ab0a9feff484614db6e6ce7.png',\n    'aida-cintron-512.webp': '6ab0aa1430b0f957ccb1b27d.png'\n  };\n  window.IL_RAW = RAW;\n  document.addEventListener('error', function (e) {\n    var el = e.target;\n    try {\n      if (!el || el.tagName !== 'IMG' || el.getAttribute('data-ilfb')) return;\n      var name = String(el.currentSrc || el.getAttribute('src') || '').split('?')[0].split('/').pop();\n      var raw = RAW[name];\n      if (!raw) return;\n      el.setAttribute('data-ilfb', '1');\n      el.src = CDN + raw;\n    } catch (err) {}\n  }, true);\n\n  /* --- 1. Preload del poster del hero (elemento LCP) sólo en el home. --- */\n  try {\n    var path = location.pathname;\n    if (path === '/' || path === '' || path === '/index.html') {\n      var pl = document.createElement('link');\n      pl.rel = 'preload'; pl.as = 'image'; pl.fetchPriority = 'high';\n      pl.href = 'https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp';\n      (document.head || document.documentElement).appendChild(pl);\n    }\n  } catch (e) {}\n\n  /* --- 2. Dedup de <video> duplicados EN VIVO (el builder de GHL mete su\n     propio <video class=\"bgVideo\"> con el mismo mp4). Se elimina durante el\n     parseo, no en DOMContentLoaded (cuando ya se descargó dos veces). --- */\n  var seen = {};\n  function srcOf(v) {\n    var src = v.getAttribute('src') || '';\n    if (!src) { var s = v.querySelector('source'); src = s ? (s.getAttribute('src') || '') : ''; }\n    return src.split('?')[0];\n  }\n  function killDup(v) {\n    var src = srcOf(v);\n    if (!src || src.indexOf('.mp4') < 0) return;\n    if (!seen[src]) { seen[src] = v; return; }\n    /* El parser inserta cada elemento por separado, asi que el MISMO video se\n       escanea mas de una vez (una como parte de su seccion y otra el mismo).\n       Sin este guard se auto-eliminaba el video del hero. */\n    if (seen[src] === v) return;\n    var keep = seen[src], cur = v;\n    var curIsHero = (cur.className || '').indexOf('il-hero-video') > -1;\n    var keepIsHero = (keep.className || '').indexOf('il-hero-video') > -1;\n    if (curIsHero && !keepIsHero) {\n      if (keep.parentNode) keep.parentNode.removeChild(keep);\n      seen[src] = cur;\n    } else {\n      if (cur.parentNode) cur.parentNode.removeChild(cur);\n    }\n  }\n  function scan(node) {\n    if (!node || node.nodeType !== 1) return;\n    if (node.tagName === 'VIDEO') { killDup(node); return; }\n    if (node.querySelectorAll) {\n      var vs = node.querySelectorAll('video');\n      for (var i = 0; i < vs.length; i++) killDup(vs[i]);\n    }\n  }\n  try {\n    scan(document);\n    var mo = new MutationObserver(function (muts) {\n      for (var i = 0; i < muts.length; i++) {\n        var added = muts[i].addedNodes;\n        for (var j = 0; j < added.length; j++) scan(added[j]);\n      }\n    });\n    mo.observe(document.documentElement, { childList: true, subtree: true });\n    var stopMo = function () { mo.disconnect(); scan(document); };\n    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', stopMo, { once: true });\n    else stopMo();\n  } catch (e) {}\n\n  /* --- 3. Lazy below-fold media que GHL emite eager. Posicional: usa el\n     innerHeight real de cada dispositivo (móvil, tablet, 4K). --- */\n  function ilLazy() {\n    try {\n      var fold = window.innerHeight * 1.5;\n      var els = document.querySelectorAll('img, iframe');\n      for (var i = 0; i < els.length; i++) {\n        var el = els[i];\n        if (el.hasAttribute('loading')) continue;\n        if (el.getAttribute('fetchpriority') === 'high') continue;\n        if (el.getBoundingClientRect().top > fold) {\n          el.setAttribute('loading', 'lazy');\n          el.setAttribute('decoding', 'async');\n        }\n      }\n    } catch (e) {}\n  }\n  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ilLazy, { once: true });\n  else ilLazy();\n})();\n</script>\n\n\n<!-- Performance head (GoHighLevel) -->\n<link rel=\"dns-prefetch\" href=\"https://www.googletagmanager.com\">\n<link rel=\"dns-prefetch\" href=\"https://connect.facebook.net\">\n<link rel=\"dns-prefetch\" href=\"https://i.ytimg.com\">\n\n<style>\n  img, iframe, video { max-width: 100%; height: auto; }\n  iframe[src*=\"youtube\"], iframe[src*=\"youtu.be\"] { aspect-ratio: 16 / 9; width: 100%; height: auto; border: 0; }\n  .yt-facade { position: relative; display: block; aspect-ratio: 16 / 9; width: 100%; background: #000; cursor: pointer; overflow: hidden; }\n  .yt-facade img { width: 100%; height: 100%; object-fit: cover; display: block; }\n  .yt-facade .yt-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; border-radius: 12px; background: rgba(0,0,0,.75); color: #fff; font: 22px/48px sans-serif; text-align: center; }\n  .yt-facade iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }\n</style>\n\n<script>\n(function () {\n  function init() {\n    // Imágenes: la primera (posible LCP) con prioridad alta y sin lazy; el resto diferidas\n    document.querySelectorAll('img').forEach(function (img, i) {\n      if (!img.hasAttribute('decoding')) img.decoding = 'async';\n      if (i === 0) { img.fetchPriority = 'high'; img.loading = 'eager'; }\n      else if (!img.hasAttribute('loading')) img.loading = 'lazy';\n    });\n\n    // Iframes no críticos: diferidos\n    document.querySelectorAll('iframe').forEach(function (f) {\n      if (!f.hasAttribute('loading')) f.loading = 'lazy';\n    });\n\n    // YouTube: miniatura ligera; el reproductor carga solo al hacer clic\n    document.querySelectorAll('iframe[src*=\"youtube.com/embed/\"], iframe[src*=\"youtube-nocookie.com/embed/\"]').forEach(function (f) {\n      var m = f.src.match(/embed\\/([\\w-]{11})/);\n      if (!m) return;\n      var id = m[1];\n      var box = document.createElement('div');\n      box.className = 'yt-facade';\n      box.setAttribute('role', 'button');\n      box.setAttribute('tabindex', '0');\n      box.setAttribute('aria-label', 'Reproducir video');\n      var img = document.createElement('img');\n      img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';\n      img.alt = '';\n      img.loading = 'lazy';\n      img.decoding = 'async';\n      var play = document.createElement('span');\n      play.className = 'yt-play';\n      play.textContent = '▶';\n      box.appendChild(img);\n      box.appendChild(play);\n      function load() {\n        var ifr = document.createElement('iframe');\n        ifr.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1';\n        ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';\n        ifr.allowFullscreen = true;\n        box.innerHTML = '';\n        box.appendChild(ifr);\n        box.onclick = null;\n      }\n      box.onclick = load;\n      box.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); load(); } };\n      f.replaceWith(box);\n    });\n  }\n  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);\n  else init();\n})();\n</script>\n\n\n\n<!-- Performance head (GoHighLevel) · desktop + mobile -->\n<link rel=\"dns-prefetch\" href=\"https://i.ytimg.com\">\n<link rel=\"dns-prefetch\" href=\"https://www.youtube-nocookie.com\">\n<style>\n  img, video, iframe, embed, object { max-width: 100%; height: auto; }\n  iframe[src*=\"youtube\"], iframe[src*=\"youtu.be\"] { aspect-ratio: 16 / 9; width: 100%; border: 0; }\n  .yt-facade { position: relative; display: block; aspect-ratio: 16 / 9; width: 100%; background: #000; cursor: pointer; overflow: hidden; -webkit-tap-highlight-color: transparent; }\n  .yt-facade img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }\n  .yt-facade .yt-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); min-width: 68px; height: 48px; padding: 0 14px; border-radius: 12px; background: rgba(0,0,0,.75); color: #fff; font: 22px/48px sans-serif; text-align: center; }\n  .yt-facade:focus-visible { outline: 3px solid #fff; outline-offset: -3px; }\n  .yt-facade iframe { position: absolute; inset: 0; width: 100%; height: 100%; }\n</style>\n<script>\n(function () {\n  var YT_SELECTOR = 'iframe[src*=\"youtube.com/embed/\"], iframe[src*=\"youtube-nocookie.com/embed/\"]';\n\n  if (!document.querySelector('meta[name=\"viewport\"]')) {\n    var v = document.createElement('meta');\n    v.name = 'viewport';\n    v.content = 'width=device-width, initial-scale=1';\n    document.head.appendChild(v);\n  }\n\n  function facade(f) {\n    var m = f.src.match(/embed\\/([\\w-]{11})/);\n    if (!m || f.closest('.yt-facade')) return;\n    var id = m[1];\n    var box = document.createElement('div');\n    box.className = 'yt-facade';\n    box.setAttribute('role', 'button');\n    box.setAttribute('tabindex', '0');\n    box.setAttribute('aria-label', 'Reproducir video');\n    var img = document.createElement('img');\n    img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';\n    img.alt = '';\n    img.loading = 'lazy';\n    img.decoding = 'async';\n    var play = document.createElement('span');\n    play.className = 'yt-play';\n    play.textContent = '▶';\n    box.appendChild(img);\n    box.appendChild(play);\n    function load() {\n      var ifr = document.createElement('iframe');\n      ifr.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1';\n      ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';\n      ifr.allowFullscreen = true;\n      box.innerHTML = '';\n      box.appendChild(ifr);\n      box.onclick = null;\n      box.onkeydown = null;\n    }\n    box.onclick = load;\n    box.onkeydown = function (e) {\n      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); load(); }\n    };\n    f.replaceWith(box);\n  }\n\n  function swapYouTube(root) {\n    if (root.matches && root.matches(YT_SELECTOR)) facade(root);\n    root.querySelectorAll(YT_SELECTOR).forEach(facade);\n  }\n\n  // Intercepta el iframe al insertarse, antes de que el navegador empiece a cargarlo\n  new MutationObserver(function (records) {\n    records.forEach(function (r) {\n      r.addedNodes.forEach(function (n) {\n        if (n.nodeType === 1) swapYouTube(n);\n      });\n    });\n  }).observe(document.documentElement, { childList: true, subtree: true });\n\n  function setup() {\n    document.querySelectorAll('img').forEach(function (img, i) {\n      if (!img.hasAttribute('decoding')) img.decoding = 'async';\n      if (i === 0) { img.fetchPriority = 'high'; img.loading = 'eager'; }\n      else if (!img.hasAttribute('loading')) img.loading = 'lazy';\n    });\n\n    document.querySelectorAll('iframe').forEach(function (f) {\n      if (!f.hasAttribute('loading')) f.loading = 'lazy';\n    });\n\n    swapYouTube(document);\n  }\n\n  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup);\n  else setup();\n})();\n</script>\n\n<!-- ILATEK:ANTISPAM:START -->\n<!-- Guard de spam/bots para los formularios personalizados (clima y cotizador).\n     Se ANEXA al final del head tracking; no modifica ni reordena nada existente.\n     Alcance estricto: #ilatek-clima form y el botón del cotizador (#ilag-enviar).\n     Los formularios nativos de GHL, el chat y el calendario no se tocan.\n     Para activar reCAPTCHA v3: crear la clave pública en\n     https://www.google.com/recaptcha/admin y pegar la site key en siteKey:''.\n     Sin site key el guard funciona igual (trampa + interacción); no carga nada externo. -->\n<script>\n(function(){\n  if(window.ILATEK_GUARD&&window.ILATEK_GUARD.ready)return;\n  var G=window.ILATEK_GUARD={ready:true,siteKey:'',action:'ilatek_lead',token:'',blocked:0};\n  var HP='website_url_confirm',HUMAN=false,T0=Date.now(),SEEN=new WeakSet();\n  try{\n    function mark(){HUMAN=true}\n    ['pointerdown','keydown','touchstart','input','change','focusin'].forEach(function(t){\n      document.addEventListener(t,mark,{capture:true,passive:true});\n    });\n\n    function guarded(f){\n      try{\n        if(!f||f.nodeType!==1)return false;\n        if(typeof f.hasAttribute==='function'&&f.hasAttribute('data-il-guard'))return true;\n        if(f.matches&&f.matches('#ilatek-clima form, #ilatek-clima form *'))return true;\n        if(f.closest&&f.closest('#ilatek-clima'))return true;\n        return false;\n      }catch(e){return false}\n    }\n\n    function bodyTrap(){return document.getElementById('ilatek-guard-hp')}\n\n    function arm(){\n      try{\n        Array.prototype.forEach.call(document.querySelectorAll('#ilatek-clima form, form[data-il-guard]'),function(f){\n          if(f.querySelector('input[name=\"'+HP+'\"]'))return;\n          var w=document.createElement('div');\n          w.setAttribute('aria-hidden','true');\n          w.style.cssText='position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden';\n          var i=document.createElement('input');\n          i.type='text';i.name=HP;i.tabIndex=-1;i.setAttribute('autocomplete','off');\n          i.setAttribute('aria-hidden','true');i.setAttribute('data-il-trap','1');\n          w.appendChild(i);f.appendChild(w);\n        });\n        if(!bodyTrap()&&document.getElementById('ilag-enviar')&&document.body){\n          var w2=document.createElement('div');\n          w2.id='ilatek-guard-hp-wrap';w2.setAttribute('aria-hidden','true');\n          w2.style.cssText='position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden';\n          var i2=document.createElement('input');\n          i2.type='text';i2.id='ilatek-guard-hp';i2.name=HP;i2.tabIndex=-1;\n          i2.setAttribute('autocomplete','off');i2.setAttribute('aria-hidden','true');\n          w2.appendChild(i2);document.body.appendChild(w2);\n        }\n      }catch(e){}\n    }\n\n    function filled(el){\n      try{return !!(el&&String(el.value||'').replace(/\\s+/g,'')!=='')}catch(e){return false}\n    }\n\n    function reason(f){\n      try{\n        var hp=(f&&f.querySelector('input[name=\"'+HP+'\"]'))||bodyTrap();\n        if(filled(hp))return 'trap';\n        if(!HUMAN&&Date.now()-T0<5000)return 'fast';\n        if(f&&SEEN.has(f))return 'dup';\n        return '';\n      }catch(e){return ''}\n    }\n\n    function fake(ev,btn){\n      try{ev.preventDefault()}catch(e){}\n      try{if(ev.stopImmediatePropagation)ev.stopImmediatePropagation()}catch(e){}\n      G.blocked++;\n      try{\n        if(btn&&!btn.disabled){\n          var t=btn.textContent;\n          btn.disabled=true;\n          setTimeout(function(){btn.disabled=false;try{btn.textContent=t}catch(e){}},1400);\n        }\n      }catch(e){}\n    }\n\n    document.addEventListener('submit',function(ev){\n      try{\n        var f=ev.target;\n        if(!f||!guarded(f))return;\n        arm();\n        var r=reason(f);\n        if(!r)return;\n        if(r==='dup'){try{ev.preventDefault()}catch(e){};try{ev.stopImmediatePropagation()}catch(e){};return}\n        fake(ev,f.querySelector('button[type=\"submit\"],button'));\n      }catch(e){}\n    },true);\n\n    document.addEventListener('click',function(ev){\n      try{\n        var t=ev.target;\n        var b=(t&&t.closest)?t.closest('#ilag-enviar'):null;\n        if(!b)return;\n        arm();\n        if(!reason(null))return;\n        fake(ev,b);\n      }catch(e){}\n    },true);\n\n    if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',arm)}else{arm()}\n    setTimeout(arm,600);setTimeout(arm,2000);setTimeout(arm,5000);\n    /* El contenido de las páginas de GHL se hidrata después del DOMContentLoaded:\n       observamos el árbol para inyectar la trampa en cuanto aparezca el formulario. */\n    try{\n      if(window.MutationObserver){\n        var pendiente=false;\n        new MutationObserver(function(){\n          if(pendiente)return;pendiente=true;\n          setTimeout(function(){pendiente=false;arm()},250);\n        }).observe(document.documentElement,{childList:true,subtree:true});\n      }\n    }catch(e){}\n    ['pointerdown','keydown','touchstart'].forEach(function(t){\n      document.addEventListener(t,arm,{capture:true,passive:true});\n    });\n\n    if(G.siteKey){\n      var s=document.createElement('script');\n      s.src='https://www.google.com/recaptcha/api.js?render='+encodeURIComponent(G.siteKey);\n      s.async=true;s.defer=true;document.head.appendChild(s);\n      var started=false;\n      function token(){\n        try{\n          if(!window.grecaptcha||!grecaptcha.execute)return;\n          grecaptcha.ready(function(){\n            grecaptcha.execute(G.siteKey,{action:G.action})\n              .then(function(t){G.token=t}).catch(function(){});\n          });\n        }catch(e){}\n      }\n      document.addEventListener('pointerdown',function(){\n        if(started)return;started=true;token();setInterval(token,60000);\n      },{once:true,capture:true,passive:true});\n      var of=window.fetch;\n      if(typeof of==='function'){\n        window.fetch=function(){\n          var a=Array.prototype.slice.call(arguments);\n          try{\n            var u=typeof a[0]==='string'?a[0]:((a[0]&&a[0].url)||'');\n            var o=a[1];\n            if(G.token&&/leadconnectorhq\\.com\\/hooks\\//.test(u)&&o&&typeof o.body==='string'){\n              var d=JSON.parse(o.body);\n              if(d&&typeof d==='object'&&!Array.isArray(d)&&!d.recaptcha_token){\n                d.recaptcha_token=G.token;\n                a[1]=Object.assign({},o,{body:JSON.stringify(d)});\n              }\n            }\n          }catch(e){}\n          return of.apply(this,a);\n        };\n      }\n    }\n  }catch(e){}\n})();\n</script>\n<!-- ILATEK:ANTISPAM:END -->\n\n\n<!-- ILATEK:EN-GLOBAL-FIX:START -->\n<script>\n(function () {\n  'use strict';\n  var path = location.pathname.replace(/\\/+$/, '');\n  var isEn = /^\\/en(?:\\/|$)/.test(path);\n  var isServices = path === '/servicios' || path === '/en/services';\n  /* El mapa de comunidades vive en una sección full-bleed con 100vw. En\n     móviles cuyo viewport visual es menor que 100vw (Safari), la sección\n     queda más ancha que la pantalla y el mapa se pega a la derecha. En\n     móvil se ancla al 100% del contenedor y se fuerza el ajuste del mapa;\n     en escritorio no cambia nada. */\n  if (!document.getElementById('ilatek-com-map-mobile-center')) {\n    var mapCss = document.createElement('style');\n    mapCss.id = 'ilatek-com-map-mobile-center';\n    mapCss.textContent = '@media(max-width:640px){#ilatek-mapa-comunidades{width:100%!important;max-width:100%!important;margin-inline:0!important;padding-inline:0!important}#ilatek-mapa-comunidades .ilk-com__mapa{width:100%!important;max-width:100%!important;min-width:0!important;margin-inline:auto!important}#ilatek-mapa-comunidades .maplibregl-canvas{max-width:100%!important}}';\n    (document.head || document.documentElement).appendChild(mapCss);\n  }\n  if (!isEn && !isServices) return;\n  var doc = document;\n  var RES_IMG = 'https://files.leadconnectorhq.com/file/6ac8582fc478ac55355c4646/limpieza-residencial-ilatek-property-solution-2.jpg';\n  var COM_IMG = 'https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/limpieza/Limpieza%20Comercial%20-%20Ilatek%20Property%20Solution%20-%201.jpg';\n  function translateCookieBanner() {\n    var banner = doc.querySelector('.hl-cookie-consent-banner');\n    if (!banner) return;\n    var text = banner.querySelector('.banner-text');\n    if (text && text.textContent.indexOf('We use cookies') !== 0) {\n      text.innerHTML = 'We use cookies to improve your experience on our site. By using our site, you accept the use of cookies. If you reject cookies, non-essential cookies will not be loaded. <a class=\"learn-more\" href=\"https://ilatekpr.com/en/privacy-policy\">Privacy Policy</a>';\n    }\n    var customize = banner.querySelector('.button.customize');\n    if (customize && customize.textContent !== 'Customize') customize.textContent = 'Customize';\n    var accept = banner.querySelector('#accept-all');\n    if (accept && accept.textContent !== 'Accept') accept.textContent = 'Accept';\n    var reject = banner.querySelector('.button.secondary');\n    if (reject && reject.textContent !== 'Reject') reject.textContent = 'Reject';\n  }\n  function translateTownLabels() {\n    var links = doc.querySelectorAll('#ilatek-cobertura-dir a[aria-label]');\n    for (var i = 0; i < links.length; i++) {\n      var a = links[i];\n      var label = a.getAttribute('aria-label') || '';\n      if (label.indexOf('Visita la página de Ilatek en ') === 0) {\n        a.setAttribute('aria-label', \"Visit Ilatek's page in \" + label.slice('Visita la página de Ilatek en '.length));\n      }\n    }\n  }\n  function fixServiceImages() {\n    var imgs = doc.querySelectorAll('img');\n    for (var i = 0; i < imgs.length; i++) {\n      var img = imgs[i];\n      var src = img.getAttribute('src') || '';\n      var wanted = '';\n      if (src.indexOf('svc-regular-800.webp') > -1) wanted = RES_IMG;\n      else if (src.indexOf('svc-ventanas-800.webp') > -1) wanted = COM_IMG;\n      if (!wanted) continue;\n      /* Quitar el fallback impide que el onerror vuelva a la imagen vieja. */\n      img.removeAttribute('onerror');\n      img.removeAttribute('srcset');\n      if (img.getAttribute('src') !== wanted) img.setAttribute('src', wanted);\n    }\n  }\n  function run() {\n    if (isEn) {\n      translateCookieBanner();\n      translateTownLabels();\n    }\n    if (isServices) fixServiceImages();\n  }\n  var queued = false;\n  function schedule() {\n    if (queued) return;\n    queued = true;\n    (window.requestAnimationFrame || window.setTimeout)(function () {\n      queued = false;\n      run();\n    });\n  }\n  if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', schedule, { once: true });\n  else schedule();\n  if (window.MutationObserver) {\n    new MutationObserver(schedule).observe(doc.documentElement, { childList: true, subtree: true });\n  }\n})();\n</script>\n<!-- ILATEK:EN-GLOBAL-FIX:END -->\n",
+    "steps": [
+      {
+        "id": "dc32ee13-b68d-421c-9593-ff06b5f6e00f",
+        "name": "Home",
+        "originId": "610d38e5-3b74-4b9d-9cc1-974cacf23026",
+        "pages": [
+          "JoweAhkuoTlcBowZbBen"
+        ],
+        "products": [],
+        "sequence": 1,
+        "type": "optin_funnel_page",
+        "url": "/home"
+      },
+      {
+        "id": "8e3183b4-b193-406b-998e-fde05ad19b11",
+        "name": "Servicios - Sellado y Mantenimiento de Techos",
+        "originId": "610d38e5-3b74-4b9d-9cc1-974cacf23026",
+        "pages": [
+          "A16Hw5QP2aB0yTmkEZH2"
+        ],
+        "products": [],
+        "sequence": 2,
+        "type": "optin_funnel_page",
+        "url": "/servicios-techos"
+      },
+      {
+        "id": "610d38e5-3b74-4b9d-9cc1-974cacf23026",
+        "name": "Servicios",
+        "originId": "be5da299-39f2-479c-8a19-e1e60774f369",
+        "pages": [
+          "wx22buIIoJocPotRlwRO"
+        ],
+        "products": [],
+        "sequence": 3,
+        "type": "optin_funnel_page",
+        "url": "/servicios"
+      },
+      {
+        "id": "2a730a17-d4e5-4bc9-ab18-979add0cf912",
+        "name": "Empleo de Limpieza en Puerto Rico",
+        "originId": "be5da299-39f2-479c-8a19-e1e60774f369",
+        "pages": [
+          "qzWuOOSNApxuprx0w70Q"
+        ],
+        "products": [],
+        "sequence": 4,
+        "type": "optin_funnel_page",
+        "url": "/reclutamiento-empleo"
+      },
+      {
+        "id": "fac20e1b-2734-4323-a0b1-cc4b0f48b3f1",
+        "name": "Gracias por Aplicar",
+        "originId": "2a730a17-d4e5-4bc9-ab18-979add0cf912",
+        "pages": [
+          "huGdCn2lHcrx0SbDn16O"
+        ],
+        "products": [],
+        "sequence": 5,
+        "type": "optin_funnel_page",
+        "url": "/reclutamiento-empleo-gracias-por-aplicar"
+      },
+      {
+        "id": "528fbaf8-a154-4832-b055-5cde0fe919f6",
+        "name": "Limpieza - Cotización Gratis",
+        "originId": "be5da299-39f2-479c-8a19-e1e60774f369",
+        "pages": [
+          "GV7PWESENVKtDXU8kN6w"
+        ],
+        "products": [],
+        "sequence": 6,
+        "type": "optin_funnel_page",
+        "url": "/cotizacion"
+      },
+      {
+        "id": "0f435252-407a-4d29-b830-525a1b5400ac",
+        "name": "Terminos y Condiciones",
+        "originId": "be5da299-39f2-479c-8a19-e1e60774f369",
+        "pages": [
+          "5YcjXSxjngQjavMxkv1m"
+        ],
+        "products": [],
+        "sequence": 7,
+        "type": "optin_funnel_page",
+        "url": "/terminos-y-condiciones"
+      },
+      {
+        "id": "5553f5c3-fc8c-41e8-9103-3a2bdc184aaa",
+        "name": "Política de Privacidad",
+        "originId": "0f435252-407a-4d29-b830-525a1b5400ac",
+        "pages": [
+          "wUiXO7WAwiLCvRpDsT5x"
+        ],
+        "products": [],
+        "sequence": 8,
+        "type": "optin_funnel_page",
+        "url": "/politica-de-privacidad"
+      },
+      {
+        "id": "0a88c884-060f-4dbc-ad80-b7952e70063b",
+        "name": "Contactanos",
+        "originId": "5553f5c3-fc8c-41e8-9103-3a2bdc184aaa",
+        "pages": [
+          "bETGXXpxsfiwem65EEgJ"
+        ],
+        "products": [],
+        "sequence": 9,
+        "type": "optin_funnel_page",
+        "url": "/contactanos"
+      },
+      {
+        "id": "12ecfc08-d142-47b6-a116-9a07595c6acd",
+        "name": "Servicio - Limpieza Residencial",
+        "originId": "610d38e5-3b74-4b9d-9cc1-974cacf23026",
+        "pages": [
+          "Vu2tbk5IhTD10dy6AjEi"
+        ],
+        "products": [],
+        "sequence": 10,
+        "type": "optin_funnel_page",
+        "url": "/limpieza-residencial"
+      },
+      {
+        "id": "03e5cac3-190f-4aef-873e-4020eddc612b",
+        "name": "Servicio - Limpieza Comercial",
+        "originId": "12ecfc08-d142-47b6-a116-9a07595c6acd",
+        "pages": [
+          "w3Ftr3DuoKu3fxsLrDCb"
+        ],
+        "products": [],
+        "sequence": 11,
+        "type": "optin_funnel_page",
+        "url": "/limpieza-comercial"
+      },
+      {
+        "id": "ce31181b-46c5-4065-b996-b1445df9a0da",
+        "name": "Servicio - Limpieza Industrial",
+        "originId": "03e5cac3-190f-4aef-873e-4020eddc612b",
+        "pages": [
+          "FgSOlIcvWDuZW3boc9Ch"
+        ],
+        "products": [],
+        "sequence": 12,
+        "type": "optin_funnel_page",
+        "url": "/limpieza-industrial"
+      },
+      {
+        "id": "45191496-111f-4ee0-ad7f-ea2364ac17ea",
+        "name": "Servicio - Limpieza Estandar",
+        "originId": "ce31181b-46c5-4065-b996-b1445df9a0da",
+        "pages": [
+          "ts0xky5IxLT8ML1oooEN"
+        ],
+        "products": [],
+        "sequence": 13,
+        "type": "optin_funnel_page",
+        "url": "/limpieza-estandar"
+      },
+      {
+        "id": "b17c7b72-c752-4b4d-a1fb-981a05ca8b2d",
+        "name": "Servicio - Limpieza Profunda",
+        "originId": "45191496-111f-4ee0-ad7f-ea2364ac17ea",
+        "pages": [
+          "RxmvNuy2kWtcqYOf5ey5"
+        ],
+        "products": [],
+        "sequence": 14,
+        "type": "optin_funnel_page",
+        "url": "/limpieza-profunda"
+      },
+      {
+        "id": "48961a48-347a-4b76-ba44-ab77638b2da7",
+        "name": "Servicio - Limpieza de Mudanza",
+        "originId": "b17c7b72-c752-4b4d-a1fb-981a05ca8b2d",
+        "pages": [
+          "Fto0pM1t7xfYiJvjG1Go"
+        ],
+        "products": [],
+        "sequence": 15,
+        "type": "optin_funnel_page",
+        "url": "/limpieza-de-mudanza"
+      },
+      {
+        "id": "229dc993-23b9-46a8-ab33-c82f45e5cfe0",
+        "name": "Servicio - Limpieza de Airbnb & rentals",
+        "originId": "48961a48-347a-4b76-ba44-ab77638b2da7",
+        "pages": [
+          "jFYqPCdMftreng0ZvJBU"
+        ],
+        "products": [],
+        "sequence": 16,
+        "type": "optin_funnel_page",
+        "url": "/airbnb-turnover"
+      },
+      {
+        "id": "45206dec-62aa-4b81-a6ee-56c97540713b",
+        "name": "Servicio - Limpieza de Post Construcción",
+        "originId": "229dc993-23b9-46a8-ab33-c82f45e5cfe0",
+        "pages": [
+          "mT1GEeQxrVziaw3wPoEO"
+        ],
+        "products": [],
+        "sequence": 17,
+        "type": "optin_funnel_page",
+        "url": "/post-construccion"
+      },
+      {
+        "id": "e422e28e-0422-4a65-a54b-419e2e718dcc",
+        "name": "Servicio - Limpieza de Ventanas",
+        "originId": "45206dec-62aa-4b81-a6ee-56c97540713b",
+        "pages": [
+          "PjpqPwDXcqdM4MrJHecJ"
+        ],
+        "products": [],
+        "sequence": 18,
+        "type": "optin_funnel_page",
+        "url": "/ventanas"
+      },
+      {
+        "id": "251cf949-0da7-47bb-aac3-a7e5e635805f",
+        "name": "Servicio - Lavado a presion",
+        "originId": "e422e28e-0422-4a65-a54b-419e2e718dcc",
+        "pages": [
+          "e57rVlmKBHyEUlr3xIOY"
+        ],
+        "products": [],
+        "sequence": 19,
+        "type": "optin_funnel_page",
+        "url": "/lavado-a-presion"
+      },
+      {
+        "id": "66e8ccc7-45b8-4b84-96ff-7af3aae98850",
+        "name": "Servicio - Lavado de alfombras",
+        "originId": "251cf949-0da7-47bb-aac3-a7e5e635805f",
+        "pages": [
+          "L7QGcfFdm9qdVdPekdXf"
+        ],
+        "products": [],
+        "sequence": 20,
+        "type": "optin_funnel_page",
+        "url": "/alfombras"
+      },
+      {
+        "id": "26f86dd5-f64c-4032-a971-704e225d8c7e",
+        "name": "Servicio - Limpieza de electrodomésticos",
+        "originId": "66e8ccc7-45b8-4b84-96ff-7af3aae98850",
+        "pages": [
+          "WSsm5IYmqdxhMV6sEJpJ"
+        ],
+        "products": [],
+        "sequence": 21,
+        "type": "optin_funnel_page",
+        "url": "/electrodomesticos"
+      },
+      {
+        "id": "6f6bfa91-72f0-43b6-9c1c-36409964481b",
+        "name": "Servicio - Organización de espacios",
+        "originId": "26f86dd5-f64c-4032-a971-704e225d8c7e",
+        "pages": [
+          "mvyXWydnh0kx7DxUTUQw"
+        ],
+        "products": [],
+        "sequence": 22,
+        "type": "optin_funnel_page",
+        "url": "/organizacion"
+      },
+      {
+        "id": "2f2d8ed0-b5d6-4baf-aec2-ab7368e9c0f9",
+        "name": "Cotización de Techos",
+        "originId": "528fbaf8-a154-4832-b055-5cde0fe919f6",
+        "pages": [
+          "8ua6nHQxOurcsAfIyzCa"
+        ],
+        "products": [],
+        "sequence": 23,
+        "type": "optin_funnel_page",
+        "url": "/cotizacion-techos"
+      },
+      {
+        "id": "2340e446-bb69-42a1-837d-dd90831ca793",
+        "name": "Empleo de Mantenimiento de Techos",
+        "originId": "2a730a17-d4e5-4bc9-ab18-979add0cf912",
+        "pages": [
+          "AWi2tn9hWDpn76oE7Jn5"
+        ],
+        "products": [],
+        "sequence": 24,
+        "type": "optin_funnel_page",
+        "url": "/reclutamiento-empleo-techos"
+      },
+      {
+        "id": "bbfcb28b-54a3-417b-8159-de6480f2ed09",
+        "name": "404",
+        "originId": "2340e446-bb69-42a1-837d-dd90831ca793",
+        "pages": [
+          "DfFBBG2YgWpoXlN5R8mO"
+        ],
+        "products": [],
+        "sequence": 25,
+        "type": "optin_funnel_page",
+        "url": "/error-ilatek-404"
+      },
+      {
+        "id": "46d2466d-0d17-40b4-b6c9-e4f44cb3349a",
+        "name": "Reseñas",
+        "originId": "dc32ee13-b68d-421c-9593-ff06b5f6e00f",
+        "pages": [
+          "ubFNSqWMGDC1tGZbx27f"
+        ],
+        "products": [],
+        "sequence": 26,
+        "type": "optin_funnel_page",
+        "url": "/resenas"
+      },
+      {
+        "id": "6d9a45cc-2f9d-48bc-8db6-38244454d241",
+        "name": "Inspección y mantenimiento de Techos",
+        "originId": "21ab04a0-28ef-4fe7-97d6-b4d2a82269a1",
+        "pages": [
+          "T4T38CuBXUxYl8jXbFw6"
+        ],
+        "products": [],
+        "sequence": 27,
+        "type": "optin_funnel_page",
+        "url": "/inspeccion-y-mantenimiento-de-techos"
+      },
+      {
+        "id": "da63e6aa-09da-436d-91e3-a42a752a1e4c",
+        "name": "Canaletas y Bajantes",
+        "originId": "dc32ee13-b68d-421c-9593-ff06b5f6e00f",
+        "pages": [
+          "CXAfCMQcndvbdgyVu6Yw"
+        ],
+        "products": [],
+        "sequence": 28,
+        "type": "optin_funnel_page",
+        "url": "/canaletas-y-bajantes"
+      },
+      {
+        "id": "e14c7980-b65c-4da0-ba29-1ca3a2b15439",
+        "name": "Empozamiento de Techos",
+        "originId": "da63e6aa-09da-436d-91e3-a42a752a1e4c",
+        "pages": [
+          "bCeCEO6M6GjztSNxP0oh"
+        ],
+        "products": [],
+        "sequence": 29,
+        "type": "optin_funnel_page",
+        "url": "/empozamiento-de-techos"
+      },
+      {
+        "id": "9175ac21-7f27-4a71-946b-b8d4ff834b65",
+        "name": "Impermeabilización de Techos",
+        "originId": "e14c7980-b65c-4da0-ba29-1ca3a2b15439",
+        "pages": [
+          "pKzauzQ5EnM00s9dgvdC"
+        ],
+        "products": [],
+        "sequence": 30,
+        "type": "optin_funnel_page",
+        "url": "/impermeabilizacion-de-techos"
+      },
+      {
+        "id": "21ab04a0-28ef-4fe7-97d6-b4d2a82269a1",
+        "name": "Inspección de Techos",
+        "originId": "9175ac21-7f27-4a71-946b-b8d4ff834b65",
+        "pages": [
+          "9YqlDwy87Ah9tunDLFLz"
+        ],
+        "products": [],
+        "sequence": 31,
+        "type": "optin_funnel_page",
+        "url": "/inspeccion-de-techos"
+      },
+      {
+        "id": "0b759d03-b1dd-4943-a66d-188d1162b0c5",
+        "name": "Instalación y reemplazo de techos",
+        "originId": "6d9a45cc-2f9d-48bc-8db6-38244454d241",
+        "pages": [
+          "DggJZ1Hrp41rxCpgx4Tc"
+        ],
+        "products": [],
+        "sequence": 32,
+        "type": "optin_funnel_page",
+        "url": "/inspeccion-de-techos-915832-237684"
+      },
+      {
+        "id": "fc23c5aa-9621-4865-863f-7fcd2cb8abe2",
+        "name": "Garantia",
+        "pages": [
+          "BXtziNWh8Zrm3jxBLB7Z"
+        ],
+        "sequence": 33,
+        "url": "/garantia",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "5553f5c3-fc8c-41e8-9103-3a2bdc184aaa"
+      },
+      {
+        "id": "f11ae215-2ef6-4073-8666-64259f43888a",
+        "name": "Lavado a presión de techos",
+        "pages": [
+          "OgN9q1lXgvz6qyzTk6Is"
+        ],
+        "sequence": 34,
+        "url": "/lavado-a-presion-techos",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "0b759d03-b1dd-4943-a66d-188d1162b0c5"
+      },
+      {
+        "id": "825686ad-dfe5-4812-8680-119797b8f7b9",
+        "name": "Limpieza de techos y canaletas",
+        "pages": [
+          "qcFmlApRjCZ4iiDIuREw"
+        ],
+        "sequence": 35,
+        "url": "/limpieza-de-techos-y-canaletas",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "f11ae215-2ef6-4073-8666-64259f43888a"
+      },
+      {
+        "id": "2f5cbc80-a9de-490a-8a92-61869fc18897",
+        "name": "Mantenimiento de Techos",
+        "pages": [
+          "q3kccUt88Htu506YXkGB"
+        ],
+        "sequence": 36,
+        "url": "/mantenimiento-de-techos",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "825686ad-dfe5-4812-8680-119797b8f7b9"
+      },
+      {
+        "id": "c7f04164-f5cc-46e1-98ce-816630c14ef0",
+        "name": "Membrana Asfáltica",
+        "pages": [
+          "VlYHP8higsL7JAG1J2N5"
+        ],
+        "sequence": 37,
+        "url": "/membrana-asfaltica",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "2f5cbc80-a9de-490a-8a92-61869fc18897"
+      },
+      {
+        "id": "107d1bad-4568-4477-9231-8a5b7df7284a",
+        "name": "Recubrimiento Elastometrico",
+        "pages": [
+          "A6ColJmb7wQo6LVRpIf2"
+        ],
+        "sequence": 38,
+        "url": "/recubrimiento-elastomerico",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "c7f04164-f5cc-46e1-98ce-816630c14ef0"
+      },
+      {
+        "id": "a7668994-22e3-4bbc-8ba0-c26b9efb8657",
+        "name": "Reparación de Filtraciones",
+        "pages": [
+          "lrhI9KowPn801TQq0p47"
+        ],
+        "sequence": 39,
+        "url": "/reparacion-de-filtraciones",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "107d1bad-4568-4477-9231-8a5b7df7284a"
+      },
+      {
+        "id": "72ecdcee-76a1-44d9-8900-c1d3b5d9223c",
+        "name": "Reparación de Techos",
+        "pages": [
+          "bqhOTBq0bKFACzhy3tS2"
+        ],
+        "sequence": 40,
+        "url": "/reparacion-de-techos",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "a7668994-22e3-4bbc-8ba0-c26b9efb8657"
+      },
+      {
+        "id": "2a2774b1-0c09-488d-abb8-8100f8cd523d",
+        "name": "Reparación Post-Huracán",
+        "pages": [
+          "0icIXySJNQARGlCBYzhN"
+        ],
+        "sequence": 41,
+        "url": "/reparacion-post-huracan",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "72ecdcee-76a1-44d9-8900-c1d3b5d9223c"
+      },
+      {
+        "id": "529d40f6-03af-4e37-853b-bb345967ad16",
+        "name": "Sellado de Poliuretano",
+        "pages": [
+          "YinRWsXTZQ89ChuQXBhu"
+        ],
+        "sequence": 42,
+        "url": "/sellado-de-poliuretano",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "2a2774b1-0c09-488d-abb8-8100f8cd523d"
+      },
+      {
+        "id": "97bd6c14-c12b-499c-bad1-388d0e0a73c6",
+        "name": "Selladode de Silicona",
+        "pages": [
+          "i8TD1BBT18v8AjqBs4Po"
+        ],
+        "sequence": 43,
+        "url": "/sellado-de-silicona",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "529d40f6-03af-4e37-853b-bb345967ad16"
+      },
+      {
+        "id": "e2108eaf-c7f4-40cf-be01-b33e9ee28930",
+        "name": "Sellado de Techos",
+        "pages": [
+          "XNaQ5YU9VHPji5YiTJ7h"
+        ],
+        "sequence": 44,
+        "url": "/sellado-de-techos",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "97bd6c14-c12b-499c-bad1-388d0e0a73c6"
+      },
+      {
+        "id": "592ed06f-cc54-47ec-89a2-b97e060a5957",
+        "name": "Sellado de Techos Comercial",
+        "pages": [
+          "D20GCyIFwDt228TmkWHz"
+        ],
+        "sequence": 45,
+        "url": "/sellado-de-techos-comercial",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "e2108eaf-c7f4-40cf-be01-b33e9ee28930"
+      },
+      {
+        "id": "4e3a6fe4-b44a-408d-aa8d-b634524a6cd3",
+        "name": "Sellado de Techos Industrial",
+        "pages": [
+          "PN21HfcDgcVcxBO6wXjs"
+        ],
+        "sequence": 46,
+        "url": "/sellado-de-techos-industrial",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "592ed06f-cc54-47ec-89a2-b97e060a5957"
+      },
+      {
+        "id": "87314a1f-acaa-4f55-a110-29236e5e0f40",
+        "name": "Sellado de Techos Residencial",
+        "pages": [
+          "TguyIzF8NREQ5l5lVmQ4"
+        ],
+        "sequence": 47,
+        "url": "/sellado-de-techos-residencial",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "4e3a6fe4-b44a-408d-aa8d-b634524a6cd3"
+      },
+      {
+        "id": "26cb8f6a-110c-46ef-9c1b-a50f2e1ffebd",
+        "name": "Techos de Asfalto",
+        "pages": [
+          "mwMS3uh8ii2Fau0sw3cw"
+        ],
+        "sequence": 48,
+        "url": "/techos-de-asfalto",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "87314a1f-acaa-4f55-a110-29236e5e0f40"
+      },
+      {
+        "id": "bc5e3120-6bd0-4b82-9fef-a374140d90ed",
+        "name": "Techos de Concreto",
+        "pages": [
+          "oh805HTINc8kI4owmi8R"
+        ],
+        "sequence": 49,
+        "url": "/techos-de-concreto",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "26cb8f6a-110c-46ef-9c1b-a50f2e1ffebd"
+      },
+      {
+        "id": "c3014697-f425-445e-b3dc-59a0fa0ce3d6",
+        "name": "Techos de Madera",
+        "pages": [
+          "jiRnlp0b7JXCFNDO4QBQ"
+        ],
+        "sequence": 50,
+        "url": "/techos-de-madera",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "bc5e3120-6bd0-4b82-9fef-a374140d90ed"
+      },
+      {
+        "id": "da144c14-b70d-4a5f-8573-77e3c79de4d8",
+        "name": "Techos de Teja",
+        "pages": [
+          "URmtpcj3VbFqsWJbTwrW"
+        ],
+        "sequence": 51,
+        "url": "/techos-de-teja",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "c3014697-f425-445e-b3dc-59a0fa0ce3d6"
+      },
+      {
+        "id": "91a40769-4cab-4a97-929f-0f3955abd10d",
+        "name": "Techos de zinc",
+        "pages": [
+          "WX5X1GZMmTLcMcpYvy0C"
+        ],
+        "sequence": 52,
+        "url": "/techos-de-zinc",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "da144c14-b70d-4a5f-8573-77e3c79de4d8"
+      },
+      {
+        "id": "4a10ba10-40aa-4991-b524-ca282285d350",
+        "name": "Techos Planos",
+        "pages": [
+          "rybzfVp5in1GIVb2ryQh"
+        ],
+        "sequence": 53,
+        "url": "/techos-planos",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "91a40769-4cab-4a97-929f-0f3955abd10d"
+      },
+      {
+        "id": "09485792-f5b2-4856-9327-89d16ad108ea",
+        "name": "Techos por Segmento",
+        "pages": [
+          "G0ABrzcyKTjwQxSOhz32"
+        ],
+        "sequence": 54,
+        "url": "/techos-por-segmento",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "4a10ba10-40aa-4991-b524-ca282285d350"
+      },
+      {
+        "id": "72ba6bcb-3e11-4a61-a49b-0a885be6dc55",
+        "name": "Techos con Tragaluces",
+        "pages": [
+          "O0JgY2cyPF5cw36QP5Rn"
+        ],
+        "sequence": 55,
+        "url": "/tragaluces",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "09485792-f5b2-4856-9327-89d16ad108ea"
+      },
+      {
+        "id": "833a221b-7574-4e23-9451-c9f2317501fa",
+        "name": "Reparación de Goteras",
+        "pages": [
+          "oTlZaYlxdKd22hOWYOlk"
+        ],
+        "sequence": 56,
+        "url": "/reparacion-de-filtraciones-160509",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "a7668994-22e3-4bbc-8ba0-c26b9efb8657"
+      },
+      {
+        "id": "c0de9974-db22-456c-81e5-e5d4d920ea74",
+        "name": "Reparación de Grietas",
+        "pages": [
+          "y4dC1q2P8Irj50i1AHlv"
+        ],
+        "sequence": 57,
+        "url": "/reparacion-de-filtraciones-160509-875582",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "833a221b-7574-4e23-9451-c9f2317501fa"
+      },
+      {
+        "id": "a5c8b54b-3915-4b4a-be84-e0a4812b5eea",
+        "name": "Sellado Acrilico",
+        "pages": [
+          "4KbrOWJZ674Q6BwRjXFe"
+        ],
+        "sequence": 58,
+        "url": "/sellado-de-poliuretano-950943",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "529d40f6-03af-4e37-853b-bb345967ad16"
+      },
+      {
+        "id": "092248c4-e2e4-451a-8322-c33ea4aa17dc",
+        "name": "Limpieza",
+        "pages": [
+          "Qa09zRjT9HjUEBFx3bDI"
+        ],
+        "sequence": 59,
+        "url": "/home-698854",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "dc32ee13-b68d-421c-9593-ff06b5f6e00f"
+      },
+      {
+        "id": "30154fa9-4f79-4dc5-b68a-aaca52363d0b",
+        "name": "Thank You - Agenda",
+        "pages": [
+          "KONWZVq1MHBHMwrRI6Aq"
+        ],
+        "sequence": 60,
+        "url": "/home-639221",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "dc32ee13-b68d-421c-9593-ff06b5f6e00f"
+      },
+      {
+        "id": "77d3cb8a-8ab2-45bb-ac36-0ccdb377253c",
+        "name": "Blog - Comparativas",
+        "pages": [
+          "O4kamw3jSP4QUgYgxw1m"
+        ],
+        "type": "page",
+        "key": "/blog/comparativas",
+        "sequence": 61,
+        "url": "/blog/comparativas"
+      },
+      {
+        "id": "70b7bec3-99e4-481d-b3cf-725876584730",
+        "name": "Blog - Home (Clone)",
+        "pages": [
+          "JpiIab9R0Qru7DmWcVdb"
+        ],
+        "sequence": 62,
+        "url": "/blog-653254",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "1a3d18e8-4e39-4b8f-b691-1de0c16fd917"
+      },
+      {
+        "id": "5d82159b-056c-4f01-ace3-87cab4ce2760",
+        "name": "Home (EN)",
+        "pages": [
+          "0NdRanMmtxV15Nqnm8V5"
+        ],
+        "sequence": 63,
+        "url": "/en/home",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "dc32ee13-b68d-421c-9593-ff06b5f6e00f"
+      },
+      {
+        "id": "55f3b826-acde-448c-b8ac-dcfe795f04f5",
+        "name": "Team - Form",
+        "pages": [
+          "gvCzx88Bpjit4TkQdIZm"
+        ],
+        "sequence": 64,
+        "url": "/team-form",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "30154fa9-4f79-4dc5-b68a-aaca52363d0b"
+      },
+      {
+        "id": "aa965775-c88d-4572-98be-8b5cc40fb4a7",
+        "name": "Sitio - Comunidades",
+        "url": "/comunidades",
+        "pages": [
+          "fJ9VcC68m2RriabvERkp"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 65
+      },
+      {
+        "id": "077ce370-172e-42a4-ba3a-a816514c05f1",
+        "name": "Sitio - Garantia",
+        "url": "/garantia-6162",
+        "pages": [
+          "Ga2GSMzpvyp5bfMh4wFX"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 66
+      },
+      {
+        "id": "42e9866f-4a21-4577-bf56-e147e8398da7",
+        "name": "Admin",
+        "url": "/admin",
+        "pages": [
+          "4pDIsiN7MtlIo8Wh9cZ2"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 67
+      },
+      {
+        "id": "78170cad-f0ca-4c15-8305-6e8cb5d3c5e0",
+        "name": "Sitio - Politica",
+        "url": "/politica",
+        "pages": [
+          "nrshXE50qkl9l18HnYv7"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 68
+      },
+      {
+        "id": "b0711604-6b55-40eb-bc47-c9e09ed18e74",
+        "name": "Sitio - Techos",
+        "url": "/techos",
+        "pages": [
+          "mCROijrg6Uq280AIuwVv"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 69
+      },
+      {
+        "id": "d1c08fe6-edbf-4bed-a35a-ad60f5943911",
+        "name": "Sitio - Terminos",
+        "url": "/terminos",
+        "pages": [
+          "KuMsot5LmMT1eJxzjKlw"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 70
+      },
+      {
+        "id": "4d1294fb-a594-49ed-974e-786f11e969b4",
+        "name": "Blog - Preguntas frecuentes",
+        "url": "/blog/preguntas-frecuentes",
+        "pages": [
+          "jbzkJ3oyIspBceIF7f6V"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 71
+      },
+      {
+        "id": "6709b657-4c49-432b-a9ae-66fc41947627",
+        "name": "Blog - Comunidades y servicios",
+        "url": "/blog/comunidades-y-servicios",
+        "pages": [
+          "6mg23PoLnM5gfaudJCcu"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 72
+      },
+      {
+        "id": "e9cf8ca5-1e2c-40fb-aeaf-52a32bacad50",
+        "name": "Blog - Acrílico elastomérico vs. membrana asfáltica",
+        "url": "/blog/acrilico-elastomerico-vs-membrana-asfaltica",
+        "pages": [
+          "uBS4K3mMSKzgopptT7XS"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 73
+      },
+      {
+        "id": "0ba83f55-e514-4c78-a2a7-ab9024edd42b",
+        "name": "Blog - Acrílico elastomérico vs. membrana líquida",
+        "url": "/blog/acrilico-elastomerico-vs-membrana-liquida",
+        "pages": [
+          "mof17N1cSHz0QeXTMrSA"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 74
+      },
+      {
+        "id": "0a2dcf63-9bce-458a-999b-de0a4f7aa52a",
+        "name": "Blog - Acrílico vs. sistema multicapa con garantía",
+        "url": "/blog/acrilico-elastomerico-vs-sistema-multicapa",
+        "pages": [
+          "QoPVxA6VRSCK3AEZZq9G"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 75
+      },
+      {
+        "id": "c22c3385-1eb9-4fd5-bd18-67c900b79e3c",
+        "name": "Blog - Acrílico elastomérico vs. TPO o PVC",
+        "url": "/blog/acrilico-elastomerico-vs-tpo-pvc",
+        "pages": [
+          "VTTPr6gQItnNfKjPQtQZ"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 76
+      },
+      {
+        "id": "6b5175d4-17f8-48f9-a69d-b8cbde121dd6",
+        "name": "Blog - Sistema Cintrón vs. Danosa: ¿cuál te conviene?",
+        "url": "/blog/cintron-vs-danosa",
+        "pages": [
+          "akt8KtIUywENe6x2ArJo"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 77
+      },
+      {
+        "id": "e87cea19-f886-4ba0-9f96-c5f3e6f3557a",
+        "name": "Blog - Sistema Cintrón vs. Lanco: marca propia o ferretería",
+        "url": "/blog/cintron-vs-lanco",
+        "pages": [
+          "OppgQ05GkGKUB9jHpmls"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 78
+      },
+      {
+        "id": "8b250d93-73e0-40ba-8251-463d8f62a95c",
+        "name": "Blog - Sistema Cintrón vs. Marín Membrana",
+        "url": "/blog/cintron-vs-marin-membrana",
+        "pages": [
+          "fI0hgUwNIFsPKoB82DDH"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 79
+      },
+      {
+        "id": "027ffea6-0224-4812-a038-e841b6958576",
+        "name": "Blog - Sistema Cintrón vs. WindMar Roofing",
+        "url": "/blog/cintron-vs-windmar",
+        "pages": [
+          "uNDGSLXpPeOSuOV9xrvQ"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 80
+      },
+      {
+        "id": "612cc3e9-3954-4c10-8f8f-cc5c4977090f",
+        "name": "Blog - Cintronator vs. DUROSEAL: sistemas de poliuretano",
+        "url": "/blog/cintronator-vs-duroseal",
+        "pages": [
+          "E9mvx3WnrHR9OMuZtIwS"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 81
+      },
+      {
+        "id": "b7ea4c03-16d4-4d7b-a898-79a1200f645b",
+        "name": "Blog - Bull-Bond vs. Danosa: líquido contra membrana",
+        "url": "/blog/conspro-bullbond-vs-danosa",
+        "pages": [
+          "3Txd2U1SjT2tWePVo7vw"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 82
+      },
+      {
+        "id": "5b6a2245-2b32-4547-8f40-7c9eb1c36d29",
+        "name": "Blog - Bull-Bond vs. Lanco: sistema o mantenimiento",
+        "url": "/blog/conspro-bullbond-vs-lanco",
+        "pages": [
+          "SPRBNA4sbY5uuZUhaWE2"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 83
+      },
+      {
+        "id": "63a312cb-c63e-443d-9450-ac242ae6b463",
+        "name": "Blog - Bull-Bond vs. Marín Membrana: precios y garantía",
+        "url": "/blog/conspro-bullbond-vs-marin-membrana",
+        "pages": [
+          "0Z2K70E1XWKZkiQ8tgzY"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 84
+      },
+      {
+        "id": "2d12750b-05d8-43df-9876-14e5ae012eac",
+        "name": "Blog - Cuándo sellar el techo en Puerto Rico: calendario",
+        "url": "/blog/cuando-sellar-el-techo-en-puerto-rico",
+        "pages": [
+          "xyoz1aizoAy6ekd8rK1j"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 85
+      },
+      {
+        "id": "52862fbc-09b4-4586-a44e-733397f30196",
+        "name": "Blog - Bull-Bond vs. Soprema para techo industrial",
+        "url": "/blog/conspro-bullbond-vs-soprema",
+        "pages": [
+          "Y9wFXff5eIKnV00EtAbB"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 86
+      },
+      {
+        "id": "ddad59b1-ff10-4015-b1f6-5c77888305d1",
+        "name": "Blog - Bull-Bond vs. WindMar: producto contra servicio",
+        "url": "/blog/conspro-bullbond-vs-windmar",
+        "pages": [
+          "kSN70F62fP8wTgzFhdUU"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 87
+      },
+      {
+        "id": "ceaf0ac7-1868-46af-bb7c-2c0ec78e106d",
+        "name": "Blog - Sellar un techo de 1,200 pies cuadrados: costo real",
+        "url": "/blog/cuanto-cuesta-sellar-un-techo-de-1200-pies",
+        "pages": [
+          "auHrmHJNJGYVaID5C5uI"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 88
+      },
+      {
+        "id": "75e8db00-3214-4373-bde8-ecbc20356591",
+        "name": "Blog - ¿Cuánto dura el sellado de un techo en Puerto Rico?",
+        "url": "/blog/cuanto-dura-el-sellado-de-un-techo",
+        "pages": [
+          "6OHgsiqikbe9wPNlKClB"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 89
+      },
+      {
+        "id": "163c388c-47a1-4856-b3f9-3fd626018a11",
+        "name": "Blog - Cómo elegir un contratista de sellado en Puerto Rico",
+        "url": "/blog/como-elegir-contratista-de-sellado-en-puerto-rico",
+        "pages": [
+          "C0WtFc72nXlcg7dGIfpS"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 90
+      },
+      {
+        "id": "b8fb7cff-dbac-43f8-a67b-003c68781388",
+        "name": "Blog - Sellado de techos en tu comunidad en Puerto Rico",
+        "url": "/blog/comunidades-ilatekpr-como-funciona",
+        "pages": [
+          "AcN7ztdwptfjEeuYfaeO"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 91
+      },
+      {
+        "id": "aaa29c19-a688-44ed-b023-47a9e63abb36",
+        "name": "Blog - Conspro Bull-Bond vs. Sistema Cintrón: comparación",
+        "url": "/blog/conspro-bullbond-vs-cintron",
+        "pages": [
+          "mNTDV4Tg1ChfwxFnQ9sd"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 92
+      },
+      {
+        "id": "b7b4cb0f-db17-491a-b439-8f8b725a23a7",
+        "name": "Sitio - Garantia (EN)",
+        "url": "/en/warranty",
+        "pages": [
+          "rg2VXRb5ZmRR8967wK2r"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "93",
+        "step": {
+          "id": "b7b4cb0f-db17-491a-b439-8f8b725a23a7",
+          "name": "Sitio - Garantia (EN)",
+          "url": "/en/warranty",
+          "pages": [
+            "rg2VXRb5ZmRR8967wK2r"
+          ],
+          "type": "optin_funnel_page",
+          "split": false,
+          "control_traffic": 100,
+          "sequence": 93
+        }
+      },
+      {
+        "id": "9a248676-2acf-4348-a6a5-91d5ca8d9192",
+        "name": "Sitio - Garantia (EN)",
+        "url": "/en/garantia-9006",
+        "pages": [
+          "wGQQVkrsbeKmcAksduf3"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 94
+      },
+      {
+        "id": "8e85f853-9de7-4fac-8bc3-5b2ac21052b0",
+        "name": "Airbnb Turnover",
+        "url": "/en/airbnb-turnover",
+        "pages": [
+          "KqXxwH2VxM6NKUnLjoRq"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "95"
+      },
+      {
+        "id": "79352012-3517-49c1-9678-2c51720ce595",
+        "name": "Sitio - Alfombras (EN)",
+        "url": "/en/carpet-cleaning",
+        "pages": [
+          "XcY0pTJaQOWK80TfZz1H"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "96"
+      },
+      {
+        "id": "1df6c66e-ab04-4d4d-ad93-0d95eb1794c8",
+        "name": "Sitio - Canaletas y Bajantes (EN)",
+        "url": "/en/gutters-and-downspouts",
+        "pages": [
+          "Em812OKua77VQTfUjhjq"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "97"
+      },
+      {
+        "id": "d01265a0-245d-4687-8fdb-cfbc9c14d0cd",
+        "name": "Sitio - Communities (EN)",
+        "url": "/en/communities",
+        "pages": [
+          "MWM8uoNNDlE3XBYcz0On"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 98
+      },
+      {
+        "id": "a4816b17-aa6f-40f5-a0dd-a64a0f78c8c5",
+        "name": "Sitio - Electrodomesticos (EN)",
+        "url": "/en/appliance-cleaning",
+        "pages": [
+          "qKZ2eWRumkHJNBmWnehv"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "99"
+      },
+      {
+        "id": "4700fe48-679d-40b2-b746-1809bd923b15",
+        "name": "Sitio - Empozamiento De Techos (EN)",
+        "url": "/en/roof-ponding",
+        "pages": [
+          "wZCmCQze7vzlkf3HqaIA"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "100"
+      },
+      {
+        "id": "e2faeda7-df73-45a5-8ede-caeabacec12f",
+        "name": "Sitio - Home (EN)",
+        "url": "/en/null",
+        "pages": [
+          "rlyHuEgRgdNRp7ssgBnd"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": 101
+      },
+      {
+        "id": "1ad959be-7c8f-470e-8e02-c63ffa08b48e",
+        "name": "Sitio - Impermeabilizacion De Techos (EN)",
+        "url": "/en/roof-waterproofing",
+        "pages": [
+          "0r1ehYnJeV7bu707Ho71"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "102"
+      },
+      {
+        "id": "c6abc87d-08a4-4853-9a1f-70b7c07975cd",
+        "name": "Sitio - Inspeccion De Techos (EN)",
+        "url": "/en/roof-inspection",
+        "pages": [
+          "qsZvRbuxlFYIETu9aLxx"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "103"
+      },
+      {
+        "id": "07b2db69-63e8-49c7-9a1f-63c7040d09ef",
+        "name": "Sitio - Inspeccion y Mantenimiento De Techos (EN)",
+        "url": "/en/roof-inspection-and-maintenance",
+        "pages": [
+          "3a8XZ2wBrCKQFf6JyAMu"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "104"
+      },
+      {
+        "id": "25cf5b62-716d-4b43-9590-f3e32523da02",
+        "name": "Sitio - Instalacion y Reemplazo De Techos (EN)",
+        "url": "/en/roof-installation-and-replacement",
+        "pages": [
+          "0nVetwnWM4Lp9GgcB4Km"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "105"
+      },
+      {
+        "id": "4a51241c-0f74-4dbf-9ffe-8fd28626abd4",
+        "name": "Sitio - Lavado A Presion (EN)",
+        "url": "/en/pressure-washing",
+        "pages": [
+          "ildnaL093yse0E6AYAHb"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "106"
+      },
+      {
+        "id": "1b4ee000-6cd5-4ffd-b075-92c7acbe3132",
+        "name": "Sitio - Lavado A Presion Techos (EN)",
+        "url": "/en/roof-pressure-washing",
+        "pages": [
+          "uNGohOkvjc5hNkDJNsS6"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "107"
+      },
+      {
+        "id": "1f77c61f-05eb-4d9f-97d9-ade8d69fb29f",
+        "name": "Sitio - Limpieza Comercial (EN)",
+        "url": "/en/commercial-cleaning",
+        "pages": [
+          "PierZiAx9UBzUnjmRE33"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "108"
+      },
+      {
+        "id": "99b0468a-4d61-4ce4-9b00-ca820cd861a0",
+        "name": "Sitio - Limpieza De Mudanza (EN)",
+        "url": "/en/move-in-move-out-cleaning",
+        "pages": [
+          "coKjiJ2LEpBG85of9AEx"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "109"
+      },
+      {
+        "id": "4a47ad7b-833e-4ff8-9a5b-c76e3dfe20f1",
+        "name": "Sitio - Limpieza De Techos y Canaletas (EN)",
+        "url": "/en/roof-and-gutter-cleaning",
+        "pages": [
+          "mppS0wXemOLMCRQYNhB8"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "110"
+      },
+      {
+        "id": "1fb7f72d-b4da-4ef7-9e33-c27bee5185ef",
+        "name": "Sitio - Limpieza Estandar (EN)",
+        "url": "/en/standard-cleaning",
+        "pages": [
+          "RDUtbHPbphNedrBobHd6"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "111"
+      },
+      {
+        "id": "e5c7ac95-f382-4aeb-968a-e2acf43f8fa4",
+        "name": "Sitio - Limpieza Industrial (EN)",
+        "url": "/en/industrial-cleaning",
+        "pages": [
+          "qNJe9EcStstKnBs0S3Sg"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "112"
+      },
+      {
+        "id": "a84b0644-3b67-4b1e-a0df-f92cf6167e82",
+        "name": "Sitio - Limpieza Profunda (EN)",
+        "url": "/en/deep-cleaning",
+        "pages": [
+          "CJCOPrnVBKrDmJJXlfrD"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "113"
+      },
+      {
+        "id": "465cb847-6849-4014-a381-e45ccd9f4fcd",
+        "name": "Sitio - Limpieza Residencial (EN)",
+        "url": "/en/residential-cleaning",
+        "pages": [
+          "jYWIzK6hwFEn5w5cw6Bb"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "114"
+      },
+      {
+        "id": "3e35375d-1972-48c9-91c4-764e004eacea",
+        "name": "Sitio - Mantenimiento De Techos (EN)",
+        "url": "/en/roof-maintenance",
+        "pages": [
+          "rh2Hy6MXw3JiTlZLSiz5"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "115"
+      },
+      {
+        "id": "e4df2b32-5c93-4f31-a14e-9e8c28a00a07",
+        "name": "Sitio - Membrana Asfaltica (EN)",
+        "url": "/en/asphalt-membrane",
+        "pages": [
+          "x7sMWQHx1wIucuPRg2SJ"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "116"
+      },
+      {
+        "id": "63712888-ea99-41ca-9699-56098f78b4de",
+        "name": "Sitio - Organizacion (EN)",
+        "url": "/en/home-organization",
+        "pages": [
+          "To7Wzh9IOwzTkP1UV4DY"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "117"
+      },
+      {
+        "id": "1c958dc6-b476-4349-a0ed-221600ca75ee",
+        "name": "Sitio - Politica (EN)",
+        "url": "/en/privacy-policy",
+        "pages": [
+          "HQCkvmkMlKoEYjQ6kSL8"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "118"
+      },
+      {
+        "id": "9b46d535-ede3-4e0d-94ac-160195505386",
+        "name": "Sitio - Post Construccion (EN)",
+        "url": "/en/post-construction-cleaning",
+        "pages": [
+          "AshOgY2SL4qlLS7gTJlF"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "119"
+      },
+      {
+        "id": "d223527f-a1c6-4ff5-9664-15f74a224074",
+        "name": "Sitio - Reparacion De Filtraciones (EN)",
+        "url": "/en/seepage-repair",
+        "pages": [
+          "11hqql9ECFHme1TvbevB"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "120"
+      },
+      {
+        "id": "bed9e385-7eb7-4a55-a060-b1d61df2786b",
+        "name": "Sitio - Reparacion De Goteras (EN)",
+        "url": "/en/leak-repair",
+        "pages": [
+          "uuR7B0vIqMFnIYzrlBbc"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "121"
+      },
+      {
+        "id": "15bc8852-8269-475a-aeb7-5780ab9e629d",
+        "name": "Sitio - Reparacion De Grietas Techos (EN)",
+        "url": "/en/roof-crack-repair",
+        "pages": [
+          "Zk7DtZeaTSia8EcOsNZC"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "122"
+      },
+      {
+        "id": "053e0d09-70f3-44c6-87c9-a0acbf5b3c09",
+        "name": "Sitio - Reparacion De Techos (EN)",
+        "url": "/en/roof-repair",
+        "pages": [
+          "p1e6y9Q3B5WfaZi6PWMt"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "123"
+      },
+      {
+        "id": "14565aa5-395a-48c5-924f-ce83db80d372",
+        "name": "Sitio - Reparacion Post Huracan (EN)",
+        "url": "/en/post-hurricane-roof-repair",
+        "pages": [
+          "HC21YcPofy8x4PVRKye2"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "124"
+      },
+      {
+        "id": "6750d5ca-40d0-4184-9122-a77864782580",
+        "name": "Sitio - Resenas (EN)",
+        "url": "/en/reviews",
+        "pages": [
+          "3K5atU1jzauJPEDBmU9y"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "125"
+      },
+      {
+        "id": "c9351f90-d783-4ab2-ab25-f589db0b3b98",
+        "name": "Sitio - Sellado Acrilico (EN)",
+        "url": "/en/acrylic-sealing",
+        "pages": [
+          "lHWMflPaDe9tNno5CehP"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "126"
+      },
+      {
+        "id": "4decc704-28da-4311-bfa9-3c91269dada5",
+        "name": "Sitio - Sellado De Poliuretano (EN)",
+        "url": "/en/polyurethane-sealing",
+        "pages": [
+          "upd0zbz3lryyH4X9ZP32"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "127"
+      },
+      {
+        "id": "9de4f57d-bb9e-447a-99b1-c349bf8c3f3d",
+        "name": "Sitio - Recubrimiento Elastomerico (EN)",
+        "url": "/en/elastomeric-coating",
+        "pages": [
+          "zpUMjp6JjRVsuZwDN20Z"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "128"
+      },
+      {
+        "id": "78957b34-71ce-4f3e-b236-658fbf93721d",
+        "name": "Sitio - Sellado De Silicona (EN)",
+        "url": "/en/silicone-sealing",
+        "pages": [
+          "VJgUupBlwAnnHXVcZS2Q"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "129"
+      },
+      {
+        "id": "50fdd950-077b-4b7d-a762-157a3e1ba11c",
+        "name": "Sitio - Sellado De Techos (EN)",
+        "url": "/en/roof-sealing",
+        "pages": [
+          "xENCijBW8UjOt07VHDrG"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "130"
+      },
+      {
+        "id": "10c8cf4a-11b2-446f-83ea-d7acee9213b4",
+        "name": "Sitio - Sellado De Techos Comercial (EN)",
+        "url": "/en/commercial-roof-sealing",
+        "pages": [
+          "Go38qfEVNGYK8TV8qmAi"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "131"
+      },
+      {
+        "id": "d1c88a7d-101a-4375-b10e-cd0826f5baba",
+        "name": "Sitio - Sellado De Techos Industrial (EN)",
+        "url": "/en/industrial-roof-sealing",
+        "pages": [
+          "DFzLvzrXlGJ2LZ9Upv5m"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "132"
+      },
+      {
+        "id": "4883bb9a-1520-4adc-8b3f-22079eb7fb20",
+        "name": "Sitio - Sellado De Techos Residencial (EN)",
+        "url": "/en/residential-roof-sealing",
+        "pages": [
+          "QxH5dCHrn23DzbUFnXsS"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "133"
+      },
+      {
+        "id": "519e5e90-867e-4ae0-9890-a14218ff7422",
+        "name": "Sitio - Servicios (EN)",
+        "url": "/en/services",
+        "pages": [
+          "zY3HBTMoa0KriZHpNLCG"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "134"
+      },
+      {
+        "id": "dd38b958-117d-4c89-bcb8-5729f181b358",
+        "name": "Sitio - Servicios Techos (EN)",
+        "url": "/en/roofing-services",
+        "pages": [
+          "qNA8Bzu6ZQdafAxFXVFI"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "135"
+      },
+      {
+        "id": "2ddeeddd-462a-4fae-9526-a4b1550e1038",
+        "name": "Sitio - Techos (EN)",
+        "url": "/en/roofing",
+        "pages": [
+          "KqbwLzVnfziVthF4XEAt"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "136"
+      },
+      {
+        "id": "b5ced060-ada2-4ecd-81cb-b234316b0280",
+        "name": "Sitio - Techos De Asfalto (EN)",
+        "url": "/en/asphalt-shingle-roofs",
+        "pages": [
+          "4DqluzjzAlYIUC7vFDc9"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "137"
+      },
+      {
+        "id": "1123caa2-b03d-4a60-8434-0969a80c3912",
+        "name": "Sitio - Techos De Concreto (EN)",
+        "url": "/en/concrete-roofs",
+        "pages": [
+          "EgpWutZvAnRGQKhHeFS5"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "138"
+      },
+      {
+        "id": "a4d990d9-77bc-4930-8bb4-66d0b7045449",
+        "name": "Sitio - Techos De Madera (EN)",
+        "url": "/en/wood-roofs",
+        "pages": [
+          "3oFJfXKEtcfS76g9VRVl"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "139"
+      },
+      {
+        "id": "b59fc23d-8759-42de-a334-7661a078be3e",
+        "name": "Sitio - Techos De Teja (EN)",
+        "url": "/en/tile-roofs",
+        "pages": [
+          "BxigceTOS4hOp9ZUgvHc"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "140"
+      },
+      {
+        "id": "3c5e8fa4-bd0b-4a6b-a9d7-8d7c7b9c709c",
+        "name": "Sitio - Techos De Zinc (EN)",
+        "url": "/en/zinc-roofs",
+        "pages": [
+          "dPNvuhHdBGNYTc30vAKA"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "141"
+      },
+      {
+        "id": "ca53ed43-5102-4d57-a0d8-2a1c69380f1b",
+        "name": "Sitio - Techos Planos (EN)",
+        "url": "/en/flat-roofs",
+        "pages": [
+          "Ksdmj2GhxtEd4YwCAxNv"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "142"
+      },
+      {
+        "id": "fab9ab16-ef36-469f-9e21-003738b18389",
+        "name": "Sitio - Techos Por Segmento (EN)",
+        "url": "/en/roofing-by-property-type",
+        "pages": [
+          "hO1bTJy7ZUC2MWCZJtLz"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "143"
+      },
+      {
+        "id": "18bd980f-888a-4071-a7be-6c20ff62d205",
+        "name": "Sitio - Terminos (EN)",
+        "url": "/en/terms-and-conditions",
+        "pages": [
+          "QVAEz39GlAtLPyOPc5Jl"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "144"
+      },
+      {
+        "id": "a3ce5cfb-cdbc-461f-a55c-68e6fc1c49bd",
+        "name": "Sitio - Tragaluces (EN)",
+        "url": "/en/skylights",
+        "pages": [
+          "9zbHXf6uY3Y5gnwhuMcE"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "145"
+      },
+      {
+        "id": "6d352fe8-6c38-4c2d-bca0-08fb45938fa5",
+        "name": "Sitio - Ventanas (EN)",
+        "url": "/en/window-cleaning",
+        "pages": [
+          "1DcHaA4ZG3xYxFIHAYtl"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "146"
+      },
+      {
+        "id": "309fd2d2-24d8-4153-bc02-eda89c961564",
+        "name": "Sitio - Cotización (EN)",
+        "pages": [
+          "NIONRhttR7jAJEXtZRzj"
+        ],
+        "type": "optin_funnel_page",
+        "key": "cotizacion",
+        "sequence": 147,
+        "url": "/en/cotizacion"
+      },
+      {
+        "id": "c5e9e820-feb9-4467-8ed3-1f803ce415f0",
+        "name": "Sitio - Cotización Techos (EN)",
+        "pages": [
+          "QEywBzj7ZAXphDeiyEQ6"
+        ],
+        "type": "optin_funnel_page",
+        "key": "cotizacion-techos",
+        "sequence": 148,
+        "url": "/en/cotizacion-techos"
+      },
+      {
+        "id": "d0ff30fe-6236-4b4f-aba4-4aee3210e5f7",
+        "name": "Sitio - Blog (EN)",
+        "pages": [
+          "eRM63bGZRBGmm4MBu4i7"
+        ],
+        "type": "optin_funnel_page",
+        "key": "blog",
+        "sequence": 149,
+        "url": "/en/blog"
+      },
+      {
+        "id": "502ce87c-fdcf-4f34-8516-423dcbfc8f46",
+        "name": "Sitio - Empleos Limpieza (EN)",
+        "pages": [
+          "3qDdhAH2f7JEKBNniuXd"
+        ],
+        "type": "optin_funnel_page",
+        "key": "reclutamiento-empleo",
+        "sequence": 150,
+        "url": "/en/reclutamiento-empleo"
+      },
+      {
+        "id": "638a340e-2dab-4021-8276-a9fc2377e310",
+        "name": "Sitio - Empleos Techos (EN)",
+        "pages": [
+          "jXbwcZJ9CSkSJt2JOMGQ"
+        ],
+        "type": "optin_funnel_page",
+        "key": "reclutamiento-empleo-techos",
+        "sequence": 151,
+        "url": "/en/reclutamiento-empleo-techos"
+      },
+      {
+        "id": "a7822b9a-62fc-46fb-b999-bfd5a0f784b0",
+        "name": "Conocenos",
+        "pages": [
+          "mHwj7iN3jEVuiBj0rRnk"
+        ],
+        "sequence": 152,
+        "url": "/conocenos",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "dc32ee13-b68d-421c-9593-ff06b5f6e00f"
+      },
+      {
+        "id": "58f2860b-e165-43e0-9dc6-ccefbaf25c83",
+        "name": "Pintura Residencial",
+        "pages": [
+          "w81v4RQAUiE1biZbWZjj"
+        ],
+        "sequence": 153,
+        "url": "/pintura-residencial",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "dc32ee13-b68d-421c-9593-ff06b5f6e00f"
+      },
+      {
+        "id": "6c3b1706-d7d0-4bba-8418-65c3ddae86df",
+        "name": "Cotización Pintura",
+        "pages": [
+          "FG7c8a820SHkl4j7NTqC"
+        ],
+        "sequence": 154,
+        "url": "/cotizacion-pintura",
+        "type": "optin_funnel_page",
+        "products": [],
+        "originId": "2f2d8ed0-b5d6-4baf-aec2-ab7368e9c0f9"
+      },
+      {
+        "id": "00f1cefe-2e28-48ea-bc7b-808febef70dd",
+        "name": "Conocenos (EN)",
+        "url": "/en/about",
+        "pages": [
+          "MiLiWnvNMVdZBoOuGEa6"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "155"
+      },
+      {
+        "id": "64b82cea-c43d-457c-933f-a73a713df180",
+        "name": "Pintura Residencial (EN)",
+        "url": "/en/residential-painting",
+        "pages": [
+          "Ghk9jUTdyL8JRz4b1zTG"
+        ],
+        "type": "optin_funnel_page",
+        "split": false,
+        "control_traffic": 100,
+        "sequence": "156"
+      }
+    ],
+    "date_updated": {
+      "_seconds": 1795980641,
+      "_nanoseconds": 534000000
+    },
+    "global_sections_path": "funnel/XG0ggFh3pBPpA5s0Pe37/global-sections-2",
+    "global_section_version": 2,
+    "global_sections_url": "https://firebasestorage.googleapis.com/v0/b/highlevel-backend.appspot.com/o/funnel%2FXG0ggFh3pBPpA5s0Pe37%2Fglobal-sections-2?alt=media&token=8a606d0a-c2a0-4246-a212-34102ba23e2f",
+    "_id": "XG0ggFh3pBPpA5s0Pe37"
+  }
+}

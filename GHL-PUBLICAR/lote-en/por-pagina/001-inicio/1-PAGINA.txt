@@ -1,0 +1,12 @@
+Nombre en GHL: Sitio - Property Cleaning and Roof Maintenance in {{custom_values.business__county_name}} EN
+Slug: en/home
+URL: https://ilatekpr.com/en/home
+Acción: CREAR
+Idioma: EN
+Idioma del artefacto: en
+Origen en el repo: home/en/landing-pages/home.en.html
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html
+Par español: /
+hreflang: es-PR / · en-US /en/home · x-default /
+Notas: Página inglesa nueva, generada desde la española actual. Mismos custom values, clima y footer del Home. No publicar todavía.
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (417 KB, sha256 ba21d05e85ba)

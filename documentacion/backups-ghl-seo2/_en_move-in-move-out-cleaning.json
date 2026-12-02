@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:24:19.336Z",
+ "pageId": "coKjiJ2LEpBG85of9AEx",
+ "title": "Move-In / Move-Out Cleaning in {{custom_values.county_name_and_state}} | Ilatek",
+ "desc": "Move-in and move-out cleaning in {{custom_values.county_name_and_state}}: prepare a home for handover or move-in. Clear pricing and coverage across 78 municipalities.",
+ "before": {
+  "title": "Move-In / Move-Out Cleaning in {{custom_values.business__county_name}} | Ilatek",
+  "desc": "Move-in and move-out cleaning in {{custom_values.business__county_name}}: prepare a home for handover or move-in. Clear pricing and coverage across 78 municipalities."
+ },
+ "applied": true,
+ "status": "ok"
+}

@@ -1,0 +1,903 @@
+{
+ "slug": "las-marias",
+ "municipio": "Las Marías",
+ "locationId": "IyfBX5k9z2MH6Ji8Q01L",
+ "paginas": {
+  "U42AheEDaso63EGX94uU": {
+   "estado": "ok",
+   "ruta": "/garantia",
+   "canonAntes": "https://ilatekpr.com/garantia",
+   "canon": "https://las-marias.ilatekpr.com/garantia"
+  },
+  "y1FQTgkCfN6dS1lcUHER": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-717950-474176-367840",
+   "canonAntes": "https://ilatekpr.com/error-ilatek-404",
+   "canon": "https://las-marias.ilatekpr.com/error-ilatek-404"
+  },
+  "OYCKV1s2ij7WYrJjhVWJ": {
+   "estado": "ok",
+   "ruta": "/recubrimiento-elastomerico-",
+   "canonAntes": "https://ilatekpr.com/recubrimiento-elastomerico",
+   "canon": "https://las-marias.ilatekpr.com/recubrimiento-elastomerico"
+  },
+  "nQmUbTwizfFceEB5KZYp": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327",
+   "canonAntes": "https://ilatekpr.com/sellado-de-techos-comercial",
+   "canon": "https://las-marias.ilatekpr.com/sellado-de-techos-comercial"
+  },
+  "xgczLQOK3wfW2p0g0X4T": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-660721",
+   "canonAntes": "https://ilatekpr.com/servicios-techos",
+   "canon": "https://las-marias.ilatekpr.com/servicios-techos"
+  },
+  "hqeqqJDlT1xcZ2hPtryu": {
+   "estado": "ok",
+   "ruta": "/inspeccion-de-techos-166235",
+   "canonAntes": "https://ilatekpr.com/inspeccion-de-techos",
+   "canon": "https://las-marias.ilatekpr.com/inspeccion-de-techos"
+  },
+  "1JMuBWieWy3U4ew66tPz": {
+   "estado": "ok",
+   "ruta": "/sellado-acrilico",
+   "canonAntes": "https://ilatekpr.com/sellado-acrilico",
+   "canon": "https://las-marias.ilatekpr.com/sellado-acrilico"
+  },
+  "QVuI1hEgJBybyRXTyBvv": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068",
+   "canonAntes": "https://ilatekpr.com/limpieza-industrial",
+   "canon": "https://las-marias.ilatekpr.com/limpieza-industrial"
+  },
+  "mcpqLZ6yN7gglwTpbRMR": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos",
+   "canonAntes": "https://ilatekpr.com/instalacion-y-reemplazo-de-techos",
+   "canon": "https://las-marias.ilatekpr.com/instalacion-y-reemplazo-de-techos"
+  },
+  "9y2rXnJIgy0irikV4Df0": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-425218",
+   "canonAntes": "https://ilatekpr.com/canaletas-y-bajantes",
+   "canon": "https://las-marias.ilatekpr.com/canaletas-y-bajantes"
+  },
+  "XuA9XrGBcPwJCFMPWphj": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-909851-596296",
+   "canonAntes": "https://ilatekpr.com/cotizacion-techos",
+   "canon": "https://las-marias.ilatekpr.com/cotizacion-techos"
+  },
+  "B7oQpsUh8RbFKQYBFxtt": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134",
+   "canonAntes": "https://ilatekpr.com/limpieza-de-mudanza",
+   "canon": "https://las-marias.ilatekpr.com/limpieza-de-mudanza"
+  },
+  "M774X9sBQc7OCHRoDDwf": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604",
+   "canonAntes": "https://ilatekpr.com/reparacion-post-huracan",
+   "canon": "https://las-marias.ilatekpr.com/reparacion-post-huracan"
+  },
+  "HmKouS1u2btAcDVkClLk": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-764016",
+   "canonAntes": "https://ilatekpr.com/terminos-y-condiciones",
+   "canon": "https://las-marias.ilatekpr.com/terminos-y-condiciones"
+  },
+  "CtnJn04CjX6qKQ1K4ceI": {
+   "estado": "ok",
+   "ruta": "/limpieza",
+   "canonAntes": "https://ilatekpr.com/limpieza",
+   "canon": "https://las-marias.ilatekpr.com/limpieza"
+  },
+  "Z8P4Rt7McaTSMqsnVU2r": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726-514031-519732-862879-613863",
+   "canonAntes": "https://ilatekpr.com/tragaluces",
+   "canon": "https://las-marias.ilatekpr.com/tragaluces"
+  },
+  "Wob2Q3zEg7X54HB6CQO1": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360",
+   "canonAntes": "https://ilatekpr.com/limpieza-profunda",
+   "canon": "https://las-marias.ilatekpr.com/limpieza-profunda"
+  },
+  "yqswXOZjcnrxgTuj689W": {
+   "estado": "ok",
+   "ruta": "/membrana-asfaltica-849756",
+   "canonAntes": "https://ilatekpr.com/membrana-asfaltica",
+   "canon": "https://las-marias.ilatekpr.com/membrana-asfaltica"
+  },
+  "7u2hpzZoEI083WEmBGzZ": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056",
+   "canonAntes": "https://ilatekpr.com/sellado-de-techos-industrial",
+   "canon": "https://las-marias.ilatekpr.com/sellado-de-techos-industrial"
+  },
+  "L1ZmcSrVLfyqFnYCMQqO": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274",
+   "canonAntes": "https://ilatekpr.com/",
+   "canon": "https://las-marias.ilatekpr.com/"
+  },
+  "PSRODsdUHRXvvdzxHUYf": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177",
+   "canonAntes": "https://ilatekpr.com/ventanas",
+   "canon": "https://las-marias.ilatekpr.com/ventanas"
+  },
+  "FjgcZMqBjBTp6exJy8QI": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073",
+   "canonAntes": "https://ilatekpr.com/sellado-de-techos-residencial",
+   "canon": "https://las-marias.ilatekpr.com/sellado-de-techos-residencial"
+  },
+  "Ds8NPC3WzqxxocXIVcka": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177-376384-361097",
+   "canonAntes": "https://ilatekpr.com/alfombras",
+   "canon": "https://las-marias.ilatekpr.com/alfombras"
+  },
+  "TQ1h6ROgje5j0CsUZP6k": {
+   "estado": "ok",
+   "ruta": "/gracias-por-agendar",
+   "canonAntes": "https://ilatekpr.com/gracias-por-agendar",
+   "canon": "https://las-marias.ilatekpr.com/gracias-por-agendar"
+  },
+  "c8Cri7vbehV1b0lcZ13C": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726",
+   "canonAntes": "https://ilatekpr.com/techos-de-teja",
+   "canon": "https://las-marias.ilatekpr.com/techos-de-teja"
+  },
+  "ppUKxodpBYHvqQKE3KYF": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-717950-474176",
+   "canonAntes": "https://ilatekpr.com/reclutamiento-empleo-techos",
+   "canon": "https://las-marias.ilatekpr.com/reclutamiento-empleo-techos"
+  },
+  "eTXjdKnABQVLxKd8JttB": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-909851",
+   "canonAntes": "https://ilatekpr.com",
+   "canon": "https://las-marias.ilatekpr.com/"
+  },
+  "mHbN9I9d7FfF9dnibD5A": {
+   "estado": "ok",
+   "ruta": "/inspeccion-y-mantenimiento-de-techos",
+   "canonAntes": "https://ilatekpr.com/inspeccion-y-mantenimiento-de-techos",
+   "canon": "https://las-marias.ilatekpr.com/inspeccion-y-mantenimiento-de-techos"
+  },
+  "YR5d0zAEgm8R7vEZ3QEa": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-968530",
+   "canonAntes": "https://ilatekpr.com/lavado-a-presion-techos",
+   "canon": "https://las-marias.ilatekpr.com/lavado-a-presion-techos"
+  },
+  "vdrcgGUMIsCpyAtFfiMv": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177-376384",
+   "canonAntes": "https://ilatekpr.com/lavado-a-presion",
+   "canon": "https://las-marias.ilatekpr.com/lavado-a-presion"
+  },
+  "chNtCqia0kVJCHO8yIv1": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726-514031",
+   "canonAntes": "https://ilatekpr.com/techos-de-zinc",
+   "canon": "https://las-marias.ilatekpr.com/techos-de-zinc"
+  },
+  "KM22BXQRy1hPZITNTJtu": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084",
+   "canonAntes": "https://ilatekpr.com/sellado-de-techos",
+   "canon": "https://las-marias.ilatekpr.com/sellado-de-techos"
+  },
+  "QnODLPWac9JuWhH0Af0P": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575",
+   "canonAntes": "https://ilatekpr.com/post-construccion",
+   "canon": "https://las-marias.ilatekpr.com/post-construccion"
+  },
+  "2NmUWg0CNpsLACL0OVWR": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435",
+   "canonAntes": "https://ilatekpr.com/airbnb-turnover",
+   "canon": "https://las-marias.ilatekpr.com/airbnb-turnover"
+  },
+  "yhJBzhnpCybjn1fHyZGF": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221",
+   "canonAntes": "https://ilatekpr.com/techos-de-madera",
+   "canon": "https://las-marias.ilatekpr.com/techos-de-madera"
+  },
+  "CKUkPQsuChqh7q5inTTe": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887",
+   "canonAntes": "https://ilatekpr.com/sellado-de-silicona",
+   "canon": "https://las-marias.ilatekpr.com/sellado-de-silicona"
+  },
+  "cSUqOLYWEyyQQbFEosq3": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453",
+   "canonAntes": "https://ilatekpr.com/reparacion-de-techos",
+   "canon": "https://las-marias.ilatekpr.com/reparacion-de-techos"
+  },
+  "TaDojMTxG200PIq6Tw4d": {
+   "estado": "ok",
+   "ruta": "/sellado-de-poliuretano-293863",
+   "canonAntes": "https://ilatekpr.com/sellado-de-poliuretano",
+   "canon": "https://las-marias.ilatekpr.com/sellado-de-poliuretano"
+  },
+  "NnxBcasfwEZ2J3xNW3gk": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-425218-461235",
+   "canonAntes": "https://ilatekpr.com/empozamiento-de-techos",
+   "canon": "https://las-marias.ilatekpr.com/empozamiento-de-techos"
+  },
+  "3ltDhvo0pZy6g2y13zFI": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482",
+   "canonAntes": "https://ilatekpr.com/limpieza-residencial",
+   "canon": "https://las-marias.ilatekpr.com/limpieza-residencial"
+  },
+  "vtJKFrk4j12Q6xNegvQy": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177-376384-361097-796287",
+   "canonAntes": "https://ilatekpr.com/electrodomesticos",
+   "canon": "https://las-marias.ilatekpr.com/electrodomesticos"
+  },
+  "ldKWYn44AefAnwogU8Vv": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-764016-860159-970854",
+   "canonAntes": "https://ilatekpr.com/contactanos",
+   "canon": "https://las-marias.ilatekpr.com/contactanos"
+  },
+  "UojYOiTkuHMPZ1CNRAu6": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-717950-953341",
+   "canonAntes": "https://ilatekpr.com/reclutamiento-empleo-gracias-por-aplicar",
+   "canon": "https://las-marias.ilatekpr.com/reclutamiento-empleo-gracias-por-aplicar"
+  },
+  "5ZhY8dpVNd83Opts9LEd": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469",
+   "canonAntes": "https://ilatekpr.com/reparacion-de-filtraciones",
+   "canon": "https://las-marias.ilatekpr.com/reparacion-de-filtraciones"
+  },
+  "i9UHyxZkFtfBJMcTO1Cc": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726-514031-519732-862879",
+   "canonAntes": "https://ilatekpr.com/techos-por-segmento",
+   "canon": "https://las-marias.ilatekpr.com/techos-por-segmento"
+  },
+  "TN8MdpPAoQgRXHEhyBkM": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541",
+   "canonAntes": "https://ilatekpr.com/limpieza-comercial",
+   "canon": "https://las-marias.ilatekpr.com/limpieza-comercial"
+  },
+  "vS6WclM54c2zgMjc0gJ2": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849",
+   "canonAntes": "https://ilatekpr.com/limpieza-estandar",
+   "canon": "https://las-marias.ilatekpr.com/limpieza-estandar"
+  },
+  "3GCcT9Eb4pE8H3WHZ2co": {
+   "estado": "ok",
+   "ruta": "/resenas",
+   "canonAntes": "https://ilatekpr.com/resenas",
+   "canon": "https://las-marias.ilatekpr.com/resenas"
+  },
+  "8DDRVWg331F54fYiY0Jb": {
+   "estado": "ok",
+   "ruta": "/limpieza-de-techos-y-canaletas-371600",
+   "canonAntes": "https://ilatekpr.com/limpieza-de-techos-y-canaletas",
+   "canon": "https://las-marias.ilatekpr.com/limpieza-de-techos-y-canaletas"
+  },
+  "JOI5dm4N2lSGTpdE3qci": {
+   "estado": "ok",
+   "ruta": "/reparacion-de-goteras",
+   "canonAntes": "https://ilatekpr.com/reparacion-de-goteras",
+   "canon": "https://las-marias.ilatekpr.com/reparacion-de-goteras"
+  },
+  "VuLPBOMvZ4kSAYa6WBrq": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944",
+   "canonAntes": "https://ilatekpr.com/techos-de-asfalto",
+   "canon": "https://las-marias.ilatekpr.com/techos-de-asfalto"
+  },
+  "WhR79OH83UFntivdbpUv": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-500482-764541-125068-311849-171360-412134-370435-225575-137177-376384-361097-796287-698597",
+   "canonAntes": "https://ilatekpr.com/organizacion",
+   "canon": "https://las-marias.ilatekpr.com/organizacion"
+  },
+  "r33cdKTDErJY8fvXAZlP": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035",
+   "canonAntes": "https://ilatekpr.com/mantenimiento-de-techos",
+   "canon": "https://las-marias.ilatekpr.com/mantenimiento-de-techos"
+  },
+  "0q1oSxBwyJ6Fr3h6uY06": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-425218-461235-851822",
+   "canonAntes": "https://ilatekpr.com/impermeabilizacion-de-techos",
+   "canon": "https://las-marias.ilatekpr.com/impermeabilizacion-de-techos"
+  },
+  "0wkIyt3QM69bXKBaoeaq": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494",
+   "canonAntes": "https://ilatekpr.com/techos-de-concreto",
+   "canon": "https://las-marias.ilatekpr.com/techos-de-concreto"
+  },
+  "9YPDIOUhigqGT7hEKaUf": {
+   "estado": "ok",
+   "ruta": "/instalacion-y-reemplazo-de-techos-117935-885284-905035-352679-621303-989469-467453-158604-571246-883887-328084-521327-441056-966073-564944-328494-844221-268726-514031-519732",
+   "canonAntes": "https://ilatekpr.com/techos-planos",
+   "canon": "https://las-marias.ilatekpr.com/techos-planos"
+  },
+  "8nWwWtz24R6CqpYiTUQp": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320",
+   "canonAntes": "https://ilatekpr.com/servicios",
+   "canon": "https://las-marias.ilatekpr.com/servicios"
+  },
+  "xKEdvhn3tXYkLQQ5xW6L": {
+   "estado": "ok",
+   "ruta": "/reparacion-de-grietas-techos",
+   "canonAntes": "https://ilatekpr.com/reparacion-de-grietas-techos",
+   "canon": "https://las-marias.ilatekpr.com/reparacion-de-grietas-techos"
+  },
+  "X2xT8F5EYfe7wY9mXdnC": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-717950",
+   "canonAntes": "https://ilatekpr.com/reclutamiento-empleo",
+   "canon": "https://las-marias.ilatekpr.com/reclutamiento-empleo"
+  },
+  "34PXrGzxQ4BgTAAPdVtJ": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-764016-860159",
+   "canonAntes": "https://ilatekpr.com/politica-de-privacidad",
+   "canon": "https://las-marias.ilatekpr.com/politica-de-privacidad"
+  },
+  "cWeegOmIYAAGpUcXNm0g": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-de-filtraciones",
+   "canonAntes": "https://ilatekpr.com/en/seepage-repair",
+   "canon": "https://las-marias.ilatekpr.com/en/seepage-repair"
+  },
+  "2RkWpgEFv0KlN02dTIl8": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-marin-membrana-page"
+  },
+  "djnma9485MYkuiByImSM": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cuanto-dura-el-sellado-de-un-techo-page"
+  },
+  "3Q2wIr8qXc6LtqnKD9K0": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-madera",
+   "canonAntes": "https://ilatekpr.com/en/wood-roofs",
+   "canon": "https://las-marias.ilatekpr.com/en/wood-roofs"
+  },
+  "2hRHB75UxMz4gc8m4PHR": {
+   "estado": "ok",
+   "ruta": "/en/inspeccion-y-mantenimiento-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-inspection-and-maintenance",
+   "canon": "https://las-marias.ilatekpr.com/en/roof-inspection-and-maintenance"
+  },
+  "kkM91axg24GmiK1GbkX3": {
+   "estado": "ok",
+   "ruta": "/en/impermeabilizacion-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-waterproofing",
+   "canon": "https://las-marias.ilatekpr.com/en/roof-waterproofing"
+  },
+  "B9EIfeu7wU49Bou0LII5": {
+   "estado": "ok",
+   "ruta": "/en/instalacion-y-reemplazo-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-installation-and-replacement",
+   "canon": "https://las-marias.ilatekpr.com/en/roof-installation-and-replacement"
+  },
+  "a7zKxiIJ7PjbaJewoA4C": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-danosa-page"
+  },
+  "yFgtrIjsgTuhQZxyE3aF": {
+   "estado": "sin-canonical",
+   "ruta": "/admin-page"
+  },
+  "KR2QRsuZYZADOz6u0tLL": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/comunidades-y-servicios-page"
+  },
+  "zUE4GmIAFnoRg1JyQmX2": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-304390",
+   "canonAntes": "https://ilatekpr.com/en/home",
+   "canon": "https://las-marias.ilatekpr.com/en/home"
+  },
+  "zsjc9PM8l2YZoKSquW1e": {
+   "estado": "ok",
+   "ruta": "/en/reclutamiento-empleo",
+   "canonAntes": "https://ilatekpr.com/en/reclutamiento-empleo",
+   "canon": "https://las-marias.ilatekpr.com/en/reclutamiento-empleo"
+  },
+  "zHDeaJUVAmAu5L5KDDlL": {
+   "estado": "ok",
+   "ruta": "/en/resenas",
+   "canonAntes": "https://ilatekpr.com/en/reviews",
+   "canon": "https://las-marias.ilatekpr.com/en/reviews"
+  },
+  "AHQch9O58dzSyM8DlrJd": {
+   "estado": "ok",
+   "ruta": "/en/ventanas",
+   "canonAntes": "https://ilatekpr.com/en/window-cleaning",
+   "canon": "https://las-marias.ilatekpr.com/en/window-cleaning"
+  },
+  "u1Ofi1eGkeJmadGuWFS0": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-asfalto",
+   "canonAntes": "https://ilatekpr.com/en/asphalt-shingle-roofs",
+   "canon": "https://las-marias.ilatekpr.com/en/asphalt-shingle-roofs"
+  },
+  "9q8A6BV0wJnqm75QBo6M": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-concreto",
+   "canonAntes": "https://ilatekpr.com/en/concrete-roofs",
+   "canon": "https://las-marias.ilatekpr.com/en/concrete-roofs"
+  },
+  "FqSJ3BxH0z1Pginhcv54": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-techos-industrial",
+   "canonAntes": "https://ilatekpr.com/en/industrial-roof-sealing",
+   "canon": "https://las-marias.ilatekpr.com/en/industrial-roof-sealing"
+  },
+  "P9HjovH4n684BgxEyvAe": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-909851-596296-506805",
+   "canonAntes": "https://ilatekpr.com",
+   "canon": "https://las-marias.ilatekpr.com/"
+  },
+  "dlGL8g67B3sTDr8fzChr": {
+   "estado": "ok",
+   "ruta": "/en/post-construccion",
+   "canonAntes": "https://ilatekpr.com/en/post-construction-cleaning",
+   "canon": "https://las-marias.ilatekpr.com/en/post-construction-cleaning"
+  },
+  "rLiUhFzCpbjjAx46E2V7": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-profunda",
+   "canonAntes": "https://ilatekpr.com/en/deep-cleaning",
+   "canon": "https://las-marias.ilatekpr.com/en/deep-cleaning"
+  },
+  "o5v3s24uddYaYARG0ZDT": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-techos-comercial",
+   "canonAntes": "https://ilatekpr.com/en/commercial-roof-sealing",
+   "canon": "https://las-marias.ilatekpr.com/en/commercial-roof-sealing"
+  },
+  "31JCGi26GJS0i6xfDVeG": {
+   "estado": "ok",
+   "ruta": "/en/pintura-residencial-page",
+   "canonAntes": "https://ilatekpr.com/en/residential-painting",
+   "canon": "https://las-marias.ilatekpr.com/en/residential-painting"
+  },
+  "yA75gejh62jhDNxD2v49": {
+   "estado": "ok",
+   "ruta": "/en/canaletas-y-bajantes",
+   "canonAntes": "https://ilatekpr.com/en/gutters-and-downspouts",
+   "canon": "https://las-marias.ilatekpr.com/en/gutters-and-downspouts"
+  },
+  "H0fRprmkYipIqJ6sqqu3": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/como-elegir-contratista-de-sellado-en-puerto-rico-page"
+  },
+  "ZppHCQY2yctn1glQxDt1": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/comunidades-ilatekpr-como-funciona-page"
+  },
+  "RT6VASDFNtTPWtH9oVyE": {
+   "estado": "sin-canonical",
+   "ruta": "/garantia-6162-page"
+  },
+  "SUren6miD1mCnd1XTxGi": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintronator-vs-duroseal-page"
+  },
+  "vVDJikpF6iKCJbkNDBad": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-teja",
+   "canonAntes": "https://ilatekpr.com/en/tile-roofs",
+   "canon": "https://las-marias.ilatekpr.com/en/tile-roofs"
+  },
+  "um6EAvNDPLrSxOoyZRjF": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-post-huracan",
+   "canonAntes": "https://ilatekpr.com/en/post-hurricane-roof-repair",
+   "canon": "https://las-marias.ilatekpr.com/en/post-hurricane-roof-repair"
+  },
+  "zPbhS0zskhE8orMiwwD0": {
+   "estado": "ok",
+   "ruta": "/en/tragaluces",
+   "canonAntes": "https://ilatekpr.com/en/skylights",
+   "canon": "https://las-marias.ilatekpr.com/en/skylights"
+  },
+  "l4aynAozwxcSSmczOhO1": {
+   "estado": "ok",
+   "ruta": "/en/airbnb-turnover-page",
+   "canonAntes": "https://ilatekpr.com/en/airbnb-turnover",
+   "canon": "https://las-marias.ilatekpr.com/en/airbnb-turnover"
+  },
+  "9RFBrneHW7QWETc1OuAQ": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintron-vs-lanco-page"
+  },
+  "gVY5Fv8WRW1YukMfs0Xv": {
+   "estado": "ok",
+   "ruta": "/en/communities-page",
+   "canonAntes": "https://ilatekpr.com/en/communities",
+   "canon": "https://las-marias.ilatekpr.com/en/communities"
+  },
+  "SBYzo7kaXUSZijV43lcC": {
+   "estado": "ok",
+   "ruta": "/en/cotizacion",
+   "canonAntes": "https://ilatekpr.com/en/cotizacion",
+   "canon": "https://las-marias.ilatekpr.com/en/cotizacion"
+  },
+  "LNK4T6unnMUiql0DrlbW": {
+   "estado": "ok",
+   "ruta": "/en/conocenos-page",
+   "canonAntes": "https://ilatekpr.com/en/about",
+   "canon": "https://las-marias.ilatekpr.com/en/about"
+  },
+  "tzUdI7XiBR8PPl9xQblv": {
+   "estado": "ok",
+   "ruta": "/en/techos-planos",
+   "canonAntes": "https://ilatekpr.com/en/flat-roofs",
+   "canon": "https://las-marias.ilatekpr.com/en/flat-roofs"
+  },
+  "Wf25Tnrqe5KLc7wgkxQS": {
+   "estado": "ok",
+   "ruta": "/en/techos",
+   "canonAntes": "https://ilatekpr.com/en/roofing",
+   "canon": "https://las-marias.ilatekpr.com/en/roofing"
+  },
+  "JOolrSUPvQAiXhqGNHlD": {
+   "estado": "ok",
+   "ruta": "/terminos-page",
+   "canonAntes": "https://ilatekpr.com/terminos",
+   "canon": "https://las-marias.ilatekpr.com/terminos"
+  },
+  "thmT8SEHhWINKhO0g4zq": {
+   "estado": "ok",
+   "ruta": "/en/terminos",
+   "canonAntes": "https://ilatekpr.com/en/terms-and-conditions",
+   "canon": "https://las-marias.ilatekpr.com/en/terms-and-conditions"
+  },
+  "DCbQyEzTFGISAnbKXgWt": {
+   "estado": "ok",
+   "ruta": "/en/politica",
+   "canonAntes": "https://ilatekpr.com/en/privacy-policy",
+   "canon": "https://las-marias.ilatekpr.com/en/privacy-policy"
+  },
+  "ptCq1gxtKuBOUcE8RQws": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-134276-217799",
+   "canonAntes": "https://ilatekpr.com",
+   "canon": "https://las-marias.ilatekpr.com/"
+  },
+  "R6QPZLtX2W4EkOljVEcq": {
+   "estado": "ok",
+   "ruta": "/en/cotizacion-techos",
+   "canonAntes": "https://ilatekpr.com/en/cotizacion-techos",
+   "canon": "https://las-marias.ilatekpr.com/en/cotizacion-techos"
+  },
+  "Dd48zgCrnLJfQrecFNOe": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cuanto-cuesta-sellar-un-techo-en-puerto-rico-page"
+  },
+  "ZvwK6eTfnbfKbiTvOIHZ": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-comercial",
+   "canonAntes": "https://ilatekpr.com/en/commercial-cleaning",
+   "canon": "https://las-marias.ilatekpr.com/en/commercial-cleaning"
+  },
+  "e0Wzl3kHlszWwTP4r2bE": {
+   "estado": "ok",
+   "ruta": "/blog/comparativas-page",
+   "canonAntes": "https://ilatekpr.com/blog/comparativas",
+   "canon": "https://las-marias.ilatekpr.com/blog/comparativas"
+  },
+  "82AQxdQCJ5rPY7bkpQxH": {
+   "estado": "ok",
+   "ruta": "/en/blog",
+   "canonAntes": "https://ilatekpr.com/en/blog",
+   "canon": "https://las-marias.ilatekpr.com/en/blog"
+  },
+  "pWWKpAgLyh3Q7845PUpU": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-estandar",
+   "canonAntes": "https://ilatekpr.com/en/standard-cleaning",
+   "canon": "https://las-marias.ilatekpr.com/en/standard-cleaning"
+  },
+  "hRknUH82gRKAGXGjRTFS": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-soprema-page"
+  },
+  "7GQOSvJlrD4cRgJ2GkIm": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-techos-residencial",
+   "canonAntes": "https://ilatekpr.com/en/residential-roof-sealing",
+   "canon": "https://las-marias.ilatekpr.com/en/residential-roof-sealing"
+  },
+  "AexvUyIXHCkRHTeraL9I": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/acrilico-elastomerico-vs-sistema-multicapa-page"
+  },
+  "IwT6bAzr6JiTA95DJP9m": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-lanco-page"
+  },
+  "KAtzJiNR8num9eO47WpN": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintron-vs-danosa-page"
+  },
+  "neByCMamdEgXqhAk5ZJO": {
+   "estado": "ok",
+   "ruta": "/en/organizacion",
+   "canonAntes": "https://ilatekpr.com/en/home-organization",
+   "canon": "https://las-marias.ilatekpr.com/en/home-organization"
+  },
+  "YguqLsKKaKutGTw0T1UV": {
+   "estado": "ok",
+   "ruta": "/en/alfombras-page",
+   "canonAntes": "https://ilatekpr.com/en/carpet-cleaning",
+   "canon": "https://las-marias.ilatekpr.com/en/carpet-cleaning"
+  },
+  "4SjgJYASR21qWsaJKZ1n": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-de-mudanza",
+   "canonAntes": "https://ilatekpr.com/en/move-in-move-out-cleaning",
+   "canon": "https://las-marias.ilatekpr.com/en/move-in-move-out-cleaning"
+  },
+  "gax2LS0vbNuZrFaE8jQ2": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cuanto-cuesta-sellar-un-techo-de-1200-pies-page"
+  },
+  "VuVHbkFDhqLHZLNitIhR": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/acrilico-elastomerico-vs-tpo-pvc-page"
+  },
+  "HpJpuCICdIo6DUvI4VE4": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-silicona-page",
+   "canonAntes": "https://ilatekpr.com/en/silicone-sealing",
+   "canon": "https://las-marias.ilatekpr.com/en/silicone-sealing"
+  },
+  "eyaF1MTem4HTJj6NGtE4": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-de-grietas-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-crack-repair",
+   "canon": "https://las-marias.ilatekpr.com/en/roof-crack-repair"
+  },
+  "zPjmNjoSKsBJq1muDwcs": {
+   "estado": "ok",
+   "ruta": "/en/techos-de-zinc",
+   "canonAntes": "https://ilatekpr.com/en/zinc-roofs",
+   "canon": "https://las-marias.ilatekpr.com/en/zinc-roofs"
+  },
+  "dXjBar96AQbS6vYLx6eF": {
+   "estado": "ok",
+   "ruta": "/en/techos-por-segmento",
+   "canonAntes": "https://ilatekpr.com/en/roofing-by-property-type",
+   "canon": "https://las-marias.ilatekpr.com/en/roofing-by-property-type"
+  },
+  "iHO3VvmMtU6QBq7lwIwc": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/acrilico-elastomerico-vs-membrana-liquida-page"
+  },
+  "iKIOvZEUC1pizDhbCBIM": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-residencial",
+   "canonAntes": "https://ilatekpr.com/en/residential-cleaning",
+   "canon": "https://las-marias.ilatekpr.com/en/residential-cleaning"
+  },
+  "8tXgAvZvwQVwxlrE3NCS": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintron-vs-marin-membrana-page"
+  },
+  "mzjRjKReuAjb5bO7Di9N": {
+   "estado": "ok",
+   "ruta": "/en/sellado-acrilico",
+   "canonAntes": "https://ilatekpr.com/en/acrylic-sealing",
+   "canon": "https://las-marias.ilatekpr.com/en/acrylic-sealing"
+  },
+  "FPHT1D8rfmqITbFqA8eY": {
+   "estado": "ok",
+   "ruta": "/techos-page",
+   "canonAntes": "https://ilatekpr.com/techos",
+   "canon": "https://las-marias.ilatekpr.com/techos"
+  },
+  "bXIEyfDU9raBYKlKFfgi": {
+   "estado": "ok",
+   "ruta": "/gracias-por-agendar-365020",
+   "canonAntes": "https://ilatekpr.com/team-form",
+   "canon": "https://las-marias.ilatekpr.com/team-form"
+  },
+  "nbzksbU3FObtOwinyJCe": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-cintron-page"
+  },
+  "fSMHZCIds0H5SyyUhjXo": {
+   "estado": "ok",
+   "ruta": "/comunidades-page",
+   "canonAntes": "https://ilatekpr.com/comunidades",
+   "canon": "https://las-marias.ilatekpr.com/comunidades"
+  },
+  "F6H5ldVQ1VnnEaAoViaU": {
+   "estado": "ok",
+   "ruta": "/en/reclutamiento-empleo-techos",
+   "canonAntes": "https://ilatekpr.com/en/reclutamiento-empleo-techos",
+   "canon": "https://las-marias.ilatekpr.com/en/reclutamiento-empleo-techos"
+  },
+  "3j2cHwvgXMALmh0hZqmv": {
+   "estado": "ok",
+   "ruta": "/en/lavado-a-presion",
+   "canonAntes": "https://ilatekpr.com/en/pressure-washing",
+   "canon": "https://las-marias.ilatekpr.com/en/pressure-washing"
+  },
+  "FvdzlEA5xqZRuS8J6DUT": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-de-techos-y-canaletas",
+   "canonAntes": "https://ilatekpr.com/en/roof-and-gutter-cleaning",
+   "canon": "https://las-marias.ilatekpr.com/en/roof-and-gutter-cleaning"
+  },
+  "Hvhru2CIwYuyOb1ZNbhz": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/preguntas-frecuentes-page"
+  },
+  "GpWCdpSGtMUuLaOqhaJR": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-758379",
+   "canonAntes": "https://ilatekpr.com/conocenos",
+   "canon": "https://las-marias.ilatekpr.com/conocenos"
+  },
+  "4ouDXTEloZrU7HNFO4ft": {
+   "estado": "ok",
+   "ruta": "/en/mantenimiento-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-maintenance",
+   "canon": "https://las-marias.ilatekpr.com/en/roof-maintenance"
+  },
+  "BxH9ZEsYEsqsesMNwvYf": {
+   "estado": "ok",
+   "ruta": "/politica-page",
+   "canonAntes": "https://ilatekpr.com/politica",
+   "canon": "https://las-marias.ilatekpr.com/politica"
+  },
+  "ifvcIIBvYFVTSSeh3GXq": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/conspro-bullbond-vs-windmar-page"
+  },
+  "dhUKosT8sWt8FofuslBa": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-poliuretano",
+   "canonAntes": "https://ilatekpr.com/en/polyurethane-sealing",
+   "canon": "https://las-marias.ilatekpr.com/en/polyurethane-sealing"
+  },
+  "88KRsLkVq28tm1QlJ052": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-de-goteras",
+   "canonAntes": "https://ilatekpr.com/en/leak-repair",
+   "canon": "https://las-marias.ilatekpr.com/en/leak-repair"
+  },
+  "gOCBT9H8QsXN73HGNblT": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cintron-vs-windmar-page"
+  },
+  "eF7L97k6eonvhwar4QIv": {
+   "estado": "ok",
+   "ruta": "/en/inspeccion-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-inspection",
+   "canon": "https://las-marias.ilatekpr.com/en/roof-inspection"
+  },
+  "39GR4Po0QRvfEvFBhAn5": {
+   "estado": "ok",
+   "ruta": "/en/limpieza-industrial",
+   "canonAntes": "https://ilatekpr.com/en/industrial-cleaning",
+   "canon": "https://las-marias.ilatekpr.com/en/industrial-cleaning"
+  },
+  "fZOZjsGbQBpvfV7ADEdg": {
+   "estado": "ok",
+   "ruta": "/en/lavado-a-presion-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-pressure-washing",
+   "canon": "https://las-marias.ilatekpr.com/en/roof-pressure-washing"
+  },
+  "W0nbdu9e5ZiF1rxNwmQj": {
+   "estado": "ok",
+   "ruta": "/en/garantia",
+   "canonAntes": "https://ilatekpr.com/en/warranty",
+   "canon": "https://las-marias.ilatekpr.com/en/warranty"
+  },
+  "oDsc4KBdgRfLpp4jTzsJ": {
+   "estado": "ok",
+   "ruta": "/home-page-243912-315320-834274-541166",
+   "canonAntes": "https://ilatekpr.com/pintura-residencial",
+   "canon": "https://las-marias.ilatekpr.com/pintura-residencial"
+  },
+  "YojXSBLYokKYITzSDoKk": {
+   "estado": "ok",
+   "ruta": "/en/servicios-techos",
+   "canonAntes": "https://ilatekpr.com/en/roofing-services",
+   "canon": "https://las-marias.ilatekpr.com/en/roofing-services"
+  },
+  "b7ZnjopPTL7kPIIc3D42": {
+   "estado": "sin-canonical",
+   "ruta": "/en/home-3806-page"
+  },
+  "PjPKDMiGBLatSUbXzoFG": {
+   "estado": "ok",
+   "ruta": "/en/reparacion-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-repair",
+   "canon": "https://las-marias.ilatekpr.com/en/roof-repair"
+  },
+  "w7DXNCDDaFnM29J9lTxj": {
+   "estado": "ok",
+   "ruta": "/en/electrodomesticos",
+   "canonAntes": "https://ilatekpr.com/en/appliance-cleaning",
+   "canon": "https://las-marias.ilatekpr.com/en/appliance-cleaning"
+  },
+  "I5phHMkfNlNtpKgQAPgC": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/acrilico-elastomerico-vs-membrana-asfaltica-page"
+  },
+  "yqELN6sZbs0aQlxUioL8": {
+   "estado": "ok",
+   "ruta": "/en/sellado-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-sealing",
+   "canon": "https://las-marias.ilatekpr.com/en/roof-sealing"
+  },
+  "GsdARVc4T0jcYm5O68kN": {
+   "estado": "ok",
+   "ruta": "/en/servicios",
+   "canonAntes": "https://ilatekpr.com/en/services",
+   "canon": "https://las-marias.ilatekpr.com/en/services"
+  },
+  "Vt2hGPZzxgAqrNXmW2FQ": {
+   "estado": "ok",
+   "ruta": "/en/recubrimiento-elastomerico",
+   "canonAntes": "https://ilatekpr.com/en/elastomeric-coating",
+   "canon": "https://las-marias.ilatekpr.com/en/elastomeric-coating"
+  },
+  "IWEwbTF3zYvyoskYpphm": {
+   "estado": "sin-canonical",
+   "ruta": "/en/garantia-9006-page"
+  },
+  "JtX5rNVahisFT8eN15UH": {
+   "estado": "sin-canonical",
+   "ruta": "/blog/cuando-sellar-el-techo-en-puerto-rico-page"
+  },
+  "jd1AaPq1KXqAk7aQHwtZ": {
+   "estado": "ok",
+   "ruta": "/en/membrana-asfaltica",
+   "canonAntes": "https://ilatekpr.com/en/asphalt-membrane",
+   "canon": "https://las-marias.ilatekpr.com/en/asphalt-membrane"
+  },
+  "yzuVuzC2bQTzooe1rZBB": {
+   "estado": "ok",
+   "ruta": "/en/empozamiento-de-techos",
+   "canonAntes": "https://ilatekpr.com/en/roof-ponding",
+   "canon": "https://las-marias.ilatekpr.com/en/roof-ponding"
+  }
+ },
+ "resumen": {
+  "total": 157,
+  "ok": 130,
+  "fallos": 0,
+  "sinCanonical": 27,
+  "yaCorrectos": 0,
+  "at": "2026-11-30T04:15:43.983Z"
+ }
+}

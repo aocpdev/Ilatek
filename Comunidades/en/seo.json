@@ -1,0 +1,18 @@
+{
+  "source": "Comunidades/en/landing-pages/communities.en.html",
+  "language": "en",
+  "status": "plantilla-local-delta-system",
+  "metaTagTitle": "Communities We Serve in Puerto Rico | Ilatek",
+  "metaTagDescription": "Ilatek serves all 78 municipalities of Puerto Rico. Find your town and request roof repair, sealing or cleaning service.",
+  "metaTagImage": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac7ec6961217e682bbf3ae6.png",
+  "locationCustomValue": "{{custom_values.business__county_name}}",
+  "metaTagImageAlt": "Communities We Serve in Puerto Rico — Ilatek",
+  "canonical": "https://{{custom_values.website_url}}/en/communities",
+  "socialImageFile": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac7ec6961217e682bbf3ae6.png",
+  "alternates": {
+    "es-PR": "https://{{custom_values.website_url}}/comunidades",
+    "en-US": "https://{{custom_values.website_url}}/en/communities",
+    "x-default": "https://{{custom_values.website_url}}/comunidades"
+  },
+  "publication": "Pendiente de publicar en GHL; no modifica la página española."
+}

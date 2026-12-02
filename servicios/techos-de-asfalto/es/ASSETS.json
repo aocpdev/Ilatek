@@ -15,12 +15,20 @@
   "socialImage": {
     "role": "social-image",
     "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-de-asfalto-1200.webp",
-    "file": "assets/meta-image.webp",
+    "file": "assets/social/techos-de-asfalto-1200.webp",
     "status": "local-copy",
-    "bytes": 113668,
-    "sha256": "006eba2cb44df2f66a57e3aa26d79e53d44c8e909b89c117f76b955ef0aa6d5d"
+    "bytes": 114380,
+    "sha256": "413a7167dac80b5d252a3a708575b47bebc60c19691e924690645cb59e57e77f"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-de-asfalto-1200.webp",
+      "file": "assets/social/techos-de-asfalto-1200.webp",
+      "status": "local-copy",
+      "bytes": 114380,
+      "sha256": "413a7167dac80b5d252a3a708575b47bebc60c19691e924690645cb59e57e77f"
+    },
     {
       "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
@@ -39,27 +47,19 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f82c503e697d5ff24e.webp",
-      "file": "assets/media/6ac046f82c503e697d5ff24e.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/asfalto-1.webp",
+      "file": "assets/media/reemplazos/asfalto-1.webp",
       "status": "local-copy",
-      "bytes": 184688,
-      "sha256": "1492883798aa761076e0a2cdcfe748beff48d86690c1a91b2ca37aabee1c6378"
+      "bytes": 181118,
+      "sha256": "d64921afa0b6cd7d76bae24abecb4f2c5206872eda5226743079c0cdfd9a30f6"
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/asfalto-2.webp",
+      "file": "assets/media/reemplazos/asfalto-2.webp",
       "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ecf30b488137bfa41c.webp",
-      "file": "assets/media/6ac046ecf30b488137bfa41c.webp",
-      "status": "local-copy",
-      "bytes": 87510,
-      "sha256": "b62564bf27d79c190d50f46426ecbc05ee63da8118bddc91937ff73695593791"
+      "bytes": 142328,
+      "sha256": "365702de46df8ed17e3249309bf4be5f74dfb5847cf7f1718ce53f610d2a1330"
     },
     {
       "role": "media-or-fallback",
@@ -126,12 +126,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "social-image",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-de-asfalto-1200.webp",
-      "file": "assets/meta-image.webp",
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp",
+      "file": "assets/media/reparacion.webp",
       "status": "local-copy",
-      "bytes": 113668,
-      "sha256": "006eba2cb44df2f66a57e3aa26d79e53d44c8e909b89c117f76b955ef0aa6d5d"
+      "bytes": 171682,
+      "sha256": "81364101ee74707073384d82a5032b98e3f78ce9228899651ce0117aedf1fcbc"
     }
   ]
 }

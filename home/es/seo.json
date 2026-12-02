@@ -4,10 +4,10 @@
   "status": "plantilla-local-delta-system",
   "metaTagTitle": "Limpieza y Mantenimiento de Propiedades en {{custom_values.business__county_name}} | Ilatek",
   "metaTagDescription": "Limpieza residencial, comercial e industrial + mantenimiento de techos en {{custom_values.business__county_name}}. Precios claros por servicio, cotizador online y cobertura en los 78 municipios.",
-  "metaTagImage": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/befb03bd-a721-4b0d-916e-5f25a59f8cd8.webp",
+  "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/home-1200.webp",
   "locationCustomValue": "{{custom_values.business__county_name}}",
   "metaTagImageAlt": "Ilatek Property Solution — {{custom_values.business__county_name}}",
   "canonical": "https://{{custom_values.website_url}}/home",
-  "socialImageFile": "assets/meta-image.webp",
+  "socialImageFile": "assets/social/home-1200.webp",
   "publication": "No modificada en GHL; verificar el HEAD publicado."
 }

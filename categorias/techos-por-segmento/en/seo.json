@@ -1,0 +1,18 @@
+{
+  "source": "categorias/techos-por-segmento/en/landing-pages/roofing-by-property-type.en.html",
+  "language": "en",
+  "status": "plantilla-local-delta-system",
+  "metaTagTitle": "Residential, Commercial and Industrial Roof Sealing in {{custom_values.business__county_name}} | Ilatek Techos",
+  "metaTagDescription": "Residential, Commercial and Industrial Roof Sealing in {{custom_values.business__county_name}} from $250. Instant quote, clear written pricing and a $50 deposit deducted from the total. Coverage across all 78 municipalities.",
+  "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-por-segmento-1200.webp",
+  "locationCustomValue": "{{custom_values.business__county_name}}",
+  "metaTagImageAlt": "Residential, Commercial and Industrial Roof Sealing in {{custom_values.business__county_name}} — Ilatek",
+  "canonical": "https://{{custom_values.website_url}}/en/roofing-by-property-type",
+  "socialImageFile": "assets/social/techos-por-segmento-1200.webp",
+  "alternates": {
+    "es-PR": "https://{{custom_values.website_url}}/techos-por-segmento",
+    "en-US": "https://{{custom_values.website_url}}/en/roofing-by-property-type",
+    "x-default": "https://{{custom_values.website_url}}/techos-por-segmento"
+  },
+  "publication": "Pendiente de publicar en GHL; no modifica la página española."
+}

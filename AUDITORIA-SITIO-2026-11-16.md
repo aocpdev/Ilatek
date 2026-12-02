@@ -50,14 +50,14 @@ Páginas con mención de precio por pie²: **32** de 96 · con precio por pie² 
 Comprobado en el navegador sobre las páginas vivas (naturalWidth = 0):
 
 - /servicios: 6ab0c2d4ff484614db70610b.png [Servicios de Limpieza en Pue] · 6ab0c2d44091fa65e6a436d3.png [Servicios de Limpieza en Pue] · 6ab0c2d4ff484614db70610c.png [Servicios de Limpieza en Pue]
-- /servicios-techos: 6ac046fd02569bee7cbccca0.webp [Todos los servicios de techo] · sellado.webp [Todos los servicios de techo] · 6ac046fd02569bee7cbccca0.webp [Todos los servicios de techo] · sellado.webp [Todos los servicios de techo]
+- /servicios-techos: reemplazos/reparacion-1.webp [Todos los servicios de techo] · sellado.webp [Todos los servicios de techo] · reemplazos/reparacion-1.webp [Todos los servicios de techo] · sellado.webp [Todos los servicios de techo]
 - /en/home: 6ac046f0150d6ea53dbd50a0.webp [All roofing services in Puer]
 
 Comprobado por HTTP sobre las URLs de las fuentes (incluye las EN aún no publicadas):
 
-- /servicios: limpieza-residencial-800.webp (404), limpieza-comercial-800.webp (404), limpieza-industrial-800.webp (404)
+- /servicios: limpieza-profunda-1000.webp (404), limpieza-industrial-800.webp (404), limpieza-industrial-800.webp (404)
 - /servicios-techos: 6ac8583f195f9172ed03ad7b.webp (404)
-- /en/servicios: limpieza-residencial-800.webp (404), limpieza-comercial-800.webp (404), limpieza-industrial-800.webp (404)
+- /en/servicios: limpieza-profunda-1000.webp (404), limpieza-industrial-800.webp (404), limpieza-industrial-800.webp (404)
 - /en/servicios-techos: 6ac8583f195f9172ed03ad7b.webp (404)
 
 ## 3. Imagen del hero repetida en la sección siguiente
@@ -74,17 +74,17 @@ Páginas de servicios afectadas: **14**.
 - /electrodomesticos: 6ac8582c195f9172ed03aaa3.jpg ×2
 - /limpieza-comercial: 6ac8582a195f9172ed03aa2b.jpg ×2
 - /limpieza-de-mudanza: 6ac8582ccc7a5a2b73475cdd.jpg ×2
-- /limpieza-de-techos-y-canaletas: 6ac046ee150d6ea53dbd5044.webp ×2
+- /limpieza-de-techos-y-canaletas: reemplazos/canaletas-1.webp ×2
 - /limpieza-estandar: 6ac8582c89da6e6f9bc73a2a.jpg ×2
 - /limpieza-industrial: 6ac8582ebbad531ac844941b.jpg ×2
 - /limpieza-profunda: 6ac8582ec478ac55355c45ae.jpg ×2
 - /limpieza-residencial: 6ac8582fcc7a5a2b73475d89.jpg ×2
 - /organizacion: 6ac8582f195f9172ed03ab19.jpg ×2
 - /post-construccion: 6ac8582ecc7a5a2b73475d41.jpg ×2
-- /sellado-de-poliuretano: 6ac046f28493229874263903.webp ×2
+- /sellado-de-poliuretano: reemplazos/poliuretano-1.webp ×2
 - /servicios: 6acaa576195f9172ed3a852a.jpg ×3
-- /servicios-techos: 6ac046f8f30b488137bfa4ee.webp ×2, 6ac046f802569bee7cbccc2c.webp ×2
-- /techos: 6ac046f8f30b488137bfa4ee.webp ×2, 6ac046f802569bee7cbccc2c.webp ×2
+- /servicios-techos: reemplazos/mantenimiento-2.webp ×2, reemplazos/impermeabilizacion-2.webp ×2
+- /techos: reemplazos/mantenimiento-2.webp ×2, reemplazos/impermeabilizacion-2.webp ×2
 - /ventanas: 6ac8582c89da6e6f9bc73a1f.jpg ×2
 - /en/airbnb-turnover: 6ac8582b89da6e6f9bc739d2.jpg ×2
 - /en/alfombras: 6ac8582acc7a5a2b73475c6d.jpg ×2
@@ -92,19 +92,19 @@ Páginas de servicios afectadas: **14**.
 - /en/home: 6ac8583a195f9172ed03ac77.jpg ×2, 6ac8583cc478ac55355c47d3.jpg ×2, 6ac8583e89da6e6f9bc73cf5.jpg ×2, 6ac85838195f9172ed03ac13.jpg ×2
 - /en/limpieza-comercial: 6ac8582a195f9172ed03aa2b.jpg ×2
 - /en/limpieza-de-mudanza: 6ac8582ccc7a5a2b73475cdd.jpg ×2
-- /en/limpieza-de-techos-y-canaletas: 6ac046ee150d6ea53dbd5044.webp ×2
+- /en/limpieza-de-techos-y-canaletas: reemplazos/canaletas-1.webp ×2
 - /en/limpieza-estandar: 6ac8582c89da6e6f9bc73a2a.jpg ×2
 - /en/limpieza-industrial: 6ac8582ebbad531ac844941b.jpg ×2
 - /en/limpieza-profunda: 6ac8582ec478ac55355c45ae.jpg ×2
 - /en/limpieza-residencial: 6ac8582fcc7a5a2b73475d89.jpg ×2
-- /en/membrana-asfaltica: 6ac046f82c503e697d5ff24e.webp ×2
+- /en/membrana-asfaltica: reemplazos/membrana-1.webp ×2
 - /en/organizacion: 6ac8582f195f9172ed03ab19.jpg ×2
 - /en/post-construccion: 6ac8582ecc7a5a2b73475d41.jpg ×2
-- /en/sellado-de-poliuretano: 6ac046f28493229874263903.webp ×2
-- /en/sellado-de-silicona: 6ac046f585f560d1666999aa.webp ×2
+- /en/sellado-de-poliuretano: reemplazos/poliuretano-1.webp ×2
+- /en/sellado-de-silicona: reemplazos/silicona-1.webp ×2
 - /en/servicios: 6acaa576195f9172ed3a852a.jpg ×3
-- /en/servicios-techos: 6ac046f8f30b488137bfa4ee.webp ×2, 6ac046f802569bee7cbccc2c.webp ×2
-- /en/techos: 6ac046f8f30b488137bfa4ee.webp ×2, 6ac046f802569bee7cbccc2c.webp ×2
+- /en/servicios-techos: reemplazos/mantenimiento-2.webp ×2, reemplazos/impermeabilizacion-2.webp ×2
+- /en/techos: reemplazos/mantenimiento-2.webp ×2, reemplazos/impermeabilizacion-2.webp ×2
 - /en/ventanas: 6ac8582c89da6e6f9bc73a1f.jpg ×2
 
 ## 5. FAQ y datos estructurados para Google

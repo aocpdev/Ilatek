@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:40:06.382Z",
+ "pageId": "qNA8Bzu6ZQdafAxFXVFI",
+ "title": "Roofing Services in {{custom_values.county_name_and_state}} | Ilatek Property Solution",
+ "desc": "Roof repair, sealing and maintenance services in {{custom_values.county_name_and_state}}. Clear written pricing and coverage across all 78 municipalities.",
+ "before": {
+  "title": "Roofing Services in {{custom_values.business__county_name}} | Ilatek",
+  "desc": "Roof repair, sealing and maintenance services in {{custom_values.business__county_name}}. Clear written pricing and coverage across all 78 municipalities."
+ },
+ "applied": true,
+ "status": "ok"
+}

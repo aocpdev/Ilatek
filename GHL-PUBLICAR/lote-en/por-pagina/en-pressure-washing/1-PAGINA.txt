@@ -1,0 +1,12 @@
+Nombre en GHL: Sitio - Pressure Washing in {{custom_values.business__county_name}} EN
+Slug: en/pressure-washing
+URL: https://ilatekpr.com/en/pressure-washing
+Acción: CREAR
+Idioma: EN
+Idioma del artefacto: en
+Origen en el repo: servicios/lavado-a-presion/en/landing-pages/pressure-washing.en.html
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html
+Par español: /lavado-a-presion
+hreflang: es-PR /lavado-a-presion · en-US /en/pressure-washing · x-default /lavado-a-presion
+Notas: Página inglesa nueva, generada desde la española actual. Mismos custom values, clima y footer del Home. No publicar todavía.
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (304 KB, sha256 de27ca7388c7)

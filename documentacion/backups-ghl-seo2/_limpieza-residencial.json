@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:26:13.730Z",
+ "pageId": "Vu2tbk5IhTD10dy6AjEi",
+ "title": "Limpieza Residencial en {{custom_values.county_name_and_state}} | Ilatek Property Solution",
+ "desc": "Limpieza residencial de Ilatek en {{custom_values.county_name_and_state}}: limpieza regular (desde $250) y profunda (desde $250) para casas y apartamentos en los 78 municipios.",
+ "before": {
+  "title": "Limpieza Residencial | Ilatek",
+  "desc": "Limpieza residencial de Ilatek en Puerto Rico: limpieza regular (desde $250) y profunda (desde $250) para casas y apartamentos en los 78 municipios."
+ },
+ "applied": true,
+ "status": "ok"
+}

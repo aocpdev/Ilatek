@@ -1,0 +1,22 @@
+{
+ "at": "2026-11-29T04:57:14.647Z",
+ "pageId": "wx22buIIoJocPotRlwRO",
+ "canonical": null,
+ "title": "Servicios de Limpieza en Puerto Rico | Ilatek",
+ "desc": null,
+ "before": {
+  "title": "Servicios de Limpieza en Puerto Rico | Ilatek Property Solution",
+  "desc": "En Ilatek property Solution ofrecemos: Limpieza residencial, comercial e industrial en Puerto Rico. Cotización clara en minutos.",
+  "canonical": "https://ilatekpr.com/servicios"
+ },
+ "titleWas": "Servicios de Limpieza en {{custom_values.business__county_name}} | Ilatek Property Solution",
+ "contentApplied": true,
+ "status": "ok",
+ "live": {
+  "title": "Servicios de Limpieza en Puerto Rico | Ilatek",
+  "desc": "En Ilatek property Solution ofrecemos: Limpieza residencial, comercial e industrial en Puerto Rico. Cotización clara en minutos.",
+  "canon": [
+   "https://ilatekpr.com/servicios"
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+Nombre en GHL: Sitio - About Ilatek in {{custom_values.business__county_name}} EN
+Slug: en/about
+URL: https://ilatekpr.com/en/about
+Acción: CREAR
+Idioma: EN
+Idioma del artefacto: en
+Origen en el repo: conocenos/en/landing-pages/about.en.html
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html
+Par español: /conocenos
+hreflang: es-PR /conocenos · en-US /en/about · x-default /conocenos
+Notas: Página inglesa nueva, generada desde la española actual. Mismos custom values, clima y footer del Home. No publicar todavía.
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (190 KB, sha256 97b32e4c87a4)

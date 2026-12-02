@@ -1,0 +1,85 @@
+<!-- ILATEK:EN-GLOBAL-FIX:START -->
+<script>
+(function () {
+  'use strict';
+  var path = location.pathname.replace(/\/+$/, '');
+  var isEn = /^\/en(?:\/|$)/.test(path);
+  var isServices = path === '/servicios' || path === '/en/services';
+  /* El mapa de comunidades vive en una sección full-bleed con 100vw. En
+     móviles cuyo viewport visual es menor que 100vw (Safari), la sección
+     queda más ancha que la pantalla y el mapa se pega a la derecha. En
+     móvil se ancla al 100% del contenedor y se fuerza el ajuste del mapa;
+     en escritorio no cambia nada. */
+  if (!document.getElementById('ilatek-com-map-mobile-center')) {
+    var mapCss = document.createElement('style');
+    mapCss.id = 'ilatek-com-map-mobile-center';
+    mapCss.textContent = '@media(max-width:640px){#ilatek-mapa-comunidades{width:100%!important;max-width:100%!important;margin-inline:0!important;padding-inline:0!important}#ilatek-mapa-comunidades .ilk-com__mapa{width:100%!important;max-width:100%!important;min-width:0!important;margin-inline:auto!important}#ilatek-mapa-comunidades .maplibregl-canvas{max-width:100%!important}}';
+    (document.head || document.documentElement).appendChild(mapCss);
+  }
+  if (!isEn && !isServices) return;
+  var doc = document;
+  var RES_IMG = 'https://files.leadconnectorhq.com/file/6ac8582fc478ac55355c4646/limpieza-residencial-ilatek-property-solution-2.jpg';
+  var COM_IMG = 'https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/limpieza/Limpieza%20Comercial%20-%20Ilatek%20Property%20Solution%20-%201.jpg';
+  function translateCookieBanner() {
+    var banner = doc.querySelector('.hl-cookie-consent-banner');
+    if (!banner) return;
+    var text = banner.querySelector('.banner-text');
+    if (text && text.textContent.indexOf('We use cookies') !== 0) {
+      text.innerHTML = 'We use cookies to improve your experience on our site. By using our site, you accept the use of cookies. If you reject cookies, non-essential cookies will not be loaded. <a class="learn-more" href="https://ilatekpr.com/en/privacy-policy">Privacy Policy</a>';
+    }
+    var customize = banner.querySelector('.button.customize');
+    if (customize && customize.textContent !== 'Customize') customize.textContent = 'Customize';
+    var accept = banner.querySelector('#accept-all');
+    if (accept && accept.textContent !== 'Accept') accept.textContent = 'Accept';
+    var reject = banner.querySelector('.button.secondary');
+    if (reject && reject.textContent !== 'Reject') reject.textContent = 'Reject';
+  }
+  function translateTownLabels() {
+    var links = doc.querySelectorAll('#ilatek-cobertura-dir a[aria-label]');
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i];
+      var label = a.getAttribute('aria-label') || '';
+      if (label.indexOf('Visita la página de Ilatek en ') === 0) {
+        a.setAttribute('aria-label', "Visit Ilatek's page in " + label.slice('Visita la página de Ilatek en '.length));
+      }
+    }
+  }
+  function fixServiceImages() {
+    var imgs = doc.querySelectorAll('img');
+    for (var i = 0; i < imgs.length; i++) {
+      var img = imgs[i];
+      var src = img.getAttribute('src') || '';
+      var wanted = '';
+      if (src.indexOf('svc-regular-800.webp') > -1) wanted = RES_IMG;
+      else if (src.indexOf('svc-ventanas-800.webp') > -1) wanted = COM_IMG;
+      if (!wanted) continue;
+      /* Quitar el fallback impide que el onerror vuelva a la imagen vieja. */
+      img.removeAttribute('onerror');
+      img.removeAttribute('srcset');
+      if (img.getAttribute('src') !== wanted) img.setAttribute('src', wanted);
+    }
+  }
+  function run() {
+    if (isEn) {
+      translateCookieBanner();
+      translateTownLabels();
+    }
+    if (isServices) fixServiceImages();
+  }
+  var queued = false;
+  function schedule() {
+    if (queued) return;
+    queued = true;
+    (window.requestAnimationFrame || window.setTimeout)(function () {
+      queued = false;
+      run();
+    });
+  }
+  if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', schedule, { once: true });
+  else schedule();
+  if (window.MutationObserver) {
+    new MutationObserver(schedule).observe(doc.documentElement, { childList: true, subtree: true });
+  }
+})();
+</script>
+<!-- ILATEK:EN-GLOBAL-FIX:END -->

@@ -104,6 +104,20 @@ export function reviewsParts(rootId, cfg) {
   return { style, markup, tabs };
 }
 
+// Clima: bloque canónico del Home, adaptado al vertical de techos. El runtime
+// compartido no se toca; solo cambian familia, servicio, CTA y la lista de
+// servicios que alimenta el selector. Las entradas de limpieza se retiran del
+// selector porque esta landing no vende esa línea.
+export function climaSection() {
+  let out = read('componentes/ghl-clima-embed.html').trim();
+  out = out
+    .replace('data-clima-family="limpieza"', 'data-clima-family="techos"')
+    .replace('data-clima-service="Limpieza y Techos"', 'data-clima-service="Reparación y Sellado de Techos"')
+    .replace('data-clima-pick="mantenimiento de techos y limpieza en exteriores"', 'data-clima-pick="reparación y sellado de techos"')
+    .replace('data-clima-dest="/cotizacion"', 'data-clima-dest="/cotizacion-techos"');
+  return out.replace(/\["limpieza","[^"]+"\],?/g, '');
+}
+
 
 // Img alt/title patch: cubre imágenes nativas de GHL y de widgets inyectados, que
 // llegan sin alt. Rellena alt (y title) con el title del elemento, un encabezado

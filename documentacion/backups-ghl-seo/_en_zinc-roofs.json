@@ -1,0 +1,25 @@
+{
+ "at": "2026-11-29T04:56:01.723Z",
+ "pageId": "dPNvuhHdBGNYTc30vAKA",
+ "canonical": "https://ilatekpr.com/en/zinc-roofs",
+ "title": null,
+ "desc": "Zinc and metal roof repair from $250 in {{custom_values.business__county_name}}. Rust treatment, seam and fastener sealing, elastomeric coating and warranty on every job.",
+ "before": {
+  "title": "Zinc and Metal Roof Repair in Puerto Rico | Ilatek",
+  "desc": "Zinc and Metal Roof Repair from $250 at Puerto Rico in Puerto Rico from $250.",
+  "canonical": "https://ilatekpr.com/en/techos-de-zinc"
+ },
+ "descWas": "Zinc and Metal Roof Repair from $250 at {{custom_values.business__county_name}} in {{custom_values.business__county_name}} from $250.",
+ "contentApplied": true,
+ "canonicalRows": [
+  "https://ilatekpr.com/en/zinc-roofs"
+ ],
+ "status": "ok",
+ "live": {
+  "title": "Zinc and Metal Roof Repair in Puerto Rico | Ilatek",
+  "desc": "Zinc and metal roof repair from $250 in Puerto Rico. Rust treatment, seam and fastener sealing, elastomeric coating and warranty on every job.",
+  "canon": [
+   "https://ilatekpr.com/en/zinc-roofs"
+  ]
+ }
+}

@@ -59,7 +59,7 @@ const headSeo = [
   '<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">',
   '',
   ...pages.map((p) => {
-    const url = 'https://{{custom_values.website_url}}/' + (p.slug === 'techos' ? 'home' : p.slug);
+    const url = 'https://{{custom_values.website_url}}/' + p.slug;
     const t = esc(p.metaTitle);
     const d = esc(p.metaDescription);
     // Imagen social dedicada: tarjeta 1200×630 generada por tools/build-social-cards.py.
@@ -94,7 +94,7 @@ const headSeo = [
 fs.writeFileSync(path.join(OUT, 'ghl-techos-head-seo.html'), localizeHtml(headSeo), 'utf8');
 
 // ─────────────────────────── Sitemap: fragmento + bloque en sitemap.xml ───────────────────────────
-const urlEntries = pages.filter(function (p) { return p.role !== 'hub'; }).map(
+const urlEntries = pages.map(
   (p) => `  <url><loc>https://ilatekpr.com/${p.slug}</loc><lastmod>${TODAY}</lastmod><changefreq>monthly</changefreq><priority>${p.role === 'hub' ? '0.9' : p.role === 'mother' ? '0.8' : '0.7'}</priority></url>`
 );
 fs.writeFileSync(path.join(OUT, 'techos-sitemap-fragment.xml'),

@@ -1,0 +1,18 @@
+{
+  "source": "servicios/techos-de-teja/en/landing-pages/tile-roofs.en.html",
+  "language": "en",
+  "status": "plantilla-local-delta-system",
+  "metaTagTitle": "Tile Roof Repair from $250 at {{custom_values.business__county_name}} | Ilatek Techos",
+  "metaTagDescription": "Tile Roof Repair from $250 at {{custom_values.business__county_name}} in {{custom_values.business__county_name}} from $250. Instant quote, clear written pricing and a $50 deposit deducted from the total. Coverage across all 78 municipalities.",
+  "metaTagImage": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-de-teja-1200.webp",
+  "locationCustomValue": "{{custom_values.business__county_name}}",
+  "metaTagImageAlt": "Tile Roof Repair from $250 at {{custom_values.business__county_name}} — Ilatek",
+  "canonical": "https://{{custom_values.website_url}}/en/tile-roofs",
+  "socialImageFile": "assets/social/techos-de-teja-1200.webp",
+  "alternates": {
+    "es-PR": "https://{{custom_values.website_url}}/techos-de-teja",
+    "en-US": "https://{{custom_values.website_url}}/en/tile-roofs",
+    "x-default": "https://{{custom_values.website_url}}/techos-de-teja"
+  },
+  "publication": "Pendiente de publicar en GHL; no modifica la página española."
+}

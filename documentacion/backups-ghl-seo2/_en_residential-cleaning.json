@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:27:26.587Z",
+ "pageId": "jYWIzK6hwFEn5w5cw6Bb",
+ "title": "Residential Cleaning in {{custom_values.county_name_and_state}} | Ilatek Property Solution",
+ "desc": "Residential cleaning in {{custom_values.county_name_and_state}}: regular and deep cleaning from $250 for houses and apartments across the 78 municipalities.",
+ "before": {
+  "title": "Residential Cleaning in {{custom_values.business__county_name}} | Ilatek",
+  "desc": "Residential cleaning in {{custom_values.business__county_name}}: regular and deep cleaning from $250 for houses and apartments across the 78 municipalities."
+ },
+ "applied": true,
+ "status": "ok"
+}

@@ -15,12 +15,20 @@
   "socialImage": {
     "role": "social-image",
     "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-de-zinc-1200.webp",
-    "file": "assets/meta-image.webp",
+    "file": "assets/social/techos-de-zinc-1200.webp",
     "status": "local-copy",
-    "bytes": 167290,
-    "sha256": "df2721abe0bc45b994446c3e525208909b019b62814e845852220cb0fdf2225f"
+    "bytes": 168322,
+    "sha256": "46f1ece42acd9c4f1199bc58b3b47d03600206144e11395f36b4e21da142fdcb"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-de-zinc-1200.webp",
+      "file": "assets/social/techos-de-zinc-1200.webp",
+      "status": "local-copy",
+      "bytes": 168322,
+      "sha256": "46f1ece42acd9c4f1199bc58b3b47d03600206144e11395f36b4e21da142fdcb"
+    },
     {
       "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
@@ -44,14 +52,6 @@
       "status": "local-copy",
       "bytes": 8893705,
       "sha256": "23ca773d75f30642e8b86e431344c3acadbe9e78f48ebee10603fc4e92c2ab9f"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -142,12 +142,12 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "social-image",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-de-zinc-1200.webp",
-      "file": "assets/meta-image.webp",
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp",
+      "file": "assets/media/reparacion.webp",
       "status": "local-copy",
-      "bytes": 167290,
-      "sha256": "df2721abe0bc45b994446c3e525208909b019b62814e845852220cb0fdf2225f"
+      "bytes": 171682,
+      "sha256": "81364101ee74707073384d82a5032b98e3f78ce9228899651ce0117aedf1fcbc"
     }
   ]
 }

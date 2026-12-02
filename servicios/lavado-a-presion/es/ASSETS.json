@@ -16,13 +16,21 @@
   ],
   "socialImage": {
     "role": "social-image",
-    "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/9f1c63e4-7d4a-4c48-882b-2d64aca66399.webp",
-    "file": "assets/meta-image.webp",
+    "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/lavado-a-presion-1200.webp",
+    "file": "assets/social/lavado-a-presion-1200.webp",
     "status": "local-copy",
-    "bytes": 149852,
-    "sha256": "c4ce8dd4bd8587c759687434c6b3fc67bcfdd861c0f5d207111e53225480323c"
+    "bytes": 150722,
+    "sha256": "3e27f2cb1475b911a8a1ae92a552d8447168e152533a6fc2a379a3ef681843cb"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/lavado-a-presion-1200.webp",
+      "file": "assets/social/lavado-a-presion-1200.webp",
+      "status": "local-copy",
+      "bytes": 150722,
+      "sha256": "3e27f2cb1475b911a8a1ae92a552d8447168e152533a6fc2a379a3ef681843cb"
+    },
     {
       "role": "social-image",
       "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/9f1c63e4-7d4a-4c48-882b-2d64aca66399.webp",

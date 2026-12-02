@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:15:29.746Z",
+ "pageId": "XcY0pTJaQOWK80TfZz1H",
+ "title": "Carpet Cleaning in {{custom_values.county_name_and_state}} | Ilatek Property Solution",
+ "desc": "Carpet Cleaning in {{custom_values.county_name_and_state}} from $250. Instant quote, clear written pricing and a $50 deposit deducted from the total.",
+ "before": {
+  "title": "Carpet Cleaning in {{custom_values.business__county_name}} | Ilatek",
+  "desc": "Carpet Cleaning in Puerto Rico from $250. Instant quote, clear written pricing and a $50 deposit deducted from the total."
+ },
+ "applied": true,
+ "status": "ok"
+}

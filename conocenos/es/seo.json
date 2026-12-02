@@ -1,0 +1,13 @@
+{
+  "source": "conocenos/es/landing-pages/conocenos.html",
+  "language": "es",
+  "status": "nueva-pagina-local",
+  "metaTagTitle": "Conócenos en {{custom_values.business__county_name}} | Ilatek Property Solution",
+  "metaTagDescription": "Conoce a Aida Cintron y Luis A. Cardec, fundadores de Ilatek, y el propósito que guía cada servicio de limpieza y mantenimiento en {{custom_values.business__county_name}}.",
+  "metaTagImage": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/befb03bd-a721-4b0d-916e-5f25a59f8cd8.webp",
+  "locationCustomValue": "{{custom_values.business__county_name}}",
+  "metaTagImageAlt": "Aida Cintron y Luis A. Cardec, fundadores de Ilatek en {{custom_values.business__county_name}}",
+  "canonical": "https://{{custom_values.website_url}}/conocenos",
+  "socialImageFile": "assets/meta-image.webp",
+  "publication": "No publicada en GHL; pendiente de aprobación."
+}

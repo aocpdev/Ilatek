@@ -1,0 +1,12 @@
+Nombre en GHL: Sitio - Roof Inspection in {{custom_values.business__county_name}} EN
+Slug: en/roof-inspection
+URL: https://ilatekpr.com/en/roof-inspection
+Acción: CREAR
+Idioma: EN
+Idioma del artefacto: en
+Origen en el repo: servicios/inspeccion-de-techos/en/landing-pages/roof-inspection.en.html
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html
+Par español: /inspeccion-de-techos
+hreflang: es-PR /inspeccion-de-techos · en-US /en/roof-inspection · x-default /inspeccion-de-techos
+Notas: Página inglesa nueva, generada desde la española actual. Mismos custom values, clima y footer del Home. No publicar todavía.
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (312 KB, sha256 5434f9adab2d)

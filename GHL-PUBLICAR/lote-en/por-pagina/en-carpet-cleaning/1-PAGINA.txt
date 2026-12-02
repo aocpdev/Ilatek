@@ -1,0 +1,12 @@
+Nombre en GHL: Sitio - Carpet Cleaning in {{custom_values.business__county_name}} EN
+Slug: en/carpet-cleaning
+URL: https://ilatekpr.com/en/carpet-cleaning
+Acción: CREAR
+Idioma: EN
+Idioma del artefacto: en
+Origen en el repo: servicios/alfombras/en/landing-pages/carpet-cleaning.en.html
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html
+Par español: /alfombras
+hreflang: es-PR /alfombras · en-US /en/carpet-cleaning · x-default /alfombras
+Notas: Página inglesa nueva, generada desde la española actual. Mismos custom values, clima y footer del Home. No publicar todavía.
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (303 KB, sha256 8b9eca5034c1)

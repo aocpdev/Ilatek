@@ -91,7 +91,7 @@ const headSeo = read('techos/ghl-techos-head-seo.html').replaceAll('https://{{cu
 const canonicals = [...headSeo.matchAll(/<link rel="canonical" href="https:\/\/ilatekpr\.com\/([a-z0-9-]*)">/g)].map((m) => m[1]);
 const canonicalSet = new Set(canonicals);
 const canonErrs = [];
-const canonSlugs = slugs.map(function (s) { return s === 'techos' ? 'home' : s; });
+const canonSlugs = slugs;
 const canonSet = new Set(canonSlugs);
 if (canonicals.length !== canonSlugs.length) canonErrs.push(`${canonicals.length} canonical != ${canonSlugs.length} esperados`);
 canonSlugs.forEach(function (s) { if (!canonicalSet.has(s)) canonErrs.push(`falta canonical /${s}`); });
@@ -103,7 +103,7 @@ const ogTitleOk = ogTitles === slugs.length ? slugs.length : 0;
 if (ogTitles !== slugs.length) fail('head-seo', ogTitles + ' og:title != ' + slugs.length + ' esperados');
 
 // ─────────────────────────── 3. Sitemap: fragmento + sitemap.xml ───────────────────────────
-const sitemapSlugs = slugs.filter(function (s) { return s !== 'techos'; });
+const sitemapSlugs = slugs;
 const sitemapSet = new Set(sitemapSlugs);
 function checkSitemapBlock(where, xml, locs) {
   const errs = [];

@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:49:23.451Z",
+ "pageId": "hO1bTJy7ZUC2MWCZJtLz",
+ "title": "Roofing by Property Type in {{custom_values.county_name_and_state}} | Ilatek",
+ "desc": "Roof sealing and repair for residential, commercial and industrial properties in {{custom_values.county_name_and_state}} from $250. Free inspection, written quote and warranty.",
+ "before": {
+  "title": "Residential, Commercial and Industrial in {{custom_values.business__county_name}} | Ilatek",
+  "desc": "Roof sealing and repair for residential, commercial and industrial properties in {{custom_values.business__county_name}} from $250. Free inspection, written quote and warranty."
+ },
+ "applied": true,
+ "status": "ok"
+}

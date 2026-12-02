@@ -15,12 +15,20 @@
   "socialImage": {
     "role": "social-image",
     "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-1200.webp",
-    "file": "assets/meta-image.webp",
+    "file": "assets/social/techos-1200.webp",
     "status": "local-copy",
-    "bytes": 71046,
-    "sha256": "3f3da85f35e2916cd568ed77ce7a4d03881ffc875224e39e6e9d5a31a4f8c78b"
+    "bytes": 70468,
+    "sha256": "601770e5a2364a733d8be59a82d017330306b018d6284e6ce95ff722a381e1ae"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-1200.webp",
+      "file": "assets/social/techos-1200.webp",
+      "status": "local-copy",
+      "bytes": 70468,
+      "sha256": "601770e5a2364a733d8be59a82d017330306b018d6284e6ce95ff722a381e1ae"
+    },
     {
       "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
@@ -47,19 +55,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/techos-equipo.webp",
+      "file": "assets/media/reemplazos/techos-equipo.webp",
       "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ecf30b488137bfa41c.webp",
-      "file": "assets/media/6ac046ecf30b488137bfa41c.webp",
-      "status": "local-copy",
-      "bytes": 87510,
-      "sha256": "b62564bf27d79c190d50f46426ecbc05ee63da8118bddc91937ff73695593791"
+      "bytes": 103932,
+      "sha256": "3e3c60500180bc8966a44eeb072fcac88e856ff2817be327e9dcd923a628b3f5"
     },
     {
       "role": "media-or-fallback",
@@ -71,19 +71,19 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046fa2c503e697d5ff288.webp",
-      "file": "assets/media/6ac046fa2c503e697d5ff288.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/mantenimiento-2.webp",
+      "file": "assets/media/reemplazos/mantenimiento-2.webp",
       "status": "local-copy",
-      "bytes": 196628,
-      "sha256": "b24505d600fde7036d2d6c08edd7a6bb74ed167752aced3f4eb91f66888ee0da"
+      "bytes": 177614,
+      "sha256": "73b4eca2d31f60a13f565785bd5a09184145f28410f50b6277db8aff08d82d28"
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f8f30b488137bfa4ee.webp",
-      "file": "assets/media/6ac046f8f30b488137bfa4ee.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/mantenimiento-1.webp",
+      "file": "assets/media/reemplazos/mantenimiento-1.webp",
       "status": "local-copy",
-      "bytes": 205222,
-      "sha256": "f92899f219f94661f4a500575df0472389f9da0b5294dd62d3a9a86f773faf88"
+      "bytes": 157678,
+      "sha256": "4e35b5b29a573e701c357be1360444165a165ce9cbde64ada1318e49db2791ad"
     },
     {
       "role": "media-or-fallback",
@@ -95,11 +95,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046fd02569bee7cbccca0.webp",
-      "file": "assets/media/6ac046fd02569bee7cbccca0.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/reparacion-1.webp",
+      "file": "assets/media/reemplazos/reparacion-1.webp",
       "status": "local-copy",
-      "bytes": 154652,
-      "sha256": "3c4c1c47e559f3afef780d46c3f5a14522f3f39afb5ba00e8d1753736ae3645e"
+      "bytes": 161250,
+      "sha256": "0f7966b5b3406cd2dd0f9483e2fcafab05075ed288bee8592b18cde8b63df558"
     },
     {
       "role": "media-or-fallback",
@@ -111,11 +111,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f585f560d1666999aa.webp",
-      "file": "assets/media/6ac046f585f560d1666999aa.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/silicona-1.webp",
+      "file": "assets/media/reemplazos/silicona-1.webp",
       "status": "local-copy",
-      "bytes": 148522,
-      "sha256": "5d9fdbff86d63d6b5557e6b8c01da2faa3f0bb54480507bf31504a36e8920cd9"
+      "bytes": 178272,
+      "sha256": "2a96f04db20784dd66cd2bebc8ca00ebb4256385b2b18a5fc9ea10b58da6e6e6"
     },
     {
       "role": "media-or-fallback",
@@ -135,11 +135,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f802569bee7cbccc2c.webp",
-      "file": "assets/media/6ac046f802569bee7cbccc2c.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/impermeabilizacion-2.webp",
+      "file": "assets/media/reemplazos/impermeabilizacion-2.webp",
       "status": "local-copy",
-      "bytes": 146758,
-      "sha256": "03519b838a3e8efd7bfe06a2be5ac9990415dd02790ebf28931ca1a5d178020c"
+      "bytes": 138428,
+      "sha256": "c810a97bc13058131e7fef0824f603854273e5843249caf0f043cbd30a4eef1e"
     },
     {
       "role": "media-or-fallback",
@@ -151,11 +151,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6acbf9494770fb500bf7712f.png",
-      "file": "assets/media/6acbf9494770fb500bf7712f.png",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/industrial-1.webp",
+      "file": "assets/media/reemplazos/industrial-1.webp",
       "status": "local-copy",
-      "bytes": 9082664,
-      "sha256": "c7a17134da8302c6415164a2071602d4ca48a98b075a4db63a9e029a4a68bfbc"
+      "bytes": 212482,
+      "sha256": "f459bab6c74488226f561f3ae71676d31f34cc8bce2eb95bc684e76cd3b9f381"
     },
     {
       "role": "media-or-fallback",
@@ -167,11 +167,11 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046f82c503e697d5ff24e.webp",
-      "file": "assets/media/6ac046f82c503e697d5ff24e.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/membrana-1.webp",
+      "file": "assets/media/reemplazos/membrana-1.webp",
       "status": "local-copy",
-      "bytes": 184688,
-      "sha256": "1492883798aa761076e0a2cdcfe748beff48d86690c1a91b2ca37aabee1c6378"
+      "bytes": 193860,
+      "sha256": "08c7896cbc4c28b297b9eb7c9d3f42138c127ae089243bbd0ac25048c09a7157"
     },
     {
       "role": "media-or-fallback",
@@ -193,13 +193,13 @@
     },
     {
       "role": "media-or-fallback",
-      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac046ecf30b488137bfa41c.jpg",
-      "file": "assets/respaldo/6ac046ecf30b488137bfa41c.webp",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/techos-equipo.webp",
+      "file": "assets/respaldo/reemplazos/techos-equipo.webp",
       "status": "local-optimized-backup",
-      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6ac046ecf30b488137bfa41c.webp",
+      "backupPublicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/techos-equipo.webp",
       "note": "Original CDN no disponible; se conserva la variante WebP del mismo ID existente en el repositorio. No se modificó el embed.",
-      "bytes": 87510,
-      "sha256": "b62564bf27d79c190d50f46426ecbc05ee63da8118bddc91937ff73695593791"
+      "bytes": 103932,
+      "sha256": "3e3c60500180bc8966a44eeb072fcac88e856ff2817be327e9dcd923a628b3f5"
     },
     {
       "role": "media-or-fallback",
@@ -266,12 +266,140 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "social-image",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-1200.webp",
-      "file": "assets/meta-image.webp",
+      "role": "media-or-fallback",
+      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg",
+      "file": "assets/media/Servicio de Reparación de Techos - Ilatek Property Solution - 1.jpg",
       "status": "local-copy",
-      "bytes": 71046,
-      "sha256": "3f3da85f35e2916cd568ed77ce7a4d03881ffc875224e39e6e9d5a31a4f8c78b"
+      "bytes": 787466,
+      "sha256": "5aa20c3575472c4f915082f24f59ddc098c68e01b0d47c9f2fb0b7c1ca0394af"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/mantenimiento-2.webp",
+      "file": "assets/media/reemplazos/mantenimiento-2.webp",
+      "status": "local-copy",
+      "bytes": 177614,
+      "sha256": "73b4eca2d31f60a13f565785bd5a09184145f28410f50b6277db8aff08d82d28"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/mantenimiento-1.webp",
+      "file": "assets/media/reemplazos/mantenimiento-1.webp",
+      "status": "local-copy",
+      "bytes": 157678,
+      "sha256": "4e35b5b29a573e701c357be1360444165a165ce9cbde64ada1318e49db2791ad"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/reparacion-1.webp",
+      "file": "assets/media/reemplazos/reparacion-1.webp",
+      "status": "local-copy",
+      "bytes": 161250,
+      "sha256": "0f7966b5b3406cd2dd0f9483e2fcafab05075ed288bee8592b18cde8b63df558"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/silicona-1.webp",
+      "file": "assets/media/reemplazos/silicona-1.webp",
+      "status": "local-copy",
+      "bytes": 178272,
+      "sha256": "2a96f04db20784dd66cd2bebc8ca00ebb4256385b2b18a5fc9ea10b58da6e6e6"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac8583d89da6e6f9bc73cb9.jpg",
+      "file": "assets/media/6ac8583d89da6e6f9bc73cb9.jpg",
+      "status": "local-copy",
+      "bytes": 706981,
+      "sha256": "a32237b0310bceb44d8457e777a3703674a8eeec8ac5dd4d86ecd0f6120acb7f"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/impermeabilizacion-2.webp",
+      "file": "assets/media/reemplazos/impermeabilizacion-2.webp",
+      "status": "local-copy",
+      "bytes": 138428,
+      "sha256": "c810a97bc13058131e7fef0824f603854273e5843249caf0f043cbd30a4eef1e"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/industrial-1.webp",
+      "file": "assets/media/reemplazos/industrial-1.webp",
+      "status": "local-copy",
+      "bytes": 212482,
+      "sha256": "f459bab6c74488226f561f3ae71676d31f34cc8bce2eb95bc684e76cd3b9f381"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/membrana-1.webp",
+      "file": "assets/media/reemplazos/membrana-1.webp",
+      "status": "local-copy",
+      "bytes": 193860,
+      "sha256": "08c7896cbc4c28b297b9eb7c9d3f42138c127ae089243bbd0ac25048c09a7157"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ac85838c478ac55355c46f2.jpg",
+      "file": "assets/media/6ac85838c478ac55355c46f2.jpg",
+      "status": "local-copy",
+      "bytes": 235532,
+      "sha256": "1d6c9b6f7738ab23e07bce7a25318bf7ec7cb7ef6fdf74abe85819afff726e1c"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://raw.githubusercontent.com/aocpdev/Ilatek/main/assets/services-images/techos/Todos%20los%20Servicios%20de%20Mantenimiento%20de%20Techos%20en%20Puerto%20Rico%20-%20Ilatek.jpg",
+      "file": "assets/services-images/techos/Todos los Servicios de Mantenimiento de Techos en Puerto Rico - Ilatek.jpg",
+      "status": "local-copy",
+      "bytes": 734673,
+      "sha256": "9347edf583be9874a378fa8ac64b894ce62aeae03768be172807aab40b371300"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/reemplazos/techos-equipo.webp",
+      "file": "assets/optimized/techos/reemplazos/techos-equipo.webp",
+      "status": "local-copy",
+      "bytes": 103932,
+      "sha256": "3e3c60500180bc8966a44eeb072fcac88e856ff2817be327e9dcd923a628b3f5"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/reemplazos/mantenimiento-1.jpg",
+      "file": "assets/media/reemplazos/mantenimiento-1.webp",
+      "status": "local-copy",
+      "bytes": 157678,
+      "sha256": "4e35b5b29a573e701c357be1360444165a165ce9cbde64ada1318e49db2791ad"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/reemplazos/mantenimiento-2.jpg",
+      "file": "assets/media/reemplazos/mantenimiento-2.webp",
+      "status": "local-copy",
+      "bytes": 177614,
+      "sha256": "73b4eca2d31f60a13f565785bd5a09184145f28410f50b6277db8aff08d82d28"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/reemplazos/silicona-1.jpg",
+      "file": "assets/media/reemplazos/silicona-1.webp",
+      "status": "local-copy",
+      "bytes": 178272,
+      "sha256": "2a96f04db20784dd66cd2bebc8ca00ebb4256385b2b18a5fc9ea10b58da6e6e6"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/reemplazos/impermeabilizacion-2.jpg",
+      "file": "assets/media/reemplazos/impermeabilizacion-2.webp",
+      "status": "local-copy",
+      "bytes": 138428,
+      "sha256": "c810a97bc13058131e7fef0824f603854273e5843249caf0f043cbd30a4eef1e"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/reemplazos/membrana-1.jpg",
+      "file": "assets/media/reemplazos/membrana-1.webp",
+      "status": "local-copy",
+      "bytes": 193860,
+      "sha256": "08c7896cbc4c28b297b9eb7c9d3f42138c127ae089243bbd0ac25048c09a7157"
     }
   ]
 }

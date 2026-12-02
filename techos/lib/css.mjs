@@ -13,6 +13,7 @@ export function pageCss(rootId) {
     faqCss(),
     ctaCss(),
     responsiveCss(),
+    approvalCss(),
   ].join('\n');
   return css.split('__ROOT__').join(R);
 }
@@ -281,4 +282,28 @@ __ROOT__ .ilt-media:hover img{transform:none}
 __ROOT__ .ilt3-card{transition:none!important}
 }
 html,body{overflow-x:clip}`;
+}
+
+// Criterio de aprobación del propietario: en móvil la foto del hero queda
+// debajo del H1, igual que /pintura-residencial; en escritorio cada sección
+// ocupa al menos el alto de la ventana. Las reglas van scopeadas al root de la
+// landing y usan los mismos selectores que el resto del lote.
+function approvalCss() {
+  return `
+/* ILATEK:APPROVAL:START · hero móvil como /pintura-residencial + secciones 100vh en escritorio */
+@media(max-width:900px){
+  __ROOT__ main [class*="-hero-grid"]{grid-template-columns:1fr!important}
+  __ROOT__ main [class*="-hero-copy"]{display:contents}
+  __ROOT__ main [class*="-hero-copy"]>*{order:4}
+  __ROOT__ main [class*="-hero-copy"]>[class*="-eyebrow"]{order:1}
+  __ROOT__ main [class*="-hero-copy"]>h1{order:2}
+  __ROOT__ main [class*="-hero-card"]{order:3;margin-top:22px!important}
+  __ROOT__ main [class*="-hero-copy"]>[class*="-hero-sub"]{order:4}
+  __ROOT__ main [class*="-hero-copy"]>[class*="-hero-actions"]{order:5}
+  __ROOT__ main [class*="-hero-copy"]>[class*="-hero-facts"]{order:6}
+}
+@media(min-width:1025px){
+  __ROOT__ main>section{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center}
+}
+/* ILATEK:APPROVAL:END */`;
 }

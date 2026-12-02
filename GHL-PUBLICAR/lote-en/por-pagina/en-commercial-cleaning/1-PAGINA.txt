@@ -1,0 +1,12 @@
+Nombre en GHL: Sitio - Commercial Cleaning in {{custom_values.business__county_name}} EN
+Slug: en/commercial-cleaning
+URL: https://ilatekpr.com/en/commercial-cleaning
+Acción: CREAR
+Idioma: EN
+Idioma del artefacto: en
+Origen en el repo: categorias/limpieza-comercial/en/landing-pages/commercial-cleaning.en.html
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html
+Par español: /limpieza-comercial
+hreflang: es-PR /limpieza-comercial · en-US /en/commercial-cleaning · x-default /limpieza-comercial
+Notas: Página inglesa nueva, generada desde la española actual. Mismos custom values, clima y footer del Home. No publicar todavía.
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (303 KB, sha256 9a92f2544e36)

@@ -1,0 +1,346 @@
+{
+ "auditedAt": "2026-11-29T19:48:41.521Z",
+ "total": 110,
+ "precios": {
+  "paginasConImporte": 102,
+  "con50": 102,
+  "con250": 94,
+  "fueraDeNorma": []
+ },
+ "footer": {
+  "exactamenteUno": 110,
+  "conReglaCssMovil": 110,
+  "conTokenSinResolver": [
+   {
+    "path": "/en/privacy-policy",
+    "hrefs": [
+     "/%7B%7Bcustom_values.facebook_url%7D%7D"
+    ]
+   },
+   {
+    "path": "/en/terms-and-conditions",
+    "hrefs": [
+     "/%7B%7Bcustom_values.facebook_url%7D%7D"
+    ]
+   },
+   {
+    "path": "/en/warranty",
+    "hrefs": [
+     "/%7B%7Bcustom_values.facebook_url%7D%7D"
+    ]
+   },
+   {
+    "path": "/garantia",
+    "hrefs": [
+     "/%7B%7Bcustom_values.facebook_url%7D%7D"
+    ]
+   },
+   {
+    "path": "/politica",
+    "hrefs": [
+     "/%7B%7Bcustom_values.facebook_url%7D%7D"
+    ]
+   },
+   {
+    "path": "/terminos",
+    "hrefs": [
+     "/%7B%7Bcustom_values.facebook_url%7D%7D"
+    ]
+   }
+  ],
+  "firmas": [
+   {
+    "n": 52,
+    "sig": "/|/|/|/|/|/|/@Ilatekpr|/@ilatekpr|/cotizacion|/cotizacion-techos|/css2|/garantia|/ilatek.pr|/ilatekpr|/ilatekpr|/ilatekpr/|/politica-de-privacidad|/resenas|/servicios|/techos|/terminos-y-condiciones"
+   },
+   {
+    "n": 52,
+    "sig": "/|/|/|/|/|/@Ilatekpr|/@ilatekpr|/cotizacion|/cotizacion-techos|/css2|/en/home|/en/privacy-policy|/en/reviews|/en/roofing|/en/services|/en/terms-and-conditions|/en/warranty|/ilatek.pr|/ilatekpr|/ilatekpr|/ilatekpr/"
+   },
+   {
+    "n": 3,
+    "sig": "/|/|/|/|/|/%7B%7Bcustom_values.facebook_url%7D%7D|/@Ilatekpr|/@ilatekpr|/cotizacion|/cotizacion-techos|/css2|/en/home|/en/privacy-policy|/en/reviews|/en/roofing|/en/services|/en/terms-and-conditions|/en/warranty|/ilatek.pr|/ilatekpr|/ilatekpr/"
+   },
+   {
+    "n": 3,
+    "sig": "/|/|/|/|/|/|/%7B%7Bcustom_values.facebook_url%7D%7D|/@Ilatekpr|/@ilatekpr|/cotizacion|/cotizacion-techos|/css2|/garantia|/ilatek.pr|/ilatekpr|/ilatekpr/|/politica-de-privacidad|/resenas|/servicios|/techos|/terminos-y-condiciones"
+   }
+  ]
+ },
+ "imagenesRepetidas": [
+  {
+   "path": "/",
+   "repetidas": [
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20Preventivo%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Impermeabilizacion%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20de%20Techos%20por%20segmento%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Inspecci%C3%B3n%20y%20Mantenimiento%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2"
+   ]
+  },
+  {
+   "path": "/en/home",
+   "repetidas": [
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20Preventivo%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Impermeabilizacion%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20de%20Techos%20por%20segmento%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Inspecci%C3%B3n%20y%20Mantenimiento%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2"
+   ]
+  },
+  {
+   "path": "/en/roofing",
+   "repetidas": [
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20Preventivo%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%202.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Impermeabilizacion%20-%20Ilatek%20Property%20Solution%20-%202.jpg x2"
+   ]
+  },
+  {
+   "path": "/en/roofing-services",
+   "repetidas": [
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20Preventivo%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Impermeabilizacion%20-%20Ilatek%20Property%20Solution%20-%201.jpg x4",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20de%20Techos%20por%20segmento%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Inspecci%C3%B3n%20y%20Mantenimiento%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2"
+   ]
+  },
+  {
+   "path": "/en/services",
+   "repetidas": [
+    "/aocpdev/Ilatek/main/assets/services-images/limpieza/Limpieza%20Estandar%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2",
+    "/aocpdev/Ilatek/main/assets/services-images/limpieza/Limpieza%20Post-Construccion%20%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2"
+   ]
+  },
+  {
+   "path": "/servicios",
+   "repetidas": [
+    "/aocpdev/Ilatek/main/assets/services-images/limpieza/Limpieza%20Estandar%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2",
+    "/aocpdev/Ilatek/main/assets/services-images/limpieza/Limpieza%20Post-Construccion%20%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2"
+   ]
+  },
+  {
+   "path": "/servicios-techos",
+   "repetidas": [
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20Preventivo%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Sellado%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Impermeabilizacion%20-%20Ilatek%20Property%20Solution%20-%201.jpg x4",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20de%20Techos%20por%20segmento%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Inspecci%C3%B3n%20y%20Mantenimiento%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2"
+   ]
+  },
+  {
+   "path": "/techos",
+   "repetidas": [
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Mantenimiento%20Preventivo%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%202.jpg x3",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Reparaci%C3%B3n%20de%20Techos%20-%20Ilatek%20Property%20Solution%20-%201.jpg x2",
+    "/aocpdev/Ilatek/main/assets/services-images/techos/Servicio%20de%20Impermeabilizacion%20-%20Ilatek%20Property%20Solution%20-%202.jpg x2"
+   ]
+  }
+ ],
+ "imagenesVetadas": {
+  "tarjetasSocialesTextoQuemado": 0,
+  "paginasConImagenDeMediaLibrary": 1,
+  "altConTokenSinResolver": [],
+  "paginasSinFotoDeLasDosCarpetas": [
+   "/canaletas-y-bajantes",
+   "/conocenos",
+   "/en/about",
+   "/en/flat-roofs",
+   "/en/residential-painting",
+   "/en/reviews",
+   "/en/roof-sealing",
+   "/en/wood-roofs",
+   "/inspeccion-y-mantenimiento-de-techos",
+   "/lavado-a-presion-techos",
+   "/pintura-residencial",
+   "/reparacion-de-goteras",
+   "/reparacion-de-grietas-techos",
+   "/resenas",
+   "/sellado-acrilico",
+   "/sellado-de-techos",
+   "/techos-de-concreto",
+   "/techos-de-madera",
+   "/techos-de-teja",
+   "/techos-de-zinc",
+   "/techos-planos",
+   "/tragaluces"
+  ],
+  "paginasConFotoDeServicioEnMediaLibrary": [
+   {
+    "path": "/",
+    "urls": 1
+   },
+   {
+    "path": "/canaletas-y-bajantes",
+    "urls": 2
+   },
+   {
+    "path": "/conocenos",
+    "urls": 2
+   },
+   {
+    "path": "/en/about",
+    "urls": 2
+   },
+   {
+    "path": "/en/acrylic-sealing",
+    "urls": 1
+   },
+   {
+    "path": "/en/concrete-roofs",
+    "urls": 1
+   },
+   {
+    "path": "/en/flat-roofs",
+    "urls": 2
+   },
+   {
+    "path": "/en/gutters-and-downspouts",
+    "urls": 1
+   },
+   {
+    "path": "/en/home",
+    "urls": 1
+   },
+   {
+    "path": "/en/leak-repair",
+    "urls": 1
+   },
+   {
+    "path": "/en/residential-cleaning",
+    "urls": 1
+   },
+   {
+    "path": "/en/residential-painting",
+    "urls": 2
+   },
+   {
+    "path": "/en/reviews",
+    "urls": 1
+   },
+   {
+    "path": "/en/roof-crack-repair",
+    "urls": 1
+   },
+   {
+    "path": "/en/roof-inspection-and-maintenance",
+    "urls": 1
+   },
+   {
+    "path": "/en/roof-pressure-washing",
+    "urls": 1
+   },
+   {
+    "path": "/en/roof-sealing",
+    "urls": 2
+   },
+   {
+    "path": "/en/roofing",
+    "urls": 2
+   },
+   {
+    "path": "/en/roofing-by-property-type",
+    "urls": 1
+   },
+   {
+    "path": "/en/services",
+    "urls": 2
+   },
+   {
+    "path": "/en/skylights",
+    "urls": 1
+   },
+   {
+    "path": "/en/tile-roofs",
+    "urls": 1
+   },
+   {
+    "path": "/en/wood-roofs",
+    "urls": 2
+   },
+   {
+    "path": "/en/zinc-roofs",
+    "urls": 1
+   },
+   {
+    "path": "/inspeccion-y-mantenimiento-de-techos",
+    "urls": 2
+   },
+   {
+    "path": "/lavado-a-presion-techos",
+    "urls": 2
+   },
+   {
+    "path": "/limpieza-residencial",
+    "urls": 1
+   },
+   {
+    "path": "/pintura-residencial",
+    "urls": 2
+   },
+   {
+    "path": "/reparacion-de-goteras",
+    "urls": 2
+   },
+   {
+    "path": "/reparacion-de-grietas-techos",
+    "urls": 2
+   },
+   {
+    "path": "/resenas",
+    "urls": 1
+   },
+   {
+    "path": "/sellado-acrilico",
+    "urls": 2
+   },
+   {
+    "path": "/sellado-de-techos",
+    "urls": 2
+   },
+   {
+    "path": "/servicios",
+    "urls": 2
+   },
+   {
+    "path": "/techos",
+    "urls": 2
+   },
+   {
+    "path": "/techos-de-concreto",
+    "urls": 2
+   },
+   {
+    "path": "/techos-de-madera",
+    "urls": 2
+   },
+   {
+    "path": "/techos-de-teja",
+    "urls": 2
+   },
+   {
+    "path": "/techos-de-zinc",
+    "urls": 2
+   },
+   {
+    "path": "/techos-planos",
+    "urls": 2
+   },
+   {
+    "path": "/techos-por-segmento",
+    "urls": 1
+   },
+   {
+    "path": "/tragaluces",
+    "urls": 2
+   }
+  ],
+  "urlsDistintasMediaLibrary": 36
+ }
+}

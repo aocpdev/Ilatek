@@ -1,0 +1,15 @@
+Nombre en GHL: Conócenos
+Slug: conocenos
+URL: https://ilatekpr.com/conocenos
+Acción: CREAR
+Estado hoy: NUEVA
+Archivo a pegar: 2-CODIGO-CUSTOM-HTML.html (263 KB, sha256 fa1a4de300e3)
+Origen en el repo: conocenos/es/landing-pages/conocenos.html
+
+Dónde va: elemento Custom HTML/JavaScript → Custom Code → Open Code Editor.
+Se pega el archivo entero, tal cual. No añadir header ni footer global: ya vienen dentro.
+Trae el menú del Home, la sección de Conócenos con los tabs Fundadores / ADN / Propósito,
+la fila de reseñas del Home (Google / Limpieza / Techos) y el pie.
+La sección de Conócenos queda compacta para ocupar el primer pantallazo (100svh) en escritorio.
+Las fotos son las correctas de Aida Cintron y Luis A. Cardec.
+Custom values: el texto visible (sección y reseñas) usa {{custom_values.county_name_and_state}}, el valor aprobado para la ubicación. Los alt de las fotos y los metadatos SEO usan el token canónico del sistema Delta (business__county_name), que es el que GHL expande.

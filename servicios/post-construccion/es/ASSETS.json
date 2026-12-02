@@ -16,13 +16,21 @@
   ],
   "socialImage": {
     "role": "social-image",
-    "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/920f564d-1a89-43c7-a28d-42b2c65d80d9.webp",
-    "file": "assets/meta-image.webp",
+    "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/post-construccion-1200.webp",
+    "file": "assets/social/post-construccion-1200.webp",
     "status": "local-copy",
-    "bytes": 84868,
-    "sha256": "507623eeb9a472cf2c9655142220d43120c9dcbcb7a14fc7cb9d2c105ff779b6"
+    "bytes": 84238,
+    "sha256": "e2ea41213f880a3f90a650069324795d3a41764436b770be50377946f02b599b"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/post-construccion-1200.webp",
+      "file": "assets/social/post-construccion-1200.webp",
+      "status": "local-copy",
+      "bytes": 84238,
+      "sha256": "e2ea41213f880a3f90a650069324795d3a41764436b770be50377946f02b599b"
+    },
     {
       "role": "social-image",
       "publicUrl": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/920f564d-1a89-43c7-a28d-42b2c65d80d9.webp",

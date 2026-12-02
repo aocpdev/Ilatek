@@ -15,12 +15,20 @@
   "socialImage": {
     "role": "social-image",
     "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-de-teja-1200.webp",
-    "file": "assets/meta-image.webp",
+    "file": "assets/social/techos-de-teja-1200.webp",
     "status": "local-copy",
-    "bytes": 128456,
-    "sha256": "0e9627ee7aea328e82d8babc733f6e12404cb7ca6374ddb3e255e2726844f22c"
+    "bytes": 129276,
+    "sha256": "847b8e1b0cc0bdbe3b77fab2fb5131a57bf1cd58386e0714b4e38725a99ff531"
   },
   "assets": [
+    {
+      "role": "social-image",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-de-teja-1200.webp",
+      "file": "assets/social/techos-de-teja-1200.webp",
+      "status": "local-copy",
+      "bytes": 129276,
+      "sha256": "847b8e1b0cc0bdbe3b77fab2fb5131a57bf1cd58386e0714b4e38725a99ff531"
+    },
     {
       "role": "media-or-fallback",
       "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/ilatek-logo-256.webp",
@@ -44,14 +52,6 @@
       "status": "local-copy",
       "bytes": 8589626,
       "sha256": "d70fbe52fd4a7e3344dd967f0ff80f604172fccdbf3bffb3a4bac6c9dc8a3751"
-    },
-    {
-      "role": "media-or-fallback",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/hero-poster-1280.webp",
-      "file": "assets/media/hero-poster-1280.webp",
-      "status": "local-copy",
-      "bytes": 67570,
-      "sha256": "bc35c95678e7342d208c83524b556531f7567de91fc4fd2e2da074aec951cf39"
     },
     {
       "role": "media-or-fallback",
@@ -142,12 +142,28 @@
       "sha256": "e9029f16cce6f21c8f4ac5dda991ca1167b201e2b2aa578bb250c686e7e4e0f9"
     },
     {
-      "role": "social-image",
-      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/social/techos-de-teja-1200.webp",
-      "file": "assets/meta-image.webp",
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/hub/reparacion.webp",
+      "file": "assets/media/reparacion.webp",
       "status": "local-copy",
-      "bytes": 128456,
-      "sha256": "0e9627ee7aea328e82d8babc733f6e12404cb7ca6374ddb3e255e2726844f22c"
+      "bytes": 171682,
+      "sha256": "81364101ee74707073384d82a5032b98e3f78ce9228899651ce0117aedf1fcbc"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6acbee8cc478ac5535ac053c.webp",
+      "file": "assets/media/6acbee8cc478ac5535ac053c.webp",
+      "status": "local-copy",
+      "bytes": 150016,
+      "sha256": "8870d7737e38b43c95fcf1238b27d670154147a52865762d34342e96f6ad622c"
+    },
+    {
+      "role": "media-or-fallback",
+      "publicUrl": "https://cdn.jsdelivr.net/gh/aocpdev/Ilatek@main/assets/optimized/techos/6acbee8c195f9172ed536a77.webp",
+      "file": "assets/media/6acbee8c195f9172ed536a77.webp",
+      "status": "local-copy",
+      "bytes": 171252,
+      "sha256": "d3292574127d7cb96bb9178483d7957f2be06c334bcfbfd6d46032b86d70fa5c"
     }
   ]
 }

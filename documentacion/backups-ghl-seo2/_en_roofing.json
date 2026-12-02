@@ -1,0 +1,12 @@
+{
+ "at": "2026-11-29T14:40:41.565Z",
+ "pageId": "KqbwLzVnfziVthF4XEAt",
+ "title": "Roofing in {{custom_values.county_name_and_state}} | Ilatek Property Solution",
+ "desc": "Roofing services by material and property type in {{custom_values.county_name_and_state}}: asphalt, concrete, tile, zinc, wood and flat roofs. Free written quote.",
+ "before": {
+  "title": "Roofing in {{custom_values.business__county_name}} | Ilatek",
+  "desc": "Roofing services by material and property type in {{custom_values.business__county_name}}: asphalt, concrete, tile, zinc, wood and flat roofs. Free written quote."
+ },
+ "applied": true,
+ "status": "ok"
+}

@@ -1,0 +1,18 @@
+{
+  "source": "conocenos/en/landing-pages/about.en.html",
+  "language": "en",
+  "status": "plantilla-local-delta-system",
+  "metaTagTitle": "About Ilatek in {{custom_values.business__county_name}} | Ilatek Property Solution",
+  "metaTagDescription": "Meet the team behind Ilatek Property Solution: roof repair and sealing plus residential, commercial and industrial cleaning across Puerto Rico.",
+  "metaTagImage": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/befb03bd-a721-4b0d-916e-5f25a59f8cd8.webp",
+  "locationCustomValue": "{{custom_values.business__county_name}}",
+  "metaTagImageAlt": "About Ilatek in {{custom_values.business__county_name}} — Ilatek",
+  "canonical": "https://{{custom_values.website_url}}/en/about",
+  "socialImageFile": "https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/befb03bd-a721-4b0d-916e-5f25a59f8cd8.webp",
+  "alternates": {
+    "es-PR": "https://{{custom_values.website_url}}/conocenos",
+    "en-US": "https://{{custom_values.website_url}}/en/about",
+    "x-default": "https://{{custom_values.website_url}}/conocenos"
+  },
+  "publication": "Pendiente de publicar en GHL; no modifica la página española."
+}

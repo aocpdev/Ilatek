@@ -1,0 +1,23 @@
+{
+  "roof": {
+    "Reparación de Techos en Puerto Rico | Ilatek Techos": "Roof Repair in Puerto Rico | Ilatek Techos",
+    "Reparación de techos en Puerto Rico desde $250: goteras, filtraciones y grietas en techos de concreto, zinc y asfalto. Agenda con $50 de depósito para agendar, descontable del total del servicio, garantía por escrito y 78 municipios.": "Roof repair in Puerto Rico from $250: leaks, seepage and cracks on concrete, zinc and asphalt roofs. Book with a $50 deposit deducted from the total service, written warranty and 78 municipalities.",
+    "Reparación de Techos en {{custom_values.county_name_and_state}} en {{custom_values.business__county_name}} | Ilatek Techos": "Roof Repair in {{custom_values.county_name_and_state}} in {{custom_values.business__county_name}} | Ilatek Techos",
+    "Reparación de techos en {{custom_values.county_name_and_state}} desde $250: goteras, filtraciones y grietas en techos de concreto, zinc y asfalto. Agenda con $50 de depósito para agendar, descontable del total del servicio, garantía por escrito y 78 municipios. en {{custom_values.business__county_name}}": "Roof repair in {{custom_values.county_name_and_state}} from $250: leaks, seepage and cracks on concrete, zinc and asphalt roofs. Book with a $50 deposit deducted from the total service, written warranty and 78 municipalities. In {{custom_values.business__county_name}}.",
+    "Reparación de Techos en Puerto Rico": "Roof Repair in Puerto Rico",
+    "Reparación de techos de concreto, zinc, asfalto y membrana en Puerto Rico: sellado de goteras, filtraciones y grietas desde $250 con agenda con $50 de depósito para agendar, descontable del total del servicio y garantía escrita.": "Repair of concrete, zinc, asphalt and membrane roofs in Puerto Rico: sealing leaks, seepage and cracks from $250, booked with a $50 deposit deducted from the total service and a written warranty.",
+    "Servicios de techos de Ilatek": "Ilatek roofing services",
+    "Inicio": "Home",
+    "Techos": "Roofing",
+    "Reparación de techos": "Roof repair"
+  },
+  "clean": {
+    "Limpieza Residencial en Puerto Rico | Ilatek": "Residential Cleaning in Puerto Rico | Ilatek",
+    "Limpieza residencial de Ilatek en Puerto Rico: limpieza regular (desde $250) y profunda (desde $250) para casas y apartamentos en los 78 municipios. Cotización instantánea y depósito de $50 para agendar, descontable del total del servicio.": "Ilatek residential cleaning in Puerto Rico: regular cleaning (from $250) and deep cleaning (from $250) for houses and apartments across the 78 municipalities. Instant quote and a $50 deposit to book, deducted from the total service.",
+    "Limpieza Residencial en {{custom_values.county_name_and_state}} en {{custom_values.business__county_name}} | Ilatek": "Residential Cleaning in {{custom_values.county_name_and_state}} in {{custom_values.business__county_name}} | Ilatek",
+    "Limpieza Residencial en Puerto Rico": "Residential Cleaning in Puerto Rico",
+    "Inicio": "Home",
+    "Servicios": "Services",
+    "Limpieza Residencial": "Residential Cleaning"
+  }
+}

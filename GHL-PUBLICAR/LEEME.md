@@ -44,4 +44,5 @@ No se pega en ninguna página: son los archivos del dominio para revisar que aco
 - Pega el código **completo**: los embeds ya traen menú, pie, JSON-LD y el schema de navegación. No añadas header ni footer global en esa página.
 - No pegues `3-HEAD-SEO.html` dentro del Custom HTML: duplicaría `<title>` y canonical.
 - Los embeds de esta carpeta son la versión con el menú en una sola línea; las páginas ya publicadas conservan la versión anterior hasta que se vuelva a pegar.
+- El enlace «Acerca de Nosotros» ya apunta a `/conocenos` en los embeds; las páginas publicadas siguen con el ancla vieja hasta re-pegar. Ver `ACERCA-CONOCENOS.md`.
 - El archivo de cada landing pesa entre 40 y 120 KB: al pegarlo, espera a que el editor termine de guardar antes de publicar.
