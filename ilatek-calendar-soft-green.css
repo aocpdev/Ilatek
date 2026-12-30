@@ -1,0 +1,790 @@
+/* ILATEK · Soft Calendar (acento rojo #FF5E5E)
+   Pegar en el campo de Custom CSS del widget de calendario de GHL.
+   Sin etiquetas de estilo alrededor. Solo presentación: no oculta ni desactiva controles.
+   Las variables conservan el nombre histórico "green" pero sus valores son rojos. */
+
+:root,
+#appointment_widgets--revamp,
+#appointment-widgets-booking--revamp,
+#ghl-multi-date-picker {
+  /* Fondo claro tomado del video de precarga: casi blanco, un punto de gris. */
+  --il-cal-page: #f4f4f4;
+  --il-cal-page-grad: radial-gradient(120% 95% at 50% 42%, #f7f7f7 0%, #f3f3f3 52%, #ededed 100%);
+  --il-cal-surface: #ffffff;
+  --il-cal-surface-soft: #ffe9e9;
+  --il-cal-border: #f2cccc;
+  --il-cal-ink: #242830;
+  --il-cal-ink-strong: #0b103d;
+  --il-cal-muted: #4a5260;
+  --il-cal-faint: #5c6675;
+  --il-cal-green: #ff5e5e;
+  --il-cal-green-dark: #c53030;
+  --il-cal-green-text: #a82323;
+  /* Texto blanco sobre acentos rojos (botón final, día y hora elegidos). */
+  --il-cal-on-green: #ffffff;
+  --il-cal-raised: -6px -6px 14px rgba(255, 255, 255, 0.98), 6px 8px 20px rgba(122, 104, 108, 0.26);
+  --il-cal-raised-sm: -4px -4px 9px rgba(255, 255, 255, 0.98), 4px 4px 12px rgba(122, 104, 108, 0.24);
+  --il-cal-inset: inset 4px 4px 9px rgba(122, 104, 108, 0.22), inset -4px -4px 9px rgba(255, 255, 255, 0.98);
+  --il-cal-green-glow: 0 8px 18px rgba(255, 94, 94, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  --il-cal-focus: 0 0 0 2px #ffffff, 0 0 0 4px #e04141;
+
+  /* Variables nativas de GHL: el acento pasa de naranja/azul al rojo #FF5E5E. */
+  --appointment_widgets-primary-color: #ff5e5e !important;
+  --appointment_widgets-background-color: #ffffff !important;
+  --appointment_widgets-border-color: #f2cccc !important;
+  --appointment_widgets-light-primary-color: #ffe4e4 !important;
+  --appointment_widgets-text-color: #2a2e36 !important;
+  --appointment_widgets-light-text-color: #5b6270 !important;
+  --appointment_widgets-blur-color: rgba(246, 246, 246, 0.94) !important;
+  --primary-700: #ff5e5e;
+}
+
+/* ---------- Superficie y tarjeta ---------- */
+
+html:has(#appointment_widgets--revamp),
+body:has(#appointment_widgets--revamp) {
+  background: var(--il-cal-page-grad) !important;
+}
+
+#appointment_widgets--revamp,
+#appointment_widgets--revamp.hl-app,
+#appointment-widgets-booking--revamp,
+#appointment-widgets-booking--revamp.appointment_widgets--revamp--booking {
+  background: var(--il-cal-page-grad) !important;
+  color: var(--il-cal-ink) !important;
+  font-family: Inter, -apple-system, "Segoe UI", Arial, sans-serif !important;
+}
+
+#appointment_widgets--revamp .appointment_widgets--revamp--inner,
+#appointment_widgets--revamp.hl-app > .appointment_widgets--revamp--inner.direct-widget {
+  background: var(--il-cal-surface) !important;
+  border: 1px solid var(--il-cal-border) !important;
+  border-radius: 34px !important;
+  box-shadow: var(--il-cal-raised), inset 0 1px 0 rgba(255, 255, 255, 0.8) !important;
+  max-width: 100%;
+}
+
+#appointment_widgets--revamp :is(h1, h2, h3, h4, h5),
+#appointment-widgets-booking--revamp :is(h1, h2, h3, h4, h5) {
+  color: var(--il-cal-ink-strong) !important;
+  letter-spacing: -0.02em;
+}
+
+#appointment_widgets--revamp p,
+#appointment_widgets--revamp label,
+#appointment_widgets--revamp span,
+#appointment-widgets-booking--revamp p,
+#appointment-widgets-booking--revamp label {
+  color: inherit;
+}
+
+#appointment_widgets--revamp hr,
+#appointment-widgets-booking--revamp hr {
+  border-color: rgba(140, 150, 170, 0.28) !important;
+  border-top-width: 1px !important;
+}
+
+#appointment_widgets--revamp a:not([class*="btn"]),
+#appointment-widgets-booking--revamp a:not([class*="btn"]) {
+  color: var(--il-cal-green-text) !important;
+}
+
+/* ---------- Calendario de días (widget de reserva) ---------- */
+
+#appointment_widgets--revamp .calendarVdpComponent .vdpInnerWrap,
+#appointment-widgets-booking--revamp .calendarVdpComponent .vdpInnerWrap,
+#appointment_widgets--revamp .date-picker-calendar .vdpInnerWrap {
+  background: var(--il-cal-surface) !important;
+  border: 1px solid var(--il-cal-border) !important;
+  border-radius: 28px !important;
+  box-shadow: var(--il-cal-inset) !important;
+  padding: 16px !important;
+}
+
+#appointment_widgets--revamp .date-picker-calendar .vdpHeader,
+#appointment-widgets-booking--revamp .date-picker-calendar .vdpHeader,
+#appointment_widgets--revamp .calendarVdpComponent .vdpHeader {
+  background: transparent !important;
+}
+
+#appointment_widgets--revamp .calendarVdpComponent .vdpPeriodControl > button,
+#appointment-widgets-booking--revamp .calendarVdpComponent .vdpPeriodControl > button {
+  color: var(--il-cal-ink-strong) !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.01em;
+}
+
+#appointment_widgets--revamp .calendarVdpComponent .vdpHeadCellContent,
+#appointment-widgets-booking--revamp .calendarVdpComponent .vdpHeadCellContent {
+  color: var(--il-cal-muted) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+#appointment_widgets--revamp .calendarVdpComponent .vdpArrowPrev:after,
+#appointment-widgets-booking--revamp .calendarVdpComponent .vdpArrowPrev:after {
+  border-right-color: var(--il-cal-green-dark) !important;
+}
+
+#appointment_widgets--revamp .calendarVdpComponent .vdpArrowNext:after,
+#appointment-widgets-booking--revamp .calendarVdpComponent .vdpArrowNext:after {
+  border-left-color: var(--il-cal-green-dark) !important;
+}
+
+#appointment_widgets--revamp .calendarVdpComponent .vdpCell.selectable .vdpCellContent,
+#appointment_widgets-booking--revamp .calendarVdpComponent .vdpCell.selectable .vdpCellContent {
+  background: var(--il-cal-surface) !important;
+  border: 1px solid var(--il-cal-border) !important;
+  color: var(--il-cal-ink) !important;
+  border-radius: 50% !important;
+  box-shadow: var(--il-cal-raised-sm) !important;
+  font-weight: 500 !important;
+  transition: box-shadow 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+}
+
+#appointment_widgets--revamp .calendarVdpComponent .vdpCell.selectable:hover .vdpCellContent,
+#appointment-widgets-booking--revamp .calendarVdpComponent .vdpCell.selectable:hover .vdpCellContent {
+  background: var(--il-cal-surface-soft) !important;
+  color: var(--il-cal-green-text) !important;
+  box-shadow: var(--il-cal-inset) !important;
+}
+
+#appointment_widgets--revamp .calendarVdpComponent .vdpCell.selectable:focus-visible .vdpCellContent,
+#appointment-widgets-booking--revamp .calendarVdpComponent .vdpCell.selectable:focus-visible .vdpCellContent {
+  outline: none !important;
+  box-shadow: var(--il-cal-focus) !important;
+}
+
+#appointment_widgets--revamp .calendarVdpComponent .vdpCell.today .vdpCellContent,
+#appointment-widgets-booking--revamp .calendarVdpComponent .vdpCell.today .vdpCellContent {
+  color: var(--il-cal-green-text) !important;
+  font-weight: 700 !important;
+}
+
+#appointment_widgets--revamp .calendarVdpComponent .vdpCell.selected .vdpCellContent,
+#appointment-widgets-booking--revamp .calendarVdpComponent .vdpCell.selected .vdpCellContent {
+  background: linear-gradient(145deg, #ff5e5e, #f04a4a) !important;
+  color: var(--il-cal-on-green) !important;
+  box-shadow: var(--il-cal-green-glow) !important;
+  font-weight: 700 !important;
+}
+
+#appointment_widgets--revamp .calendarVdpComponent .vdpCell.disabled .vdpCellContent,
+#appointment-widgets-booking--revamp .calendarVdpComponent .vdpCell.disabled .vdpCellContent,
+#appointment_widgets--revamp .calendarVdpComponent .vdpCell.outOfRange .vdpCellContent,
+#appointment-widgets-booking--revamp .calendarVdpComponent .vdpCell.outOfRange .vdpCellContent {
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--il-cal-faint) !important;
+  opacity: 0.8;
+}
+
+/* ---------- Calendario de varios días ---------- */
+
+#ghl-multi-date-picker {
+  background: var(--il-cal-page-grad) !important;
+  color: var(--il-cal-ink) !important;
+}
+
+#ghl-multi-date-picker .day-cell {
+  background: var(--il-cal-surface);
+  border: 1px solid var(--il-cal-border);
+  border-radius: 14px;
+  box-shadow: var(--il-cal-raised-sm);
+  color: var(--il-cal-ink) !important;
+}
+
+#ghl-multi-date-picker .day-cell.today {
+  color: var(--il-cal-green-text) !important;
+  font-weight: 700 !important;
+}
+
+#ghl-multi-date-picker .day-cell.today:after {
+  background-color: var(--il-cal-green) !important;
+}
+
+#ghl-multi-date-picker .day-cell.selectable:hover {
+  background: var(--il-cal-surface-soft) !important;
+  color: var(--il-cal-green-text) !important;
+  box-shadow: var(--il-cal-inset);
+}
+
+#ghl-multi-date-picker .day-cell.selected {
+  background: linear-gradient(145deg, #ff5e5e, #f04a4a) !important;
+  color: var(--il-cal-on-green) !important;
+  box-shadow: var(--il-cal-green-glow) !important;
+  font-weight: 700 !important;
+}
+
+#ghl-multi-date-picker .day-cell.other-month,
+#ghl-multi-date-picker .day-cell.disabled {
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--il-cal-faint) !important;
+  opacity: 0.8;
+}
+
+#ghl-multi-date-picker .day-cell-empty {
+  background: transparent;
+  box-shadow: none;
+}
+
+#ghl-multi-date-picker .day-header,
+#ghl-multi-date-picker .month-year {
+  color: var(--il-cal-muted) !important;
+  font-weight: 600 !important;
+}
+
+#ghl-multi-date-picker .apply-btn,
+#ghl-multi-date-picker .ok-btn {
+  background: linear-gradient(145deg, #ff5e5e, #f04a4a) !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  color: var(--il-cal-on-green) !important;
+  font-weight: 700 !important;
+  box-shadow: var(--il-cal-green-glow) !important;
+}
+
+/* ---------- Horas disponibles ---------- */
+
+#appointment_widgets--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot > span,
+#appointment-widgets-booking--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot > span {
+  background: var(--il-cal-surface) !important;
+  border: 1px solid var(--il-cal-border) !important;
+  border-radius: 22px !important;
+  color: var(--il-cal-ink) !important;
+  font-weight: 600 !important;
+  box-shadow: var(--il-cal-raised-sm) !important;
+  transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+}
+
+#appointment_widgets--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot > span:hover,
+#appointment-widgets-booking--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot > span:hover {
+  background: var(--il-cal-surface-soft) !important;
+  border-color: rgba(255, 94, 94, 0.5) !important;
+  color: var(--il-cal-green-text) !important;
+  box-shadow: var(--il-cal-inset) !important;
+}
+
+#appointment_widgets--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot > span:focus-visible,
+#appointment-widgets-booking--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot > span:focus-visible {
+  outline: none !important;
+  box-shadow: var(--il-cal-focus) !important;
+}
+
+#appointment_widgets--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot.actived > span,
+#appointment-widgets-booking--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot.actived > span {
+  background: linear-gradient(145deg, #ff5e5e, #f04a4a) !important;
+  border: 0 !important;
+  color: var(--il-cal-on-green) !important;
+  font-weight: 700 !important;
+  box-shadow: var(--il-cal-green-glow) !important;
+}
+
+#appointment_widgets--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot.actived > span .seats-per-slot,
+#appointment-widgets-booking--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot.actived > span .seats-per-slot {
+  color: var(--il-cal-on-green) !important;
+}
+
+#appointment_widgets--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot > span .seats-per-slot,
+#appointment-widgets-booking--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot > span .seats-per-slot {
+  color: var(--il-cal-muted) !important;
+}
+
+/* Botón nativo que aparece junto a la hora elegida (p. ej. "Seleccionar"). */
+#appointment_widgets--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot button,
+#appointment-widgets-booking--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot button {
+  background: linear-gradient(145deg, #ff5e5e, #f04a4a) !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  color: var(--il-cal-on-green) !important;
+  font-weight: 700 !important;
+  box-shadow: var(--il-cal-green-glow) !important;
+}
+
+#appointment_widgets--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot button:focus-visible,
+#appointment-widgets-booking--revamp .widgets-slot-block .widgets-time-slots .widgets-time-slot button:focus-visible {
+  outline: 2px solid var(--il-cal-green-dark) !important;
+  outline-offset: 3px;
+}
+
+#appointment_widgets--revamp .widgets-slot-block .widgets-time-slots::-webkit-scrollbar-thumb,
+#appointment-widgets-booking--revamp .widgets-slot-block .widgets-time-slots::-webkit-scrollbar-thumb {
+  background: rgba(140, 150, 170, 0.45) !important;
+}
+
+/* ---------- Pills de duración y fecha elegida ---------- */
+
+#appointment_widgets--revamp .widgets-slot-block .duration-pill,
+#appointment-widgets-booking--revamp .widgets-slot-block .duration-pill {
+  background: var(--il-cal-surface) !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  color: var(--il-cal-ink) !important;
+  box-shadow: var(--il-cal-raised-sm) !important;
+  transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+}
+
+#appointment_widgets--revamp .widgets-slot-block .duration-pill:hover,
+#appointment-widgets-booking--revamp .widgets-slot-block .duration-pill:hover {
+  color: var(--il-cal-green-text) !important;
+  box-shadow: var(--il-cal-inset) !important;
+}
+
+#appointment_widgets--revamp .widgets-slot-block .duration-pill.selected,
+#appointment-widgets-booking--revamp .widgets-slot-block .duration-pill.selected {
+  background: linear-gradient(145deg, #ff5e5e, #f04a4a) !important;
+  color: var(--il-cal-on-green) !important;
+  box-shadow: var(--il-cal-green-glow) !important;
+  font-weight: 700 !important;
+}
+
+#appointment_widgets--revamp .widgets-slot-block .selected-appointment-date,
+#appointment-widgets-booking--revamp .widgets-slot-block .selected-appointment-date {
+  color: var(--il-cal-muted) !important;
+}
+
+#appointment_widgets--revamp .widgets-slot-block .selected-appointment-date .recurring-slots-data,
+#appointment-widgets-booking--revamp .widgets-slot-block .selected-appointment-date .recurring-slots-data {
+  color: var(--il-cal-green-text) !important;
+  font-weight: 600 !important;
+}
+
+/* ---------- Campos del formulario ---------- */
+
+#appointment_widgets--revamp :is(input[type="text"], input[type="email"], input[type="tel"], input[type="number"], input[type="date"], input[type="time"], textarea, select),
+#appointment-widgets-booking--revamp :is(input[type="text"], input[type="email"], input[type="tel"], input[type="number"], input[type="date"], input[type="time"], textarea, select) {
+  background: var(--il-cal-surface) !important;
+  border: 1px solid var(--il-cal-border) !important;
+  border-radius: 16px !important;
+  color: var(--il-cal-ink) !important;
+  box-shadow: var(--il-cal-inset) !important;
+}
+
+#appointment_widgets--revamp :is(input, textarea)::placeholder,
+#appointment-widgets-booking--revamp :is(input, textarea)::placeholder {
+  color: var(--il-cal-faint) !important;
+  opacity: 1;
+}
+
+#appointment_widgets--revamp :is(input, textarea, select):focus-visible,
+#appointment-widgets-booking--revamp :is(input, textarea, select):focus-visible {
+  outline: 2px solid var(--il-cal-green-dark) !important;
+  outline-offset: 2px;
+  border-color: rgba(255, 94, 94, 0.55) !important;
+}
+
+#appointment_widgets--revamp :is(input[type="checkbox"], input[type="radio"]),
+#appointment-widgets-booking--revamp :is(input[type="checkbox"], input[type="radio"]) {
+  accent-color: var(--il-cal-green) !important;
+}
+
+/* ---------- Botones ---------- */
+
+/* Botón del último paso ("Agendar Servicio"): rojo #FF5E5E con texto blanco. */
+#appointment_widgets--revamp .btn.btn-schedule.btn-schedule,
+#appointment-widgets-booking--revamp .btn.btn-schedule.btn-schedule,
+#appointment_widgets--revamp .hl_button.--primary,
+#appointment-widgets-booking--revamp .hl_button.--primary {
+  background-color: transparent !important;
+  background-image: linear-gradient(145deg, #ff5e5e, #f04a4a) !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  color: var(--il-cal-on-green) !important;
+  font-weight: 700 !important;
+  box-shadow: var(--il-cal-green-glow) !important;
+}
+
+#appointment_widgets--revamp .btn.btn-schedule.btn-schedule:not(:disabled):not([aria-disabled="true"]):hover,
+#appointment-widgets-booking--revamp .btn.btn-schedule.btn-schedule:not(:disabled):not([aria-disabled="true"]):hover,
+#appointment_widgets--revamp .hl_button.--primary:not(:disabled):not([aria-disabled="true"]):hover,
+#appointment-widgets-booking--revamp .hl_button.--primary:not(:disabled):not([aria-disabled="true"]):hover {
+  background-color: transparent !important;
+  background-image: linear-gradient(145deg, #f55252, #e04141) !important;
+  color: var(--il-cal-on-green) !important;
+}
+
+#appointment_widgets--revamp :is(button[type="submit"], input[type="submit"], .form-builder--btn-submit),
+#appointment-widgets-booking--revamp :is(button[type="submit"], input[type="submit"], .form-builder--btn-submit) {
+  background: linear-gradient(145deg, #ff5e5e, #f04a4a) !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  color: var(--il-cal-on-green) !important;
+  font-weight: 700 !important;
+  box-shadow: var(--il-cal-green-glow) !important;
+}
+
+#appointment_widgets--revamp :is(button[type="submit"], input[type="submit"], .form-builder--btn-submit):not(:disabled):not([aria-disabled="true"]):hover,
+#appointment-widgets-booking--revamp :is(button[type="submit"], input[type="submit"], .form-builder--btn-submit):not(:disabled):not([aria-disabled="true"]):hover {
+  background: linear-gradient(145deg, #f55252, #e04141) !important;
+}
+
+#appointment_widgets--revamp :is(button, a, [role="button"]):focus-visible,
+#appointment-widgets-booking--revamp :is(button, a, [role="button"]):focus-visible {
+  outline: 2px solid var(--il-cal-green-dark) !important;
+  outline-offset: 3px;
+}
+
+/* Estados deshabilitados: se conservan visibles y sin cambios de función. */
+#appointment_widgets--revamp :is(button, input[type="submit"]):disabled,
+#appointment_widgets--revamp :is(button, input[type="submit"])[aria-disabled="true"],
+#appointment-widgets-booking--revamp :is(button, input[type="submit"]):disabled,
+#appointment-widgets-booking--revamp :is(button, input[type="submit"])[aria-disabled="true"] {
+  opacity: 0.55 !important;
+  box-shadow: none !important;
+}
+
+/* ---------- Botón de sonido (silenciar / activar) ---------- */
+
+#appointment_widgets--revamp .ilatek-sound-toggle,
+#appointment-widgets-booking--revamp .ilatek-sound-toggle {
+  position: absolute !important;
+  top: 14px !important;
+  right: 14px !important;
+  z-index: 20 !important;
+  box-sizing: border-box !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 34px !important;
+  height: 34px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 1px solid var(--il-cal-border) !important;
+  border-radius: 999px !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  color: var(--il-cal-muted) !important;
+  box-shadow: 0 2px 8px rgba(70, 75, 80, 0.1) !important;
+  cursor: pointer !important;
+  opacity: 0.72 !important;
+  transition: opacity 0.2s ease, color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#appointment_widgets--revamp .ilatek-sound-toggle:hover,
+#appointment_widgets--revamp .ilatek-sound-toggle:focus-visible,
+#appointment-widgets-booking--revamp .ilatek-sound-toggle:hover,
+#appointment-widgets-booking--revamp .ilatek-sound-toggle:focus-visible {
+  opacity: 1 !important;
+  color: var(--il-cal-ink) !important;
+  background: #ffffff !important;
+  box-shadow: 0 4px 12px rgba(70, 75, 80, 0.14) !important;
+}
+
+#appointment_widgets--revamp .ilatek-sound-toggle svg,
+#appointment-widgets-booking--revamp .ilatek-sound-toggle svg {
+  display: block !important;
+  pointer-events: none;
+}
+
+#appointment_widgets--revamp .ilatek-sound-toggle .ilatek-snd-slash,
+#appointment-widgets-booking--revamp .ilatek-sound-toggle .ilatek-snd-slash {
+  display: none;
+}
+
+#appointment_widgets--revamp .ilatek-sound-toggle.is-muted .ilatek-snd-wave,
+#appointment-widgets-booking--revamp .ilatek-sound-toggle.is-muted .ilatek-snd-wave {
+  display: none;
+}
+
+#appointment_widgets--revamp .ilatek-sound-toggle.is-muted .ilatek-snd-slash,
+#appointment-widgets-booking--revamp .ilatek-sound-toggle.is-muted .ilatek-snd-slash {
+  display: inline;
+}
+
+@media (max-width: 480px) {
+  #appointment_widgets--revamp .ilatek-sound-toggle,
+  #appointment-widgets-booking--revamp .ilatek-sound-toggle {
+    top: 10px !important;
+    right: 10px !important;
+    width: 32px !important;
+    height: 32px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #appointment_widgets--revamp .ilatek-sound-toggle,
+  #appointment-widgets-booking--revamp .ilatek-sound-toggle {
+    transition: none !important;
+  }
+}
+
+/* ---------- Botón final deslizable (efecto 3D) ---------- */
+
+#appointment_widgets--revamp .btn.btn-schedule.btn-schedule.ilatek-slide.ilatek-slide,
+#appointment-widgets-booking--revamp .btn.btn-schedule.btn-schedule.ilatek-slide.ilatek-slide {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 330px !important;
+  height: 56px !important;
+  min-height: 56px !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 58px !important;
+  overflow: hidden !important;
+  isolation: isolate;
+  cursor: grab !important;
+  touch-action: none !important;
+  -webkit-user-select: none !important;
+  user-select: none !important;
+  -webkit-tap-highlight-color: transparent;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background-color: transparent !important;
+  background-image: linear-gradient(150deg, #ff7a7a 0%, #ff5e5e 48%, #ec4646 100%) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em !important;
+  box-shadow: -5px -5px 12px rgba(255, 255, 255, 0.95), 6px 9px 18px rgba(190, 45, 45, 0.36), inset 0 2px 3px rgba(255, 255, 255, 0.5), inset 0 -3px 7px rgba(140, 30, 30, 0.38) !important;
+}
+
+#appointment_widgets--revamp .btn.btn-schedule.btn-schedule.ilatek-slide.ilatek-slide:hover,
+#appointment_widgets--revamp .btn.btn-schedule.btn-schedule.ilatek-slide.ilatek-slide:focus-visible,
+#appointment-widgets-booking--revamp .btn.btn-schedule.btn-schedule.ilatek-slide.ilatek-slide:hover,
+#appointment-widgets-booking--revamp .btn.btn-schedule.btn-schedule.ilatek-slide.ilatek-slide:focus-visible {
+  background-color: transparent !important;
+  background-image: linear-gradient(150deg, #ff7a7a 0%, #ff5e5e 48%, #ec4646 100%) !important;
+  color: #ffffff !important;
+  box-shadow: -5px -5px 12px rgba(255, 255, 255, 0.95), 6px 9px 18px rgba(190, 45, 45, 0.36), inset 0 2px 3px rgba(255, 255, 255, 0.5), inset 0 -3px 7px rgba(140, 30, 30, 0.38) !important;
+}
+
+#appointment_widgets--revamp .ilatek-slide .ilatek-slide-label,
+#appointment-widgets-booking--revamp .ilatek-slide .ilatek-slide-label {
+  position: relative !important;
+  z-index: 3 !important;
+  display: inline-block !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  font-size: 15px !important;
+  line-height: 1.2 !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+  pointer-events: none !important;
+  text-shadow: 0 1px 2px rgba(140, 25, 25, 0.35);
+}
+
+/* Texto que aparece poco a poco al deslizar. */
+#appointment_widgets--revamp .ilatek-slide .ilatek-slide-done,
+#appointment-widgets-booking--revamp .ilatek-slide .ilatek-slide-done {
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  top: 50% !important;
+  z-index: 3 !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 20px !important;
+  transform: translateY(-50%) !important;
+  opacity: 0;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  font-size: 15px !important;
+  line-height: 1.2 !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+  pointer-events: none !important;
+  text-shadow: 0 1px 2px rgba(140, 25, 25, 0.35);
+}
+
+/* Luz de vidrio que queda debajo; se revela a la izquierda del círculo al deslizar. */
+#appointment_widgets--revamp .ilatek-slide .ilatek-slide-fill,
+#appointment-widgets-booking--revamp .ilatek-slide .ilatek-slide-fill {
+  position: absolute !important;
+  left: 5px !important;
+  right: 5px !important;
+  top: 5px !important;
+  bottom: 5px !important;
+  width: auto !important;
+  height: auto !important;
+  box-sizing: border-box !important;
+  z-index: 1 !important;
+  border-radius: 999px !important;
+  border: 1px solid rgba(255, 255, 255, 0.32) !important;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.26) 42%, rgba(255, 255, 255, 0.08) 100%) !important;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.7), inset 0 -2px 4px rgba(140, 25, 25, 0.18) !important;
+  -webkit-backdrop-filter: blur(5px) saturate(140%) !important;
+  backdrop-filter: blur(5px) saturate(140%) !important;
+  pointer-events: none !important;
+}
+
+/* Estado final ("Servicio agendado"): todo el botón se pinta de rojo pleno
+   #FF5E5E, sin degradado ni luz de vidrio que lo aclare. */
+#appointment_widgets--revamp .btn.btn-schedule.btn-schedule.ilatek-slide.is-done.is-done,
+#appointment-widgets-booking--revamp .btn.btn-schedule.btn-schedule.ilatek-slide.is-done.is-done {
+  background-color: #ff5e5e !important;
+  background-image: none !important;
+  box-shadow: -5px -5px 12px rgba(255, 255, 255, 0.9), 6px 9px 18px rgba(200, 45, 45, 0.4), inset 0 2px 3px rgba(255, 255, 255, 0.3), inset 0 -3px 7px rgba(140, 25, 25, 0.3) !important;
+}
+
+#appointment_widgets--revamp .ilatek-slide.is-done .ilatek-slide-fill,
+#appointment-widgets-booking--revamp .ilatek-slide.is-done .ilatek-slide-fill {
+  background: #ff5e5e !important;
+  background-image: none !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+#appointment_widgets--revamp .ilatek-slide.is-done .ilatek-slide-glass,
+#appointment-widgets-booking--revamp .ilatek-slide.is-done .ilatek-slide-glass {
+  opacity: 0 !important;
+}
+
+/* Tapa de vidrio: nace en el borde izquierdo del círculo, termina con 5 px de
+   margen derecho y usa el mismo rojo del fondo del botón. La capa de luz de
+   abajo se descubre a medida que el círculo avanza. */
+#appointment_widgets--revamp .ilatek-slide .ilatek-slide-glass,
+#appointment-widgets-booking--revamp .ilatek-slide .ilatek-slide-glass {
+  position: absolute !important;
+  left: 5px !important;
+  top: 5px !important;
+  bottom: 5px !important;
+  width: calc(100% - 10px) !important;
+  height: auto !important;
+  box-sizing: border-box !important;
+  z-index: 2 !important;
+  border-radius: 999px !important;
+  border: 0 !important;
+  background-color: transparent !important;
+  background-image: linear-gradient(150deg, #ff7a7a 0%, #ff5e5e 48%, #ec4646 100%) !important;
+  box-shadow: none !important;
+  pointer-events: none !important;
+  will-change: transform, width;
+}
+
+#appointment_widgets--revamp .ilatek-slide .ilatek-slide-handle,
+#appointment-widgets-booking--revamp .ilatek-slide .ilatek-slide-handle {
+  position: absolute !important;
+  top: 5px !important;
+  left: 5px !important;
+  height: calc(100% - 10px) !important;
+  width: auto !important;
+  aspect-ratio: 1 / 1 !important;
+  z-index: 4 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 50% !important;
+  background: linear-gradient(145deg, #ffffff 0%, #fff0f0 55%, #f5dada 100%) !important;
+  color: var(--il-cal-green-dark) !important;
+  box-shadow: -3px -3px 7px rgba(255, 255, 255, 0.95), 4px 6px 12px rgba(150, 35, 35, 0.42), inset 0 1px 1px rgba(255, 255, 255, 0.9) !important;
+  pointer-events: none !important;
+  will-change: transform;
+  transition: box-shadow 0.2s ease;
+}
+
+#appointment_widgets--revamp .ilatek-slide .ilatek-slide-handle svg,
+#appointment-widgets-booking--revamp .ilatek-slide .ilatek-slide-handle svg {
+  display: block !important;
+  pointer-events: none !important;
+}
+
+#appointment_widgets--revamp .ilatek-slide.is-dragging .ilatek-slide-handle,
+#appointment-widgets-booking--revamp .ilatek-slide.is-dragging .ilatek-slide-handle {
+  box-shadow: -2px -2px 5px rgba(255, 255, 255, 0.8), 2px 3px 7px rgba(150, 35, 35, 0.45), inset 1px 2px 4px rgba(120, 90, 90, 0.35) !important;
+}
+
+#appointment_widgets--revamp .ilatek-slide.is-done .ilatek-slide-handle,
+#appointment-widgets-booking--revamp .ilatek-slide.is-done .ilatek-slide-handle {
+  background: linear-gradient(145deg, #ffffff 0%, #ffecec 60%, #ffd6d6 100%) !important;
+  color: #c53030 !important;
+}
+
+/* ---------- Móvil: sin relleno lateral en el formulario; solo el botón final se separa del borde ---------- */
+
+@media (max-width: 767px) {
+  #appointment_widgets--revamp,
+  #appointment_widgets--revamp.hl-app {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    padding: 0 0 18px !important;
+    overflow-x: hidden !important;
+  }
+
+  #appointment_widgets--revamp .btn.btn-schedule.btn-schedule.ilatek-slide.ilatek-slide,
+  #appointment-widgets-booking--revamp .btn.btn-schedule.btn-schedule.ilatek-slide.ilatek-slide {
+    width: calc(100% - 24px) !important;
+    max-width: 330px !important;
+    margin: 0 auto !important;
+  }
+
+  /* Aire debajo del botón dentro de la tarjeta. */
+  #appointment_widgets--revamp .widgets-action-buttons,
+  #appointment_widgets--revamp footer.widgets-action-buttons,
+  #appointment-widgets-booking--revamp .widgets-action-buttons {
+    padding-bottom: 14px !important;
+  }
+}
+
+/* ---------- Escritorio: tarjeta centrada, 100vh visible, ancho amplio ---------- */
+
+@media (min-width: 1024px) {
+  /* El portal de clientes y otros embeds usan iframe con altura automática:
+     el modo 100vh encoge/crece en bucle dentro del iframe. Solo aplica a la
+     página suelta del calendario: la clase ilatek-cal-standalone la pone el
+     script solo cuando la página no está dentro de un iframe. */
+  html.ilatek-cal-standalone:has(#appointment_widgets--revamp:not(.appointment_widgets--revamp--client-portal)),
+  html.ilatek-cal-standalone body:has(#appointment_widgets--revamp:not(.appointment_widgets--revamp--client-portal)) {
+    height: 100%;
+    min-height: 100vh;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    background: var(--il-cal-page) !important;
+  }
+
+  html.ilatek-cal-standalone #appointment_widgets--revamp:not(.appointment_widgets--revamp--client-portal),
+  html.ilatek-cal-standalone #appointment_widgets--revamp.hl-app:not(.appointment_widgets--revamp--client-portal) {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    height: 100vh !important;
+    min-height: 100vh !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 20px clamp(24px, 4vw, 72px) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+  }
+
+  html.ilatek-cal-standalone #appointment_widgets--revamp:not(.appointment_widgets--revamp--client-portal) .appointment_widgets--revamp--inner,
+  html.ilatek-cal-standalone #appointment_widgets--revamp.hl-app:not(.appointment_widgets--revamp--client-portal) > .appointment_widgets--revamp--inner.direct-widget {
+    width: 100% !important;
+    max-width: 1180px !important;
+    height: auto !important;
+    max-height: calc(100vh - 40px) !important;
+    margin: 0 auto !important;
+    align-self: center !important;
+    overflow: hidden !important;
+  }
+
+  html.ilatek-cal-standalone #appointment_widgets--revamp:not(.appointment_widgets--revamp--client-portal) #appointment-widgets-booking--revamp,
+  html.ilatek-cal-standalone #appointment_widgets--revamp:not(.appointment_widgets--revamp--client-portal) .appointment_widgets--revamp--booking {
+    width: 100% !important;
+    max-height: calc(100vh - 42px) !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    box-sizing: border-box !important;
+    border-radius: 32px !important;
+  }
+
+  html.ilatek-cal-standalone #appointment_widgets--revamp:not(.appointment_widgets--revamp--client-portal) .appointment_widgets--revamp--container.cal-row {
+    width: 100% !important;
+    max-width: 1120px !important;
+    margin: 0 auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #appointment_widgets--revamp *,
+  #appointment-widgets-booking--revamp *,
+  #ghl-multi-date-picker * {
+    transition-duration: 0.01ms !important;
+  }
+}

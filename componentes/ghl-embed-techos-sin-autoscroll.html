@@ -1,0 +1,24 @@
+<!-- ILATEK · Embed del calendario de Techos (GHL) sin auto-scroll.
+     Igual que el embed de GHL, pero bloquea los mensajes scrollTo/scrollToOffset/inPageLink
+     que el calendario manda a form_embed.js. El alto del iframe se sigue ajustando solo. -->
+
+<script>
+(function () {
+  var FRAME_ID = 'vP5Tr8yYGYJKMjdaoZTP_1798571717572';
+  function isScrollMessage(data) {
+    if (typeof data !== 'string' || data.indexOf('[iFrameSizer]') !== 0) return false;
+    var parts = data.substr('[iFrameSizer]'.length).split(':');
+    var type = parts[3];
+    return type === 'scrollTo' || type === 'scrollToOffset' || type === 'inPageLink';
+  }
+  window.addEventListener('message', function (event) {
+    if (!isScrollMessage(event.data)) return;
+    var frame = document.getElementById(FRAME_ID);
+    if (frame && event.source && event.source !== frame.contentWindow) return;
+    event.stopImmediatePropagation();
+  }, true);
+})();
+</script>
+
+<iframe src="https://link.msgsndr.com/widget/booking/wM8KQhsYjEQAo0HbNGIh" allow="payment" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="vP5Tr8yYGYJKMjdaoZTP_1798571717572"></iframe><br>
+<script src="https://link.msgsndr.com/js/form_embed.js" type="text/javascript"></script>

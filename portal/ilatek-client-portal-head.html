@@ -1,249 +1,804 @@
-<!-- ILATEK · Client Portal nativo de GHL — tema Ilatek.
-     Pega este bloque completo en Client Portal → Settings → Branding →
-     Advanced settings → Header Code (o el contenido de ilatek-client-portal.css
-     en el campo Custom CSS). No oculta ni desactiva funciones. -->
+<!-- ILATEK · Client Portal nativo de GHL — tema Soft White / Dark.
+     Alternativa al campo Custom CSS: pega este bloque completo en
+     Client Portal → Settings → Branding → Advanced settings → Header Code.
+     Los sonidos de clic van aparte en Custom JavaScript (ilatek-client-portal.js). -->
 <style data-ilatek-portal-theme>
 /* =====================================================================
-   ILATEK · Tema para el Client Portal nativo de GoHighLevel
+   ILATEK · Client Portal nativo de GoHighLevel — tema Soft White / Dark
    ---------------------------------------------------------------------
    Dónde pegarlo:
      Sub-cuenta → Memberships → Client Portal → Settings → Branding →
      Advanced settings → Custom CSS.
 
    Qué hace:
-     · Tokens de color de la marca (navy / verde / mist / borde).
-     · Tipografía Outfit (títulos) y Manrope (texto).
-     · Bordes redondeados en botones, campos, tarjetas, modales y tags.
-     · Fondo tipo lienzo y tarjetas blancas, como en el video.
+     · Rediseño suave "soft white": lienzo claro con un toque verde muy
+       tenue, tarjetas blancas con esquinas muy redondeadas y sombras
+       difusas, botones y campos tipo pill, pestañas redondeadas.
+     · Modo oscuro automático cuando GHL pone html[data-theme="dark"]
+       (botón de luna/soleado del portal): mismos radios, mismos
+       espaciados y misma suavidad, con superficies verde-carbón.
+     · Cubre todo el portal: login, barra lateral, barra superior,
+       tablero, facturas, estimaciones, contratos, archivos, comunidades,
+       citas, modales, menús, tablas y campos.
 
    Qué NO hace:
-     · No oculta, mueve ni desactiva ningún elemento.
-     · No toca el DOM, ni formularios, ni flujos de pago, ni permisos.
-     · No cambia tamaños de fuente ni espaciados del layout.
-
-   Verificado contra el portal real: el tema de GHL expone
-   --cp-brand-* / --cp-* y usa los componentes .hr-* / .cp-*.
+     · No oculta, mueve ni reordena elementos.
+     · No toca formularios, pagos, permisos, rutas ni el DOM.
+     · No cambia el flujo de citas ni los iframes de calendario.
    ===================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap');
 
+/* =====================================================================
+   1. Tokens · Soft White (claro)
+   ===================================================================== */
+
 :root:root {
-  /* Marca */
-  --cp-brand-primary: #00b94f;
-  --cp-brand-secondary: #0b103d;
-  --cp-brand-tertiary: #213d8e;
-  --cp-brand-background: #ffffff;
-  --cp-brand-surface: #f6f8fd;
-  --cp-brand-border: #dbe2f1;
-  --cp-brand-font: #11164b;
+  /* Paleta propia */
+  --il-canvas: #f2f5f0;
+  --il-canvas-glow: #ffffff;
+  --il-surface: #ffffff;
+  --il-surface-soft: #f8faf7;
+  --il-field: #f7f9f6;
+  --il-sidebar: #fbfdfa;
+  --il-topbar: #fbfdfa;
+  --il-line: #e2e9e0;
+  --il-line-strong: #cfdbcd;
+  --il-ink: #17241b;
+  --il-ink-soft: #33463a;
+  --il-muted: #64756a;
+  --il-green: #00b94f;
+  --il-green-deep: #007c35;
+  --il-green-soft: rgba(0, 185, 79, 0.12);
+  --il-red: #ff5e5e;
+  --il-on-green: #04220f;
+  --il-hover: #eef4ec;
 
-  /* Escala secundaria (navy Ilatek) */
-  --cp-secondary-50: #f4f5fa;
-  --cp-secondary-100: #e8eaf4;
-  --cp-secondary-200: #d2d6e8;
-  --cp-secondary-300: #b3bad6;
-  --cp-secondary-400: #8a94bd;
-  --cp-secondary-500: #0b103d;
-  --cp-secondary-600: #0a0e36;
-  --cp-secondary-700: #080b2e;
-  --cp-secondary-800: #070926;
-  --cp-secondary-900: #05071e;
-
-  /* Superficies: lienzo mist, tarjetas blancas */
-  --cp-surface-50: #ffffff;
-  --cp-surface-100: #fbfcff;
-  --cp-surface-200: #f8fafd;
-  --cp-surface-300: #f6f8fc;
-  --cp-surface-400: #f5f7fb;
-  --cp-surface-500: #f4f7fc;
-  --cp-surface-600: #e4eaf4;
-  --cp-surface-700: #d3dcea;
-  --cp-surface-800: #c2cee0;
-  --cp-surface-900: #b1bfd6;
-
-  /* Bordes */
-  --cp-border-50: #f5f8fd;
-  --cp-border-100: #eff3fa;
-  --cp-border-200: #e8eef8;
-  --cp-border-300: #e1e9f5;
-  --cp-border-400: #dbe2f1;
-  --cp-border-500: #dbe2f1;
-  --cp-border-600: #c9d3e8;
-  --cp-border-700: #b7c4dc;
-  --cp-border-800: #a5b5d0;
-  --cp-border-900: #93a6c4;
-
-  /* Texto */
-  --cp-font-50: #f7f8fb;
-  --cp-font-100: #eef0f6;
-  --cp-font-200: #dde1ec;
-  --cp-font-300: #c3c9db;
-  --cp-font-400: #9aa2ba;
-  --cp-font-500: #5b6380;
-  --cp-font-600: #454c68;
-  --cp-font-700: #11164b;
-  --cp-font-800: #0d123f;
-  --cp-font-900: #0b103d;
-
-  /* Radios del tema */
-  --il-radius-control: 14px;
-  --il-radius-card: 22px;
-  --il-radius-modal: 24px;
+  /* Radios y sombras suaves */
+  --il-radius-control: 16px;
+  --il-radius-card: 24px;
+  --il-radius-small: 14px;
   --il-radius-pill: 999px;
-  --il-shadow-card: 0 18px 40px rgba(11, 16, 61, 0.06);
-  --il-focus-ring: 0 0 0 4px rgba(0, 185, 79, 0.14);
+  --il-shadow-card: 0 24px 52px -34px rgba(23, 36, 27, 0.3), 0 2px 8px rgba(23, 36, 27, 0.04);
+  --il-shadow-soft: 0 14px 34px -24px rgba(23, 36, 27, 0.28);
+  --il-shadow-pop: 0 30px 70px -30px rgba(13, 24, 17, 0.35), 0 4px 14px rgba(13, 24, 17, 0.06);
+  --il-focus: 0 0 0 4px rgba(0, 185, 79, 0.18);
 
   /* Tipografía */
-  --hr-font-family-base: 'Manrope', 'Inter var', -apple-system, BlinkMacSystemFont,
-    'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --cp-gokollab-font-primary: 'Outfit', 'Manrope', 'Inter var', -apple-system,
-    BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
-  --cp-gokollab-font-secondary: 'Manrope', 'Inter var', -apple-system, BlinkMacSystemFont,
-    'Segoe UI', Roboto, Arial, sans-serif;
+  --il-font-display: 'Outfit', 'Manrope', 'Inter var', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  --il-font-body: 'Manrope', 'Inter var', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  --hr-font-family-base: var(--il-font-body) !important;
+  --cp-gokollab-font-primary: var(--il-font-display) !important;
+  --cp-gokollab-font-secondary: var(--il-font-body) !important;
 
-  /* Naive UI (base de los componentes hr-*) */
+  /* Tokens nativos de GHL (con !important para ganar al tema oscuro en línea) */
+  --brand-color-primary: #00b94f !important;
+  --cp-platform-primary: #00b94f !important;
+  --cp-brand-primary: #00b94f !important;
+  --cp-brand-secondary: #15251b !important;
+  --cp-brand-tertiary: #2a7a55 !important;
+  --cp-brand-background: #ffffff !important;
+  --cp-brand-surface: #f2f5f0 !important;
+  --cp-brand-border: #e2e9e0 !important;
+  --cp-brand-font: #17241b !important;
+  --cp-brand-sidebar: #fbfdfa !important;
+  --cp-events-calendar-today-badge-bg: #00b94f !important;
+  --cp-events-calendar-today-badge-text: #04220f !important;
+
+  --cp-primary-50: #e8f8ee !important;
+  --cp-primary-100: #d1f1de !important;
+  --cp-primary-200: #a6e4bf !important;
+  --cp-primary-300: #78d5a0 !important;
+  --cp-primary-400: #45c67f !important;
+  --cp-primary-500: #00b94f !important;
+  --cp-primary-600: #00a847 !important;
+  --cp-primary-700: #008f3d !important;
+  --cp-primary-800: #007632 !important;
+  --cp-primary-900: #005e28 !important;
+  --primary-50: #e8f8ee !important;
+  --primary-100: #d1f1de !important;
+  --primary-200: #a6e4bf !important;
+  --primary-300: #78d5a0 !important;
+  --primary-400: #45c67f !important;
+  --primary-500: #00b94f !important;
+  --primary-600: #00a847 !important;
+  --primary-700: #008f3d !important;
+  --primary-800: #007632 !important;
+  --primary-900: #005e28 !important;
+
+  --cp-surface-50: #ffffff !important;
+  --cp-surface-100: #fcfdfb !important;
+  --cp-surface-200: #fafcf8 !important;
+  --cp-surface-300: #f8faf6 !important;
+  --cp-surface-400: #f6f8f4 !important;
+  --cp-surface-500: #f2f5f0 !important;
+  --cp-surface-600: #e7ede5 !important;
+  --cp-surface-700: #d8e1d6 !important;
+  --cp-surface-800: #c8d4c6 !important;
+  --cp-surface-900: #b7c5b5 !important;
+
+  --cp-background-50: #ffffff !important;
+  --cp-background-100: #ffffff !important;
+  --cp-background-200: #fbfdfa !important;
+  --cp-background-300: #f9fbf7 !important;
+  --cp-background-400: #f6f8f4 !important;
+  --cp-background-500: #ffffff !important;
+  --cp-background-600: #eef3ec !important;
+  --cp-background-700: #e2eae0 !important;
+  --cp-background-800: #d4dfd2 !important;
+  --cp-background-900: #c5d1c3 !important;
+
+  --cp-sidebar-25: #ffffff !important;
+  --cp-sidebar-50: #fcfefb !important;
+  --cp-sidebar-100: #fbfdfa !important;
+  --cp-sidebar-200: #fafcf9 !important;
+  --cp-sidebar-300: #f8fbf7 !important;
+  --cp-sidebar-400: #f7faf5 !important;
+  --cp-sidebar-500: #fbfdfa !important;
+  --cp-sidebar-600: #eaf0e8 !important;
+  --cp-sidebar-700: #d9e3d7 !important;
+  --cp-sidebar-800: #c9d5c7 !important;
+  --cp-sidebar-900: #b8c6b6 !important;
+  --cp-sidebar-bg: #fbfdfa !important;
+  --cp-sidebar-hover: #edf4eb !important;
+  --cp-sidebar-border: #e2e9e0 !important;
+  --cp-sidebar-text: #17241b !important;
+  --cp-text-on-sidebar: #17241b !important;
+
+  --cp-border-50: #fbfcfb !important;
+  --cp-border-100: #f6f9f5 !important;
+  --cp-border-200: #eff4ee !important;
+  --cp-border-300: #e9f0e8 !important;
+  --cp-border-400: #e2e9e0 !important;
+  --cp-border-500: #e2e9e0 !important;
+  --cp-border-600: #d4dfd2 !important;
+  --cp-border-700: #c4d1c2 !important;
+  --cp-border-800: #b3c3b1 !important;
+  --cp-border-900: #a2b4a0 !important;
+  --cp-gokollab-border-fill: #e2e9e0 !important;
+
+  --cp-font-50: #f7faf7 !important;
+  --cp-font-100: #eef4ef !important;
+  --cp-font-200: #e0e9e2 !important;
+  --cp-font-300: #c5d3c8 !important;
+  --cp-font-400: #98aa9c !important;
+  --cp-font-500: #64756a !important;
+  --cp-font-600: #47594d !important;
+  --cp-font-700: #17241b !important;
+  --cp-font-800: #111c15 !important;
+  --cp-font-900: #0c150f !important;
+
+  --fc-border-color: #e2e9e0;
+  --fc-page-bg-color: #ffffff;
+  --fc-neutral-bg-color: #f8faf7;
+  --fc-today-bg-color: rgba(0, 185, 79, 0.08);
+  --fc-button-bg-color: #00b94f;
+  --fc-button-border-color: transparent;
+  --fc-button-text-color: #04220f;
+  --fc-button-hover-bg-color: #00a847;
+  --fc-button-hover-border-color: transparent;
+  --fc-button-active-bg-color: #008f3d;
+  --fc-button-active-border-color: transparent;
+
   --n-border-radius: var(--il-radius-control);
-  --n-border-radius-small: 10px;
+  --n-border-radius-small: 12px;
+
+  color-scheme: light;
 }
 
-/* ---------- Lienzo y tipografía base ---------- */
+/* =====================================================================
+   2. Tokens · Dark (mismo feel suave, verde-carbón)
+   ===================================================================== */
+
+html[data-theme='dark']:root {
+  --il-canvas: #0f1411;
+  --il-canvas-glow: #18201a;
+  --il-surface: #1a221c;
+  --il-surface-soft: #151c17;
+  --il-field: #131a15;
+  --il-sidebar: #141a16;
+  --il-topbar: #141a16;
+  --il-line: #27342c;
+  --il-line-strong: #35473b;
+  --il-ink: #edf4ee;
+  --il-ink-soft: #cbd8ce;
+  --il-muted: #9aada0;
+  --il-green: #22c96a;
+  --il-green-deep: #7fe3a6;
+  --il-green-soft: rgba(34, 201, 106, 0.16);
+  --il-red: #ff7474;
+  --il-on-green: #04220f;
+  --il-hover: #1c261f;
+
+  --il-shadow-card: 0 26px 54px -36px rgba(0, 0, 0, 0.85), 0 2px 10px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.035);
+  --il-shadow-soft: 0 16px 36px -26px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --il-shadow-pop: 0 34px 76px -32px rgba(0, 0, 0, 0.9), 0 4px 16px rgba(0, 0, 0, 0.35);
+  --il-focus: 0 0 0 4px rgba(34, 201, 106, 0.26);
+
+  --cp-brand-primary: #22c96a !important;
+  --cp-brand-secondary: #cfe6d6 !important;
+  --cp-brand-tertiary: #7fd6a6 !important;
+  --cp-brand-background: #1a221c !important;
+  --cp-brand-surface: #0f1411 !important;
+  --cp-brand-border: #27342c !important;
+  --cp-brand-font: #edf4ee !important;
+  --cp-brand-sidebar: #141a16 !important;
+  --cp-events-calendar-today-badge-bg: #22c96a !important;
+  --cp-events-calendar-today-badge-text: #04220f !important;
+
+  --cp-primary-50: #0c2a18 !important;
+  --cp-primary-100: #103a20 !important;
+  --cp-primary-200: #144a29 !important;
+  --cp-primary-300: #175d33 !important;
+  --cp-primary-400: #1a703d !important;
+  --cp-primary-500: #22c96a !important;
+  --cp-primary-600: #3ad27c !important;
+  --cp-primary-700: #5bdc90 !important;
+  --cp-primary-800: #7ce5a4 !important;
+  --cp-primary-900: #9deeb8 !important;
+  --primary-50: #0c2a18 !important;
+  --primary-100: #103a20 !important;
+  --primary-200: #144a29 !important;
+  --primary-300: #175d33 !important;
+  --primary-400: #1a703d !important;
+  --primary-500: #22c96a !important;
+  --primary-600: #3ad27c !important;
+  --primary-700: #5bdc90 !important;
+  --primary-800: #7ce5a4 !important;
+  --primary-900: #9deeb8 !important;
+
+  --cp-surface-50: #090d0a !important;
+  --cp-surface-100: #0b100d !important;
+  --cp-surface-200: #0d1310 !important;
+  --cp-surface-300: #0f1512 !important;
+  --cp-surface-400: #111813 !important;
+  --cp-surface-500: #0f1411 !important;
+  --cp-surface-600: #18201a !important;
+  --cp-surface-700: #202b22 !important;
+  --cp-surface-800: #28362a !important;
+  --cp-surface-900: #314233 !important;
+
+  --cp-background-50: #0c110e !important;
+  --cp-background-100: #0e1410 !important;
+  --cp-background-200: #111812 !important;
+  --cp-background-300: #141c16 !important;
+  --cp-background-400: #171f19 !important;
+  --cp-background-500: #1a221c !important;
+  --cp-background-600: #202a22 !important;
+  --cp-background-700: #27342a !important;
+  --cp-background-800: #2f3e33 !important;
+  --cp-background-900: #37493c !important;
+
+  --cp-sidebar-25: #0b100d !important;
+  --cp-sidebar-50: #0d120f !important;
+  --cp-sidebar-100: #0f1511 !important;
+  --cp-sidebar-200: #111813 !important;
+  --cp-sidebar-300: #131b16 !important;
+  --cp-sidebar-400: #151e18 !important;
+  --cp-sidebar-500: #141a16 !important;
+  --cp-sidebar-600: #1c251f !important;
+  --cp-sidebar-700: #253129 !important;
+  --cp-sidebar-800: #2e3d33 !important;
+  --cp-sidebar-900: #38493d !important;
+  --cp-sidebar-bg: #141a16 !important;
+  --cp-sidebar-hover: #1e2822 !important;
+  --cp-sidebar-border: #27342c !important;
+  --cp-sidebar-text: #edf4ee !important;
+  --cp-text-on-sidebar: #edf4ee !important;
+
+  --cp-border-50: #121713 !important;
+  --cp-border-100: #141b16 !important;
+  --cp-border-200: #18201a !important;
+  --cp-border-300: #1c261f !important;
+  --cp-border-400: #27342c !important;
+  --cp-border-500: #27342c !important;
+  --cp-border-600: #314136 !important;
+  --cp-border-700: #3d5042 !important;
+  --cp-border-800: #4a5f4f !important;
+  --cp-border-900: #59705e !important;
+  --cp-gokollab-border-fill: #27342c !important;
+
+  --cp-font-50: #f5faf6 !important;
+  --cp-font-100: #eaf2ec !important;
+  --cp-font-200: #dbe7de !important;
+  --cp-font-300: #c0d0c4 !important;
+  --cp-font-400: #8fa395 !important;
+  --cp-font-500: #9aada0 !important;
+  --cp-font-600: #b7c7bc !important;
+  --cp-font-700: #edf4ee !important;
+  --cp-font-800: #f4f9f5 !important;
+  --cp-font-900: #f9fcfa !important;
+
+  --fc-border-color: #27342c;
+  --fc-page-bg-color: #1a221c;
+  --fc-neutral-bg-color: #151c17;
+  --fc-today-bg-color: rgba(34, 201, 106, 0.12);
+  --fc-button-text-color: #04220f;
+
+  color-scheme: dark;
+}
+
+/* =====================================================================
+   3. Base: lienzo, tipografía y foco
+   ===================================================================== */
 
 html,
 body {
-  background-color: var(--cp-surface-500);
-  color: var(--cp-brand-font);
-  font-family: var(--hr-font-family-base) !important;
+  background-color: var(--il-canvas) !important;
+  color: var(--il-ink);
+  font-family: var(--il-font-body) !important;
+  -webkit-font-smoothing: antialiased;
 }
 
-.hr-input__input-el,
-.hr-textarea__textarea,
-.hr-button,
-.hr-button.cp-button {
-  font-family: var(--hr-font-family-base) !important;
+body {
+  color: var(--il-ink) !important;
 }
 
-.cp-main-content {
-  background-color: var(--cp-surface-500) !important;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
+h1, h2, h3, h4, h5, h6,
 .cp-card-v2__title,
 .hr-card-header__title,
 [class*='cp-page-title'],
 [class*='cp-section-title'] {
-  font-family: var(--cp-gokollab-font-primary);
+  font-family: var(--il-font-display) !important;
   font-weight: 700;
   letter-spacing: -0.02em;
 }
 
 ::selection {
   background: rgba(0, 185, 79, 0.22);
-  color: var(--cp-font-900);
+  color: var(--il-ink);
 }
 
-/* ---------- Botones ---------- */
+.cp-root-shell,
+.cp-root-container,
+.hr-config-provider {
+  background-color: transparent !important;
+}
+
+.cp-content-area {
+  background-color: var(--il-canvas) !important;
+  background-image: radial-gradient(120% 70% at 18% 0%, var(--il-canvas-glow) 0%, rgba(255, 255, 255, 0) 58%) !important;
+  color: var(--il-ink) !important;
+  transition: background-color 0.25s ease;
+}
+
+.cp-main-content {
+  background-color: transparent !important;
+  color: var(--il-ink) !important;
+}
+
+/* El login conserva su mitad blanca; ahora en blanco suave. */
+.cp-main-content.bg-background {
+  background-color: var(--il-surface) !important;
+}
+
+a {
+  color: var(--il-green-deep);
+}
+
+a:hover {
+  color: var(--il-green);
+}
+
+a:focus-visible,
+button:focus-visible,
+[role='button']:focus-visible,
+[role='tab']:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: none !important;
+  box-shadow: var(--il-focus) !important;
+}
+
+/* Scrollbars suaves */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--il-line-strong) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--il-line-strong);
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* =====================================================================
+   4. Barra lateral
+   ===================================================================== */
+
+.cp-sidebar aside {
+  background-color: var(--il-sidebar) !important;
+  border-right: 1px solid var(--il-line) !important;
+  color: var(--il-ink) !important;
+}
+
+.cp-portal-sidebar-header,
+.app-sidebar-header {
+  color: var(--il-ink) !important;
+}
+
+.cp-sidebar h2[class*='bg-sidebar'] {
+  background-color: var(--il-sidebar) !important;
+  color: var(--il-muted) !important;
+  font-family: var(--il-font-body) !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 11px !important;
+}
+
+.cp-sidebar .app-sidebar-nav-item__link {
+  border-radius: var(--il-radius-small) !important;
+  color: var(--il-ink-soft) !important;
+  font-weight: 600 !important;
+  transition: background-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease !important;
+}
+
+.cp-sidebar .app-sidebar-nav-item__link:hover {
+  background-color: var(--il-hover) !important;
+  color: var(--il-ink) !important;
+}
+
+.cp-sidebar .app-sidebar-nav-item__link.router-link-active,
+.cp-sidebar .app-sidebar-nav-item__link.router-link-exact-active,
+.cp-sidebar .app-sidebar-nav-item__link.is-active {
+  background-color: transparent !important;
+  background-image: linear-gradient(140deg, #24ca69 0%, #00b94f 58%, #00a847 100%) !important;
+  color: var(--il-on-green) !important;
+  box-shadow: 0 14px 26px -18px rgba(0, 185, 79, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.35) !important;
+}
+
+.cp-sidebar .app-sidebar-nav-item__link.router-link-active:hover,
+.cp-sidebar .app-sidebar-nav-item__link.router-link-exact-active:hover,
+.cp-sidebar .app-sidebar-nav-item__link.is-active:hover {
+  color: var(--il-on-green) !important;
+}
+
+/* Línea del botón para contraer: más suave */
+.sidebar-toggle-btn .toggle-line {
+  border-radius: 999px;
+  background-color: var(--il-line-strong) !important;
+}
+
+/* =====================================================================
+   5. Barra superior
+   ===================================================================== */
+
+.cp-topbar {
+  background-color: var(--il-topbar) !important;
+  border-bottom: 1px solid var(--il-line) !important;
+  color: var(--il-ink) !important;
+}
+
+.cp-topbar button,
+.cp-topbar .hr-button--ghost,
+.cp-topbar .hr-button--text {
+  border-radius: var(--il-radius-pill) !important;
+  color: var(--il-ink-soft) !important;
+  transition: background-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease !important;
+}
+
+.cp-topbar button:hover,
+.cp-topbar .hr-button--ghost:hover,
+.cp-topbar .hr-button--text:hover {
+  background-color: var(--il-hover) !important;
+  color: var(--il-ink) !important;
+}
+
+/* Botón de sonido del portal (lo inserta ilatek-client-portal.js) */
+.il-portal-sound-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--il-ink-soft);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.il-portal-sound-toggle:hover {
+  background-color: var(--il-hover);
+  border-color: var(--il-line);
+  color: var(--il-ink);
+}
+
+.il-portal-sound-toggle:focus-visible {
+  outline: none;
+  box-shadow: var(--il-focus);
+}
+
+.il-portal-sound-toggle svg {
+  display: block;
+  pointer-events: none;
+}
+
+.il-portal-sound-toggle .il-snd-slash {
+  display: none;
+}
+
+.il-portal-sound-toggle.is-muted .il-snd-wave {
+  display: none;
+}
+
+.il-portal-sound-toggle.is-muted .il-snd-slash {
+  display: inline;
+}
+
+/* =====================================================================
+   6. Tarjetas, paneles y contenedores
+   ===================================================================== */
+
+.cp-content-area article,
+.cp-content-area .hr-card,
+.cp-content-area .n-card,
+.cp-content-area .cp-card,
+.cp-content-area .cp-card-v2,
+.cp-content-area .rounded-2xl.bg-background,
+.cp-content-area .rounded-xl.bg-background,
+.cp-content-area .rounded-lg.bg-background,
+.cp-content-area [class~='bg-background'][class~='border']:not(button):not(a):not(input):not(select):not(textarea):not(.rounded-full) {
+  background-color: var(--il-surface) !important;
+  border: 1px solid var(--il-line) !important;
+  border-radius: var(--il-radius-card) !important;
+  box-shadow: var(--il-shadow-card) !important;
+  transition: background-color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+/* Tarjetas internas más pequeñas: radio un poco menor para mantener jerarquía */
+.cp-content-area [class~='bg-background'][class~='border'] .rounded-xl.bg-background,
+.cp-content-area [class~='bg-background'][class~='border'] .rounded-2xl.bg-background {
+  border-radius: 18px !important;
+  box-shadow: var(--il-shadow-soft) !important;
+}
+
+.cp-content-area .hr-card-header,
+.cp-content-area .hr-card-footer,
+.cp-content-area .cp-card-v2__header,
+.cp-content-area .cp-card-v2__footer,
+.hr-card .hr-card-header,
+.hr-card .hr-card-footer {
+  border-color: var(--il-line) !important;
+}
+
+.cp-content-area hr {
+  border-color: var(--il-line) !important;
+}
+
+/* =====================================================================
+   7. Pestañas
+   ===================================================================== */
+
+.hr-tabs-tab,
+.n-tabs-tab {
+  padding: 7px 14px !important;
+  border-radius: var(--il-radius-pill) !important;
+  color: var(--il-muted) !important;
+  font-weight: 700 !important;
+  transition: background-color 0.16s ease, color 0.16s ease !important;
+}
+
+.hr-tabs-tab:hover,
+.n-tabs-tab:hover {
+  background-color: var(--il-hover) !important;
+  color: var(--il-ink) !important;
+}
+
+.hr-tabs-tab.hr-tabs-tab--active,
+.hr-tabs-tab--active,
+.n-tabs-tab.n-tabs-tab--active {
+  background-color: var(--il-green-soft) !important;
+  color: var(--il-green-deep) !important;
+}
+
+/* =====================================================================
+   8. Botones
+   ===================================================================== */
 
 .hr-button,
-.hr-button.cp-button,
-.n-button {
-  --n-border-radius: var(--il-radius-control) !important;
-  border-radius: var(--il-radius-control) !important;
-  font-family: var(--hr-font-family-base);
-  font-weight: 700;
-  letter-spacing: 0.01em;
+.n-button,
+.cp-button,
+button.cp-button {
+  border-radius: var(--il-radius-pill) !important;
+  font-family: var(--il-font-body) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.005em;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease !important;
 }
 
-.hr-button.cp-button.hr-button--primary,
+.hr-button--primary,
+.n-button--primary-type,
+.cp-button--primary,
 .hr-button.cp-button[class*='hr-button--primary'] {
-  box-shadow: 0 10px 24px rgba(0, 185, 79, 0.22);
+  background-color: transparent !important;
+  background-image: linear-gradient(145deg, #25ca68 0%, #00b94f 58%, #00a847 100%) !important;
+  border: 0 !important;
+  color: var(--il-on-green) !important;
+  box-shadow: 0 16px 28px -18px rgba(0, 185, 79, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.35) !important;
 }
 
-.hr-button.cp-button.hr-button--primary:hover,
-.hr-button.cp-button[class*='hr-button--primary']:hover {
-  filter: brightness(0.97);
+.hr-button--primary:not(:disabled):not([aria-disabled='true']):hover,
+.n-button--primary-type:not(:disabled):not([aria-disabled='true']):hover,
+.cp-button--primary:not(:disabled):not([aria-disabled='true']):hover,
+.hr-button.cp-button[class*='hr-button--primary']:not(:disabled):not([aria-disabled='true']):hover {
+  background-color: transparent !important;
+  background-image: linear-gradient(145deg, #1fc162 0%, #00ad4a 58%, #009e42 100%) !important;
+  color: var(--il-on-green) !important;
+  filter: saturate(1.03);
 }
 
-.hr-button.cp-button[class*='hr-button--secondary'],
-.hr-button.cp-button[class*='hr-button--default'] {
-  border-radius: var(--il-radius-control) !important;
+.hr-button--secondary,
+.n-button--default-type,
+.hr-button.cp-button[class*='hr-button--secondary'] {
+  background-color: var(--il-surface) !important;
+  border: 1px solid var(--il-line-strong) !important;
+  color: var(--il-ink) !important;
+  box-shadow: var(--il-shadow-soft) !important;
 }
 
-.hr-button.cp-button:focus-visible,
-.n-button:focus-visible {
-  outline: none !important;
-  box-shadow: var(--il-focus-ring) !important;
+.hr-button--secondary:not(:disabled):hover,
+.n-button--default-type:not(:disabled):hover,
+.hr-button.cp-button[class*='hr-button--secondary']:not(:disabled):hover {
+  background-color: var(--il-surface-soft) !important;
+  border-color: var(--il-green) !important;
 }
 
-/* ---------- Campos, selects y textareas ---------- */
+.hr-button--ghost,
+.hr-button--text,
+.n-button--text-type,
+.n-button--ghost-type {
+  background-color: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  color: var(--il-muted) !important;
+}
+
+.hr-button--ghost:hover,
+.hr-button--text:hover,
+.n-button--text-type:hover,
+.n-button--ghost-type:hover {
+  background-color: var(--il-hover) !important;
+  color: var(--il-ink) !important;
+}
+
+.hr-button:disabled,
+.hr-button[aria-disabled='true'],
+.n-button:disabled,
+.n-button[aria-disabled='true'] {
+  opacity: 0.55 !important;
+  box-shadow: none !important;
+}
+
+/* =====================================================================
+   9. Campos, selects y textareas
+   ===================================================================== */
 
 .hr-input,
 .hr-input__input,
 .hr-input__input-el,
-.hr-input__state-border,
+.hr-textarea,
+.hr-textarea__textarea,
 .hr-base-selection,
 .hr-base-selection__border,
 .hr-base-selection__state-border,
-.hr-textarea,
-.hr-textarea__textarea,
-.hr-textarea__state-border,
 .n-input,
-.n-base-selection {
-  --n-border-radius: var(--il-radius-control) !important;
+.n-base-selection,
+input:not([type='checkbox']):not([type='radio']):not([type='range']):not([type='file']):not([type='hidden']),
+select,
+textarea {
   border-radius: var(--il-radius-control) !important;
+  font-family: var(--il-font-body) !important;
 }
 
-.hr-input__input,
+.hr-input__input-el,
 .hr-textarea__textarea,
-.hr-base-selection {
-  background-color: #ffffff !important;
-  border-color: var(--cp-border-400) !important;
+.hr-base-selection,
+.n-input .n-input__input-el,
+.n-base-selection,
+option,
+select {
+  background-color: var(--il-field) !important;
+  color: var(--il-ink) !important;
 }
 
-.hr-input__input:focus-within,
+.hr-input,
+.hr-textarea,
+.hr-input__state-border,
+.hr-textarea__state-border,
+.hr-base-selection__border,
+.hr-base-selection__state-border {
+  border-color: var(--il-line) !important;
+}
+
+.cp-content-area input:not([type='checkbox']):not([type='radio']):not([type='range']):not([type='file']):not([type='hidden']):not([type='submit']):not([type='button']):not(.hr-input__input-el),
+.cp-content-area textarea:not(.hr-textarea__textarea),
+.cp-content-area select {
+  background-color: var(--il-field) !important;
+  border: 1px solid var(--il-line) !important;
+  color: var(--il-ink) !important;
+}
+
+.cp-content-area input::placeholder,
+.cp-content-area textarea::placeholder {
+  color: var(--il-muted) !important;
+  opacity: 0.85;
+}
+
+.hr-input:focus-within,
 .hr-textarea:focus-within,
 .hr-base-selection:focus-within,
-.hr-base-selection:hover {
-  border-color: var(--cp-brand-primary) !important;
-  box-shadow: var(--il-focus-ring) !important;
+.hr-base-selection:hover,
+.cp-content-area input:focus,
+.cp-content-area textarea:focus,
+.cp-content-area select:focus {
+  border-color: var(--il-green) !important;
+  box-shadow: var(--il-focus) !important;
 }
 
 .hr-form-item-label,
 .hr-form-item-label__text,
 .n-form-item-label {
-  font-weight: 600;
+  color: var(--il-ink-soft);
+  font-weight: 700 !important;
 }
 
-/* ---------- Tarjetas y contenedores ---------- */
+/* =====================================================================
+   10. Etiquetas, badges y tablas
+   ===================================================================== */
 
-.hr-card,
-.n-card,
-.cp-card,
-.cp-card-v2 {
-  border-radius: var(--il-radius-card);
+.hr-tag,
+.n-tag,
+.cp-tag,
+[class*='cp-badge'] {
+  border-radius: var(--il-radius-pill) !important;
+  font-weight: 700 !important;
 }
 
-.hr-card,
-.n-card,
-.cp-card,
-.cp-card-v2 {
-  border: 1px solid var(--cp-brand-border) !important;
-  box-shadow: var(--il-shadow-card) !important;
+.hr-data-table,
+.n-data-table,
+.cp-table {
+  border: 1px solid var(--il-line) !important;
+  border-radius: 20px !important;
   overflow: hidden;
 }
 
-.hr-card .hr-card-header,
-.hr-card .hr-card-footer,
-.cp-card-v2 .cp-card-v2__header,
-.cp-card-v2 .cp-card-v2__footer {
-  border-color: var(--cp-brand-border) !important;
+.hr-data-table .hr-data-table-th,
+.n-data-table .n-data-table-th,
+.hr-data-table th,
+.n-data-table th {
+  background-color: var(--il-surface-soft) !important;
+  color: var(--il-muted) !important;
+  font-weight: 800 !important;
 }
 
-/* ---------- Modales, drawers y popovers ---------- */
+.hr-data-table td,
+.n-data-table td,
+.hr-data-table th,
+.n-data-table th {
+  border-color: var(--il-line) !important;
+}
+
+/* =====================================================================
+   11. Modales, menús, popovers y drawers
+   ===================================================================== */
 
 .hr-modal,
 .hr-modal__content,
@@ -253,9 +808,14 @@ h6,
 .hr-popover,
 .n-popover,
 .hr-dropdown-menu,
-.n-dropdown-menu {
-  border-radius: var(--il-radius-modal) !important;
-  overflow: hidden;
+.n-dropdown-menu,
+.hr-drawer__content,
+.n-drawer .n-drawer-content {
+  background-color: var(--il-surface) !important;
+  border: 1px solid var(--il-line) !important;
+  border-radius: 26px !important;
+  box-shadow: var(--il-shadow-pop) !important;
+  color: var(--il-ink) !important;
 }
 
 .hr-drawer,
@@ -263,69 +823,177 @@ h6,
   border-radius: 0 !important;
 }
 
-/* ---------- Tags, avatares y tablas ---------- */
-
-.hr-tag,
-.n-tag,
-.cp-tag,
-[class*='cp-badge'] {
-  border-radius: var(--il-radius-pill) !important;
-  font-weight: 600;
+.hr-modal-mask,
+.n-modal-mask,
+.n-modal-container,
+.hr-drawer-mask,
+.n-drawer-mask {
+  background-color: rgba(10, 18, 13, 0.42) !important;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
 }
 
-.hr-data-table,
-.n-data-table,
-.cp-table {
-  border-radius: 18px !important;
+.hr-dropdown-option:hover,
+.n-base-select-option--pending,
+.hr-select-option:hover {
+  background-color: var(--il-hover) !important;
+  border-radius: 12px !important;
+}
+
+/* =====================================================================
+   12. Citas (FullCalendar) dentro del portal
+   ===================================================================== */
+
+.fc {
+  --fc-border-color: var(--il-line);
+  --fc-page-bg-color: var(--il-surface);
+  --fc-neutral-bg-color: var(--il-surface-soft);
+  --fc-today-bg-color: var(--il-green-soft);
+  color: var(--il-ink);
+}
+
+.fc .fc-scrollgrid {
+  border-radius: 20px !important;
   overflow: hidden;
-  border: 1px solid var(--cp-brand-border);
+  border-color: var(--il-line) !important;
 }
 
-.hr-data-table .hr-data-table-th,
-.n-data-table .n-data-table-th {
-  background-color: var(--cp-surface-500) !important;
-  color: var(--cp-font-700) !important;
+.fc-theme-standard td,
+.fc-theme-standard th,
+.fc-theme-standard .fc-scrollgrid {
+  border-color: var(--il-line) !important;
+}
+
+.fc .fc-col-header-cell {
+  background-color: var(--il-surface-soft) !important;
+}
+
+.fc .fc-col-header-cell-cushion,
+.fc .fc-daygrid-day-number,
+.fc .fc-timegrid-slot-label-cushion {
+  color: var(--il-ink-soft) !important;
   font-weight: 700;
 }
 
-/* ---------- Navegación ---------- */
+.fc .fc-day-today {
+  background-color: var(--il-green-soft) !important;
+}
 
-[class*='sidebar'] a,
-[class*='sidebar'] button,
-.cp-nav-item,
-.hr-menu-item {
-  border-radius: 12px;
+html body .fc .fc-daygrid-day.fc-day-today a.fc-daygrid-day-number,
+.fc .fc-daygrid-day.fc-day-today .fc-daygrid-day-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  margin: 2px;
+  border-radius: 999px !important;
+  background-color: var(--il-green) !important;
+  color: #04220f !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+}
+
+.fc .fc-button,
+.fc .fc-button-primary {
+  border: 0 !important;
+  border-radius: var(--il-radius-pill) !important;
+  background-color: var(--il-green) !important;
+  color: var(--il-on-green) !important;
+  font-weight: 700 !important;
+  box-shadow: var(--il-shadow-soft) !important;
+}
+
+.fc .fc-button-primary:not(:disabled):hover,
+.fc .fc-button-primary:not(:disabled).fc-button-active {
+  background-color: var(--il-green-deep) !important;
+  color: var(--il-on-green) !important;
+}
+
+.fc .fc-event {
+  border: 0 !important;
+  border-radius: 12px !important;
+  background-color: var(--il-green) !important;
+  color: var(--il-on-green) !important;
   font-weight: 600;
 }
 
-.cp-nav-item.is-active,
-.cp-nav-item[aria-current='page'],
-.hr-menu-item.is-active,
-.hr-menu-item[aria-current='page'] {
-  background: rgba(0, 185, 79, 0.1) !important;
-  color: var(--cp-font-900) !important;
+.fc .fc-list-day-cushion {
+  background-color: var(--il-surface-soft) !important;
 }
 
-/* ---------- Login ---------- */
+/* =====================================================================
+   13. Login
+   ===================================================================== */
 
 .cp-main-content .hr-form {
   border-radius: var(--il-radius-card);
+  color: var(--il-ink);
 }
 
 #login-modal-email-password-button {
-  border-radius: var(--il-radius-control) !important;
+  border-radius: var(--il-radius-pill) !important;
 }
 
-/* ---------- Utilidades ---------- */
+/* =====================================================================
+   14. Ajustes para modo oscuro donde el tema nativo fija colores
+   ===================================================================== */
 
-.cp-main-content hr {
-  border-color: var(--cp-brand-border) !important;
+html[data-theme='dark'] .cp-topbar,
+html[data-theme='dark'] .cp-sidebar aside {
+  color: var(--il-ink) !important;
 }
 
-@media (max-width: 640px) {
+html[data-theme='dark'] .cp-content-area h1,
+html[data-theme='dark'] .cp-content-area h2,
+html[data-theme='dark'] .cp-content-area h3,
+html[data-theme='dark'] .cp-content-area h4,
+html[data-theme='dark'] .cp-content-area h5,
+html[data-theme='dark'] .cp-content-area h6 {
+  color: var(--il-ink);
+}
+
+/* =====================================================================
+   15. Responsive y movimiento reducido
+   ===================================================================== */
+
+@media (max-width: 768px) {
   :root:root {
-    --il-radius-card: 18px;
-    --il-radius-modal: 20px;
+    --il-radius-card: 20px;
+    --il-radius-control: 15px;
+  }
+
+  .cp-content-area article,
+  .cp-content-area .hr-card,
+  .cp-content-area .n-card,
+  .cp-content-area .cp-card,
+  .cp-content-area .cp-card-v2,
+  .cp-content-area .rounded-2xl.bg-background,
+  .cp-content-area .rounded-xl.bg-background {
+    border-radius: var(--il-radius-card) !important;
+  }
+
+  .il-portal-sound-toggle {
+    width: 36px;
+    height: 36px;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .cp-content-area,
+  .cp-content-area article,
+  .cp-content-area .hr-card,
+  .cp-content-area .n-card,
+  .cp-content-area .cp-card,
+  .cp-content-area .cp-card-v2,
+  .hr-button,
+  .n-button,
+  .hr-tabs-tab,
+  .n-tabs-tab,
+  .cp-sidebar .app-sidebar-nav-item__link,
+  .il-portal-sound-toggle {
+    transition: none !important;
+  }
+}
+
 </style>

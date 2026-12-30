@@ -1,0 +1,239 @@
+<!-- ILATEK · Email interno: nueva solicitud — variante estándar: hero azul (#0b103d / #213d8e → #11164b → #0b103d), barra verde #00b94f, título en una línea, español, responsive y modo oscuro. Plantilla generada a partir de la plantilla estándar de Ilatek. 
+
+     Se pega en GHL: Marketing → Emails → Templates → New (código HTML completo), o
+     como plantilla del workflow de citas (Calendars → Calendar Settings → Confirmation).
+
+     Tokens usados (todos nativos de GHL, ningún custom value nuevo):
+       {{contact.name}}                 nombre del contacto
+       {{appointment.title}}            título de la cita
+       {{appointment.start_time}}       fecha y hora
+       {{appointment.timezone}}         zona horaria
+       {{appointment.meeting_location}} enlace o lugar
+       {{base_url}} / {{event_id}}      botones de Google Calendar, Outlook e iCal
+       {{custom_values.business__email}}, {{custom_values.business__phone}},
+       {{custom_values.website_url}}    pie de contacto (ya existen en la subcuenta)
+
+     Branding: paleta y tipografía de las landing de Ilatek
+       navy #0b103d · ink #11164b · blue #213d8e · green #00b94f
+       mist #f4f7fc · line #dbe2f1 · muted #5b6380
+     Logo: PNG en el CDN de GHL (Outlook no muestra WebP).
+
+     Diseño:
+       - Encabezado con logo y título "Tu cita quedó agendada" en UNA sola línea
+         (sin <br> y con white-space:nowrap; baja de tamaño en móvil para caber).
+       - Sin subtítulo: debajo del título empieza el cuerpo del correo.
+       - Modo oscuro: se declara esquema claro únicamente (color-scheme light only)
+         y se repiten los colores originales con !important, bgcolor y selectores
+         [data-ogsb]/[data-ogsc], para que el texto blanco del encabezado siga
+         blanco y el resto conserve su paleta en cualquier dispositivo.
+     Responsive: tablas fluidas de 600 px, media queries a 640, 420 y 360 px.
+     Los tres botones de calendario quedan en fila en desktop/tablet y apilados
+     a ancho completo en móvil. Sin imágenes de fondo. -->
+
+<!DOCTYPE html>
+<html lang="es" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="color-scheme" content="light only">
+  <meta name="supported-color-schemes" content="light only">
+  <title>Nueva solicitud · Ilatek Property Solution</title>
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  <style>
+    /* Reset mínimo: Outlook ignora parte de esto, por eso los estilos críticos
+       van inline en cada tabla y celda. */
+    :root { color-scheme: light only; supported-color-schemes: light only; }
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+    body { margin: 0; padding: 0; width: 100% !important; background: #eef3ff; }
+    a { color: #213d8e; }
+    .il-cal a { transition: none; }
+
+    /* Tablet y móvil: la tarjeta se vuelve fluida. */
+    @media screen and (max-width: 640px) {
+      .il-wrap { width: 100% !important; max-width: 600px !important; }
+      .il-pad { padding-left: 22px !important; padding-right: 22px !important; }
+      .il-h1 { font-size: 23px !important; line-height: 29px !important; }
+      .il-cal a { display: block !important; width: 100% !important; box-sizing: border-box !important; margin: 0 0 10px 0 !important; text-align: center !important; }
+      .il-cal a:last-child { margin-bottom: 0 !important; }
+    }
+
+    /* Móvil: márgenes más cortos y tipografía compacta. */
+    @media screen and (max-width: 420px) {
+      .il-outer { padding: 14px 10px !important; }
+      .il-pad { padding-left: 18px !important; padding-right: 18px !important; }
+      .il-card-pad { padding: 18px 16px !important; }
+      .il-h1 { font-size: 19px !important; line-height: 25px !important; }
+      .il-value { font-size: 15px !important; line-height: 22px !important; }
+    }
+
+    /* Pantallas muy estrechas: el título sigue en una línea. */
+    @media screen and (max-width: 360px) {
+      .il-h1 { font-size: 17px !important; line-height: 23px !important; }
+    }
+
+    /* Modo oscuro: conservar la paleta original (texto blanco sobre navy, etc.). */
+    @media (prefers-color-scheme: dark) {
+      body, .il-page, .il-outer { background-color: #eef3ff !important; color: #11164b !important; }
+      .il-wrap { background-color: #ffffff !important; }
+      .il-head { background-color: #0b103d !important; background-image: linear-gradient(160deg,#213d8e 0%,#11164b 55%,#0b103d 100%) !important; }
+      .il-h1 { color: #ffffff !important; }
+      .il-bar { background-color: #00b94f !important; }
+      .il-greeting, .il-h2, .il-value, .il-foot-name, .il-strong { color: #11164b !important; }
+      .il-body { color: #3c4468 !important; }
+      .il-card, .il-foot { background-color: #f6f9ff !important; }
+      .il-label, .il-foot-link { color: #213d8e !important; }
+      .il-tz, .il-muted { color: #5b6380 !important; }
+      .il-btn { background-color: #ffffff !important; border-color: #dbe2f1 !important; color: #11164b !important; }
+      .il-note { color: #8d95ad !important; }
+    }
+
+    /* Outlook.com en modo oscuro. */
+    [data-ogsb] .il-head { background-color: #0b103d !important; }
+    [data-ogsb] .il-card, [data-ogsb] .il-foot { background-color: #f6f9ff !important; }
+    [data-ogsc] .il-h1 { color: #ffffff !important; }
+    [data-ogsc] .il-body { color: #3c4468 !important; }
+    [data-ogsc] .il-value, [data-ogsc] .il-greeting, [data-ogsc] .il-h2, [data-ogsc] .il-foot-name { color: #11164b !important; }
+  </style>
+</head>
+<body style="margin:0;padding:0;background:#eef3ff;color:#11164b;">
+
+  <!-- Preheader: texto que se ve en la bandeja antes de abrir el correo. -->
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;font-size:1px;line-height:1px;">
+    Aviso interno: {{contact.name}} solicitó una cita de cotización para condominio.
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="il-page" bgcolor="#eef3ff" style="background:#eef3ff !important;">
+    <tr>
+      <td align="center" class="il-outer" bgcolor="#eef3ff" style="padding:28px 12px;background:#eef3ff !important;">
+
+        <!-- Tarjeta principal -->
+        <table role="presentation" class="il-wrap" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:600px;max-width:600px;background:#ffffff;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(17,22,75,0.10);">
+
+          <!-- Encabezado con logo al inicio -->
+          <tr>
+            <td align="center" class="il-pad il-head" bgcolor="#0b103d" style="background-color:#0b103d !important;background-image:linear-gradient(160deg,#213d8e 0%,#11164b 55%,#0b103d 100%);padding:34px 32px 28px;">
+              <img src="https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ab044d04091fa65e69921f6.png"
+                   alt="Ilatek Property Solution" width="84" height="84"
+                   style="display:block;width:84px;height:84px;border-radius:50%;background:#ffffff;padding:6px;border:0;">
+              <h1 class="il-h1" style="margin:18px 0 0;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:26px;line-height:32px;font-weight:800;color:#ffffff !important;letter-spacing:-0.2px;white-space:nowrap;">
+                Nueva solicitud
+              </h1>
+            </td>
+          </tr>
+
+          <!-- Barra verde de marca -->
+          <tr><td class="il-bar" bgcolor="#00b94f" style="height:6px;background-color:#00b94f;font-size:0;line-height:0;">&nbsp;</td></tr>
+
+          <!-- Saludo -->
+          <tr>
+            <td class="il-pad" style="padding:30px 32px 0;">
+              <p class="il-greeting" style="margin:0 0 12px;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:16px;line-height:25px;color:#11164b !important;">
+                Hola,
+              </p>
+              <p class="il-body" style="margin:0;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:#3c4468 !important;">
+                {{contact.name}} solicitó una cita de cotización para condominio. <strong class="il-strong" style="color:#11164b !important;">Revisa los detalles y confirma la cita.</strong>
+                Estos son los detalles:
+              </p>
+            </td>
+          </tr>
+
+          <!-- Detalles de la cita -->
+          <tr>
+            <td class="il-pad" style="padding:20px 32px 0;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="il-card" bgcolor="#f6f9ff" style="background:#f6f9ff;border:1px solid #dbe2f1;border-radius:12px;">
+                <tr>
+                  <td class="il-card-pad" style="padding:20px 22px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+
+                      <tr>
+                        <td class="il-label" style="padding:0 0 14px;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:11px;line-height:16px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#213d8e !important;white-space:nowrap;">
+                          Título de la cita
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="il-value" style="padding:0 0 16px;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;font-weight:700;color:#11164b !important;word-break:break-word;overflow-wrap:anywhere;">
+                          {{appointment.title}}
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <td class="il-label" style="padding:16px 0 14px;border-top:1px solid #dbe2f1;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:11px;line-height:16px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#213d8e !important;white-space:nowrap;">
+                          Fecha y hora
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="il-value" style="padding:0 0 16px;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;font-weight:700;color:#11164b !important;word-break:break-word;overflow-wrap:anywhere;">
+                          {{appointment.start_time}}
+                          <span class="il-tz" style="display:block;margin-top:2px;font-size:13px;line-height:19px;font-weight:500;color:#5b6380 !important;">{{appointment.timezone}}</span>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <td class="il-label" style="padding:16px 0 14px;border-top:1px solid #dbe2f1;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:11px;line-height:16px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#213d8e !important;white-space:nowrap;">
+                          Enlace / lugar
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="il-value" style="padding:0;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;font-weight:700;color:#11164b !important;word-break:break-word;overflow-wrap:anywhere;">
+                          {{appointment.meeting_location}}
+                        </td>
+                      </tr>
+
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Nota de ayuda -->
+          <tr>
+            <td class="il-pad" style="padding:22px 32px 30px;">
+              <p class="il-body" style="margin:0;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#3c4468 !important;">
+                Aviso interno para el equipo de Ilatek Property Solution.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Pie -->
+          <tr>
+            <td class="il-pad il-foot" bgcolor="#f6f9ff" style="background:#f6f9ff !important;border-top:1px solid #dbe2f1;padding:22px 32px;">
+              <p class="il-foot-name" style="margin:0 0 6px;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;font-weight:800;color:#11164b !important;">
+                Ilatek Property Solution
+              </p>
+              <p class="il-muted" style="margin:0 0 10px;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#5b6380 !important;">
+                Servicios de Limpieza y Mantenimiento de Techos.
+              </p>
+              <p class="il-muted" style="margin:0;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#5b6380 !important;">
+                <a class="il-foot-link" href="mailto:{{custom_values.business__email}}" style="color:#213d8e !important;text-decoration:none;">{{custom_values.business__email}}</a>
+                &nbsp;·&nbsp;
+                <a class="il-foot-link" href="tel:{{custom_values.business__phone}}" style="color:#213d8e !important;text-decoration:none;">{{custom_values.business__phone}}</a>
+                &nbsp;·&nbsp;
+                <a class="il-foot-link" href="https://{{custom_values.website_url}}" style="color:#213d8e !important;text-decoration:none;">{{custom_values.website_url}}</a>
+              </p>
+            </td>
+          </tr>
+        </table>
+
+        <!-- Nota legal breve -->
+        <p class="il-note" style="margin:16px 0 0;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:11px;line-height:17px;color:#8d95ad !important;text-align:center;">
+          Aviso interno de Ilatek Property Solution.
+        </p>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

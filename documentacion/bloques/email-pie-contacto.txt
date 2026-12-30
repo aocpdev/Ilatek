@@ -1,0 +1,17 @@
+Hola {{contact.name}} 👋
+
+Tu cita con {{user.name}} está pautada para {{appointment.start_time}} ({{appointment.timezone}}).
+
+📋 Título: {{appointment.title}}
+📍 Enlace / lugar: {{appointment.meeting_location}}
+
+📞 Teléfono: {{custom_values.business__phone}}
+📧 Correo: {{custom_values.business__email}}
+🌐 Web: {{custom_values.website_url}}
+
+¿Necesitas cambiar tu cita?
+🔄 Reprogramar: {{reschedule_link}}
+❌ Cancelar: {{cancellation_link}}
+
+— Ilatek Property Solution
+Servicios de Limpieza y Mantenimiento de Techos.

@@ -1,0 +1,650 @@
+/* =====================================================================
+   ILATEK · Agenda de servicios — portal de citas
+   ---------------------------------------------------------------------
+   CSS para pegar en el campo Custom CSS (sin etiquetas <style>).
+   El bloque completo listo para Head Tracking Code está en
+   ilatek-agenda-portal-head.html.
+
+   Diseño tomado del Client Portal de Ilatek:
+   navy #0b103d, verde #00b94f, lienzo mist #f4f7fc, tarjetas blancas
+   con borde #dbe2f1, radio 22 px, Outfit en títulos y Manrope en texto.
+   El rojo #ff5e5e se usa solo para el servicio de emergencia.
+
+   Todo está limitado a #ilatek-agenda-portal para no tocar la página
+   de GoHighLevel donde se pega.
+   ===================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap');
+
+html.il-ag-lock,
+body.il-ag-lock {
+  overflow: hidden !important;
+  height: 100% !important;
+}
+
+#ilatek-agenda-portal {
+  /* Marca y superficies del portal */
+  --il-ag-navy: #0b103d;
+  --il-ag-navy-2: #213d8e;
+  --il-ag-ink: #11164b;
+  --il-ag-muted: #5b6380;
+  --il-ag-faint: #8a94bd;
+  --il-ag-surface: #ffffff;
+  --il-ag-canvas: #f4f7fc;
+  --il-ag-border: #dbe2f1;
+  --il-ag-border-soft: #e8eef8;
+
+  /* Verde del portal (servicios regulares) */
+  --il-ag-green: #00b94f;
+  --il-ag-green-dark: #009640;
+  --il-ag-green-text: #067a3c;
+  --il-ag-green-soft: rgba(0, 185, 79, 0.1);
+
+  /* Rojo de emergencia */
+  --il-ag-red: #ff5e5e;
+  --il-ag-red-dark: #c53030;
+  --il-ag-red-text: #a82323;
+  --il-ag-red-soft: #ffe9e9;
+  --il-ag-red-border: #f2cccc;
+
+  /* Radios, sombras y foco */
+  --il-ag-radius-control: 14px;
+  --il-ag-radius-card: 22px;
+  --il-ag-shadow-card: 0 18px 40px rgba(11, 16, 61, 0.06);
+  --il-ag-focus: 0 0 0 4px rgba(0, 185, 79, 0.18);
+  --il-ag-focus-red: 0 0 0 4px rgba(255, 94, 94, 0.2);
+
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2147483000;
+  display: block;
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  background:
+    radial-gradient(1100px 520px at 88% -12%, rgba(33, 61, 142, 0.08), transparent 62%),
+    radial-gradient(900px 480px at -12% 18%, rgba(0, 185, 79, 0.08), transparent 62%),
+    var(--il-ag-canvas);
+  color: var(--il-ag-ink);
+  font-family: 'Manrope', 'Inter var', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#ilatek-agenda-portal *,
+#ilatek-agenda-portal *::before,
+#ilatek-agenda-portal *::after {
+  box-sizing: border-box;
+}
+
+#ilatek-agenda-portal [hidden] {
+  display: none !important;
+}
+
+/* ---------- Estructura: sidebar + contenido ---------- */
+
+#ilatek-agenda-portal .il-ag-shell {
+  width: min(100%, 1280px);
+  margin: 0 auto;
+  padding: clamp(16px, 2.6vw, 34px);
+  display: grid;
+  grid-template-columns: 284px minmax(0, 1fr);
+  gap: clamp(16px, 2vw, 24px);
+  align-items: start;
+}
+
+/* ---------- Sidebar ---------- */
+
+#ilatek-agenda-portal .il-ag-side {
+  position: sticky;
+  top: clamp(16px, 2.6vw, 34px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 18px 20px;
+  background: var(--il-ag-surface);
+  border: 1px solid var(--il-ag-border);
+  border-radius: var(--il-ag-radius-card);
+  box-shadow: var(--il-ag-shadow-card);
+}
+
+#ilatek-agenda-portal .il-ag-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 2px 6px 0;
+}
+
+#ilatek-agenda-portal .il-ag-logo {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  padding: 2px;
+  border: 1px solid var(--il-ag-border-soft);
+  border-radius: 50%;
+  background: #ffffff;
+  object-fit: contain;
+  display: block;
+}
+
+#ilatek-agenda-portal .il-ag-brand-txt {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.1;
+}
+
+#ilatek-agenda-portal .il-ag-brand-txt b {
+  font-family: 'Outfit', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--il-ag-navy);
+}
+
+#ilatek-agenda-portal .il-ag-brand-txt > span {
+  margin-top: 5px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--il-ag-muted);
+}
+
+/* ---------- Navegación: tabs y desplegables ---------- */
+
+#ilatek-agenda-portal .il-ag-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#ilatek-agenda-portal .il-ag-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+#ilatek-agenda-portal .il-ag-tab {
+  -webkit-appearance: none;
+  appearance: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin: 0;
+  padding: 12px 12px;
+  border: 0;
+  border-left: 3px solid transparent;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--il-ag-muted);
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+#ilatek-agenda-portal .il-ag-tab:hover {
+  background: var(--il-ag-canvas);
+  color: var(--il-ag-ink);
+}
+
+#ilatek-agenda-portal .il-ag-tab:focus-visible {
+  outline: none;
+  box-shadow: var(--il-ag-focus);
+}
+
+#ilatek-agenda-portal .il-ag-tab.is-open,
+#ilatek-agenda-portal .il-ag-tab.is-current {
+  background: var(--il-ag-green-soft);
+  border-left-color: var(--il-ag-green);
+  color: var(--il-ag-navy);
+}
+
+#ilatek-agenda-portal .il-ag-tab-ico {
+  flex: 0 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+}
+
+#ilatek-agenda-portal .il-ag-tab-ico svg {
+  display: block;
+  width: 19px;
+  height: 19px;
+}
+
+#ilatek-agenda-portal .il-ag-tab-txt {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+#ilatek-agenda-portal .il-ag-chev {
+  flex: 0 0 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  opacity: 0.8;
+  transition: transform 0.2s ease;
+}
+
+#ilatek-agenda-portal .il-ag-chev svg {
+  display: block;
+  width: 16px;
+  height: 16px;
+}
+
+#ilatek-agenda-portal .il-ag-tab.is-open .il-ag-chev {
+  transform: rotate(180deg);
+}
+
+/* Botón superior de emergencia: mismo formato de tab, más compacto y en rojo. */
+#ilatek-agenda-portal .il-ag-tab--emergency {
+  gap: 8px;
+  padding: 10px 11px;
+  border: 1px solid var(--il-ag-red-border);
+  border-left: 3px solid var(--il-ag-red);
+  border-radius: 13px;
+  background: linear-gradient(180deg, #fff8f8 0%, #ffffff 100%);
+  box-shadow: 0 8px 18px rgba(255, 94, 94, 0.1);
+  color: var(--il-ag-red-text);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+#ilatek-agenda-portal .il-ag-tab--emergency .il-ag-tab-ico {
+  flex-basis: 18px;
+  width: 18px;
+  height: 18px;
+}
+
+#ilatek-agenda-portal .il-ag-tab--emergency .il-ag-tab-ico svg {
+  width: 17px;
+  height: 17px;
+}
+
+#ilatek-agenda-portal .il-ag-tab--emergency:hover {
+  background: var(--il-ag-red-soft);
+  color: var(--il-ag-red-dark);
+}
+
+#ilatek-agenda-portal .il-ag-tab--emergency:focus-visible {
+  box-shadow: var(--il-ag-focus-red);
+}
+
+#ilatek-agenda-portal .il-ag-tab--emergency.is-open,
+#ilatek-agenda-portal .il-ag-tab--emergency.is-current {
+  background: var(--il-ag-red-soft);
+  border-left-color: var(--il-ag-red);
+  box-shadow: 0 8px 18px rgba(255, 94, 94, 0.16);
+  color: var(--il-ag-red-dark);
+}
+
+/* Opciones del desplegable */
+#ilatek-agenda-portal .il-ag-opts {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 2px 0 4px 12px;
+}
+
+#ilatek-agenda-portal .il-ag-opt {
+  -webkit-appearance: none;
+  appearance: none;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  margin: 0;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--il-ag-muted);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+}
+
+#ilatek-agenda-portal .il-ag-opt:hover {
+  background: var(--il-ag-canvas);
+  color: var(--il-ag-ink);
+}
+
+#ilatek-agenda-portal .il-ag-opt:focus-visible {
+  outline: none;
+  box-shadow: var(--il-ag-focus);
+}
+
+#ilatek-agenda-portal .il-ag-opt-dot {
+  flex: 0 0 7px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--il-ag-border);
+  box-shadow: 0 0 0 3px rgba(219, 226, 241, 0.55);
+  transition: background-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+#ilatek-agenda-portal .il-ag-opt-txt {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+#ilatek-agenda-portal .il-ag-opt.is-active {
+  background: var(--il-ag-green-soft);
+  color: var(--il-ag-green-text);
+  font-weight: 700;
+}
+
+#ilatek-agenda-portal .il-ag-opt.is-active .il-ag-opt-dot {
+  background: var(--il-ag-green);
+  box-shadow: 0 0 0 3px rgba(0, 185, 79, 0.18);
+}
+
+#ilatek-agenda-portal .il-ag-group--emergency .il-ag-opt:focus-visible {
+  box-shadow: var(--il-ag-focus-red);
+}
+
+#ilatek-agenda-portal .il-ag-group--emergency .il-ag-opt.is-active {
+  background: var(--il-ag-red-soft);
+  color: var(--il-ag-red-text);
+}
+
+#ilatek-agenda-portal .il-ag-group--emergency .il-ag-opt.is-active .il-ag-opt-dot {
+  background: var(--il-ag-red);
+  box-shadow: 0 0 0 3px rgba(255, 94, 94, 0.2);
+}
+
+#ilatek-agenda-portal .il-ag-side-note {
+  margin: 0;
+  padding: 14px 6px 0;
+  border-top: 1px solid var(--il-ag-border-soft);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--il-ag-muted);
+}
+
+/* ---------- Contenido principal ---------- */
+
+#ilatek-agenda-portal .il-ag-main {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+  padding: 6px 0 24px;
+}
+
+#ilatek-agenda-portal .il-ag-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  padding: 2px 4px 0;
+}
+
+#ilatek-agenda-portal .il-ag-head-copy {
+  min-width: 0;
+}
+
+#ilatek-agenda-portal .il-ag-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: 'Outfit', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--il-ag-navy-2);
+}
+
+#ilatek-agenda-portal .il-ag-eyebrow i {
+  flex: 0 0 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--il-ag-green);
+  box-shadow: 0 0 0 5px rgba(0, 185, 79, 0.12);
+}
+
+#ilatek-agenda-portal[data-group="emergency"] .il-ag-eyebrow {
+  color: var(--il-ag-red-text);
+}
+
+#ilatek-agenda-portal[data-group="emergency"] .il-ag-eyebrow i {
+  background: var(--il-ag-red);
+  box-shadow: 0 0 0 5px rgba(255, 94, 94, 0.14);
+}
+
+#ilatek-agenda-portal .il-ag-title {
+  margin: 12px 0 0;
+  font-family: 'Outfit', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  font-size: clamp(26px, 3.2vw, 38px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: var(--il-ag-navy);
+}
+
+#ilatek-agenda-portal .il-ag-sub {
+  margin: 10px 0 0;
+  max-width: 620px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--il-ag-muted);
+}
+
+#ilatek-agenda-portal .il-ag-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 13px;
+  border: 1px solid var(--il-ag-red-border);
+  border-radius: 999px;
+  background: var(--il-ag-red-soft);
+  color: var(--il-ag-red-text);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+/* ---------- Tarjeta del calendario ---------- */
+
+#ilatek-agenda-portal .il-ag-card {
+  padding: clamp(10px, 1.4vw, 16px);
+  background: var(--il-ag-surface);
+  border: 1px solid var(--il-ag-border);
+  border-radius: var(--il-ag-radius-card);
+  box-shadow: var(--il-ag-shadow-card);
+}
+
+#ilatek-agenda-portal .il-ag-frame-wrap {
+  position: relative;
+  width: 100%;
+  min-height: 760px;
+  overflow: hidden;
+  border-radius: var(--il-ag-radius-control);
+  background: var(--il-ag-surface);
+}
+
+#ilatek-agenda-portal .il-ag-frame-wrap > iframe {
+  display: block;
+  width: 100% !important;
+  height: 760px;
+  min-height: 640px;
+  margin: 0;
+  padding: 0;
+  border: 0 !important;
+  border-radius: var(--il-ag-radius-control);
+  background: var(--il-ag-surface);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+#ilatek-agenda-portal .il-ag-frame-wrap > iframe.is-ready {
+  opacity: 1;
+}
+
+#ilatek-agenda-portal .il-ag-loading {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--il-ag-muted);
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: center;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+#ilatek-agenda-portal .il-ag-frame-wrap.is-loaded .il-ag-loading {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+#ilatek-agenda-portal .il-ag-spinner {
+  width: 34px;
+  height: 34px;
+  border: 3px solid var(--il-ag-border);
+  border-top-color: var(--il-ag-green);
+  border-radius: 50%;
+  animation: il-ag-spin 0.8s linear infinite;
+}
+
+#ilatek-agenda-portal[data-group="emergency"] .il-ag-spinner {
+  border-top-color: var(--il-ag-red);
+}
+
+@keyframes il-ag-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- Tablet y móvil: una sola columna ---------- */
+
+@media (max-width: 960px) {
+  #ilatek-agenda-portal .il-ag-shell {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 14px 14px 24px;
+  }
+
+  #ilatek-agenda-portal .il-ag-side {
+    position: static;
+    gap: 12px;
+    padding: 18px 16px 16px;
+  }
+
+  #ilatek-agenda-portal .il-ag-main {
+    gap: 14px;
+    padding-top: 0;
+  }
+
+  #ilatek-agenda-portal .il-ag-head {
+    align-items: flex-start;
+  }
+
+  #ilatek-agenda-portal .il-ag-frame-wrap {
+    min-height: 640px;
+  }
+
+  #ilatek-agenda-portal .il-ag-frame-wrap > iframe {
+    height: 680px;
+    min-height: 560px;
+  }
+}
+
+@media (max-width: 520px) {
+  #ilatek-agenda-portal .il-ag-shell {
+    gap: 12px;
+    padding: 10px 10px 20px;
+  }
+
+  #ilatek-agenda-portal .il-ag-side {
+    padding: 14px 12px 12px;
+    border-radius: 18px;
+  }
+
+  #ilatek-agenda-portal .il-ag-brand {
+    padding: 0 4px;
+  }
+
+  #ilatek-agenda-portal .il-ag-title {
+    font-size: 27px;
+  }
+
+  #ilatek-agenda-portal .il-ag-sub {
+    font-size: 14px;
+  }
+
+  #ilatek-agenda-portal .il-ag-card {
+    padding: 8px;
+    border-radius: 18px;
+  }
+
+  #ilatek-agenda-portal .il-ag-frame-wrap {
+    min-height: 620px;
+    border-radius: 12px;
+  }
+
+  #ilatek-agenda-portal .il-ag-frame-wrap > iframe {
+    height: 640px;
+    min-height: 540px;
+    border-radius: 12px;
+  }
+}
+
+/* ---------- Movimiento reducido ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  #ilatek-agenda-portal *,
+  #ilatek-agenda-portal *::before,
+  #ilatek-agenda-portal *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  #ilatek-agenda-portal .il-ag-spinner {
+    animation: none !important;
+  }
+}

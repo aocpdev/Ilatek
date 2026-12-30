@@ -1,0 +1,925 @@
+<!-- ILATEK · Doble widget de calendario 2 (Diagnóstico + Servicio de Emergencia)
+     Bloque para pegar en el Custom Code / HTML de una página de GHL.
+     Muestra primero el calendario de Diagnóstico de limpieza (7eRVi…).
+     El botón "Servicio de Emergencia" cambia al calendario de emergencia
+     (yslei2…) con una transición suave y profesional.
+     Cada widget conserva su botón de sonido y su precarga. El iframe que queda
+     inactivo se descarga para que no se solapen dos sonidos. -->
+
+<section id="ilatek-dw" class="il-dw" data-view="diag" aria-label="Agenda tu servicio">
+  <style>
+    #ilatek-dw {
+      --il-dw-red: #ff5e5e;
+      --il-dw-red-dark: #c53030;
+      --il-dw-red-text: #a82323;
+      --il-dw-ink: #242830;
+      --il-dw-ink-strong: #0b103d;
+      --il-dw-muted: #4a5260;
+      --il-dw-border: #f2cccc;
+      --il-dw-page: radial-gradient(120% 95% at 50% 42%, #f7f7f7 0%, #f3f3f3 52%, #ededed 100%);
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 0 8px;
+      font-family: Inter, -apple-system, "Segoe UI", Arial, sans-serif;
+      color: var(--il-dw-ink);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    #ilatek-dw *,
+    #ilatek-dw *::before,
+    #ilatek-dw *::after {
+      box-sizing: border-box;
+    }
+
+    /* ---------- Barra de selección (Diagnóstico / Servicio de Emergencia) ---------- */
+
+    #ilatek-dw .il-dw-bar {
+      display: flex;
+      justify-content: center;
+      margin: 0 0 8px;
+    }
+
+    #ilatek-dw .il-dw-tabs {
+      display: inline-flex;
+      align-items: stretch;
+      gap: 6px;
+      width: auto;
+      max-width: 100%;
+      padding: 6px;
+      border: 1px solid #eadfdf;
+      border-radius: 999px;
+      background: #ffffff;
+      box-shadow: -4px -4px 10px rgba(255, 255, 255, 0.95), 5px 7px 16px rgba(122, 104, 108, 0.16);
+    }
+
+    #ilatek-dw .il-dw-tab {
+      -webkit-appearance: none;
+      appearance: none;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      min-height: 50px;
+      margin: 0;
+      padding: 11px 24px;
+      border: 0;
+      border-radius: 999px;
+      background: transparent;
+      color: var(--il-dw-muted);
+      font: 700 14px/1.15 Inter, -apple-system, "Segoe UI", Arial, sans-serif;
+      letter-spacing: 0.005em;
+      text-align: center;
+      white-space: nowrap;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.28s ease, color 0.28s ease, box-shadow 0.28s ease, transform 0.18s ease;
+    }
+
+    #ilatek-dw .il-dw-tab-head {
+      display: inline-flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.15;
+      white-space: nowrap;
+    }
+
+    #ilatek-dw .il-dw-tab-price {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: #f4eded;
+      color: var(--il-dw-ink);
+      font-size: 13px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.25;
+      transition: background-color 0.28s ease, color 0.28s ease;
+    }
+
+    /* Descripción bajo los botones: se muestra solo la del calendario activo. */
+    #ilatek-dw .il-dw-note-wrap {
+      display: grid;
+      justify-items: center;
+      margin: 0 0 14px;
+      padding: 0 10px;
+      text-align: center;
+    }
+
+    #ilatek-dw .il-dw-note {
+      grid-area: 1 / 1;
+      margin: 0;
+      color: var(--il-dw-muted);
+      font: 600 13px/1.4 Inter, -apple-system, "Segoe UI", Arial, sans-serif;
+      text-wrap: balance;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(4px);
+      transition: opacity 0.28s ease, transform 0.28s ease, visibility 0s linear 0.28s;
+    }
+
+    #ilatek-dw .il-dw-note[data-view="emergency"] {
+      color: var(--il-dw-red-text);
+    }
+
+    #ilatek-dw[data-view="diag"] .il-dw-note[data-view="diag"],
+    #ilatek-dw[data-view="emergency"] .il-dw-note[data-view="emergency"] {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      transition: opacity 0.32s ease, transform 0.32s ease, visibility 0s linear 0s;
+    }
+
+    #ilatek-dw .il-dw-tab:hover {
+      color: var(--il-dw-ink);
+      background: #f8f4f4;
+    }
+
+    #ilatek-dw .il-dw-tab:active {
+      transform: scale(0.985);
+    }
+
+    #ilatek-dw .il-dw-tab:focus-visible {
+      outline: 2px solid var(--il-dw-red-dark);
+      outline-offset: 2px;
+    }
+
+    #ilatek-dw .il-dw-tab--emergency {
+      color: var(--il-dw-red-text);
+    }
+
+    #ilatek-dw .il-dw-tab--emergency:hover {
+      color: var(--il-dw-red-text);
+      background: #fff1f1;
+    }
+
+    #ilatek-dw .il-dw-tab--emergency .il-dw-tab-price {
+      background: #ffe4e4;
+      color: var(--il-dw-red-text);
+    }
+
+    #ilatek-dw .il-dw-tab--emergency svg {
+      display: block;
+      flex: 0 0 auto;
+      width: 15px;
+      height: 15px;
+      pointer-events: none;
+    }
+
+    /* Pestaña activa: Diagnóstico en tinta oscura; Emergencia en rojo. */
+    #ilatek-dw .il-dw-tab[aria-selected="true"] {
+      background: var(--il-dw-ink);
+      color: #ffffff;
+      box-shadow: 0 8px 18px rgba(36, 40, 48, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    }
+
+    #ilatek-dw .il-dw-tab[aria-selected="true"]:hover {
+      background: var(--il-dw-ink);
+      color: #ffffff;
+    }
+
+    #ilatek-dw .il-dw-tab[aria-selected="true"] .il-dw-tab-price {
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+    }
+
+
+
+    #ilatek-dw .il-dw-tab--emergency[aria-selected="true"] {
+      background: linear-gradient(145deg, #ff6b6b, #f04a4a);
+      color: #ffffff;
+      box-shadow: 0 8px 18px rgba(255, 94, 94, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+    }
+
+    #ilatek-dw .il-dw-tab--emergency[aria-selected="true"]:hover {
+      background: linear-gradient(145deg, #ff6b6b, #f04a4a);
+      color: #ffffff;
+    }
+
+    /* ---------- Escenario de los calendarios ---------- */
+
+    #ilatek-dw .il-dw-stage {
+      position: relative;
+      width: 100%;
+      height: 820px;
+      overflow: hidden;
+      border-radius: 34px;
+      background: var(--il-dw-page);
+      transition: height 0.55s cubic-bezier(0.22, 0.8, 0.28, 1);
+      will-change: height;
+    }
+
+    /* Se usa !important porque form_embed.js escribe estilos en línea
+       (opacity, visibility, pointer-events, left, position) al inicializar y
+       al revelar cada iframe; aquí manda la transición del doble widget. */
+    #ilatek-dw .il-dw-frame {
+      position: absolute !important;
+      top: 0 !important;
+      left: 0 !important;
+      right: auto !important;
+      bottom: auto !important;
+      display: block !important;
+      width: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      border: 0 !important;
+      background: transparent !important;
+      opacity: 0 !important;
+      visibility: hidden !important;
+      pointer-events: none !important;
+      z-index: 1 !important;
+      transform: translate3d(0, 12px, 0) scale(0.988) !important;
+      transition: opacity 0.34s ease, transform 0.42s cubic-bezier(0.22, 0.8, 0.28, 1), visibility 0s linear 0.42s !important;
+      will-change: opacity, transform;
+    }
+
+    #ilatek-dw .il-dw-frame.is-active {
+      opacity: 1 !important;
+      visibility: visible !important;
+      pointer-events: auto !important;
+      z-index: 3 !important;
+      transform: translate3d(0, 0, 0) scale(1) !important;
+      transition: opacity 0.46s cubic-bezier(0.22, 0.8, 0.28, 1) 0.04s, transform 0.56s cubic-bezier(0.22, 0.8, 0.28, 1) 0.04s, visibility 0s linear 0s !important;
+    }
+
+    /* Mientras el otro calendario carga, el actual se atenúa un poco y no
+       recibe clics. La píldora de carga aparece arriba. */
+    #ilatek-dw .il-dw-stage.is-switching .il-dw-frame.is-active {
+      opacity: 0.55 !important;
+      pointer-events: none !important;
+    }
+
+    /* Posición inicial del calendario que entra (sin animar todavía). */
+    #ilatek-dw .il-dw-stage[data-dir="next"] .il-dw-frame.is-entering {
+      opacity: 0 !important;
+      visibility: hidden !important;
+      pointer-events: none !important;
+      transform: translate3d(36px, 0, 0) scale(0.988) !important;
+      transition: none !important;
+    }
+
+    #ilatek-dw .il-dw-stage[data-dir="prev"] .il-dw-frame.is-entering {
+      opacity: 0 !important;
+      visibility: hidden !important;
+      pointer-events: none !important;
+      transform: translate3d(-36px, 0, 0) scale(0.988) !important;
+      transition: none !important;
+    }
+
+    /* Salida del calendario anterior, en sentido contrario. */
+    #ilatek-dw .il-dw-stage[data-dir="next"] .il-dw-frame.is-leaving {
+      opacity: 0 !important;
+      visibility: visible !important;
+      pointer-events: none !important;
+      z-index: 2 !important;
+      transform: translate3d(-28px, 0, 0) scale(0.988) !important;
+      transition: opacity 0.32s ease, transform 0.44s cubic-bezier(0.22, 0.8, 0.28, 1) !important;
+    }
+
+    #ilatek-dw .il-dw-stage[data-dir="prev"] .il-dw-frame.is-leaving {
+      opacity: 0 !important;
+      visibility: visible !important;
+      pointer-events: none !important;
+      z-index: 2 !important;
+      transform: translate3d(28px, 0, 0) scale(0.988) !important;
+      transition: opacity 0.32s ease, transform 0.44s cubic-bezier(0.22, 0.8, 0.28, 1) !important;
+    }
+
+    /* ---------- Veladura de carga mientras llega el calendario nuevo ---------- */
+
+    #ilatek-dw .il-dw-loading {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: var(--il-dw-page);
+      color: var(--il-dw-muted);
+      font: 600 13.5px/1.4 Inter, -apple-system, "Segoe UI", Arial, sans-serif;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.28s ease, visibility 0.28s ease;
+    }
+
+    #ilatek-dw .il-dw-stage.is-loading .il-dw-loading {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    #ilatek-dw .il-dw-spinner {
+      width: 34px;
+      height: 34px;
+      border: 3px solid var(--il-dw-border);
+      border-top-color: var(--il-dw-red);
+      border-radius: 50%;
+      animation: il-dw-spin 0.8s linear infinite;
+    }
+
+    /* Píldora de carga durante el cambio entre calendarios. */
+    #ilatek-dw .il-dw-status {
+      position: absolute;
+      top: 20px;
+      left: 50%;
+      z-index: 6;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      max-width: calc(100% - 32px);
+      padding: 9px 16px 9px 12px;
+      border: 1px solid var(--il-dw-border);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.96);
+      color: var(--il-dw-muted);
+      font: 700 12.5px/1.15 Inter, -apple-system, "Segoe UI", Arial, sans-serif;
+      white-space: nowrap;
+      box-shadow: 0 8px 22px rgba(122, 104, 108, 0.2);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translate(-50%, -8px);
+      transition: opacity 0.24s ease, transform 0.24s ease, visibility 0.24s ease;
+    }
+
+    #ilatek-dw .il-dw-stage.is-switching .il-dw-status {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0);
+    }
+
+    #ilatek-dw .il-dw-status .il-dw-spinner {
+      width: 16px;
+      height: 16px;
+      border-width: 2px;
+      flex: 0 0 auto;
+    }
+
+    @keyframes il-dw-spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    /* ---------- Móvil y tableta ---------- */
+
+    @media (max-width: 767px) {
+      #ilatek-dw .il-dw-bar {
+        margin-bottom: 8px;
+      }
+
+      #ilatek-dw .il-dw-note {
+        font-size: 12px;
+      }
+
+      #ilatek-dw .il-dw-tabs {
+        width: 100%;
+        gap: 4px;
+        padding: 5px;
+      }
+
+      #ilatek-dw .il-dw-tab {
+        flex: 1 1 0;
+        min-width: 0;
+        min-height: 48px;
+        padding: 9px 10px;
+        font-size: 13px;
+      }
+
+      #ilatek-dw .il-dw-tab-head {
+        gap: 6px;
+        font-size: 13px;
+      }
+
+      #ilatek-dw .il-dw-tab-price {
+        padding: 1px 7px;
+        font-size: 12px;
+      }
+
+
+      #ilatek-dw .il-dw-tab--emergency svg {
+        width: 13px;
+        height: 13px;
+      }
+
+      #ilatek-dw .il-dw-note-wrap {
+        margin-bottom: 12px;
+      }
+
+      #ilatek-dw .il-dw-stage {
+        height: 700px;
+        border-radius: 26px;
+      }
+    }
+
+    /* En móvil las dos píldoras siguen en una fila; se compacta el texto para
+       que "Diagnóstico $50" y "Emergencia $97" quepan en una sola línea. */
+    @media (max-width: 480px) {
+      #ilatek-dw .il-dw-tabs {
+        gap: 4px;
+        padding: 5px;
+      }
+
+      #ilatek-dw .il-dw-tab {
+        padding: 8px 8px;
+      }
+
+      #ilatek-dw .il-dw-tab-head {
+        gap: 4px;
+        font-size: 12px;
+      }
+
+      #ilatek-dw .il-dw-tab-price {
+        padding: 1px 6px;
+        font-size: 11px;
+      }
+
+      #ilatek-dw .il-dw-tab--emergency svg {
+        width: 12px;
+        height: 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #ilatek-dw .il-dw-stage,
+      #ilatek-dw .il-dw-frame,
+      #ilatek-dw .il-dw-frame.is-active,
+      #ilatek-dw .il-dw-stage .il-dw-frame.is-entering,
+      #ilatek-dw .il-dw-stage .il-dw-frame.is-leaving,
+      #ilatek-dw .il-dw-status,
+      #ilatek-dw .il-dw-note {
+        transition: none !important;
+      }
+
+      #ilatek-dw .il-dw-spinner {
+        animation: none;
+      }
+    }
+  </style>
+
+  <div class="il-dw-bar">
+    <div class="il-dw-tabs" role="tablist" aria-label="Tipo de agenda">
+      <button type="button" class="il-dw-tab" id="ilatek-dw-tab-diag" role="tab" aria-selected="true" aria-controls="ilatek-dw-stage" data-view="diag" tabindex="0">
+        <span class="il-dw-tab-head"><span>Diagnóstico</span><span class="il-dw-tab-price">$50</span></span>
+      </button>
+      <button type="button" class="il-dw-tab il-dw-tab--emergency" id="ilatek-dw-tab-emergency" role="tab" aria-selected="false" aria-controls="ilatek-dw-stage" data-view="emergency" tabindex="-1">
+        <span class="il-dw-tab-head">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>
+          <span>Emergencia</span>
+          <span class="il-dw-tab-price">$97</span>
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <div class="il-dw-note-wrap">
+    <p class="il-dw-note" data-view="diag">Depósito descontable del total del servicio</p>
+    <p class="il-dw-note" data-view="emergency">Depósito no descontable, servicio en las próximas 24 horas</p>
+  </div>
+
+  <div class="il-dw-stage" id="ilatek-dw-stage" role="tabpanel" aria-labelledby="ilatek-dw-tab-diag">
+    <!-- Diagnóstico de limpieza (visible primero) -->
+    <iframe class="il-dw-frame is-active" data-view="diag" src="https://link.msgsndr.com/widget/booking/7eRViJ8TqF4hxTHgzjCC" allow="payment" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="l1rmuMQPPujCDbGL3y6b_1798599596746" title="Calendario de Diagnóstico de Ilatek"></iframe>
+    <!-- Servicio de emergencia (se carga al pulsar el botón) -->
+    <iframe class="il-dw-frame" data-view="emergency" src="about:blank" data-src="https://link.msgsndr.com/widget/booking/yslei2G9dwKCkhBRCmv8" allow="payment" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="n3DBakIrFSDwD2TECbbm_1798599643611" title="Calendario de Servicio de Emergencia de Ilatek" aria-hidden="true" tabindex="-1"></iframe>
+    <div class="il-dw-status" id="ilatek-dw-status" role="status" aria-live="polite">
+      <span class="il-dw-spinner" aria-hidden="true"></span>
+      <span id="ilatek-dw-status-text">Cargando calendario…</span>
+    </div>
+    <div class="il-dw-loading" id="ilatek-dw-loading" role="status" aria-live="polite">
+      <span class="il-dw-spinner" aria-hidden="true"></span>
+      <span>Cargando calendario…</span>
+    </div>
+  </div>
+
+  <script>
+  /* ILATEK · Doble widget de calendario 2
+     - 7eRVi… = Diagnóstico de limpieza (se muestra primero).
+     - yslei2… = Servicio de Emergencia (se carga al pedirlo).
+     - La transición es un fundido con deslizamiento corto.
+     - El iframe que sale se descarga (about:blank) para detener su audio y
+       liberar memoria. form_embed.js vuelve a ajustar el alto al recargar.
+     - Solo presentación y navegación: no cambia datos ni el flujo de reserva. */
+
+  (function () {
+    var ROOT_ID = 'ilatek-dw';
+    var root = document.getElementById(ROOT_ID);
+    if (!root || root.getAttribute('data-ready') === '1') return;
+    root.setAttribute('data-ready', '1');
+
+    var URLS = {
+      diag: 'https://link.msgsndr.com/widget/booking/7eRViJ8TqF4hxTHgzjCC',
+      emergency: 'https://link.msgsndr.com/widget/booking/yslei2G9dwKCkhBRCmv8'
+    };
+    var BLANK = 'about:blank';
+    var MIN_HEIGHT = 240;        /* alto mínimo para dar por listo el widget */
+    var REVEAL_TIMEOUT = 12000;  /* espera máxima antes de mostrar lo que haya */
+    var FADE_MS = 480;           /* debe cubrir la salida del iframe anterior */
+    var BOOT_TIMEOUT = 9000;
+
+    var stage = root.querySelector('#ilatek-dw-stage');
+    var tablist = root.querySelector('.il-dw-tabs');
+    var tabs = Array.prototype.slice.call(root.querySelectorAll('.il-dw-tab'));
+    var frames = {
+      diag: root.querySelector('.il-dw-frame[data-view="diag"]'),
+      emergency: root.querySelector('.il-dw-frame[data-view="emergency"]')
+    };
+    if (!stage || !tabs.length || !frames.diag || !frames.emergency) return;
+
+    /* Mismo bloqueo que el embed de Techos: ignora los mensajes scrollTo /
+       scrollToOffset / inPageLink de estos dos iframes para que el calendario
+       no arrastre la página. El alto se sigue ajustando con form_embed.js. */
+    function isScrollMessage(data) {
+      if (typeof data !== 'string' || data.indexOf('[iFrameSizer]') !== 0) return false;
+      var parts = data.substr('[iFrameSizer]'.length).split(':');
+      var type = parts[3];
+      return type === 'scrollTo' || type === 'scrollToOffset' || type === 'inPageLink';
+    }
+    window.addEventListener('message', function (event) {
+      if (!isScrollMessage(event.data)) return;
+      var src = event.source;
+      if (!src || (src !== frames.diag.contentWindow && src !== frames.emergency.contentWindow)) return;
+      event.stopImmediatePropagation();
+    }, true);
+
+    var state = {
+      active: 'diag',            /* view que está en pantalla */
+      booted: false,             /* el calendario inicial ya se mostró */
+      loaded: { diag: false, emergency: false },
+      domLoaded: { diag: false, emergency: false },
+      dir: 'next'
+    };
+    var wanted = 'diag';         /* view que pidió la persona */
+    var revealTimer = null;
+    var blankTimers = { diag: null, emergency: null };
+    var bootTimer = null;
+    var statusText = root.querySelector('#ilatek-dw-status-text');
+
+    function otherView(view) {
+      return view === 'diag' ? 'emergency' : 'diag';
+    }
+
+    function prefersReduced() {
+      try {
+        return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+      } catch (err) {
+        return false;
+      }
+    }
+
+    function isWidgetUrl(frame) {
+      return !!frame && typeof frame.src === 'string' && frame.src.indexOf('/widget/booking/') !== -1;
+    }
+
+    /* form_embed.js solo engancha los iframes que existen al cargar la página.
+       Para el iframe que se carga después se usa su propia función pública
+       window.iFrameResize, con las mismas opciones, para que el alto se ajuste. */
+    function ensureResizer(view) {
+      var f = frames[view];
+      if (!f || !isWidgetUrl(f) || !window.iFrameResize) return;
+      if (f.getAttribute('data-iframe-resizer-initialized') === 'true') return;
+      try {
+        window.iFrameResize({
+          log: false,
+          checkOrigin: false,
+          enablePublicMethods: true,
+          scrolling: true,
+          closedCallback: function () {},
+          resizedCallback: function () { onResize(view); },
+          heightCalculationMethod: 'offset',
+          autoResize: true,
+          sizeWidth: false,
+          sizeHeight: true
+        }, f);
+      } catch (err) {}
+    }
+
+    function frameHeight(view) {
+      var f = frames[view];
+      if (!f) return 0;
+      return f.getBoundingClientRect().height || f.offsetHeight || 0;
+    }
+
+    function setStageHeight(h, animate) {
+      if (!h || h < MIN_HEIGHT) return;
+      h = Math.floor(h);
+      if (!animate || prefersReduced()) {
+        stage.style.transition = 'none';
+        stage.style.height = h + 'px';
+        void stage.offsetHeight;
+        stage.style.transition = '';
+      } else {
+        stage.style.height = h + 'px';
+      }
+    }
+
+    /* Veladura opaca de la primera carga (aún no hay calendario visible). */
+    function setBootLoading(on) {
+      if (on) {
+        stage.classList.add('is-loading');
+        stage.setAttribute('aria-busy', 'true');
+      } else {
+        stage.classList.remove('is-loading');
+        if (!stage.classList.contains('is-switching')) stage.removeAttribute('aria-busy');
+      }
+    }
+
+    /* Cambio entre calendarios: el actual se atenúa y aparece una píldora de
+       carga mientras el otro se prepara en segundo plano. */
+    function setSwitching(on, view) {
+      if (on) {
+        if (statusText) {
+          statusText.textContent = view === 'emergency'
+            ? 'Cargando Servicio de Emergencia…'
+            : 'Cargando Diagnóstico…';
+        }
+        setBootLoading(false);
+        stage.classList.add('is-switching');
+        stage.setAttribute('aria-busy', 'true');
+      } else {
+        stage.classList.remove('is-switching');
+        stage.removeAttribute('aria-busy');
+      }
+    }
+
+    function syncTabs() {
+      for (var i = 0; i < tabs.length; i++) {
+        var view = tabs[i].getAttribute('data-view');
+        var on = view === wanted;
+        tabs[i].setAttribute('aria-selected', on ? 'true' : 'false');
+        tabs[i].setAttribute('tabindex', on ? '0' : '-1');
+        if (on) stage.setAttribute('aria-labelledby', tabs[i].id);
+      }
+      root.setAttribute('data-view', wanted);
+    }
+
+    function clearBlankTimer(view) {
+      if (blankTimers[view]) {
+        clearTimeout(blankTimers[view]);
+        blankTimers[view] = null;
+      }
+    }
+
+    /* Descarga un iframe que ya no se ve: detiene su audio y su reloj. */
+    function blankFrame(view) {
+      var f = frames[view];
+      f.classList.remove('is-active', 'is-leaving', 'is-entering');
+      f.style.height = '';
+      state.loaded[view] = false;
+      state.domLoaded[view] = false;
+      if (isWidgetUrl(f)) f.src = BLANK;
+      f.setAttribute('aria-hidden', 'true');
+      f.setAttribute('tabindex', '-1');
+    }
+
+    function scheduleBlank(view, delay) {
+      clearBlankTimer(view);
+      blankTimers[view] = setTimeout(function () {
+        blankTimers[view] = null;
+        /* Si mientras tanto la persona volvió a ese calendario, no se descarga. */
+        if (wanted === view) return;
+        blankFrame(view);
+      }, delay);
+    }
+
+    function bootDiag() {
+      if (state.booted) return;
+      state.booted = true;
+      state.loaded.diag = true;
+      state.domLoaded.diag = true;
+      if (bootTimer) { clearTimeout(bootTimer); bootTimer = null; }
+      var h = frameHeight('diag');
+      if (h >= MIN_HEIGHT) setStageHeight(h, true);
+      setBootLoading(false);
+    }
+
+    function reveal(view, dir) {
+      if (state.active === view && state.loaded[view]) return;
+      if (revealTimer) { clearTimeout(revealTimer); revealTimer = null; }
+      var f = frames[view];
+      var old = state.active;
+      dir = dir || (view === 'emergency' ? 'next' : 'prev');
+      var h = frameHeight(view);
+      stage.setAttribute('data-dir', dir);
+      if (old && old !== view) {
+        var oldFrame = frames[old];
+        oldFrame.classList.remove('is-active', 'is-entering');
+        oldFrame.classList.add('is-leaving');
+        scheduleBlank(old, FADE_MS + 60);
+      }
+      f.classList.remove('is-active', 'is-leaving', 'is-entering');
+      f.removeAttribute('aria-hidden');
+      f.removeAttribute('tabindex');
+      f.classList.add('is-entering');
+      void f.offsetWidth;
+      f.classList.remove('is-entering');
+      f.classList.add('is-active');
+      state.active = view;
+      state.loaded[view] = true;
+      setSwitching(false);
+      setBootLoading(false);
+      if (h >= MIN_HEIGHT) setStageHeight(h, true);
+      syncTabs();
+    }
+
+    function tryReveal(view) {
+      if (!state.booted) {
+        if (view === 'diag' && state.domLoaded.diag && frameHeight('diag') >= MIN_HEIGHT) bootDiag();
+        return;
+      }
+      if (wanted !== view) return;
+      if (state.active === view && state.loaded[view]) return;
+      if (!state.domLoaded[view]) return;
+      if (frameHeight(view) < MIN_HEIGHT) return;
+      reveal(view, state.dir);
+    }
+
+    function beginLoad(view) {
+      var f = frames[view];
+      var old = state.active;
+      var other = otherView(view);
+      state.dir = view === 'emergency' ? 'next' : 'prev';
+      stage.setAttribute('data-dir', state.dir);
+      if (revealTimer) { clearTimeout(revealTimer); revealTimer = null; }
+      clearTimeout(blankTimers[view]);
+      blankTimers[view] = null;
+
+      /* El otro iframe, si no es el activo, se descarga para no dejar cargas
+         pendientes ni audio de fondo. */
+      if (other !== old) {
+        clearTimeout(blankTimers[other]);
+        blankTimers[other] = null;
+        blankFrame(other);
+      }
+
+      state.loaded[view] = false;
+      state.domLoaded[view] = false;
+      f.classList.remove('is-active', 'is-leaving', 'is-entering');
+      f.style.height = '';
+      f.setAttribute('aria-hidden', 'true');
+      f.setAttribute('tabindex', '-1');
+
+      /* Si el calendario actual sigue en pantalla, se queda visible (atenuado)
+         mientras el nuevo carga; si no hay ninguno usable, veladura completa. */
+      var oldUsable = old && old !== view && state.loaded[old] && isWidgetUrl(frames[old]) && frameHeight(old) >= MIN_HEIGHT;
+      if (oldUsable) {
+        setSwitching(true, view);
+      } else {
+        setSwitching(false);
+        setBootLoading(true);
+      }
+
+      f.setAttribute('data-ilatek-dynamic', '1');
+      if (f.src !== URLS[view]) f.src = URLS[view];
+      ensureResizer(view);
+
+      revealTimer = setTimeout(function () {
+        revealTimer = null;
+        if (wanted !== view || state.active === view) return;
+        reveal(view, state.dir);
+      }, REVEAL_TIMEOUT);
+    }
+
+    /* Vuelve al calendario que todavía está en pantalla (aún no se descargó). */
+    function cancelPending(view) {
+      if (revealTimer) { clearTimeout(revealTimer); revealTimer = null; }
+      var other = otherView(view);
+      clearTimeout(blankTimers[other]);
+      blankTimers[other] = null;
+      blankFrame(other);
+
+      var f = frames[view];
+      f.classList.remove('is-leaving', 'is-entering');
+      f.classList.add('is-active');
+      state.active = view;
+      state.loaded[view] = true;
+      state.dir = view === 'emergency' ? 'next' : 'prev';
+      stage.setAttribute('data-dir', state.dir);
+      setSwitching(false);
+      setBootLoading(false);
+      var h = frameHeight(view);
+      if (h >= MIN_HEIGHT) setStageHeight(h, true);
+      syncTabs();
+    }
+
+    function request(view) {
+      if (!frames[view] || view === wanted) return;
+      wanted = view;
+      if (!state.booted) {
+        state.domLoaded.diag = true;
+        bootDiag();
+      }
+      syncTabs();
+
+      if (state.active === view) {
+        if (state.loaded[view] && isWidgetUrl(frames[view])) cancelPending(view);
+        else beginLoad(view);
+        return;
+      }
+
+      /* Si el otro calendario sigue cargado y con alto usable, cambio directo. */
+      if (state.loaded[view] && isWidgetUrl(frames[view]) && frameHeight(view) >= MIN_HEIGHT) {
+        state.dir = view === 'emergency' ? 'next' : 'prev';
+        stage.setAttribute('data-dir', state.dir);
+        reveal(view, state.dir);
+        return;
+      }
+
+      beginLoad(view);
+    }
+
+    function onResize(view) {
+      var h = frameHeight(view);
+      if (!state.booted) {
+        if (view === 'diag' && state.domLoaded.diag && h >= MIN_HEIGHT) bootDiag();
+        return;
+      }
+      if (state.active === view) {
+        if (state.loaded[view] && h >= MIN_HEIGHT) setStageHeight(h, true);
+      } else if (wanted === view && state.domLoaded[view] && h >= MIN_HEIGHT) {
+        reveal(view, state.dir);
+      }
+    }
+
+    function attachFrame(view) {
+      var f = frames[view];
+      f.addEventListener('load', function () {
+        if (!isWidgetUrl(f)) return;
+        state.domLoaded[view] = true;
+        if (f.getAttribute('data-ilatek-dynamic') === '1') ensureResizer(view);
+        tryReveal(view);
+      });
+    }
+
+    for (var i = 0; i < tabs.length; i++) {
+      (function (tab) {
+        tab.addEventListener('click', function () {
+          request(tab.getAttribute('data-view'));
+          if (state.booted) syncTabs();
+        });
+      })(tabs[i]);
+    }
+
+    if (tablist) {
+      tablist.addEventListener('keydown', function (ev) {
+        var k = ev.key;
+        if (k !== 'ArrowLeft' && k !== 'ArrowRight' && k !== 'Home' && k !== 'End') return;
+        ev.preventDefault();
+        var idx = tabs.indexOf(document.activeElement);
+        if (idx < 0) idx = 0;
+        var next = k === 'Home' ? 0
+          : k === 'End' ? tabs.length - 1
+          : (idx + (k === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+        tabs[next].focus();
+        request(tabs[next].getAttribute('data-view'));
+      });
+    }
+
+    attachFrame('diag');
+    attachFrame('emergency');
+
+    if (window.ResizeObserver) {
+      try {
+        var ro = new ResizeObserver(function (entries) {
+          for (var j = 0; j < entries.length; j++) {
+            var el = entries[j].target;
+            onResize(el === frames.diag ? 'diag' : 'emergency');
+          }
+        });
+        ro.observe(frames.diag);
+        ro.observe(frames.emergency);
+      } catch (err) {}
+    }
+
+    setBootLoading(true);
+    syncTabs();
+
+    /* El primer calendario ya puede tener alto antes de su evento load. */
+    setTimeout(function () {
+      if (!state.booted && frameHeight('diag') >= MIN_HEIGHT) state.domLoaded.diag = true;
+      tryReveal('diag');
+    }, 1400);
+
+    bootTimer = setTimeout(function () {
+      bootTimer = null;
+      if (state.booted) return;
+      state.domLoaded.diag = true;
+      bootDiag();
+    }, BOOT_TIMEOUT);
+  })();
+  </script>
+</section>
+<script src="https://link.msgsndr.com/js/form_embed.js" type="text/javascript"></script>

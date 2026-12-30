@@ -1,0 +1,177 @@
+<!-- ILATEK · Email: gracias / seguimiento (invitado) — variante estándar: hero azul (#0b103d / #213d8e → #11164b → #0b103d), barra verde #00b94f, título en una línea, español, responsive y modo oscuro. Plantilla generada a partir de la plantilla estándar de Ilatek. 
+
+     Se pega en GHL: Marketing → Emails → Templates → New (código HTML completo), o
+     como plantilla de un workflow posterior a la cita.
+
+     Tokens usados (todos nativos de GHL, ningún custom value nuevo):
+       {{contact.name}}                 nombre del contacto
+       {{custom_values.business__email}}, {{custom_values.business__phone}},
+       {{custom_values.website_url}}    pie de contacto (ya existen en la subcuenta)
+
+     Branding: paleta y tipografía de las landing de Ilatek
+       navy #0b103d · ink #11164b · blue #213d8e · green #00b94f
+       mist #f4f7fc · line #dbe2f1 · muted #5b6380
+     Logo: PNG en el CDN de GHL (Outlook no muestra WebP).
+
+     Diseño (todo blanco + confeti en el hero):
+       - Fondo blanco, tarjeta blanca con borde muy suave; sin encabezado navy.
+       - Confeti decorativo hecho con caracteres geométricos de color (● ▲ ■)
+         en la paleta de marca y acentos de celebración; se ve en todos los
+         clientes porque no usa imágenes ni posicionamiento absoluto.
+       - Título "Gracias por confiar en Ilatek" en UNA sola línea (sin <br> y con
+         white-space:nowrap; baja de tamaño en móvil para caber).
+       - Modo oscuro: se declara esquema claro únicamente (color-scheme light
+         only) y se repiten los colores originales con !important, bgcolor y
+         selectores [data-ogsb]/[data-ogsc], para que el fondo siga blanco y
+         el texto oscuro conserve su color en cualquier dispositivo.
+     Responsive: tablas fluidas de 600 px, media queries a 640, 420 y 360 px. -->
+
+<!DOCTYPE html>
+<html lang="es" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="color-scheme" content="light only">
+  <meta name="supported-color-schemes" content="light only">
+  <title>Gracias por confiar en Ilatek · Ilatek Property Solution</title>
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  <style>
+    /* Reset mínimo: Outlook ignora parte de esto, por eso los estilos críticos
+       van inline en cada tabla y celda. */
+    :root { color-scheme: light only; supported-color-schemes: light only; }
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+    body { margin: 0; padding: 0; width: 100% !important; background: #ffffff; }
+    a { color: #213d8e; }
+
+    /* Tablet y móvil: la tarjeta se vuelve fluida. */
+    @media screen and (max-width: 640px) {
+      .il-wrap { width: 100% !important; max-width: 600px !important; }
+      .il-pad { padding-left: 22px !important; padding-right: 22px !important; }
+      .il-h1 { font-size: 23px !important; line-height: 29px !important; }
+    }
+
+    /* Móvil: márgenes más cortos y tipografía compacta. */
+    @media screen and (max-width: 420px) {
+      .il-outer { padding: 14px 10px !important; }
+      .il-pad { padding-left: 18px !important; padding-right: 18px !important; }
+      .il-h1 { font-size: 19px !important; line-height: 25px !important; }
+    }
+
+    /* Pantallas muy estrechas: el título sigue en una línea. */
+    @media screen and (max-width: 360px) {
+      .il-h1 { font-size: 17px !important; line-height: 23px !important; }
+    }
+
+    /* Modo oscuro: conservar el fondo blanco y los colores originales. */
+    @media (prefers-color-scheme: dark) {
+      body, .il-page, .il-outer, .il-wrap, .il-foot { background-color: #ffffff !important; }
+      .il-head { background-color: #0b103d !important; background-image: linear-gradient(160deg,#213d8e 0%,#11164b 55%,#0b103d 100%) !important; }
+      .il-h1 { color: #ffffff !important; }
+      .il-greeting, .il-strong, .il-foot-name { color: #11164b !important; }
+      .il-body { color: #3c4468 !important; }
+      .il-muted { color: #5b6380 !important; }
+      .il-note { color: #8d95ad !important; }
+      .il-foot-link { color: #213d8e !important; }
+    }
+
+    /* Outlook.com en modo oscuro. */
+    [data-ogsb] .il-wrap, [data-ogsb] .il-foot { background-color: #ffffff !important; }
+    [data-ogsb] .il-head { background-color: #0b103d !important; }
+    [data-ogsc] .il-h1 { color: #ffffff !important; }
+    [data-ogsc] .il-greeting, [data-ogsc] .il-strong, [data-ogsc] .il-foot-name { color: #11164b !important; }
+    [data-ogsc] .il-body { color: #3c4468 !important; }
+    [data-ogsc] .il-muted { color: #5b6380 !important; }
+  </style>
+</head>
+<body style="margin:0;padding:0;background:#ffffff;color:#11164b;">
+
+  <!-- Preheader: texto que se ve en la bandeja antes de abrir el correo. -->
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;font-size:1px;line-height:1px;">
+    Gracias por agendar tu servicio de diagnóstico de limpieza con Ilatek. Si necesitas ajustar algo o quieres seguir con el servicio, respóndenos por aquí.
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="il-page" bgcolor="#ffffff" style="background:#ffffff !important;">
+    <tr>
+      <td align="center" class="il-outer" bgcolor="#ffffff" style="padding:28px 12px;background:#ffffff !important;">
+
+        <!-- Tarjeta principal -->
+        <table role="presentation" class="il-wrap" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:600px;max-width:600px;background:#ffffff;border:1px solid #e8edf7;border-radius:16px;overflow:hidden;">
+
+          <!-- Hero con confeti y logo -->
+          <tr>
+            <td align="center" class="il-pad il-head" bgcolor="#0b103d" style="background-color:#0b103d !important;background-image:linear-gradient(160deg,#213d8e 0%,#11164b 55%,#0b103d 100%);padding:34px 32px 26px;">
+
+              <img src="https://assets.cdn.filesafe.space/8OxUENFVM60EKzqsTcoD/media/6ab044d04091fa65e69921f6.png"
+                   alt="Ilatek Property Solution" width="84" height="84"
+                   style="display:block;width:84px;height:84px;border-radius:50%;background:#ffffff;padding:6px;border:1px solid #e8edf7;">
+
+              <h1 class="il-h1" style="margin:18px 0 0;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:26px;line-height:32px;font-weight:800;color:#ffffff !important;letter-spacing:-0.2px;white-space:nowrap;">
+                Gracias por confiar en Ilatek
+              </h1>
+            </td>
+          </tr>
+
+          <!-- Cuerpo -->
+          <tr>
+            <td class="il-pad" style="padding:6px 32px 0;">
+              <p class="il-greeting" style="margin:0 0 12px;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:16px;line-height:25px;color:#11164b !important;">
+                Hola {{guest.name}},
+              </p>
+              <p class="il-body" style="margin:0 0 16px;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:#3c4468 !important;">
+                <strong class="il-strong" style="color:#11164b !important;">Gracias por agendar tu servicio de diagnóstico de limpieza con Ilatek. 😊</strong>
+                Si necesitas ajustar algo o quieres seguir con el servicio, respóndenos por aquí y te ayudamos.
+              </p>
+              <p class="il-body" style="margin:0;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;font-weight:700;color:#11164b !important;">
+                — Ilatek
+              </p>
+            </td>
+          </tr>
+
+          <!-- Pie -->
+          <tr>
+            <td class="il-pad il-foot" bgcolor="#ffffff" style="background:#ffffff !important;padding:26px 32px 24px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="border-top:1px solid #e8edf7;padding:18px 0 0;">
+                    <p class="il-foot-name" style="margin:0 0 6px;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;font-weight:800;color:#11164b !important;">
+                      Ilatek Property Solution
+                    </p>
+                    <p class="il-muted" style="margin:0 0 10px;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#5b6380 !important;">
+                      Servicios de Limpieza y Mantenimiento de Techos.
+                    </p>
+                    <p class="il-muted" style="margin:0;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#5b6380 !important;">
+                      <a class="il-foot-link" href="mailto:{{custom_values.business__email}}" style="color:#213d8e !important;text-decoration:none;">{{custom_values.business__email}}</a>
+                      &nbsp;·&nbsp;
+                      <a class="il-foot-link" href="tel:{{custom_values.business__phone}}" style="color:#213d8e !important;text-decoration:none;">{{custom_values.business__phone}}</a>
+                      &nbsp;·&nbsp;
+                      <a class="il-foot-link" href="https://{{custom_values.website_url}}" style="color:#213d8e !important;text-decoration:none;">{{custom_values.website_url}}</a>
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+
+        <!-- Nota legal breve -->
+        <p class="il-note" style="margin:16px 0 0;font-family:'Manrope','Inter',Arial,Helvetica,sans-serif;font-size:11px;line-height:17px;color:#8d95ad !important;text-align:center;">
+          Recibes este correo porque te invitaron a una cita de diagnóstico de limpieza con Ilatek Property Solution.
+        </p>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
