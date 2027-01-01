@@ -1,8 +1,8 @@
-<!-- ILATEK · Doble widget de calendario (Diagnóstico + Servicio de Emergencia)
+<!-- ILATEK · Doble calendario de mantenimiento de techo (Diagnóstico + Servicio de Emergencia)
      Bloque para pegar en el Custom Code / HTML de una página de GHL.
-     Muestra primero el calendario de Diagnóstico de limpieza (i5HZ…).
+     Muestra primero el calendario de Diagnóstico de mantenimiento de techo (wM8KQ…).
      El botón "Servicio de Emergencia" cambia al calendario de emergencia
-     (vMU898…) con una transición suave y profesional.
+     (yslei2…) con una transición suave y profesional.
      Cada widget conserva su botón de sonido y su precarga. El iframe que queda
      inactivo se descarga para que no se solapen dos sonidos. -->
 
@@ -10,18 +10,22 @@
   <style>
     #ilatek-dw {
       --il-dw-red: #ff5e5e;
+      --il-dw-green: #00b94f;
       --il-dw-red-dark: #c53030;
       --il-dw-red-text: #a82323;
       --il-dw-ink: #242830;
       --il-dw-ink-strong: #0b103d;
       --il-dw-muted: #4a5260;
       --il-dw-border: #f2cccc;
-      --il-dw-page: radial-gradient(120% 95% at 50% 42%, #f7f7f7 0%, #f3f3f3 52%, #ededed 100%);
+      --il-dw-page: #ffffff;
       box-sizing: border-box;
       width: 100%;
       max-width: 1180px;
-      margin: 0 auto;
-      padding: 0 0 8px;
+      margin: 0 auto !important;
+      padding: 0 !important;
+      border-radius: 0;
+      background: transparent;
+      overflow: visible;
       font-family: Inter, -apple-system, "Segoe UI", Arial, sans-serif;
       color: var(--il-dw-ink);
       -webkit-font-smoothing: antialiased;
@@ -38,7 +42,14 @@
     #ilatek-dw .il-dw-bar {
       display: flex;
       justify-content: center;
-      margin: 0 0 8px;
+      margin: 16px 12px 8px;
+      padding: 0;
+    }
+
+    /* Móvil y tableta: el ancho se adapta al contenedor disponible. */
+    #ilatek-dw .il-dw-tabs {
+      flex-wrap: wrap;
+      justify-content: center;
     }
 
     #ilatek-dw .il-dw-tabs {
@@ -108,7 +119,7 @@
       display: grid;
       justify-items: center;
       margin: 0 0 14px;
-      padding: 0 10px;
+      padding: 0 12px;
       text-align: center;
     }
 
@@ -208,7 +219,10 @@
     #ilatek-dw .il-dw-stage {
       position: relative;
       width: 100%;
+      max-width: 100%;
       height: 820px;
+      margin: 0 auto !important;
+      padding: 0 !important;
       overflow: hidden;
       border-radius: 34px;
       background: var(--il-dw-page);
@@ -223,11 +237,11 @@
       position: absolute !important;
       top: 0 !important;
       left: 0 !important;
-      right: auto !important;
+      right: 0 !important;
       bottom: auto !important;
       display: block !important;
       width: 100% !important;
-      margin: 0 !important;
+      margin: 0 auto !important;
       padding: 0 !important;
       border: 0 !important;
       background: transparent !important;
@@ -368,6 +382,16 @@
       flex: 0 0 auto;
     }
 
+    /* Al volver al calendario de Diagnóstico, la píldora de carga usa el verde de marca. */
+    #ilatek-dw .il-dw-stage[data-switch-view="diag"] .il-dw-status {
+      border-color: #bfe8cf;
+    }
+
+    #ilatek-dw .il-dw-stage[data-switch-view="diag"] .il-dw-status .il-dw-spinner {
+      border-color: #cdeedd;
+      border-top-color: var(--il-dw-green);
+    }
+
     @keyframes il-dw-spin {
       to {
         transform: rotate(360deg);
@@ -492,9 +516,9 @@
 
   <div class="il-dw-stage" id="ilatek-dw-stage" role="tabpanel" aria-labelledby="ilatek-dw-tab-diag">
     <!-- Diagnóstico de limpieza (visible primero) -->
-    <iframe class="il-dw-frame is-active" data-view="diag" src="https://link.msgsndr.com/widget/booking/i5HZobZjuSZcDl43qgOG" allow="payment" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="vP5Tr8yYGYJKMjdaoZTP_1798592987827" title="Calendario de Diagnóstico de Ilatek"></iframe>
+    <iframe class="il-dw-frame is-active" data-view="diag" src="https://link.msgsndr.com/widget/booking/wM8KQhsYjEQAo0HbNGIh" allow="payment" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="vP5Tr8yYGYJKMjdaoZTP_1798824725749" title="Calendario de Diagnóstico de Ilatek"></iframe>
     <!-- Servicio de emergencia (se carga al pulsar el botón) -->
-    <iframe class="il-dw-frame" data-view="emergency" src="about:blank" data-src="https://link.msgsndr.com/widget/booking/vMU898LXrUCkSROqGuLv" allow="payment" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="n3DBakIrFSDwD2TECbbm_1798593083923" title="Calendario de Servicio de Emergencia de Ilatek" aria-hidden="true" tabindex="-1"></iframe>
+    <iframe class="il-dw-frame" data-view="emergency" src="about:blank" data-src="https://link.msgsndr.com/widget/booking/yslei2G9dwKCkhBRCmv8" allow="payment" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="n3DBakIrFSDwD2TECbbm_1798824752514" title="Calendario de Servicio de Emergencia de Ilatek" aria-hidden="true" tabindex="-1"></iframe>
     <div class="il-dw-status" id="ilatek-dw-status" role="status" aria-live="polite">
       <span class="il-dw-spinner" aria-hidden="true"></span>
       <span id="ilatek-dw-status-text">Cargando calendario…</span>
@@ -507,8 +531,8 @@
 
   <script>
   /* ILATEK · Doble widget de calendario
-     - i5HZ… = Diagnóstico de limpieza (se muestra primero).
-     - vMU898… = Servicio de Emergencia (se carga al pedirlo).
+     - wM8KQ… = Diagnóstico de mantenimiento de techo (se muestra primero).
+     - yslei2… = Servicio de Emergencia (se carga al pedirlo).
      - La transición es un fundido con deslizamiento corto.
      - El iframe que sale se descarga (about:blank) para detener su audio y
        liberar memoria. form_embed.js vuelve a ajustar el alto al recargar.
@@ -521,8 +545,8 @@
     root.setAttribute('data-ready', '1');
 
     var URLS = {
-      diag: 'https://link.msgsndr.com/widget/booking/i5HZobZjuSZcDl43qgOG',
-      emergency: 'https://link.msgsndr.com/widget/booking/vMU898LXrUCkSROqGuLv'
+      diag: 'https://link.msgsndr.com/widget/booking/wM8KQhsYjEQAo0HbNGIh',
+      emergency: 'https://link.msgsndr.com/widget/booking/yslei2G9dwKCkhBRCmv8'
     };
     var BLANK = 'about:blank';
     var MIN_HEIGHT = 240;        /* alto mínimo para dar por listo el widget */
@@ -647,10 +671,12 @@
             : 'Cargando Diagnóstico…';
         }
         setBootLoading(false);
+        stage.setAttribute('data-switch-view', view === 'diag' ? 'diag' : 'emergency');
         stage.classList.add('is-switching');
         stage.setAttribute('aria-busy', 'true');
       } else {
         stage.classList.remove('is-switching');
+        stage.removeAttribute('data-switch-view');
         stage.removeAttribute('aria-busy');
       }
     }
